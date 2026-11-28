@@ -1,11 +1,192 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:42:00.619577Z",
+  "generated_at": "2026-11-28T20:12:00.605421Z",
   "reporting_window": {
-    "start": "2026-11-21T16:42:00.619577Z",
-    "end": "2026-11-28T16:42:00.619577Z"
+    "start": "2026-11-21T20:12:00.605421Z",
+    "end": "2026-11-28T20:12:00.605421Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "a-VAOnLG0b0",
+      "title": "'WAR CRIMINAL' — Bombshell Confirms Elon Musk Helped KILL THOUSANDS of KIDS, Send Him to the HAGUE!!",
+      "url": "https://www.youtube.com/watch?v=a-VAOnLG0b0",
+      "published_at": "2026-11-28T19:08:11.000000Z",
+      "summary": "Aaron Parnas argues that reductions to U.S. foreign-aid programs, which he attributes to Elon Musk and the Trump administration, have harmed health and food services in South Sudan and elsewhere. He recounts New York Times reporter Nicholas Kristof’s account of clinics closing, medicine becoming unavailable, and reported deaths involving mothers, babies, people with HIV, and malnourished children. The episode also presents claims about worldwide consequences, including closures of HIV-treatment sites and large projected mortality totals, while acknowledging that the number of deaths is not yet known and that data collection was disrupted. Parnas highlights reporting that Marco Rubio previously defended foreign aid and later participated in efforts to reorganize or reduce it. The episode further contends that the cuts were financially counterproductive and weakened U.S. influence, while promoting congressional scrutiny of Musk’s role. Much of the presentation relies on attributed reporting, estimates, personal testimony, and a transcript with terminology and caption errors.",
+      "topics": [
+        "U.S. foreign aid reductions",
+        "South Sudan health services",
+        "HIV treatment and nutrition",
+        "Elon Musk and government policy",
+        "Marco Rubio’s stated positions"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Cuts to U.S. aid contributed to deaths and clinic closures in South Sudan, including reported maternal, infant, cholera, and HIV-related deaths.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            62,
+            72,
+            76,
+            77,
+            81,
+            91,
+            116,
+            120,
+            128,
+            135
+          ]
+        },
+        {
+          "claim": "Approximately 1,700 HIV-treatment sites worldwide have closed, threatening gains associated with PEPFAR.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            136,
+            137,
+            138,
+            140
+          ]
+        },
+        {
+          "claim": "Estimates project 780,000 deaths in the first year and about 3.1 million child deaths during a presidential term because of the cuts.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            141,
+            142,
+            145,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        },
+        {
+          "claim": "Foreign-aid reductions caused substantial financial losses and reduced U.S. influence, including a reported $19 billion loss.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            317,
+            318,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on reported effects of aid reductions in South Sudan, especially closed or under-resourced clinics.",
+          "evidence_segment_indices": [
+            62,
+            72,
+            74,
+            92,
+            94,
+            96,
+            97,
+            98,
+            100
+          ],
+          "start_seconds": 148.08,
+          "end_seconds": 236.319
+        },
+        {
+          "point": "Personal accounts describe deaths and hardship after health services and medicine became unavailable.",
+          "evidence_segment_indices": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            86,
+            87,
+            88,
+            89,
+            90,
+            106,
+            107,
+            108,
+            109,
+            110,
+            117,
+            118,
+            119,
+            120
+          ],
+          "start_seconds": 182.159,
+          "end_seconds": 280.08
+        },
+        {
+          "point": "The presenter says the global death toll is uncertain because data collection was also cut.",
+          "evidence_segment_indices": [
+            141,
+            142,
+            143,
+            144
+          ],
+          "start_seconds": 322.639,
+          "end_seconds": 333.44
+        },
+        {
+          "point": "The episode contrasts Marco Rubio’s earlier support for foreign aid with his later role in restructuring it.",
+          "evidence_segment_indices": [
+            207,
+            208,
+            214,
+            215,
+            218,
+            219,
+            230,
+            232,
+            236,
+            237,
+            240,
+            242,
+            243
+          ],
+          "start_seconds": 466.56,
+          "end_seconds": 549.68
+        },
+        {
+          "point": "The presentation includes estimates and forecasts but does not independently establish their accuracy.",
+          "evidence_segment_indices": [
+            145,
+            146,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ],
+          "start_seconds": 331.52,
+          "end_seconds": 353.84
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "42f32564b0750dbe14b3a1b32c914662dfcef5d31d14d6f89a7cf17e7e4ad616",
+      "transcript_captured_at": "2026-11-28T20:03:12.986472Z",
+      "summary_generated_at": "2026-11-28T20:08:24.759468Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript repeatedly renders USAID as variants such as “USA ID” or “USAD,” creating terminology ambiguity.",
+        "Several captions contain apparent recognition errors, including “chera” for cholera and “PEPAR” for PEPFAR.",
+        "Reported death counts and projections are attributed to named people, outlets, studies, or estimates and require independent verification.",
+        "The source is a presenter’s account and excerpts from reporting; it does not provide the underlying articles, datasets, or methodological details.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5035,216 +5216,6 @@
         "The episode relies on a summarized AP account and commentary; the underlying records and official responses are not provided here.",
         "Kulinski’s suggestions of corruption, profiteering, and high-level involvement are speculation rather than established findings in the source.",
         "Some claims about military strikes, casualties, and specific individuals are presented unclearly or without supporting detail in the transcript.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "S9BeCoKaiUw",
-      "title": "Tucker Prepares Presidential Run (But There’s A Catch) | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=S9BeCoKaiUw",
-      "published_at": "2026-11-25T22:20:05.000000Z",
-      "summary": "Kyle Kulinski argues that reporting about Tucker Carlson potentially pursuing a third-party presidential bid is mainly a strategy to oppose Marco Rubio, rather than a serious path to winning. He says Carlson would not run if JD Vance became the Republican nominee and predicts Carlson could present Vance as an anti-establishment, anti-war figure despite Vance’s alleged support for military escalation. Kulinski further argues that Carlson’s interview comments about Peter Thiel and Palantir appear contradictory, interpreting them as evidence of concealed ties and broader coordination to preserve right-wing influence after Trump. He portrays Carlson and Vance as vehicles for billionaire-backed, pseudo-populist politics that could divert support from left-wing movements. The episode relies heavily on Kulinski’s commentary, excerpts from an interview, and references to reported or remembered claims. Several accusations—including alleged war conduct, financial relationships, and political coordination—are presented by the speaker but are not independently established in the supplied material.",
-      "topics": [
-        "Tucker Carlson’s potential third-party run",
-        "JD Vance and anti-war messaging",
-        "Peter Thiel, Palantir, and political ties",
-        "Right-wing populism and electoral strategy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A Washington Examiner report says Tucker Carlson may run on a third-party ticket if Marco Rubio wins the Republican nomination, but not if JD Vance does.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            3,
-            4,
-            5,
-            6,
-            96,
-            97,
-            98
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that JD Vance supported an aggressive approach to the Iran war and promoted a nuclear-attack scenario as justification.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            33,
-            35,
-            36,
-            37,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that Tucker Carlson’s show was financed by 1789 Capital, founded by Peter Thiel, and interprets this as evidence of meaningful Thiel-related influence.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            386,
-            387,
-            388,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that Carlson and Vance are being used to advance billionaire-backed, pseudo-populist politics and undermine left-wing movements.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames Carlson’s possible candidacy as an intentional spoiler effort aimed at weakening Rubio and helping Democrats.",
-          "evidence_segment_indices": [
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116
-          ],
-          "start_seconds": 209.76,
-          "end_seconds": 256.799
-        },
-        {
-          "point": "He rejects the idea that Vance represents genuine anti-establishment or anti-war politics.",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            52,
-            53,
-            60,
-            61,
-            62,
-            63,
-            64
-          ],
-          "start_seconds": 59.6,
-          "end_seconds": 142.48
-        },
-        {
-          "point": "He highlights apparent contradictions in Carlson’s statements about his relationship with Peter Thiel.",
-          "evidence_segment_indices": [
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            315,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324
-          ],
-          "start_seconds": 577.12,
-          "end_seconds": 648.64
-        },
-        {
-          "point": "The episode closes with Kulinski’s broader argument that right-wing politics cannot be genuinely anti-establishment or anti-war.",
-          "evidence_segment_indices": [
-            426,
-            427,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445
-          ],
-          "start_seconds": 839.839,
-          "end_seconds": 879.92
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "e6402d53d28590f98e023951d80eaa3a6a24eea3c5eb98faf89a27d9f6448821",
-      "transcript_captured_at": "2026-11-26T00:03:25.088390Z",
-      "summary_generated_at": "2026-11-26T00:08:48.206556Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The supplied transcript contains profanity, censoring gaps, apparent caption errors, and speaker-attribution ambiguity in the embedded interview.",
-        "The episode references external reporting and past articles but provides no documents or links beyond the quoted transcript.",
-        "Several allegations are explicitly framed as speculation, memory, or interpretation and require independent verification.",
-        "Names and terms are inconsistently transcribed, including references to Palantir and Peter Thiel.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
