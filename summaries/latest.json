@@ -1,11 +1,227 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:12:00.648445Z",
+  "generated_at": "2026-11-29T21:42:00.654517Z",
   "reporting_window": {
-    "start": "2026-11-22T18:12:00.648445Z",
-    "end": "2026-11-29T18:12:00.648445Z"
+    "start": "2026-11-22T21:42:00.654517Z",
+    "end": "2026-11-29T21:42:00.654517Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "ScetqNkHmBY",
+      "title": "‘EXPOSED’ - MAGA Quietly RECRUITS Americans for 'COLD CIVIL WAR,' this is URGENT!!",
+      "url": "https://www.youtube.com/watch?v=ScetqNkHmBY",
+      "published_at": "2026-11-29T19:30:32.000000Z",
+      "summary": "Aaron Parnas presents American Ascent as a newly announced right-wing advocacy nonprofit recruiting young Americans for what its website calls a “cold civil war,” and argues that its funding and personnel warrant scrutiny. He says the group is backed by an initial $12 million from investor Thomas Klingenstein, who also chairs the Claremont Institute and has donated heavily to conservative political committees. The episode links American Ascent’s leadership and stated goals to figures and institutions associated, in the creator’s account, with efforts challenging the 2020 election and building a future conservative staffing pipeline. Parnas also connects the initiative to broader political messaging he characterizes as borrowing from right-wing or white-nationalist themes, drawing on a PBS report about administration communications, ICE recruitment imagery, QAnon language, and demographic rhetoric. The episode relies heavily on cited reporting and excerpts, while arguing that the organization’s limited public filings make its activities difficult to assess. Several transcript errors and compressed references leave details requiring verification.",
+      "topics": [
+        "American Ascent",
+        "Conservative political funding",
+        "Election-related legal activism",
+        "Political staffing pipelines",
+        "Right-wing messaging"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "American Ascent was announced in November and had an initial $12 million backing from Thomas Klingenstein.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            25,
+            26,
+            27,
+            42,
+            43,
+            51,
+            52
+          ]
+        },
+        {
+          "claim": "Klingenstein chairs and substantially funds the Claremont Institute, which was involved in efforts contesting the 2020 election.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            53,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "claim": "Klingenstein donated about $12 million to political committees during the cited midterm cycle, mostly to super PACs.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            81,
+            82,
+            83,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            95,
+            96
+          ]
+        },
+        {
+          "claim": "American Ascent’s leadership and associated networks are intended to recruit and train future candidates, staffers, and appointees before 2028.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            101,
+            102,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames American Ascent as a new nonprofit recruiting young Americans around a “cold civil war” theme.",
+          "evidence_segment_indices": [
+            2,
+            3,
+            4,
+            5,
+            15,
+            25,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "start_seconds": 3.84,
+          "end_seconds": 90.56
+        },
+        {
+          "point": "The episode follows the reported money trail from Klingenstein to American Ascent, Claremont, and political committees.",
+          "evidence_segment_indices": [
+            42,
+            43,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            79,
+            80,
+            81,
+            82,
+            87,
+            88,
+            89,
+            90
+          ],
+          "start_seconds": 88.72,
+          "end_seconds": 201.68
+        },
+        {
+          "point": "Parnas argues that the initiative reflects a longer-term effort to cultivate aligned political personnel ahead of 2028.",
+          "evidence_segment_indices": [
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            114,
+            115,
+            116,
+            117,
+            118,
+            120,
+            121,
+            122,
+            123
+          ],
+          "start_seconds": 226.959,
+          "end_seconds": 275.04
+        },
+        {
+          "point": "A PBS excerpt is used to connect administration messaging and recruitment imagery with themes the report describes as right-wing or white-nationalist.",
+          "evidence_segment_indices": [
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            147,
+            148,
+            149,
+            150,
+            156,
+            157,
+            160,
+            161,
+            162,
+            164,
+            165,
+            166,
+            171,
+            175,
+            176,
+            181,
+            182
+          ],
+          "start_seconds": 295.68,
+          "end_seconds": 405.6
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "a493fb37fb652b54aeefde1e057241b0f03537e3678dbcc5618efd768c5fcdff",
+      "transcript_captured_at": "2026-11-29T21:33:15.689888Z",
+      "summary_generated_at": "2026-11-29T21:38:25.816726Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains numerous apparent caption or speech-recognition defects, including malformed names, legal terms, and phrases.",
+        "The episode presents allegations and interpretations through the creator and cited reporting; the transcript alone does not independently establish them.",
+        "Several references to filings, donations, election activity, and PBS reporting are compressed and would require checking the original sources.",
+        "The source provides limited detail about American Ascent’s actual operations beyond its website language, reported funding, and planned fellowship.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5076,201 +5292,6 @@
         "The source does not identify the affected systems, confirmed attackers, or verified data loss.",
         "Several explanations about AI tools, staffing, and state-linked attackers are presented as speculation.",
         "This overview relies only on the supplied transcript and does not independently verify the reported incidents.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "Z3UEvFqEXxs",
-      "title": "‘CODE RED’: Experts FREAK As Super-Intelligent AI God Is Here | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=Z3UEvFqEXxs",
-      "published_at": "2026-11-25T23:50:29.000000Z",
-      "summary": "Kyle Kulinski argues that AI is being developed and deployed recklessly, portraying it as a potential source of cyberattacks, job losses, social instability, and weakened human control. He discusses a reported shortfall of white-collar employment and cites researchers’ caution that AI is only one possible cause, alongside interest rates and post-pandemic hiring changes. He also criticizes proposals that humans should surrender decision-making to superintelligent systems, comparing that idea with risks he associates with self-driving technology. The episode presents reported warnings about Microsoft’s outage, AI safety concerns, and allegedly unsafe unreleased models, while emphasizing that these claims require independent confirmation. Kulinski links the AI debate to broader economic pressures, including reduced grocery spending and food insecurity, arguing that public attention is focused on technological speculation instead of immediate material problems. The presentation is strongly opinionated and uses inflammatory language; its central conclusions are the creator’s interpretations rather than established findings.",
-      "topics": [
-        "AI safety and control",
-        "Employment and automation",
-        "Cybersecurity risks",
-        "Economic hardship"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "AI was likely involved in a major series of cyberattacks, potentially through foreign-government use.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        {
-          "claim": "The US economy has about 1.5 million fewer white-collar jobs than projected from pre-pandemic trends, with AI possibly contributing.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            59,
-            60,
-            61,
-            62,
-            63
-          ]
-        },
-        {
-          "claim": "Microsoft declared its highest emergency alert after a global outage and experienced roughly a decade’s worth of failures in two hours.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ]
-        },
-        {
-          "claim": "Employees at Anthropic and OpenAI reportedly feared that unreleased AI models were too unsafe to release.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames AI as more likely to produce harmful uses than promised social benefits.",
-          "evidence_segment_indices": [
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37
-          ],
-          "start_seconds": 41.44,
-          "end_seconds": 74.799
-        },
-        {
-          "point": "The cited labor-market report says hiring weakness may disproportionately affect entry-level workers and future career development.",
-          "evidence_segment_indices": [
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76
-          ],
-          "start_seconds": 128.239,
-          "end_seconds": 157.519
-        },
-        {
-          "point": "The episode rejects transferring broad decision-making authority from humans to superintelligent AI.",
-          "evidence_segment_indices": [
-            160,
-            161,
-            162,
-            163,
-            164,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174
-          ],
-          "start_seconds": 320.96,
-          "end_seconds": 354.72
-        },
-        {
-          "point": "The creator connects AI controversy with consumers reducing food spending and with neglected economic hardship.",
-          "evidence_segment_indices": [
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311
-          ],
-          "start_seconds": 557.76,
-          "end_seconds": 612.48
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "891d15d154505999bacaf39d4b5fbef316b394f996c8bb19160cb0e8c16dd7ef",
-      "transcript_captured_at": "2026-11-26T00:33:21.641622Z",
-      "summary_generated_at": "2026-11-26T00:38:50.564246Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic captioning output with profanity redactions, transcription errors, and ambiguous names or phrases.",
-        "Several statistics and reports are attributed to Axios, Reuters, or other researchers but are not independently verified here.",
-        "The episode combines sourced claims with the creator’s speculation, predictions, analogies, and political judgments.",
-        "The source covers only the creator’s presentation and does not provide responses from the people or organizations criticized.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
