@@ -1,11 +1,243 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T03:12:00.601301Z",
+  "generated_at": "2026-11-29T18:12:00.648445Z",
   "reporting_window": {
-    "start": "2026-11-22T03:12:00.601301Z",
-    "end": "2026-11-29T03:12:00.601301Z"
+    "start": "2026-11-22T18:12:00.648445Z",
+    "end": "2026-11-29T18:12:00.648445Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "IJsRmffwb7Q",
+      "title": "‘COMPLETE MELTDOWN’ - Trump ATTACKS Fox News as He ISOLATES Himself From FORMER Allies",
+      "url": "https://www.youtube.com/watch?v=IJsRmffwb7Q",
+      "published_at": "2026-11-29T17:04:44.000000Z",
+      "summary": "Aaron Parnas frames a dispute between Donald Trump and Fox News around whether a technology should be called “super intelligence” or artificial intelligence. He says Trump criticized Fox host Shannon Bream and suggested SEC Chair Paul Atkins would make his preferred terminology mandatory, while Fox commentator Brit Hume rejected that idea. The episode places the terminology dispute alongside reported cybersecurity incidents, including an alleged FBI information-system breach, technology outages, and concerns about federal agencies’ compliance with cybersecurity standards. It also highlights competing political reactions: Laura Ingraham urges Republicans to remain aligned with Trump, while a Democratic congressman attacks the administration’s leadership, treatment of military personnel, and alleged racism. Parnas presents these developments as evidence of political conflict and institutional vulnerability, but the supplied transcript does not independently establish the reported breaches, compliance figures, personnel decisions, or accusations. The material is a commentary episode containing quoted news clips and partisan assertions rather than independently verified reporting.",
+      "topics": [
+        "Trump-Fox News dispute",
+        "Artificial intelligence terminology",
+        "Cybersecurity concerns",
+        "Republican strategy",
+        "Criticism of the administration"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The FBI experienced a recent breach involving the National Crime Information Center, described as a second breach in recent months.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            48,
+            49,
+            95,
+            96,
+            97
+          ]
+        },
+        {
+          "claim": "Only five of 22 agencies were complying with cybersecurity standards, according to a report cited in the episode.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            88,
+            89,
+            90
+          ]
+        },
+        {
+          "claim": "A Friday Agriculture Department breach affected farmer payments.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "claim": "Paul Atkins would make the term “super intelligence” mandatory.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "claim": "A Democratic congressman alleges that soldiers rely on food banks and accuses the administration of racism and misconduct.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            163,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            189,
+            190,
+            191
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas says Trump publicly criticized Fox News over its use of “artificial intelligence” rather than “super intelligence.”",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "start_seconds": 64.64,
+          "end_seconds": 101.2
+        },
+        {
+          "point": "Fox commentator Brit Hume responds that people and government agencies should not be required to use Trump’s preferred term.",
+          "evidence_segment_indices": [
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112
+          ],
+          "start_seconds": 219.76,
+          "end_seconds": 247.04
+        },
+        {
+          "point": "The episode links the dispute to reported outages, hacks, infrastructure vulnerabilities, and calls for greater AI regulation.",
+          "evidence_segment_indices": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "start_seconds": 123.28,
+          "end_seconds": 173.519
+        },
+        {
+          "point": "Laura Ingraham argues Republicans should continue supporting Trump and adapt their electoral strategy to modern campaigning.",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137
+          ],
+          "start_seconds": 247.04,
+          "end_seconds": 314.32
+        },
+        {
+          "point": "A Democratic speaker sharply criticizes Trump administration officials and alleges failures affecting troops and people of color.",
+          "evidence_segment_indices": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ],
+          "start_seconds": 365.919,
+          "end_seconds": 421.68
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "19bb7dbc426ca6eaace0e1f9b6cd525e7a496a24e3b4c3f21d74730b2f5d3b15",
+      "transcript_captured_at": "2026-11-29T18:03:15.992734Z",
+      "summary_generated_at": "2026-11-29T18:08:24.722019Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping captions, apparent transcription errors, and unclear names or titles.",
+        "Reported breaches, agency statistics, personnel actions, and allegations are presented through quoted clips or commentary and require independent verification.",
+        "The source provides only one episode’s framing and does not establish the broader political or technical context.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5039,195 +5271,6 @@
         "Several statistics and reports are attributed to Axios, Reuters, or other researchers but are not independently verified here.",
         "The episode combines sourced claims with the creator’s speculation, predictions, analogies, and political judgments.",
         "The source covers only the creator’s presentation and does not provide responses from the people or organizations criticized.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "gZ9RnHSEXSg",
-      "title": "Corporate Dems PANIC As DNC BANS DARK MONEY & SUPER PACS | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=gZ9RnHSEXSg",
-      "published_at": "2026-11-25T23:20:39.000000Z",
-      "summary": "Kyle Kulinski discusses the Democratic National Committee’s reported 2028 primary framework, focusing on a proposed campaign-finance pledge and a schedule of 12 debates. He presents the rules as an anti-corruption effort that would require candidates seeking primary-debate participation to reject dark-money organizations and super PAC spending, while noting that the pledge would not apply to the general election. Kulinski portrays reported objections from party officials, strategists, and advisers as concerns about political risk, debate volume, and candidates’ competitiveness. He argues that these criticisms reflect insider dependence on large donors, while acknowledging that self-funded candidates could gain an advantage and that other restrictions may be overly broad. The episode also offers an informal comparison of prospective candidates’ reported reliance on small donors, super PACs, or personal wealth, and predicts that grassroots candidates could benefit. The discussion is commentary-driven and relies on cited media reporting and the creator’s interpretation; several names, figures, and terms are difficult to resolve from the captions alone.",
-      "topics": [
-        "DNC primary rules",
-        "Campaign finance",
-        "Dark money and super PACs",
-        "2028 Democratic primary",
-        "Debate access"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The DNC’s reported 2028 primary framework includes up to 12 debates and campaign-finance requirements involving dark money and super PACs.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            10,
-            11,
-            12,
-            14,
-            102,
-            103,
-            136,
-            137,
-            138
-          ]
-        },
-        {
-          "claim": "NBC News reportedly interviewed more than a dozen party insiders who criticized aspects of the debate plan, including the number of debates and the finance pledge.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            261,
-            262,
-            263,
-            264
-          ]
-        },
-        {
-          "claim": "The proposed pledge would apply to Democratic primary debates but not bind the party’s nominee in the general election.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149
-          ]
-        },
-        {
-          "claim": "The episode attributes specific fundraising percentages, totals, and outside-spending relationships to multiple possible 2028 Democratic candidates.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            389,
-            390,
-            391,
-            394,
-            397,
-            398,
-            400,
-            402,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            431,
-            432,
-            433,
-            434,
-            440,
-            441,
-            442
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski supports the stated anti-corruption goal while acknowledging the rules are imperfect.",
-          "evidence_segment_indices": [
-            349,
-            350,
-            351,
-            352,
-            363,
-            364,
-            365,
-            410,
-            411,
-            412
-          ],
-          "start_seconds": 655.44,
-          "end_seconds": 786.32
-        },
-        {
-          "point": "He interprets insider criticism as evidence that some campaigns depend on large-donor or super-PAC support.",
-          "evidence_segment_indices": [
-            316,
-            323,
-            324,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            342,
-            343,
-            344
-          ],
-          "start_seconds": 586.88,
-          "end_seconds": 650.079
-        },
-        {
-          "point": "He argues that candidates with strong grassroots and small-dollar support could be advantaged.",
-          "evidence_segment_indices": [
-            448,
-            449,
-            450,
-            451,
-            455,
-            456,
-            457,
-            458
-          ],
-          "start_seconds": 856.399,
-          "end_seconds": 876.0
-        },
-        {
-          "point": "He disputes the argument that rejecting outside money would necessarily leave Democrats electorally unable to compete.",
-          "evidence_segment_indices": [
-            224,
-            225,
-            226,
-            227,
-            228,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378
-          ],
-          "start_seconds": 410.88,
-          "end_seconds": 715.2
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "56c03cf6907cae59da8b81012300bb00d2d4a5b887c314cdbf909a2b4e404ef4",
-      "transcript_captured_at": "2026-11-26T00:03:40.334541Z",
-      "summary_generated_at": "2026-11-26T00:09:30.294728Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview is based only on the supplied episode captions and does not independently verify the reported DNC rules or media coverage.",
-        "Automatic captions contain profanity redactions, transcription errors, unclear names, and occasional garbled phrases.",
-        "Several candidate fundraising figures and affiliations are presented conversationally and should be checked against primary records.",
-        "The creator’s interpretations and predictions are commentary, not established findings.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
