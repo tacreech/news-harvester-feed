@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:30:22.662478Z",
+  "generated_at": "2026-11-29T01:01:02.537681Z",
   "reporting_window": {
-    "start": "2026-11-22T00:30:22.662478Z",
-    "end": "2026-11-29T00:30:22.662478Z",
+    "start": "2026-11-22T01:01:02.537681Z",
+    "end": "2026-11-29T01:01:02.537681Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-29T00:30:20.176799Z",
+      "last_successful_poll": "2026-11-29T01:01:00.152347Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-11-29T00:30:21.297663Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-11-29T01:01:00.673246Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-29T00:30:21.519329Z",
+      "last_successful_poll": "2026-11-29T01:01:01.139301Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-29T00:30:21.800806Z",
+      "last_successful_poll": "2026-11-29T01:01:01.802187Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-29T00:30:22.489942Z",
+      "last_successful_poll": "2026-11-29T01:01:02.396342Z",
       "warnings": []
     }
   ],
@@ -1722,30 +1722,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "lm-Tycg1Xlw",
-      "title": "FBI CRIME DATABASE GOT HACKED",
-      "published_at": "2026-11-22T00:51:49.000000Z",
-      "url": "https://www.youtube.com/watch?v=lm-Tycg1Xlw",
-      "first_seen": "2026-11-22T01:30:47.281136Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "uIfRrjrU8BE",
-      "title": "Donald Trump’s friend did this today.",
-      "published_at": "2026-11-22T00:35:48.000000Z",
-      "url": "https://www.youtube.com/watch?v=uIfRrjrU8BE",
-      "first_seen": "2026-11-22T01:00:46.156133Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued"
     }
   ]
 }
