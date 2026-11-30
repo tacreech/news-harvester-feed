@@ -1,11 +1,150 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:42:00.654517Z",
+  "generated_at": "2026-11-30T03:12:00.661565Z",
   "reporting_window": {
-    "start": "2026-11-22T21:42:00.654517Z",
-    "end": "2026-11-29T21:42:00.654517Z"
+    "start": "2026-11-23T03:12:00.661565Z",
+    "end": "2026-11-30T03:12:00.661565Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "9l9-ftCrnAs",
+      "title": "I Guess I'm Becoming A Criminal...",
+      "url": "https://www.youtube.com/watch?v=9l9-ftCrnAs",
+      "published_at": "2026-11-30T01:32:11.000000Z",
+      "summary": "Mutahar argues that piracy can be morally defensible when subscription costs rise and digital purchases provide limited ownership. He frames a reported £180 BBC-related licensing proposal in the United Kingdom as an example of a possible additional burden on viewers, while repeatedly stressing that the proposal is unconfirmed and would not take effect, if adopted, until 2028 at the earliest. He criticizes streaming services for rotating content, restricting account sharing, and selling revocable licenses, citing a claimed removal of more than 550 films from PlayStation accounts as an illustration. He presents personal media servers such as Jellyfin as a way to preserve and access purchased or copied media without ongoing subscriptions. The episode also discusses a friend’s use of a backed-up game pending a PC release, which Mutahar treats as consistent with his broader argument about control and ownership. The source is primarily commentary and examples rather than independently documented reporting.",
+      "topics": [
+        "Piracy ethics",
+        "Streaming subscriptions",
+        "UK licensing proposal",
+        "Digital ownership",
+        "Media preservation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A proposed UK licensing change could impose an additional £180 annual fee connected to streaming or online viewing, with possible implementation no earlier than 2028.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            45,
+            48,
+            49,
+            78,
+            122,
+            143,
+            149
+          ]
+        },
+        {
+          "claim": "PlayStation and StudioCanal removed more than 550 films from users’ accounts.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            255,
+            256,
+            257,
+            258
+          ]
+        },
+        {
+          "claim": "UK rules require a television licence to watch live television or use BBC iPlayer.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            160,
+            161,
+            162
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Mutahar says piracy is morally acceptable to him when services are expensive, restrictive, or fail to preserve access.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            234,
+            341,
+            494,
+            535,
+            536
+          ],
+          "start_seconds": 12.32,
+          "end_seconds": 1168.88
+        },
+        {
+          "point": "He criticizes the accumulation of multiple streaming subscriptions and predicts that substantial new fees would likely be passed to consumers.",
+          "evidence_segment_indices": [
+            16,
+            27,
+            78,
+            79,
+            214,
+            217,
+            218
+          ],
+          "start_seconds": 34.0,
+          "end_seconds": 482.639
+        },
+        {
+          "point": "He argues that digital purchases often function as licenses rather than permanent ownership, citing removals and changing catalogs.",
+          "evidence_segment_indices": [
+            246,
+            247,
+            254,
+            317,
+            320,
+            335,
+            338
+          ],
+          "start_seconds": 538.64,
+          "end_seconds": 733.36
+        },
+        {
+          "point": "Jellyfin is presented as a self-hosted alternative for organizing and streaming a personal media collection across devices.",
+          "evidence_segment_indices": [
+            341,
+            345,
+            353,
+            363,
+            374,
+            380,
+            390,
+            391
+          ],
+          "start_seconds": 735.68,
+          "end_seconds": 849.68
+        },
+        {
+          "point": "The episode’s discussion of the proposed fee remains speculative; Mutahar explicitly says it is not confirmed.",
+          "evidence_segment_indices": [
+            121,
+            122,
+            143,
+            144,
+            147,
+            148
+          ],
+          "start_seconds": 267.759,
+          "end_seconds": 328.08
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "9eb67d1df37461857eeeb16de613d7624f64288cfaf903df4253fce422bbc2a5",
+      "transcript_captured_at": "2026-11-30T03:03:13.568375Z",
+      "summary_generated_at": "2026-11-30T03:08:22.302661Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is an automatic caption source with profanity redactions, laughter markers, overlaps, and occasional recognition errors.",
+        "The licensing proposal, fee amount, timing, and cited media removals are presented as reported or personal examples and are not independently established here.",
+        "The episode provides commentary and anecdotes rather than source documents, legal text, or corroborating evidence.",
+        "Some terms and amounts are ambiguous in the captions, including references to possible YouTube taxes and a later annual fee example.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5059,239 +5198,6 @@
         "Automatic captions contain apparent transcription errors, including names, organizations, and campaign-finance terminology.",
         "Several conclusions about motives and likely electoral effects are Figueredo’s interpretations or attributed opinions, not established findings.",
         "The closing transcript contains fragmented and ambiguous caption text unrelated to the main discussion.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "a4Ezfi-kmv4",
-      "title": "The CIA Has Been Hacked...",
-      "url": "https://www.youtube.com/watch?v=a4Ezfi-kmv4",
-      "published_at": "2026-11-25T23:55:55.000000Z",
-      "summary": "Mutahar argues that a reported cyber incident involving CIA-related open-source intelligence systems illustrates how exposed public-facing services can become targets. He says the affected systems aggregate public material, social-media content, satellite imagery, and commercially purchased data, while emphasizing that the available information does not establish what was accessed or whether classified material was involved. The episode also discusses alleged incidents involving other government organizations, including FinCEN, and connects the broader trend to automated penetration-testing tools, large language models, and possible reductions in cybersecurity staffing. Mutahar presents these explanations as speculation rather than confirmed attribution, explicitly noting that claims about a tool called Rex being used are unverified. He concludes with privacy advice: reduce personal information shared online, consider self-hosting sensitive data, and recognize that cloud services remain potential targets. The episode is therefore a source-only commentary on an emerging story, mixing cautious caveats with strong criticism of intelligence agencies and their security practices.",
-      "topics": [
-        "Reported government cyber breach",
-        "Open-source intelligence systems",
-        "AI-assisted cyberattacks",
-        "Data privacy and brokers",
-        "Self-hosting"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A cyber breach affected CIA-related or intelligence-community open-source intelligence systems.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            22,
-            23,
-            40,
-            41,
-            100,
-            101
-          ]
-        },
-        {
-          "claim": "The incident may have involved unclassified data, with the scope and specific information accessed still unclear.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            145,
-            146,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156
-          ]
-        },
-        {
-          "claim": "FinCEN was investigating a separate cybersecurity incident involving unauthorized access to a limited subset of systems.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            267,
-            268,
-            269,
-            270,
-            281,
-            282,
-            283,
-            284,
-            285
-          ]
-        },
-        {
-          "claim": "The tool Rex may have been used in the alleged CIA-related intrusion, but this was explicitly not confirmed.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            139,
-            140,
-            141
-          ]
-        },
-        {
-          "claim": "Government cybersecurity staffing reductions may have contributed to security gaps.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the story as a reported breach involving public-facing intelligence tools, not necessarily core CIA headquarters servers.",
-          "evidence_segment_indices": [
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            249,
-            250,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260
-          ],
-          "start_seconds": 451.52,
-          "end_seconds": 572.72
-        },
-        {
-          "point": "The discussion explains that open-source intelligence can combine public and commercially obtained information.",
-          "evidence_segment_indices": [
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46
-          ],
-          "start_seconds": 96.24,
-          "end_seconds": 113.439
-        },
-        {
-          "point": "Mutahar links the risk to scalable AI-assisted scanning while stressing that attribution and tool usage remain uncertain.",
-          "evidence_segment_indices": [
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141
-          ],
-          "start_seconds": 259.84,
-          "end_seconds": 321.52
-        },
-        {
-          "point": "The episode recommends limiting online personal information and considering local storage or self-hosting.",
-          "evidence_segment_indices": [
-            88,
-            89,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426,
-            427
-          ],
-          "start_seconds": 193.84,
-          "end_seconds": 939.839
-        },
-        {
-          "point": "The creator says the reported breach does not establish exposure of viewers’ personal information.",
-          "evidence_segment_indices": [
-            335,
-            336,
-            337,
-            338
-          ],
-          "start_seconds": 732.399,
-          "end_seconds": 743.36
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "fb5cec0a033df5df29af0462b91240bcdea69517ad3ef6cc7e3d7cc2f16be37b",
-      "transcript_captured_at": "2026-11-26T00:33:13.321674Z",
-      "summary_generated_at": "2026-11-26T00:38:26.239020Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains repeated words, profanity redactions, and garbled names or acronyms.",
-        "The source does not identify the affected systems, confirmed attackers, or verified data loss.",
-        "Several explanations about AI tools, staffing, and state-linked attackers are presented as speculation.",
-        "This overview relies only on the supplied transcript and does not independently verify the reported incidents.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
