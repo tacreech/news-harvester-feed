@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:00:16.415035Z",
+  "generated_at": "2026-11-30T19:31:03.563391Z",
   "reporting_window": {
-    "start": "2026-11-23T19:00:16.415035Z",
-    "end": "2026-11-30T19:00:16.415035Z",
+    "start": "2026-11-23T19:31:03.563391Z",
+    "end": "2026-11-30T19:31:03.563391Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-30T19:00:14.864255Z",
+      "last_successful_poll": "2026-11-30T19:31:00.784564Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-11-30T19:00:15.045823Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-11-30T19:31:00.984958Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-30T19:00:15.235773Z",
+      "last_successful_poll": "2026-11-30T19:31:01.197202Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-30T19:00:15.624642Z",
+      "last_successful_poll": "2026-11-30T19:31:02.301559Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-11-30T19:00:16.277002Z",
+      "last_successful_poll": "2026-11-30T19:31:03.427787Z",
       "warnings": []
     }
   ],
@@ -1638,18 +1638,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "2rxpFlNzzE4",
-      "title": "Uh, what?",
-      "published_at": "2026-11-23T19:17:28.000000Z",
-      "url": "https://www.youtube.com/watch?v=2rxpFlNzzE4",
-      "first_seen": "2026-11-23T19:30:21.222664Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued"
     }
   ]
 }
