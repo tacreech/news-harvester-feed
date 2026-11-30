@@ -1,11 +1,238 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T15:42:00.668191Z",
+  "generated_at": "2026-11-30T19:42:00.674787Z",
   "reporting_window": {
-    "start": "2026-11-23T15:42:00.668191Z",
-    "end": "2026-11-30T15:42:00.668191Z"
+    "start": "2026-11-23T19:42:00.674787Z",
+    "end": "2026-11-30T19:42:00.674787Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "UXIU3duGWxc",
+      "title": "‘GOING BANKRUPT’ - Trump’s PRIZED Media Company COLLAPSING as Trump Family LOSES MILLIONS!!",
+      "url": "https://www.youtube.com/watch?v=UXIU3duGWxc",
+      "published_at": "2026-11-30T17:30:07.000000Z",
+      "summary": "Aaron Parnas presents Trump Media as facing severe financial pressure, citing a sharp gap between earlier user and revenue projections and reported current performance. He says the company has roughly $900 million in convertible-note debt that lenders may seek in cash, alongside reported losses, a large accumulated deficit, and a stock-price decline. The episode also describes Trump Media’s crypto strategy, streaming venture, leadership turmoil, and proposed merger with TAE Technologies as efforts to improve its prospects. Parnas then examines the Baja permitting-reform legislation through interviews with opposing Representative Adelita Grijalva and supporting Senator Martin Heinrich. Grijalva argues that the bill could weaken environmental review, tribal sovereignty, and community protections while enabling data-center and detention-center expansion. Heinrich says the measure would accelerate permitting, require data centers to cover infrastructure costs, and strengthen statutory tribal consultation. The competing accounts leave the bill’s effects and prospects unresolved, while several financial and legislative claims rely on reported sources or interviewees.",
+      "topics": [
+        "Trump Media finances",
+        "Crypto and merger strategy",
+        "Baja permitting reform",
+        "Tribal consultation",
+        "Environmental review"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump Media may face nearly $900 million in cash repayment demands from holders of convertible notes.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            7,
+            28,
+            29,
+            30,
+            31,
+            148,
+            149
+          ]
+        },
+        {
+          "claim": "Trump Media reportedly earned about $3 million in the latest quarter, lost $234 million during the year, and has a $3.89 billion accumulated deficit.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "claim": "The proposed Baja legislation would weaken environmental protections and tribal sovereignty while facilitating data-center or detention-center development.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            188,
+            189,
+            192,
+            193,
+            194,
+            196,
+            197,
+            198,
+            296,
+            297,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336
+          ]
+        },
+        {
+          "claim": "Senator Heinrich says the bill requires data centers to pay for added grid infrastructure and strengthens tribal consultation requirements.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            445,
+            446,
+            447,
+            550,
+            551,
+            552,
+            553,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas contrasts earlier Trump Media projections with reported user, revenue, debt, loss, and stock figures.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            28,
+            34,
+            35,
+            36
+          ],
+          "start_seconds": 0.08,
+          "end_seconds": 99.52
+        },
+        {
+          "point": "The episode links Trump Media’s outlook to crypto holdings, a streaming venture, and a proposed TAE Technologies merger.",
+          "evidence_segment_indices": [
+            41,
+            42,
+            46,
+            47,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            100,
+            101,
+            102,
+            103,
+            123,
+            134,
+            135,
+            136
+          ],
+          "start_seconds": 107.759,
+          "end_seconds": 330.24
+        },
+        {
+          "point": "Grijalva opposes Baja, citing risks to environmental review, tribal sovereignty, water, land, and community input.",
+          "evidence_segment_indices": [
+            186,
+            188,
+            189,
+            192,
+            193,
+            196,
+            197,
+            198,
+            264,
+            267,
+            269,
+            270,
+            271,
+            296,
+            297,
+            331,
+            332,
+            333
+          ],
+          "start_seconds": 430.24,
+          "end_seconds": 790.8
+        },
+        {
+          "point": "Heinrich supports Baja as permitting reform intended to speed projects and shift data-center infrastructure costs away from consumers.",
+          "evidence_segment_indices": [
+            416,
+            417,
+            418,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            436,
+            437,
+            441,
+            445,
+            446,
+            447
+          ],
+          "start_seconds": 958.959,
+          "end_seconds": 1038.0
+        },
+        {
+          "point": "The interviews present opposing views on tribal consultation, litigation timelines, and whether the bill could pass and become law.",
+          "evidence_segment_indices": [
+            543,
+            544,
+            545,
+            546,
+            547,
+            551,
+            552,
+            553,
+            569,
+            570,
+            571,
+            572,
+            577,
+            582,
+            584,
+            588,
+            589,
+            590,
+            612
+          ],
+          "start_seconds": 1236.08,
+          "end_seconds": 1399.12
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "1de0f1b0f8b3e5b4d43f9b74bdc3011584b953e6bd9f10b37e8d872474afac73",
+      "transcript_captured_at": "2026-11-30T19:33:14.459534Z",
+      "summary_generated_at": "2026-11-30T19:38:27.526956Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, garbled names, and numerical inconsistencies, including a contradictory stock-price passage near segments 120-121.",
+        "Financial, corporate, legal, and legislative assertions are presented through Parnas, Wired, the Wall Street Journal, or interviewees and are not independently established here.",
+        "The source provides competing interview perspectives on Baja but does not include the bill text or a complete legislative record.",
+        "The episode includes a substantial sponsored segment that is not relevant to the main overview.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5068,136 +5295,6 @@
         "Several financial figures and descriptions are repeated from secondary reporting without full documentation in the supplied text.",
         "Caption defects include redacted profanity, disfluencies, overlap, and occasional ambiguous wording.",
         "The source covers selected controversies and does not provide a complete account of relevant legal, financial, or political context.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "ZHfAeD5ORoQ",
-      "title": "'HE'S LOSING IT' — Trump ERUPTS as Court Losses Mount, has TERRIBLE Thanksgiving!!",
-      "url": "https://www.youtube.com/watch?v=ZHfAeD5ORoQ",
-      "published_at": "2026-11-26T15:13:16.000000Z",
-      "summary": "Aaron Parnas presents a critical account of President Trump’s Thanksgiving-night statements and several legal and political developments, framing them as evidence of mounting setbacks. The episode says Trump attacked journalist David Sanger and alleged that previously released economic figures were deliberately falsified, while citing a revised third-quarter GDP estimate of 4.3% rather than 3.4% and Trump’s call for an investigation. Parnas contrasts that allegation with his explanation that economic data are routinely revised. He also describes court rulings that, according to the episode, rejected administration efforts involving ABC and Agriculture Secretary Brooke Rollins’s religious holiday emails, while Rollins argues the emails were personal expressions rather than coercion and says the decision will be appealed. The program then turns to Pennsylvania politics, where an unnamed interviewee predicts John Fetterman will not remain a senator after 2028 and criticizes his attendance, public activity, and foreign-policy stance. The transcript provides commentary and excerpts but no documents or independent corroboration.",
-      "topics": [
-        "Trump’s economic-data allegations",
-        "Court disputes over media and religion",
-        "Brooke Rollins appeal",
-        "Pennsylvania Senate politics"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A court ruled that administration efforts targeting ABC violated the First Amendment.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            62,
-            65,
-            68,
-            71,
-            73,
-            74,
-            76
-          ]
-        },
-        {
-          "claim": "A revised third-quarter GDP estimate was 4.3%, compared with an earlier 3.4% figure.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            31,
-            33,
-            39,
-            40
-          ]
-        },
-        {
-          "claim": "The Agriculture Department’s religious holiday emails were found to violate the First Amendment, and the government plans to appeal.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            79,
-            81,
-            83,
-            86,
-            92,
-            132,
-            137
-          ]
-        },
-        {
-          "claim": "John Fetterman has one of the worst Senate attendance records and may not remain a senator after 2028.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            211,
-            215,
-            217,
-            218,
-            223
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas characterizes Trump’s comments about economic data as an allegation of deliberate government misconduct.",
-          "evidence_segment_indices": [
-            30,
-            43,
-            45,
-            57,
-            59
-          ],
-          "start_seconds": 62.64,
-          "end_seconds": 129.599
-        },
-        {
-          "point": "The episode contrasts Trump’s media dispute with court decisions it says rejected efforts to pressure ABC.",
-          "evidence_segment_indices": [
-            65,
-            69,
-            73,
-            76
-          ],
-          "start_seconds": 137.36,
-          "end_seconds": 171.28
-        },
-        {
-          "point": "Brooke Rollins says her holiday messages were noncoercive and that the ruling will be appealed.",
-          "evidence_segment_indices": [
-            97,
-            100,
-            112,
-            137,
-            152,
-            157
-          ],
-          "start_seconds": 210.239,
-          "end_seconds": 350.479
-        },
-        {
-          "point": "The closing political discussion focuses on speculation about Fetterman’s party and reelection prospects.",
-          "evidence_segment_indices": [
-            196,
-            203,
-            205,
-            210,
-            215
-          ],
-          "start_seconds": 421.36,
-          "end_seconds": 462.88
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "f7a1534647484d2c1a2789f1a7f8d6f4a3c265ac9f5e3bb2ea0c457edace3c01",
-      "transcript_captured_at": "2026-11-26T17:03:13.224727Z",
-      "summary_generated_at": "2026-11-26T17:08:22.196744Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies solely on the supplied transcript; no rulings, economic releases, or attendance records are included.",
-        "Several captions contain transcription errors, duplicated dialogue, and unclear speaker boundaries.",
-        "The transcript does not identify the court cases, rulings, interviewee, or relevant dates in enough detail for full context.",
-        "Some statements are opinions, predictions, or allegations presented by speakers rather than independently established facts.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
