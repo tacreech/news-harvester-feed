@@ -1,11 +1,256 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T22:12:00.667983Z",
+  "generated_at": "2026-11-30T23:12:00.637004Z",
   "reporting_window": {
-    "start": "2026-11-23T22:12:00.667983Z",
-    "end": "2026-11-30T22:12:00.667983Z"
+    "start": "2026-11-23T23:12:00.637004Z",
+    "end": "2026-11-30T23:12:00.637004Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "aNhwo_hGSa0",
+      "title": "‘TRUMP FAMILY IN TROUBLE’ — Trump and his Kids EXPOSED as New Financial Ties to Corruption REVEALED",
+      "url": "https://www.youtube.com/watch?v=aNhwo_hGSa0",
+      "published_at": "2026-11-30T22:30:05.000000Z",
+      "summary": "Aaron Parnas presents allegations and commentary about financial relationships involving Donald Trump, his family, and Nvidia, while previewing congressional scrutiny of Nvidia’s leadership and export-control issues. He cites reported Trump purchases of Nvidia securities, investments connected to CoreWeave and American Bitcoin, and Donald Trump Jr.’s role at 1789 Capital, while also relaying denials that independent managers control the investments and that overlap implies wrongdoing. Parnas then attributes claims about Elon Musk’s USAID-related cuts and resulting deaths to reporting and academic estimates, and summarizes warnings attributed to Iran about possible economic consequences of renewed strikes. After a life-insurance advertisement, Parnas interviews former Alabama senator Doug Jones. Jones discusses his election loss, limited outside Democratic investment, and the need for sustained grassroots organizing in Southern states. He argues that recent Democratic gains reflect long-term organizing rather than a one-off event and says future presidential candidates should engage the South early. The episode combines reported allegations, political analysis, an interview, and sponsorship material; the transcript alone does not independently establish the disputed claims.",
+      "topics": [
+        "Trump family and Nvidia ties",
+        "Export controls and congressional oversight",
+        "USAID cuts and Elon Musk",
+        "Southern Democratic strategy",
+        "Doug Jones interview"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode attributes to New York Times reporting that Trump disclosure reports show at least 80 Nvidia-related purchases worth up to $80.5 million and an estimated 370,000 shares held at the end of September.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "claim": "The episode alleges financial overlaps among Nvidia, CoreWeave, American Bitcoin, Hut 8, and entities connected to Donald Trump Jr., while presenting denials that the overlaps indicate improper conduct.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        {
+          "claim": "The episode attributes estimates of deaths associated with USAID cuts to Boston University researchers and links those outcomes to Elon Musk’s actions, a causal claim requiring independent verification.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "claim": "Doug Jones says recent Democratic gains in Southern states reflect sustained organizing and investment rather than a one-off election result.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            361,
+            362,
+            363,
+            364,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames reported Trump-family and Nvidia financial links as the episode’s central issue, alongside upcoming congressional testimony and investigations.",
+          "evidence_segment_indices": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "start_seconds": 62.719,
+          "end_seconds": 265.28
+        },
+        {
+          "point": "The presentation includes competing accounts: White House claims of independent investment management and 1789 Capital’s denial that overlap implies wrongdoing.",
+          "evidence_segment_indices": [
+            63,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "start_seconds": 139.84,
+          "end_seconds": 172.72
+        },
+        {
+          "point": "Jones argues that Democrats need year-round local engagement, grassroots investment, and attention to Southern voters.",
+          "evidence_segment_indices": [
+            291,
+            292,
+            293,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318
+          ],
+          "start_seconds": 614.959,
+          "end_seconds": 678.72
+        },
+        {
+          "point": "The episode also contains a life-insurance sponsorship segment before the Jones interview.",
+          "evidence_segment_indices": [
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ],
+          "start_seconds": 362.16,
+          "end_seconds": 425.4
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "c716343cb2a670740a52dd77b2c24f7784ffce4e17fc80b0ce4368b4b21ef811",
+      "transcript_captured_at": "2026-11-30T23:03:14.668592Z",
+      "summary_generated_at": "2026-11-30T23:08:27.989857Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains apparent caption or recognition errors, including names, acronyms, and terms such as Nvidia executive names, USAID, and export-related wording.",
+        "Several allegations and numerical estimates are presented as reported claims or attributed estimates; the source material does not independently verify them.",
+        "The episode’s opening references events and reporting not fully documented in the supplied transcript.",
+        "The supplied material includes promotional content and political commentary, so coverage is selective rather than a comprehensive account of the underlying events.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5113,179 +5358,6 @@
         "The excerpt does not provide links, recordings, dates, or corroborating documents for the cited interviews and public claims.",
         "Several statements are evaluative or speculative commentary rather than independently testable descriptions.",
         "The source covers the creator’s and Harris’s expressed views, not a complete account of the underlying events.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "zv1HtPtCQOI",
-      "title": "HAKEEM RATF*CKED DEMOCRATS AGAIN | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=zv1HtPtCQOI",
-      "published_at": "2026-11-26T18:30:05.000000Z",
-      "summary": "Kyle Kulinski argues that Democratic leadership, particularly Hakeem Jeffries, is abandoning progressive voters by prioritizing donors, lobbyists, and industry interests. He points to Jeffries’s reported meeting with Jared Kushner, committee assignments involving Israel policy, and an alleged reversal on Medicare for All as evidence of this pattern. Kulinski also criticizes the selection of Frank Pallone and Richard Neal for healthcare-related leadership, contending that their records and industry ties make universal coverage less likely. The episode includes a clip in which Jeffries advocates lowering Medicare’s eligibility age, expanding benefits, covering children, and moving toward universal coverage; Kulinski presents this as rhetorical moderation rather than a firm commitment to Medicare for All. He further alleges that Neal obstructed surprise-billing legislation and favors corporate interests. The broader argument is that Democrats are deliberately setting limited goals so they can later claim failure was unavoidable. These are the creator’s interpretations and allegations; the supplied transcript provides no independent documentation or responses from the people criticized.",
-      "topics": [
-        "Democratic leadership",
-        "Healthcare policy",
-        "Campaign finance",
-        "Israel and Iran policy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Hakeem Jeffries met with Jared Kushner and subsequently made the committee and policy decisions described by Kulinski.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            12,
-            13,
-            14,
-            15
-          ]
-        },
-        {
-          "claim": "Frank Pallone and Richard Neal do not support Medicare for All and were selected to lead the cited healthcare committees.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64,
-            65,
-            67,
-            68,
-            69,
-            70
-          ]
-        },
-        {
-          "claim": "Richard Neal tried to block surprise medical billing legislation and has received substantial corporate-linked campaign support.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            148,
-            149,
-            150,
-            152,
-            153,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163
-          ]
-        },
-        {
-          "claim": "Jeffries has reversed his position on Medicare for All after becoming a Democratic leader.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames Jeffries as betraying Democratic voters in favor of donors and lobbyists.",
-          "evidence_segment_indices": [
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            241,
-            242,
-            243
-          ],
-          "start_seconds": 73.439,
-          "end_seconds": 521.2
-        },
-        {
-          "point": "Jeffries’s quoted healthcare agenda includes broader Medicare eligibility, added benefits, and coverage for children.",
-          "evidence_segment_indices": [
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103
-          ],
-          "start_seconds": 186.56,
-          "end_seconds": 218.879
-        },
-        {
-          "point": "Kulinski argues that committee choices could constrain ambitious healthcare and foreign-policy goals.",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            203,
-            204,
-            205
-          ],
-          "start_seconds": 278.32,
-          "end_seconds": 440.4
-        },
-        {
-          "point": "The episode predicts Democrats will disappoint supporters by pursuing incremental measures.",
-          "evidence_segment_indices": [
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            223,
-            224,
-            225,
-            226
-          ],
-          "start_seconds": 155.519,
-          "end_seconds": 486.08
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "21f5fff7b5e41c083739f41c822eeabce1f9286e5748810c83b8af575d557997",
-      "transcript_captured_at": "2026-11-26T20:03:15.734164Z",
-      "summary_generated_at": "2026-11-26T20:08:23.297402Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single creator’s commentary and embedded clip, without independent corroboration or responses from the people discussed.",
-        "Several names, terms, and political references appear captioned ambiguously or with transcription errors.",
-        "The transcript does not establish the dates, formal outcomes, or full context of the cited meetings, committee assignments, legislation, or polling claim.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
