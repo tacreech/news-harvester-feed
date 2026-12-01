@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T16:00:16.582314Z",
+  "generated_at": "2026-12-01T16:30:22.183774Z",
   "reporting_window": {
-    "start": "2026-11-24T16:00:16.582314Z",
-    "end": "2026-12-01T16:00:16.582314Z",
+    "start": "2026-11-24T16:30:22.183774Z",
+    "end": "2026-12-01T16:30:22.183774Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-01T16:00:15.041088Z",
+      "last_successful_poll": "2026-12-01T16:30:20.008556Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-01T16:00:15.389045Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-01T16:30:20.220191Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-01T16:00:15.612273Z",
+      "last_successful_poll": "2026-12-01T16:30:20.427304Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-01T16:00:15.957071Z",
+      "last_successful_poll": "2026-12-01T16:30:20.682170Z",
       "warnings": []
     },
     {
@@ -50,11 +50,23 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-01T16:00:16.363377Z",
+      "last_successful_poll": "2026-12-01T16:30:22.005844Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "jdhdTXE_9sE",
+      "title": "Breaking: Chuck Schumer defeats Van Hollen.",
+      "published_at": "2026-12-01T15:52:16.000000Z",
+      "url": "https://www.youtube.com/watch?v=jdhdTXE_9sE",
+      "first_seen": "2026-12-01T16:30:20.220191Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1611,18 +1623,6 @@
       "published_at": "2026-11-24T17:29:58.000000Z",
       "url": "https://www.youtube.com/watch?v=fFYy5Mk6PQQ",
       "first_seen": "2026-11-24T18:00:20.294021Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "homt9fhtlxQ",
-      "title": "Pope Francis suffered a spiritual crisis where he saw the devil.",
-      "published_at": "2026-11-24T16:23:12.000000Z",
-      "url": "https://www.youtube.com/watch?v=homt9fhtlxQ",
-      "first_seen": "2026-11-24T17:00:20.391470Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued"
