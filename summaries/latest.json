@@ -1,11 +1,168 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T17:42:00.680188Z",
+  "generated_at": "2026-12-01T19:12:00.669623Z",
   "reporting_window": {
-    "start": "2026-11-24T17:42:00.680188Z",
-    "end": "2026-12-01T17:42:00.680188Z"
+    "start": "2026-11-24T19:12:00.669623Z",
+    "end": "2026-12-01T19:12:00.669623Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "OXvmyZ4QsKc",
+      "title": "‘COMPLETE CHAOS’ - Republicans Experience ‘CRISIS’ as Trump and Johnson RUSH to DEFLECT Blame!!",
+      "url": "https://www.youtube.com/watch?v=OXvmyZ4QsKc",
+      "published_at": "2026-12-01T17:22:52.000000Z",
+      "summary": "Aaron Parnas frames the episode as his assessment that Republicans are facing an internal crisis, with Donald Trump and Mike Johnson deflecting responsibility for legislative setbacks. He argues that Johnson blames Senate Democrats for blocking House-passed bills, while Trump attributes an alleged intelligence-related controversy and election dissatisfaction to the Biden administration and other officials. The episode also presents remarks attributed to Johnson about congressional oversight of Nvidia chief Jensen Huang, national-security concerns involving advanced chips, and the balance between industry expertise and security safeguards. A further segment covers Johnson’s opposition to a proposed Epstein-files measure, which he calls unnecessary while supporting disclosure with protections for victims. Parnas counters that the Justice Department is concealing Trump-related information and failing to investigate adequately. The closing discussion features Trump alleging that economic figures were misreported before an election and claiming Republicans would have won with him on the ballot. These claims are presented through commentary and quoted remarks, not independently verified evidence.",
+      "topics": [
+        "Republican Party leadership",
+        "Congressional legislative gridlock",
+        "National-security oversight",
+        "Epstein-files transparency",
+        "Election and economic claims"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Republican Party is experiencing an internal crisis, and Trump and Johnson are failing to advance meaningful legislation.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            0,
+            3,
+            10,
+            14,
+            21,
+            22
+          ]
+        },
+        {
+          "claim": "An intelligence-related controversy involved Jensen Huang, Alice Wong, and Nvidia, including alleged espionage and concerns about chip transfers to China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            28,
+            32,
+            36,
+            37,
+            125,
+            131,
+            132
+          ]
+        },
+        {
+          "claim": "The Justice Department concealed information about Donald Trump’s relationship with Jeffrey Epstein and inadequately investigated related connections.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            278,
+            280,
+            282,
+            283,
+            284
+          ]
+        },
+        {
+          "claim": "Economic figures were allegedly misreported before an election, and Trump claimed Republicans would have won if he had been on the ballot.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            292,
+            294,
+            295,
+            297,
+            298,
+            303,
+            307,
+            308
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas characterizes Republican leadership as divided and increasingly focused on assigning blame.",
+          "evidence_segment_indices": [
+            0,
+            7,
+            8,
+            19,
+            21,
+            22
+          ],
+          "start_seconds": 0.0,
+          "end_seconds": 56.16
+        },
+        {
+          "point": "Johnson attributes Senate inaction to Democrats and cites the chamber’s voting requirements and Republican numbers.",
+          "evidence_segment_indices": [
+            78,
+            80,
+            87,
+            89,
+            92,
+            93
+          ],
+          "start_seconds": 168.16,
+          "end_seconds": 201.599
+        },
+        {
+          "point": "Johnson describes national-security concerns surrounding advanced chips and Huang’s role in the technology sector.",
+          "evidence_segment_indices": [
+            122,
+            125,
+            129,
+            131,
+            136,
+            144,
+            151,
+            156
+          ],
+          "start_seconds": 253.12,
+          "end_seconds": 323.44
+        },
+        {
+          "point": "Johnson supports disclosure of Epstein-related records while emphasizing redactions intended to protect victims.",
+          "evidence_segment_indices": [
+            195,
+            218,
+            220,
+            224,
+            234,
+            256,
+            261,
+            263
+          ],
+          "start_seconds": 392.4,
+          "end_seconds": 538.399
+        },
+        {
+          "point": "Trump’s quoted remarks dispute economic reporting and blame election disappointment on Republican policy failures.",
+          "evidence_segment_indices": [
+            293,
+            295,
+            297,
+            298,
+            305,
+            306,
+            307,
+            308
+          ],
+          "start_seconds": 595.519,
+          "end_seconds": 638.2
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "a9e373dde3149a115e5f9d2bff9515e4c106d66bc64d6eb3c501435e6cd34f1d",
+      "transcript_captured_at": "2026-12-01T19:03:13.295311Z",
+      "summary_generated_at": "2026-12-01T19:08:23.560424Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains apparent caption and transcription defects, including inconsistent names and malformed phrases.",
+        "The source is a commentary video combining the creator’s framing with excerpts from interviews and press exchanges.",
+        "Several allegations and numerical claims are presented without supporting documentation in the supplied transcript.",
+        "The transcript does not establish the identities, chronology, or factual status of some referenced controversies.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5134,221 +5291,6 @@
         "Several reports are relayed through unnamed or secondary sources, and the source provides no links or supporting documents.",
         "Some claims are predictions or interpretations, such as possible Iranian involvement in the Air Force incident and the broader consequences of AI.",
         "Coverage is limited to the supplied transcript and does not establish the status, context, or outcome of the reported events.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "House of El – AI",
-      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
-      "video_id": "t4GOIyjT7_I",
-      "title": "OpenAI and Anthropic Are Shutting Down AI",
-      "url": "https://www.youtube.com/watch?v=t4GOIyjT7_I",
-      "published_at": "2026-11-27T15:00:09.000000Z",
-      "summary": "The creator argues that AI companies and other powerful institutions increasingly apply one set of rules to the public and another to themselves. The episode examines allegations that Anthropic briefly concealed safeguards that reduced answers for users conducting advanced AI research, reports that OpenAI and Anthropic possess more capable unreleased models, and concerns about limited independent access for safety evaluators. It also discusses a reported Nvidia leadership reversal amid national-security and market concerns, while acknowledging that some allegations in that story lack official confirmation. The creator connects these examples to a broader concern: companies may retain the most capable systems, change products or testing conditions without adequate disclosure, and promote AI adoption while restricting or penalizing its use in certain contexts. The episode concludes by calling for transparency about deployed models and system changes, stronger independent evaluation, and testing beyond benchmark scores. Its central question is whether AI’s benefits and risks are being managed for the public or primarily for institutions controlling the technology.",
-      "topics": [
-        "AI governance and transparency",
-        "Anthropic and OpenAI safety practices",
-        "Independent AI evaluation",
-        "Nvidia and national security",
-        "Workplace AI policies"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The creator reports that Anthropic’s Claude Fable 5 initially used undisclosed safeguards that reduced usefulness for users working on cutting-edge AI, then made the safeguards visible and apologized.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            295,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            313,
-            314,
-            315,
-            316,
-            317
-          ]
-        },
-        {
-          "claim": "The creator reports that Axios, citing more than two dozen sources, described unreleased OpenAI and Anthropic models as substantially more capable than released systems and difficult to make safe for public use.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263
-          ]
-        },
-        {
-          "claim": "The creator says independent AI testers have received less time and more constrained access to evaluate models, while some testing organizations reported developers seeking excessive control over evaluations.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            510,
-            511
-          ]
-        },
-        {
-          "claim": "The creator reports that Nvidia’s board reinstated Jensen Huang after his removal and that the US Commerce Department later blacklisted his former associate’s company and other firms over advanced-chip concerns.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            106,
-            107,
-            108,
-            109,
-            110,
-            161,
-            166,
-            167,
-            168,
-            169,
-            170
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the episode around perceived unequal access, accountability, and rule-setting between AI companies, executives, and ordinary users.",
-          "evidence_segment_indices": [
-            8,
-            9,
-            10,
-            13,
-            14,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52
-          ],
-          "start_seconds": 18.5,
-          "end_seconds": 123.792
-        },
-        {
-          "point": "The episode distinguishes reported evidence from the creator’s interpretation, including an explicit acknowledgment that some claims about alleged research sabotage cannot be confirmed from the available source.",
-          "evidence_segment_indices": [
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334
-          ],
-          "start_seconds": 714.698,
-          "end_seconds": 749.199
-        },
-        {
-          "point": "The creator argues that model quality and behavior may change through surrounding software or testing practices, making ordinary benchmark results insufficient for users assessing product consistency.",
-          "evidence_segment_indices": [
-            351,
-            352,
-            353,
-            354,
-            357,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369
-          ],
-          "start_seconds": 779.699,
-          "end_seconds": 820.699
-        },
-        {
-          "point": "The proposed remedies are clearer disclosure, promised access for independent researchers, and broader evaluation of real-world performance.",
-          "evidence_segment_indices": [
-            519,
-            520,
-            521,
-            522,
-            523,
-            524,
-            525,
-            526,
-            527,
-            528,
-            529,
-            530,
-            531,
-            532,
-            533,
-            534
-          ],
-          "start_seconds": 1147.303,
-          "end_seconds": 1183.103
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a6e654e46554ccbf67f43d3d144d29ea5b9d26fff65c61cb789d6aa107a535ce",
-      "transcript_captured_at": "2026-11-27T15:33:12.007784Z",
-      "summary_generated_at": "2026-11-27T15:38:27.465437Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify its cited reporting, studies, allegations, or dates.",
-        "Several claims are explicitly attributed to the creator, Axios, Max Tegmark, researchers, or other reported sources rather than presented as established fact.",
-        "The transcript contains caption defects and possible transcription errors, including names, product labels, and phrasing.",
-        "A substantial mid-episode sponsor segment interrupts the discussion and is excluded from the substantive overview.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
