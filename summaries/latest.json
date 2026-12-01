@@ -1,11 +1,174 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T00:12:00.624563Z",
+  "generated_at": "2026-12-01T01:42:00.625419Z",
   "reporting_window": {
-    "start": "2026-11-24T00:12:00.624563Z",
-    "end": "2026-12-01T00:12:00.624563Z"
+    "start": "2026-11-24T01:42:00.625419Z",
+    "end": "2026-12-01T01:42:00.625419Z"
   },
   "episodes": [
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "StxIauOzFCE",
+      "title": "Fed Up Republicans Now Lashing Out at Trump Over His Childish Antics",
+      "url": "https://www.youtube.com/watch?v=StxIauOzFCE",
+      "published_at": "2026-12-01T00:01:22.000000Z",
+      "summary": "The creator argues that Donald Trump’s campaign to replace “artificial intelligence” with “super intelligence” has become a symbol of declining influence, especially as conservative commentators and some Republicans mock the effort. The episode presents Trump’s posts criticizing Fox News and the Wall Street Journal, then interprets the dispute as evidence that he is prioritizing language policing over substantive concerns about AI. It also connects the controversy to reported search trends, approval figures, polling, election results, and claims that Republicans increasingly want a post-Trump direction. The creator further contends that Trump’s political relevance is weakening and predicts that his era is nearing its end. The discussion includes commentary about partisan strategy, public anxiety over AI, and a Republican convention demonstration involving a live elephant. Much of the episode is argumentative and sarcastic, while several numerical claims and references to polls, elections, public sentiment, and institutional actions are presented without underlying documentation in the supplied transcript.",
+      "topics": [
+        "Trump and AI terminology",
+        "Republican criticism of Trump",
+        "Political influence and relevance",
+        "Polling and public sentiment",
+        "AI concerns"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump criticized Fox News and the Wall Street Journal for using “artificial intelligence” and promoted “super intelligence” instead.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            17,
+            18,
+            20,
+            31,
+            32,
+            36
+          ]
+        },
+        {
+          "claim": "A CNN discussion cited Google searches as showing greater interest in “artificial intelligence” than “super intelligence” across all states.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            183,
+            184,
+            185,
+            186,
+            187,
+            188
+          ]
+        },
+        {
+          "claim": "The episode cites polling that 52% of Republicans want a non-Trumpian party figure in 2028 and that Trump’s AI approval rating is 30%.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            214,
+            215,
+            216,
+            317,
+            318,
+            319,
+            320
+          ]
+        },
+        {
+          "claim": "The episode claims that Trump-related searches fell 48%, MAGA reached its lowest favorability rating in October 2026, and was 41 points underwater.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames Trump’s preferred AI terminology as a failed political rebranding effort.",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            148,
+            149,
+            150,
+            151,
+            152
+          ],
+          "start_seconds": 115.759,
+          "end_seconds": 321.28
+        },
+        {
+          "point": "Several conservative figures and media personalities are portrayed as mocking or rejecting the terminology campaign.",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            73,
+            74,
+            75,
+            76,
+            80,
+            81,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100
+          ],
+          "start_seconds": 148.319,
+          "end_seconds": 222.239
+        },
+        {
+          "point": "The episode links the dispute to broader claims of Republican distancing from Trump and declining political relevance.",
+          "evidence_segment_indices": [
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252
+          ],
+          "start_seconds": 502.56,
+          "end_seconds": 532.24
+        },
+        {
+          "point": "The creator predicts that Trump’s influence will continue to diminish, while acknowledging that he could still cause substantial damage.",
+          "evidence_segment_indices": [
+            301,
+            302,
+            303,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314
+          ],
+          "start_seconds": 631.12,
+          "end_seconds": 664.24
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "9ff47ebf38e2719e58b24ffe50e9cd924b81725b375485db591d9038cd15935b",
+      "transcript_captured_at": "2026-12-01T01:33:12.433958Z",
+      "summary_generated_at": "2026-12-01T01:38:24.894153Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption errors, malformed names, profanity placeholders, and overlapping or fragmentary segments.",
+        "The source provides no underlying poll methodology, search data, election documentation, or external corroboration for its numerical and event-based claims.",
+        "The episode is strongly opinionated and uses sarcasm, insults, and predictions; those interpretations should not be treated as neutral findings.",
+        "The supplied material includes an unrelated opening segment about an AI television program before the main commentary begins.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5093,160 +5256,6 @@
         "Poll figures and legislative developments are presented without source details sufficient to assess methodology or status.",
         "Allegations about military supply shortages, suicide attempts, deployment conditions, and troop attitudes remain source-only claims here.",
         "The episode is an opinionated monologue; its characterizations of lawmakers’ motives and legal status are not independently established by the transcript.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "jxqoiMWx2Cw",
-      "title": "Idiots Cry Over Abdul Calling Ted Cruz An Asshole | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=jxqoiMWx2Cw",
-      "published_at": "2026-11-26T20:00:08.000000Z",
-      "summary": "The creator argues that criticism of Abdul El Say for calling Ted Cruz an insult is selective outrage, contrasting it with Cruz’s reported campaign description of Abdul and with harsher rhetoric attributed to Donald Trump. The episode presents Abdul’s reported position as pragmatic: he may work with Cruz as a fellow senator when their interests overlap, while disagreeing sharply on Israel and Gaza. The creator mocks commentators who describe Abdul’s language as a breach of senatorial norms, emphasizing that politicians can cooperate after hostile campaigns. He also questions whether cooperation would require Abdul to accept Cruz’s views on Israel, and rejects that premise. Much of the segment is delivered through sarcasm, profanity, sexual jokes, and exaggerated comparisons. The recording includes a talk-show clip and commentary, but the captions contain redactions, apparent transcription errors, and several serious allegations that are not independently established within the source. The overview therefore reflects the episode’s framing rather than verifying its claims.",
-      "topics": [
-        "Senatorial decorum",
-        "Political rhetoric",
-        "Bipartisan cooperation",
-        "Israel and Gaza",
-        "Media criticism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode reports that Abdul El Say called Ted Cruz an insult in a Wall Street Journal interview and said he would still work with him when necessary.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            0,
-            8,
-            24,
-            32,
-            49,
-            52
-          ]
-        },
-        {
-          "claim": "The episode reports that Ted Cruz called Abdul a “jihadist leprechaun” during the campaign.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            47,
-            48,
-            213,
-            214,
-            215,
-            217
-          ]
-        },
-        {
-          "claim": "The episode repeats allegations of mass civilian harm and other abuses, including claims involving protests, detention, Gaza, and an Iranian school.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            86,
-            90,
-            91,
-            102,
-            104,
-            105,
-            185,
-            188
-          ]
-        },
-        {
-          "claim": "The creator says Donald Trump has used numerous hostile labels for Democrats and argues that comparable rhetoric receives less scrutiny.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            232,
-            237,
-            241,
-            243,
-            247,
-            253
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator defends Abdul’s willingness to work with Cruz despite personal and political hostility.",
-          "evidence_segment_indices": [
-            9,
-            10,
-            11,
-            20,
-            21,
-            194,
-            195
-          ],
-          "start_seconds": 19.52,
-          "end_seconds": 378.24
-        },
-        {
-          "point": "A talk-show discussion frames Abdul’s language as unusually improper for a senator-elect, while acknowledging that cooperation is still possible.",
-          "evidence_segment_indices": [
-            27,
-            30,
-            36,
-            39,
-            53,
-            55,
-            77,
-            82
-          ],
-          "start_seconds": 49.76,
-          "end_seconds": 152.16
-        },
-        {
-          "point": "The creator argues that cooperation with Cruz should not require agreement with Cruz’s positions on Israel and Gaza.",
-          "evidence_segment_indices": [
-            177,
-            193,
-            198,
-            203,
-            204
-          ],
-          "start_seconds": 341.28,
-          "end_seconds": 394.0
-        },
-        {
-          "point": "The segment uses ridicule and sexual humor to attack the commentators’ focus on profanity and decorum.",
-          "evidence_segment_indices": [
-            67,
-            68,
-            74,
-            120,
-            124,
-            139,
-            154,
-            156
-          ],
-          "start_seconds": 123.796,
-          "end_seconds": 312.479
-        },
-        {
-          "point": "The episode closes by urging viewers to like, subscribe, and enable notifications.",
-          "evidence_segment_indices": [
-            267,
-            269,
-            270,
-            271,
-            272
-          ],
-          "start_seconds": 528.399,
-          "end_seconds": 542.24
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "c6c56f3bdaef84429cb5524222e50c7d36367ca6845e5eb1a9a244b327887312",
-      "transcript_captured_at": "2026-11-26T21:33:24.316224Z",
-      "summary_generated_at": "2026-11-26T21:38:48.533898Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "Captions redact profanity and contain apparent name, word, and phrase transcription errors.",
-        "The source presents serious allegations about violence, corruption, and military conduct without supporting documentation in the recording.",
-        "The episode’s quotations are mediated through captions and commentary, so exact wording and attribution may be uncertain.",
-        "This overview covers only the supplied episode transcript and does not independently verify its claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
