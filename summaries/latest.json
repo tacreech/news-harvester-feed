@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:12:00.668206Z",
+  "generated_at": "2026-12-01T02:42:00.629268Z",
   "reporting_window": {
-    "start": "2026-11-24T02:12:00.668206Z",
-    "end": "2026-12-01T02:12:00.668206Z"
+    "start": "2026-11-24T02:42:00.629268Z",
+    "end": "2026-12-01T02:42:00.629268Z"
   },
   "episodes": [
     {
@@ -211,6 +211,225 @@
         "Several allegations about events in Gaza are presented without supporting documentation in the supplied material.",
         "Caption defects include profanity redactions, disfluencies, overlapping speech, and possible transcription errors.",
         "The embedded advertisement is only partially represented through captions and may omit visual or audio context.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "3Znj77-fnh0",
+      "title": "The Biggest Cyberattack Nightmare Almost Happened...",
+      "url": "https://www.youtube.com/watch?v=3Znj77-fnh0",
+      "published_at": "2026-12-01T00:43:18.000000Z",
+      "summary": "The creator, Mutahar, frames the episode as a warning that advances in AI-assisted cybersecurity could eventually threaten widely used encryption. He explains public-key encryption through a visual RSA example, emphasizing that encrypted data is intended to be impractical to crack with current classical computing. The discussion then turns to reported comments by Elon Musk and an anticipated Anthropic announcement, which Mutahar initially presents as potentially alarming but later qualifies. After describing Anthropic’s research, he says its reported result does not improve classical attacks against mainstream lattice-based systems and applies only to unusually large key sizes and a quantum-computing scenario not currently available. He concludes that AI has not, based on his knowledge, broken the world’s encryption today, while future advances remain uncertain. The episode also argues that AI is most useful as an accelerator under human direction. The source is a creator’s commentary and transcript, not independent technical verification.",
+      "topics": [
+        "AI-assisted cybersecurity",
+        "Encryption and RSA",
+        "Post-quantum cryptography",
+        "Quantum computing",
+        "Technology hype"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Anthropic reported an algorithmic result relevant to two post-quantum standards that is asymptotically faster on quantum computers but applies only to much larger key sizes than those used in practice.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493
+          ]
+        },
+        {
+          "claim": "The discussed attack would require a quantum computer that is not currently available, and does not create practical consequences for today’s security systems.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327
+          ]
+        },
+        {
+          "claim": "AI-assisted tools can identify long-standing software vulnerabilities and chain exploits together.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            17,
+            18,
+            19,
+            20,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Mutahar uses RSA encryption and encrypted-file demonstrations to explain public and private keys.",
+          "evidence_segment_indices": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            80,
+            81,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            110,
+            111,
+            121,
+            122,
+            126,
+            127,
+            134,
+            135,
+            136
+          ],
+          "start_seconds": 126.0,
+          "end_seconds": 287.68
+        },
+        {
+          "point": "He distinguishes current encryption security from possible future risks involving quantum computers and Shor’s algorithm.",
+          "evidence_segment_indices": [
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378
+          ],
+          "start_seconds": 747.44,
+          "end_seconds": 817.92
+        },
+        {
+          "point": "The episode ultimately says AI has not broken global encryption as of the discussion, though future developments are uncertain.",
+          "evidence_segment_indices": [
+            509,
+            510,
+            511,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525,
+            526
+          ],
+          "start_seconds": 1091.2,
+          "end_seconds": 1134.72
+        },
+        {
+          "point": "Mutahar questions whether companies’ public messaging may exaggerate cryptographic findings for attention or commercial value.",
+          "evidence_segment_indices": [
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500
+          ],
+          "start_seconds": 503.919,
+          "end_seconds": 1077.36
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "64d1bd71b0941a28738dd7a5d55620d072006d3f1a3c80556570293458c24f73",
+      "transcript_captured_at": "2026-12-01T02:33:13.664958Z",
+      "summary_generated_at": "2026-12-01T02:38:24.430089Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains speech-recognition errors, including corrupted technical terms such as lattice-based cryptography and mislabeled or unclear names.",
+        "The source presents Mutahar’s interpretation of referenced research and public statements; the underlying papers and announcements are not independently supplied.",
+        "Several technical explanations are informal analogies, so exact scope and implications cannot be established from the transcript alone.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5112,172 +5331,6 @@
         "Several captions contain apparent transcription errors, including names, places, and technical terms.",
         "The transcript is a commentary roundup and provides limited sourcing for many closing updates.",
         "Some statements are presented as quotations or testimony and should not be treated as established facts without corroboration.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "JKKO_-Ao1DQ",
-      "title": "Playstation Lost, GTA 6 Got Leaked Again...",
-      "url": "https://www.youtube.com/watch?v=JKKO_-Ao1DQ",
-      "published_at": "2026-11-27T00:18:43.000000Z",
-      "summary": "The creator argues that alleged GTA 6 leaks and rapidly developing unofficial PC efforts expose tensions over game ownership, platform exclusivity, and digital rights. He says he briefly played the game on a friend’s legally purchased PlayStation and praises its detailed robbery systems, vehicle choices, and open-world design, while acknowledging that his experience was limited. The episode describes alleged console dumps, translation layers, emulation projects, and AI-assisted development, but repeatedly notes that some reports—especially claims of multiplayer functionality—could not be confirmed. The creator criticizes Sony, Rockstar, and Take-Two for reducing physical ownership and delaying a PC release, framing unauthorized access as a form of civil disobedience while still discouraging piracy and downloads. He also warns that unofficial repositories may contain malware and that contributors could face legal exposure. Finally, he predicts that continued technical progress could pressure Take-Two to release an official PC version sooner, though this remains speculation.",
-      "topics": [
-        "GTA 6 leaks",
-        "Game ownership",
-        "Unofficial PC development",
-        "AI-assisted coding",
-        "Piracy and legal risk"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Unofficial GTA 6 builds reportedly exist for PlayStation and Xbox, with projects attempting to run them through emulation or translation layers.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            282,
-            288,
-            334,
-            337,
-            340
-          ]
-        },
-        {
-          "claim": "The creator reports that a PC effort reached approximately 91.3% progress and could run portions of the game at low frame rates.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            373,
-            375,
-            378,
-            389,
-            398,
-            400
-          ]
-        },
-        {
-          "claim": "The creator relays an unconfirmed claim that an unofficial PC translation layer achieved multiplayer functionality.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            426,
-            432,
-            434,
-            437,
-            438,
-            440
-          ]
-        },
-        {
-          "claim": "The creator says Take-Two removed roughly 3,000 related PC ports and that dozens of public projects remained active.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            237,
-            239,
-            240,
-            452,
-            455,
-            458
-          ]
-        },
-        {
-          "claim": "The creator predicts that leak-related momentum could lead Take-Two to release an official PC version earlier than planned.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            732,
-            733,
-            735,
-            738,
-            740
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator presents the alleged leaks as a failure of PlayStation’s efforts to prevent game dumps.",
-          "evidence_segment_indices": [
-            12,
-            17,
-            18,
-            282,
-            288
-          ],
-          "start_seconds": 25.119,
-          "end_seconds": 628.56
-        },
-        {
-          "point": "He praises GTA 6’s reported gameplay depth, especially flexible robbery approaches and vehicle tradeoffs.",
-          "evidence_segment_indices": [
-            71,
-            75,
-            82,
-            88,
-            93,
-            102,
-            113,
-            116
-          ],
-          "start_seconds": 160.72,
-          "end_seconds": 254.799
-        },
-        {
-          "point": "He frames physical media and long-term access as central concerns about modern game ownership.",
-          "evidence_segment_indices": [
-            22,
-            31,
-            34,
-            138,
-            140,
-            192,
-            228,
-            235
-          ],
-          "start_seconds": 48.719,
-          "end_seconds": 497.84
-        },
-        {
-          "point": "He warns that unofficial files and repositories may expose users to malware or legal consequences.",
-          "evidence_segment_indices": [
-            667,
-            670,
-            675,
-            680,
-            704,
-            711,
-            723,
-            725
-          ],
-          "start_seconds": 1441.44,
-          "end_seconds": 1575.6
-        },
-        {
-          "point": "AI-assisted coding is portrayed as accelerating unofficial compatibility work despite severe technical problems.",
-          "evidence_segment_indices": [
-            480,
-            485,
-            524,
-            531,
-            568,
-            570,
-            635,
-            637
-          ],
-          "start_seconds": 1043.839,
-          "end_seconds": 1383.039
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "fecc1efeb566cc446fa78414b0a36bb8c1d9bef9d2817eadc1f8396cf5ea428c",
-      "transcript_captured_at": "2026-11-27T02:03:12.706570Z",
-      "summary_generated_at": "2026-11-27T02:08:24.874335Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains substantial automatic-caption errors, profanity redactions, interruptions, and malformed phrases.",
-        "Many leak, project-status, performance, legal, and malware statements are presented only through the creator’s account and are not independently established here.",
-        "The creator explicitly says he cannot confirm the reported multiplayer footage.",
-        "The episode provides limited technical detail and no independently verifiable documentation for several numerical or legal claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
