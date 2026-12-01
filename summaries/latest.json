@@ -1,11 +1,213 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:42:00.629268Z",
+  "generated_at": "2026-12-01T17:42:00.680188Z",
   "reporting_window": {
-    "start": "2026-11-24T02:42:00.629268Z",
-    "end": "2026-12-01T02:42:00.629268Z"
+    "start": "2026-11-24T17:42:00.680188Z",
+    "end": "2026-12-01T17:42:00.680188Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "1kCDAAKgqaM",
+      "title": "🚨 Trump's Family's BOMBSHELL Ties to Russia EXPOSED, a Counter Intelligence NIGHTMARE!!",
+      "url": "https://www.youtube.com/watch?v=1kCDAAKgqaM",
+      "published_at": "2026-12-01T15:10:25.000000Z",
+      "summary": "Aaron Parnas presents a commentary episode focused first on alleged connections between Donald Trump’s family, Russian figures, and Kremlin-linked networks. He highlights Umar Kremlov’s reported presence at Donald Trump Jr.’s wedding, alleged financial contribution, past association with the Nightwolves, and appearances alongside Russian security officials, while arguing that these relationships raise counterintelligence concerns. Parnas also discusses Donald Trump’s favorable statements about Vladimir Putin and policies toward Russia and Ukraine, framing them as part of a broader pattern. The episode references reported Russian attacks affecting Ukraine and a British diplomatic residence, as well as alleged financial links involving Deutsche Bank. In a second segment, Parnas discusses violence against a church in the West Bank, claims that an Israeli opposition coalition could replace Benjamin Netanyahu, and a UN Human Rights Council report alleging evidence of Israeli war crimes in Lebanon. The transcript is advocacy-oriented and includes several unattributed or imprecisely transcribed assertions that require independent verification.",
+      "topics": [
+        "Trump and Russia",
+        "Counterintelligence allegations",
+        "Ukraine and Russian attacks",
+        "Israeli politics and conflict",
+        "Reported war-crimes allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Umar Kremlov reportedly paid substantial sums toward Donald Trump Jr.’s wedding and has ties to Russian security-linked groups and officials.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            70,
+            78,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            109,
+            110,
+            111
+          ]
+        },
+        {
+          "claim": "Donald Trump reportedly waived sanctions on Russia and pressured Ukraine’s president to leave office.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            40,
+            41,
+            42,
+            46,
+            47,
+            48
+          ]
+        },
+        {
+          "claim": "Russian strikes reportedly damaged a British ambassador’s residence in Kyiv and affected targets in Ukraine.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            160,
+            161,
+            162,
+            163
+          ]
+        },
+        {
+          "claim": "A UN Human Rights Council report reportedly found significant evidence supporting allegations of Israeli war crimes and murder in Lebanon.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            206,
+            207,
+            208,
+            209,
+            210
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode’s opening frames reported relationships involving Kremlov, Trump Jr., and Russian officials as a counterintelligence concern.",
+          "evidence_segment_indices": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17,
+            62,
+            66,
+            109,
+            110,
+            118,
+            119,
+            120,
+            121,
+            122
+          ],
+          "start_seconds": 19.439,
+          "end_seconds": 292.24
+        },
+        {
+          "point": "Parnas contrasts Trump’s reported friendly rhetoric toward Putin with his described Russia and Ukraine policies.",
+          "evidence_segment_indices": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "start_seconds": 85.04,
+          "end_seconds": 117.04
+        },
+        {
+          "point": "The program cites reported Russian military activity and damage in Ukraine while arguing that the conflict is increasingly affecting European interests.",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            156,
+            157,
+            158,
+            161,
+            162,
+            163,
+            164
+          ],
+          "start_seconds": 119.36,
+          "end_seconds": 390.8
+        },
+        {
+          "point": "A later segment covers alleged settler violence, possible Israeli political change, and allegations in a UN report concerning Lebanon.",
+          "evidence_segment_indices": [
+            193,
+            194,
+            195,
+            196,
+            197,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            206,
+            207,
+            208,
+            209,
+            210
+          ],
+          "start_seconds": 442.96,
+          "end_seconds": 481.52
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "85e4f8d31eadf8536dbb3f5673bf092c8745206a8326dc8600c99409bd9151c5",
+      "transcript_captured_at": "2026-12-01T17:33:12.889824Z",
+      "summary_generated_at": "2026-12-01T17:38:25.056983Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is source-only commentary and does not independently establish the factual claims it presents.",
+        "Several names, quotations, and terms appear mistranscribed, including references to officials, locations, and political figures.",
+        "The source provides limited context for the reported events and does not include linked documentation or responses from all referenced parties.",
+        "Some claims are attributed only generally to unnamed experts, media reports, or officials.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5147,190 +5349,6 @@
         "Several claims are explicitly attributed to the creator, Axios, Max Tegmark, researchers, or other reported sources rather than presented as established fact.",
         "The transcript contains caption defects and possible transcription errors, including names, product labels, and phrasing.",
         "A substantial mid-episode sponsor segment interrupts the discussion and is excluded from the substantive overview.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "5ipURzZNEl0",
-      "title": "United States Suffers MAJOR HACK as Congress TURBO CHARGES Epstein Investigation, JUDGEMENT DAY!!",
-      "url": "https://www.youtube.com/watch?v=5ipURzZNEl0",
-      "published_at": "2026-11-27T14:48:54.000000Z",
-      "summary": "Aaron Parnas presents an update alleging a serious breach of the U.S. Air Force’s Cloud One platform, which he says supports personnel, logistics, maintenance, radar, and weapons-tracking systems. The episode reports that the intrusion was discovered during an upgrade, that Cyber Command is assessing the damage, and that application updates were blocked; it also notes that the attackers, extent of access, and possible data theft were unknown in the cited account. Parnas then discusses congressional plans to intensify the Epstein investigation, including possible witness interviews, public hearings, and scrutiny of financial institutions, while airing allegations of interference and concealment by public officials. He also highlights ICE’s response to reports about detention-center conditions and presents a lawyer’s testimony describing children allegedly being denied holiday food and treats. The episode closes with brief updates on a major storm, an EPA monitoring effort, litigation over birthright citizenship, and an upcoming Supreme Court case. The material is presented as a news commentary roundup, with several claims requiring independent verification.",
-      "topics": [
-        "Air Force cybersecurity incident",
-        "Epstein investigation",
-        "ICE detention conditions",
-        "U.S. legal and political updates"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Hackers breached the Air Force’s Cloud One platform and reached its control plane, disrupting software updates.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            16,
-            17,
-            18,
-            28,
-            29,
-            31,
-            33,
-            34,
-            45,
-            46,
-            47
-          ]
-        },
-        {
-          "claim": "The intrusion may have affected systems involving radar feeds and tracking bombs and missiles at more than 200 locations.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            27,
-            37,
-            38,
-            39
-          ]
-        },
-        {
-          "claim": "Congressional Democrats plan to recall witnesses, hold public hearings, and investigate banks connected to Epstein.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64,
-            65,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73
-          ]
-        },
-        {
-          "claim": "Children at an ICE detention facility were denied Thanksgiving food and later had holiday treats taken away.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            123,
-            124,
-            126,
-            127,
-            128,
-            129,
-            136,
-            137,
-            138,
-            146,
-            147,
-            148,
-            150,
-            153,
-            159,
-            160,
-            161
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The reported Air Force intrusion’s perpetrators, scope, and data impact remain undetermined in the source account.",
-          "evidence_segment_indices": [
-            32,
-            40,
-            41,
-            42,
-            43,
-            44
-          ],
-          "start_seconds": 73.52,
-          "end_seconds": 101.92
-        },
-        {
-          "point": "The episode describes proposed congressional actions concerning the Epstein investigation and attributes concealment allegations to public officials and commentators.",
-          "evidence_segment_indices": [
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            88,
-            89,
-            90,
-            93,
-            94,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107
-          ],
-          "start_seconds": 148.4,
-          "end_seconds": 238.08
-        },
-        {
-          "point": "A lawyer’s congressional testimony, as presented, alleges harsh treatment of children and families in ICE detention.",
-          "evidence_segment_indices": [
-            132,
-            133,
-            134,
-            136,
-            137,
-            138,
-            146,
-            147,
-            148,
-            150,
-            153,
-            159,
-            160,
-            161
-          ],
-          "start_seconds": 286.639,
-          "end_seconds": 366.08
-        },
-        {
-          "point": "Additional closing updates concern storm-related outages, EPA monitoring, birthright-citizenship litigation, and an upcoming AR-15 case.",
-          "evidence_segment_indices": [
-            186,
-            187,
-            188,
-            190,
-            191,
-            192,
-            193,
-            197,
-            198,
-            199,
-            200
-          ],
-          "start_seconds": 422.639,
-          "end_seconds": 459.44
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "c92844ffdde0e94b363cf3409285a3969c7f7f9de82b8a29568f4bbcffe6d093",
-      "transcript_captured_at": "2026-11-27T15:03:12.863409Z",
-      "summary_generated_at": "2026-11-27T15:08:24.272334Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify its reports or allegations.",
-        "Several captions contain apparent transcription errors, including names, places, and technical terms.",
-        "The transcript is a commentary roundup and provides limited sourcing for many closing updates.",
-        "Some statements are presented as quotations or testimony and should not be treated as established facts without corroboration.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
