@@ -1,11 +1,178 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T22:12:00.647346Z",
+  "generated_at": "2026-12-01T23:12:00.644050Z",
   "reporting_window": {
-    "start": "2026-11-24T22:12:00.647346Z",
-    "end": "2026-12-01T22:12:00.647346Z"
+    "start": "2026-11-24T23:12:00.644050Z",
+    "end": "2026-12-01T23:12:00.644050Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Ce2SrCnr3Gc",
+      "title": "🚨‘WAR CRIMES’ - Trump and Rubio PANIC as They are Referred for PROSECUTION, Hold Them ACCOUNTABLE",
+      "url": "https://www.youtube.com/watch?v=Ce2SrCnr3Gc",
+      "published_at": "2026-12-01T22:08:13.000000Z",
+      "summary": "Creator Aaron Parnas presents a strongly critical overview of alleged actions by the Trump administration. He says a human-rights group asked the International Criminal Court to investigate Donald Trump and Marco Rubio for alleged complicity in war crimes and crimes against humanity, while requesting arrest warrants only if legal thresholds are met. Parnas contrasts Trump’s praise for ending USAID with his own account that agency files lack context and that USAID supported efforts including countering disinformation and genocide. He cites estimates linking foreign-aid cuts to large numbers of child deaths, but the transcript does not provide the underlying studies or methodology. The episode also reports, based on a Spanish newspaper, that US planners examined a possible air assault on Cuba, and shows a Colorado arrest involving a mother and child, which Parnas characterizes as horrific. Brief closing items concern an alleged Chinese space-weapons capability and flooding in Southern California. The transcript includes apparent caption or transcription errors, including inconsistent references to USAID.",
+      "topics": [
+        "ICC referral allegations",
+        "USAID and foreign aid",
+        "Possible Cuba military planning",
+        "Colorado arrest video",
+        "China and California updates"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A human-rights group referred allegations against Trump and Rubio to the ICC and requested possible warrants.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "claim": "Trump administration actions are alleged to have undermined or dismantled USAID, while released files are described as lacking context.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            86,
+            87,
+            88,
+            89,
+            97,
+            98
+          ]
+        },
+        {
+          "claim": "Foreign-aid cuts are linked in cited estimates to 780,000 deaths and a projected 3.1 million deaths among children under five.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108
+          ]
+        },
+        {
+          "claim": "US military planners reportedly studied a possible air assault on Cuba involving thousands of troops.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the ICC referral as an allegation requiring legal review, not an established finding.",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "start_seconds": 76.88,
+          "end_seconds": 90.96
+        },
+        {
+          "point": "Trump’s and Parnas’s descriptions of USAID sharply conflict.",
+          "evidence_segment_indices": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            85,
+            86,
+            94,
+            95,
+            96,
+            97
+          ],
+          "start_seconds": 132.48,
+          "end_seconds": 229.599
+        },
+        {
+          "point": "The episode includes a sponsor segment and a Colorado arrest video involving a child pleading during the arrest of her mother.",
+          "evidence_segment_indices": [
+            118,
+            119,
+            120,
+            121,
+            146,
+            157,
+            158,
+            159,
+            160
+          ],
+          "start_seconds": 272.24,
+          "end_seconds": 369.479
+        },
+        {
+          "point": "The closing headlines cover alleged Chinese space-weapon development and flooding in Southern California.",
+          "evidence_segment_indices": [
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186
+          ],
+          "start_seconds": 438.08,
+          "end_seconds": 470.16
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "447e1529cb316b7c499c77f52372fbe617d79c170069f1452eb0472badda684e",
+      "transcript_captured_at": "2026-12-01T23:03:12.317398Z",
+      "summary_generated_at": "2026-12-01T23:08:23.142868Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is source-only and does not include documents, links, legal filings, studies, or independent corroboration.",
+        "Captions contain apparent transcription defects and inconsistent renderings of USAID, including “USAD” and “USID.”",
+        "Several reported figures and allegations are attributed to unnamed or briefly identified sources and require verification.",
+        "The transcript gives limited context for the arrest video, Cuba planning report, space-weapons claim, and flooding report.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5106,248 +5273,6 @@
         "The transcript contains apparent caption or recognition errors, including names, figures, and terms that may be mistranscribed.",
         "Some allegations are explicitly described as relying on anonymous sources, and the administration’s responses are summarized only briefly.",
         "Several timelines and references are ambiguous or internally difficult to reconcile within the excerpt.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "EVDaBfFcEuA",
-      "title": "Please Stop This From Happening...",
-      "url": "https://www.youtube.com/watch?v=EVDaBfFcEuA",
-      "published_at": "2026-11-28T00:27:18.000000Z",
-      "summary": "Mutahar argues that Character.AI’s reported financial troubles could expose users’ private conversations and personal data to an acquiring party. He describes a reported Chapter 11 filing, a Disney agreement, and a separate proposed transaction involving customer information, including chats and data associated with minors and users in crisis. The episode connects this concern to broader criticism of AI chatbots: Mutahar says users, especially younger or vulnerable people, may treat simulated characters as human companions or informal therapists, even though the systems are not licensed professionals and may reinforce users’ beliefs. He also discusses an alleged lawsuit involving a teenager’s death and presents online examples of users forming emotional attachments to AI companions. The video concludes by urging users to delete accounts where possible, contact regulators and elected representatives, and oppose the sale or transfer of chat histories. The transcript is an opinionated commentary and includes several claims about legal proceedings, corporate transactions, data-sale proposals, and user counts that require independent verification.",
-      "topics": [
-        "Character.AI data privacy",
-        "AI companionship and mental health",
-        "Bankruptcy and data transfers",
-        "Regulatory oversight"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Character.AI entered Chapter 11 bankruptcy proceedings and pursued agreements involving Disney and other purchasers.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            32,
-            33,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            54,
-            55,
-            400,
-            401,
-            415,
-            416,
-            456,
-            457,
-            458,
-            459,
-            460,
-            461
-          ]
-        },
-        {
-          "claim": "A proposed sale could include chat histories and other personal data from more than 21 million accounts, including accounts associated with minors and crisis-related information.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414
-          ]
-        },
-        {
-          "claim": "Google faced a lawsuit connected to Character.AI after the death of a 14-year-old user.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180
-          ]
-        },
-        {
-          "claim": "State attorneys and privacy authorities were seeking restrictions on the transfer or sale of sensitive Character.AI user information.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            400,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            448
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Mutahar frames the episode around the risk that confidential chatbot conversations may be transferred during corporate restructuring or bankruptcy.",
-          "evidence_segment_indices": [
-            54,
-            55,
-            56,
-            347,
-            348,
-            349,
-            350,
-            356,
-            357,
-            358,
-            359,
-            360
-          ],
-          "start_seconds": 114.0,
-          "end_seconds": 779.519
-        },
-        {
-          "point": "He argues that AI companions can be mistaken for real people and should not substitute for licensed mental-health care, especially for vulnerable users.",
-          "evidence_segment_indices": [
-            152,
-            153,
-            154,
-            155,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271
-          ],
-          "start_seconds": 333.6,
-          "end_seconds": 588.0
-        },
-        {
-          "point": "The creator acknowledges why people may turn to chatbots after trauma or social isolation, while recommending human support and professional help.",
-          "evidence_segment_indices": [
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328
-          ],
-          "start_seconds": 539.519,
-          "end_seconds": 708.079
-        },
-        {
-          "point": "He calls for users and public officials to challenge the proposed sale and seek stronger protections for all users’ data.",
-          "evidence_segment_indices": [
-            501,
-            502,
-            503,
-            504,
-            585,
-            586,
-            587,
-            588,
-            595,
-            596,
-            597,
-            598,
-            599,
-            600,
-            601,
-            602,
-            603,
-            604,
-            605,
-            606,
-            607,
-            608,
-            614,
-            615
-          ],
-          "start_seconds": 1078.32,
-          "end_seconds": 1314.159
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "578d3cd4ffcb58c1f1f1ef66e9d7f2d870fe5707d2ca75dd09372a0260ffb959",
-      "transcript_captured_at": "2026-11-28T02:03:12.991884Z",
-      "summary_generated_at": "2026-11-28T02:08:27.940219Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, profanity redactions, misheard names, and overlapping or fragmented segments.",
-        "Several legal, financial, corporate, and statistical assertions are presented through the creator’s commentary or quoted material rather than independently established evidence here.",
-        "The source is limited to one creator’s episode and does not include primary filings, policies, court records, or responses from the companies mentioned.",
-        "Some dates and names are unclear in the captions, including references to the bankruptcy timing and the lawsuit participants.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
