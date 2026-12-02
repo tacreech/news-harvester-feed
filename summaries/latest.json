@@ -1,11 +1,176 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:42:00.644868Z",
+  "generated_at": "2026-12-02T02:12:00.598094Z",
   "reporting_window": {
-    "start": "2026-11-25T01:42:00.644868Z",
-    "end": "2026-12-02T01:42:00.644868Z"
+    "start": "2026-11-25T02:12:00.598094Z",
+    "end": "2026-12-02T02:12:00.598094Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "xN2XsXDDUx8",
+      "title": "Rockstar Games Is Pissed...",
+      "url": "https://www.youtube.com/watch?v=xN2XsXDDUx8",
+      "published_at": "2026-12-02T01:33:32.000000Z",
+      "summary": "The creator examines efforts to run a console build of Grand Theft Auto 6 on PC, arguing that rapid community progress has produced demonstrations that remain unstable, slow, and difficult to assess. He describes translation-layer projects reaching menus or limited gameplay, while reporting personal tests of roughly 2–15 frames per second and substantial graphical problems. He also disputes videos claiming smooth 60–100 FPS performance, suggesting that frame interpolation, disabled effects, or misleading footage may explain some examples. The episode links the projects to illegally obtained game files and discusses Take-Two’s reported DMCA actions against repositories and forks, while emphasizing that the legal situation is still developing. The creator criticizes disorganized, AI-assisted development and community infighting, but acknowledges that substantial progress occurred within about a week. He warns viewers about possible malware and recommends isolation measures for anyone testing unknown software. The account is commentary based on the creator’s tests and cited community material, not independent verification.",
+      "topics": [
+        "GTA 6 PC port efforts",
+        "Console-to-PC translation layers",
+        "DMCA takedowns",
+        "AI-assisted development",
+        "Software and legal risks"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator reports that Take-Two issued DMCA takedowns affecting GTA 6-related repositories and many forks.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            391,
+            392,
+            397,
+            400,
+            402,
+            408,
+            420,
+            425
+          ]
+        },
+        {
+          "claim": "The creator reports that leaked console builds enabled community translation-layer projects to run GTA 6 on PC, but with very low performance and graphical defects.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            123,
+            131,
+            134,
+            148,
+            163,
+            165,
+            166,
+            250,
+            252,
+            261
+          ]
+        },
+        {
+          "claim": "The creator alleges that some videos claiming 60 FPS use frame interpolation or otherwise do not represent genuine performance.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            168,
+            170,
+            175,
+            180,
+            183,
+            607,
+            609,
+            614,
+            624
+          ]
+        },
+        {
+          "claim": "The creator warns that some community translation-layer projects may contain malware.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            627,
+            632,
+            634,
+            648,
+            658,
+            662
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator characterizes the projects as translation layers adapting leaked Xbox or PlayStation binaries rather than native PC versions.",
+          "evidence_segment_indices": [
+            123,
+            125,
+            134,
+            141,
+            148,
+            151
+          ],
+          "start_seconds": 253.76,
+          "end_seconds": 318.0
+        },
+        {
+          "point": "His reported tests reached gameplay but showed severe performance and rendering limitations.",
+          "evidence_segment_indices": [
+            160,
+            163,
+            165,
+            166,
+            250,
+            252,
+            255
+          ],
+          "start_seconds": 332.0,
+          "end_seconds": 545.76
+        },
+        {
+          "point": "He argues that architectural differences, fragmented contributions, and unstructured AI use are slowing progress.",
+          "evidence_segment_indices": [
+            253,
+            254,
+            265,
+            282,
+            302,
+            306,
+            319
+          ],
+          "start_seconds": 537.2,
+          "end_seconds": 670.56
+        },
+        {
+          "point": "He presents the legal and security exposure as reasons for viewers to avoid participating or running unknown builds.",
+          "evidence_segment_indices": [
+            357,
+            378,
+            382,
+            385,
+            443,
+            456,
+            634,
+            655,
+            670
+          ],
+          "start_seconds": 744.48,
+          "end_seconds": 1433.679
+        },
+        {
+          "point": "He expects progress to stall unless more technically capable contributors become involved, while acknowledging the work accomplished in roughly a week.",
+          "evidence_segment_indices": [
+            230,
+            233,
+            237,
+            350,
+            551,
+            558,
+            673,
+            680
+          ],
+          "start_seconds": 487.919,
+          "end_seconds": 1452.88
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3611350fe277747544108faca73f48f64096d718327ccd075742193d25210662",
+      "transcript_captured_at": "2026-12-02T02:03:12.378224Z",
+      "summary_generated_at": "2026-12-02T02:08:24.444214Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, profanity redactions, malformed names, and occasional uncertain wording.",
+        "Reported performance figures, repository activity, takedowns, and legal interpretations come from the creator’s account and are not independently verified here.",
+        "The source refers to videos, trackers, projects, and a DMCA notice without supplying their underlying materials.",
+        "The source presents the PC release timing as uncertain and rejects an unconfirmed 2027 date.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
@@ -5069,233 +5234,6 @@
         "Several assertions are presented as reports, speculation, or commentary rather than demonstrated evidence.",
         "Caption defects include profanity redactions, apparent transcription errors, and unclear source names.",
         "The supplied material does not provide enough detail to assess the cited reports or the alleged attack planning.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "UXIU3duGWxc",
-      "title": "‘GOING BANKRUPT’ - Trump’s PRIZED Media Company COLLAPSING as Trump Family LOSES MILLIONS!!",
-      "url": "https://www.youtube.com/watch?v=UXIU3duGWxc",
-      "published_at": "2026-11-30T17:30:07.000000Z",
-      "summary": "Aaron Parnas presents Trump Media as facing severe financial pressure, citing a sharp gap between earlier user and revenue projections and reported current performance. He says the company has roughly $900 million in convertible-note debt that lenders may seek in cash, alongside reported losses, a large accumulated deficit, and a stock-price decline. The episode also describes Trump Media’s crypto strategy, streaming venture, leadership turmoil, and proposed merger with TAE Technologies as efforts to improve its prospects. Parnas then examines the Baja permitting-reform legislation through interviews with opposing Representative Adelita Grijalva and supporting Senator Martin Heinrich. Grijalva argues that the bill could weaken environmental review, tribal sovereignty, and community protections while enabling data-center and detention-center expansion. Heinrich says the measure would accelerate permitting, require data centers to cover infrastructure costs, and strengthen statutory tribal consultation. The competing accounts leave the bill’s effects and prospects unresolved, while several financial and legislative claims rely on reported sources or interviewees.",
-      "topics": [
-        "Trump Media finances",
-        "Crypto and merger strategy",
-        "Baja permitting reform",
-        "Tribal consultation",
-        "Environmental review"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump Media may face nearly $900 million in cash repayment demands from holders of convertible notes.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            7,
-            28,
-            29,
-            30,
-            31,
-            148,
-            149
-          ]
-        },
-        {
-          "claim": "Trump Media reportedly earned about $3 million in the latest quarter, lost $234 million during the year, and has a $3.89 billion accumulated deficit.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            37,
-            38
-          ]
-        },
-        {
-          "claim": "The proposed Baja legislation would weaken environmental protections and tribal sovereignty while facilitating data-center or detention-center development.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            188,
-            189,
-            192,
-            193,
-            194,
-            196,
-            197,
-            198,
-            296,
-            297,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336
-          ]
-        },
-        {
-          "claim": "Senator Heinrich says the bill requires data centers to pay for added grid infrastructure and strengthens tribal consultation requirements.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            445,
-            446,
-            447,
-            550,
-            551,
-            552,
-            553,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas contrasts earlier Trump Media projections with reported user, revenue, debt, loss, and stock figures.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            8,
-            9,
-            28,
-            34,
-            35,
-            36
-          ],
-          "start_seconds": 0.08,
-          "end_seconds": 99.52
-        },
-        {
-          "point": "The episode links Trump Media’s outlook to crypto holdings, a streaming venture, and a proposed TAE Technologies merger.",
-          "evidence_segment_indices": [
-            41,
-            42,
-            46,
-            47,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            100,
-            101,
-            102,
-            103,
-            123,
-            134,
-            135,
-            136
-          ],
-          "start_seconds": 107.759,
-          "end_seconds": 330.24
-        },
-        {
-          "point": "Grijalva opposes Baja, citing risks to environmental review, tribal sovereignty, water, land, and community input.",
-          "evidence_segment_indices": [
-            186,
-            188,
-            189,
-            192,
-            193,
-            196,
-            197,
-            198,
-            264,
-            267,
-            269,
-            270,
-            271,
-            296,
-            297,
-            331,
-            332,
-            333
-          ],
-          "start_seconds": 430.24,
-          "end_seconds": 790.8
-        },
-        {
-          "point": "Heinrich supports Baja as permitting reform intended to speed projects and shift data-center infrastructure costs away from consumers.",
-          "evidence_segment_indices": [
-            416,
-            417,
-            418,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426,
-            427,
-            436,
-            437,
-            441,
-            445,
-            446,
-            447
-          ],
-          "start_seconds": 958.959,
-          "end_seconds": 1038.0
-        },
-        {
-          "point": "The interviews present opposing views on tribal consultation, litigation timelines, and whether the bill could pass and become law.",
-          "evidence_segment_indices": [
-            543,
-            544,
-            545,
-            546,
-            547,
-            551,
-            552,
-            553,
-            569,
-            570,
-            571,
-            572,
-            577,
-            582,
-            584,
-            588,
-            589,
-            590,
-            612
-          ],
-          "start_seconds": 1236.08,
-          "end_seconds": 1399.12
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "1de0f1b0f8b3e5b4d43f9b74bdc3011584b953e6bd9f10b37e8d872474afac73",
-      "transcript_captured_at": "2026-11-30T19:33:14.459534Z",
-      "summary_generated_at": "2026-11-30T19:38:27.526956Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, garbled names, and numerical inconsistencies, including a contradictory stock-price passage near segments 120-121.",
-        "Financial, corporate, legal, and legislative assertions are presented through Parnas, Wired, the Wall Street Journal, or interviewees and are not independently established here.",
-        "The source provides competing interview perspectives on Baja but does not include the bill text or a complete legislative record.",
-        "The episode includes a substantial sponsored segment that is not relevant to the main overview.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
