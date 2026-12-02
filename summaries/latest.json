@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T01:12:00.605368Z",
+  "generated_at": "2026-12-02T01:42:00.644868Z",
   "reporting_window": {
-    "start": "2026-11-25T01:12:00.605368Z",
-    "end": "2026-12-02T01:12:00.605368Z"
+    "start": "2026-11-25T01:42:00.644868Z",
+    "end": "2026-12-02T01:42:00.644868Z"
   },
   "episodes": [
     {
@@ -220,6 +220,691 @@
         "The source presents opinions, allegations, sarcasm, and predictions alongside reported events; the transcript alone does not establish their accuracy.",
         "Several cited names and political details are difficult to identify confidently because of caption defects.",
         "Coverage is limited to the creator’s account and selected quoted remarks, without corroborating sources or opposing perspectives.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "qn1dwsH-3cc",
+      "title": "Israel D*ck Suckers Are Getting Desperate | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=qn1dwsH-3cc",
+      "published_at": "2026-12-02T00:20:06.000000Z",
+      "summary": "Kyle Kulinski argues that supporters of the U.S.-Israel relationship are increasingly defending it through economic, security, and employment claims. He contrasts Mike Huckabee’s stated view that the partnership benefits American interests with his own contention that U.S. assistance is often effectively subsidized and that jobs should not justify continued military support. Kulinski then discusses claims about West Bank settlement expansion, alleged torture and mistreatment of Palestinian detainees, settler violence, and reported Israeli use of a Palestinian civilian as a human shield. He presents casualty figures attributed to Gaza health authorities and argues that the reported humanitarian toll contradicts descriptions of an ongoing ceasefire. The episode also alleges efforts to suppress criticism of Israel and asserts that public opinion, particularly among younger and Democratic Americans, is shifting against the relationship. The transcript is highly polemical, includes severe historical comparisons and profanity, and presents many cited reports and statistics without enough underlying documentation to independently assess them.",
+      "topics": [
+        "U.S.-Israel relations",
+        "Military aid and defense jobs",
+        "Gaza casualties and humanitarian conditions",
+        "West Bank settlements and alleged abuses",
+        "Public opinion and media criticism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Mike Huckabee said the U.S.-Israel partnership serves American interests through technology, arms purchases, jobs, and security considerations.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ]
+        },
+        {
+          "claim": "Reports cited in the episode described Israeli use of a Palestinian civilian as a human shield during operations in Gaza.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            212,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            227,
+            228,
+            229,
+            230,
+            242,
+            243
+          ]
+        },
+        {
+          "claim": "Gaza Health Ministry figures cited in the episode reported deaths and injuries during the ceasefire and a larger cumulative toll since October 2023.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198
+          ]
+        },
+        {
+          "claim": "The episode cites reports of West Bank settlement construction, settler attacks, and alleged torture or abuse of Palestinian prisoners.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ]
+        },
+        {
+          "claim": "The episode asserts that public opinion is shifting away from Israel and that criticism is being suppressed through media and political influence.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski disputes the claim that Israel simply purchases U.S. weapons, emphasizing subsidies and American production involved in missile-defense systems.",
+          "evidence_segment_indices": [
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "start_seconds": 64.239,
+          "end_seconds": 91.52
+        },
+        {
+          "point": "He criticizes employment-based defenses of military policy and compares them with arguments about preserving administrative jobs in health care.",
+          "evidence_segment_indices": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "start_seconds": 107.36,
+          "end_seconds": 163.599
+        },
+        {
+          "point": "He presents allegations of continuing Palestinian civilian deaths, displacement, and shortages despite the described ceasefire.",
+          "evidence_segment_indices": [
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186
+          ],
+          "start_seconds": 342.639,
+          "end_seconds": 385.919
+        },
+        {
+          "point": "The episode concludes that Israel’s international and domestic political support is weakening, while opponents are attempting damage control.",
+          "evidence_segment_indices": [
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304
+          ],
+          "start_seconds": 559.2,
+          "end_seconds": 613.839
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "de823064903e3cb65145b7875995a431be963f19f66d964e4c8be3bba7d85b8a",
+      "transcript_captured_at": "2026-12-02T01:33:31.964336Z",
+      "summary_generated_at": "2026-12-02T01:39:12.564373Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is automatically captioned and contains substantial garbling, profanity redactions, name errors, and overlapping segments.",
+        "Many statistics and allegations are attributed to cited outlets or officials, but the underlying reports are not included here.",
+        "The episode’s strong rhetoric and historical analogies reflect the creator’s commentary and should not be treated as independently established findings.",
+        "Several references are ambiguous, including dates, publication names, and descriptions of legal or political actions.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "fnR8JLyN7cs",
+      "title": "The T*rrorist President On Trial For Crimes Against Humanity | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=fnR8JLyN7cs",
+      "published_at": "2026-12-01T23:50:37.000000Z",
+      "summary": "Kyle Kulinski argues that Rodrigo Duterte’s presidency was defined by a violent anti-drug campaign, drawing on a BBC report and a video essay presented in the episode. The discussion describes allegations that police and vigilantes killed suspected drug users and dealers, with reported totals ranging from approximately 6,600 police-recorded deaths to more than 30,000 in human-rights estimates. It also recounts claims involving extrajudicial executions, pressure on critics, online propaganda, and Duterte’s political alliance with Ferdinand Marcos Jr. The episode then interprets Duterte’s arrest and International Criminal Court proceedings as evidence of selective international accountability, arguing that geopolitical alignment with China—not only alleged abuses—helped motivate the Marcos government’s actions. Kulinski extends the comparison to alleged U.S. attacks on suspected drug boats and suggests the Duterte case could establish a legal precedent affecting Donald Trump. The material is commentary built from quoted or summarized secondary sources; the transcript alone does not establish the accuracy of the allegations, casualty figures, legal status, or geopolitical interpretation.",
+      "topics": [
+        "Duterte’s anti-drug campaign",
+        "Extrajudicial-killing allegations",
+        "Political propaganda and populism",
+        "International Criminal Court proceedings",
+        "Geopolitical accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Police-recorded deaths were approximately 6,600, while human-rights estimates exceeded 30,000.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "claim": "The International Criminal Court found reasonable grounds to believe Duterte headed a vigilante death squad and is pursuing related proceedings.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            368,
+            369,
+            379,
+            380
+          ]
+        },
+        {
+          "claim": "Duterte’s arrest was primarily driven by his alignment with China and Marcos’s closer alignment with the United States.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            380,
+            381,
+            382,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392
+          ]
+        },
+        {
+          "claim": "The alleged legal precedent could be used against Donald Trump over attacks on suspected drug boats.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            418,
+            419,
+            420,
+            422,
+            423,
+            424
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski presents Duterte as a leader who publicly endorsed lethal action against alleged drug offenders.",
+          "evidence_segment_indices": [
+            8,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            69,
+            70,
+            71,
+            72,
+            79,
+            80,
+            81,
+            82
+          ],
+          "start_seconds": 21.92,
+          "end_seconds": 218.319
+        },
+        {
+          "point": "The featured account links the drug war to poor and otherwise vulnerable victims, disputed police narratives, and alleged executions.",
+          "evidence_segment_indices": [
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            216,
+            217,
+            218,
+            219
+          ],
+          "start_seconds": 435.52,
+          "end_seconds": 555.279
+        },
+        {
+          "point": "The episode describes a coordinated online operation intended to shape public opinion and intimidate critics.",
+          "evidence_segment_indices": [
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            287,
+            288,
+            289,
+            290
+          ],
+          "start_seconds": 597.839,
+          "end_seconds": 702.399
+        },
+        {
+          "point": "It portrays Duterte’s alliance with Marcos Jr. as a pragmatic partnership that later fractured.",
+          "evidence_segment_indices": [
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            350,
+            351,
+            352,
+            358,
+            359,
+            360,
+            361,
+            362,
+            363
+          ],
+          "start_seconds": 791.36,
+          "end_seconds": 849.92
+        },
+        {
+          "point": "Kulinski compares Duterte’s conduct and possible accountability with actions he attributes to the Trump administration.",
+          "evidence_segment_indices": [
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            418,
+            419,
+            420,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428,
+            429
+          ],
+          "start_seconds": 934.399,
+          "end_seconds": 1012.48
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "e3e7df402a04d38e5005600c1c5cb9c1224540fc4f3fad3112c0ab736834d671",
+      "transcript_captured_at": "2026-12-02T01:33:23.785064Z",
+      "summary_generated_at": "2026-12-02T01:38:47.314385Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript mixes Kulinski’s commentary with excerpts from BBC and another video, so speaker attribution is sometimes unclear.",
+        "Several captions contain transcription errors, profanity placeholders, truncated sentences, and apparent name or word distortions.",
+        "Casualty estimates, legal proceedings, alleged state practices, and the geopolitical explanation are presented as source claims and require independent verification.",
+        "The excerpt provides limited context about the ICC case’s procedural status and does not establish any final judgment.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "9n3VMhWh4z0",
+      "title": "Joe Rogan DOGPILED For Backing Away From Trump | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=9n3VMhWh4z0",
+      "published_at": "2026-12-01T23:20:54.000000Z",
+      "summary": "Kyle Kulinski argues that Joe Rogan is trying to distance himself from Donald Trump after previously supporting and endorsing him, but remains politically aligned with Trump and disproportionately critical of Democrats. Kulinski contrasts Rogan’s recent commentary about Republican losses, broken promises, rising prices, and voter backlash with Rogan’s earlier support, saying this amounts to evasive backtracking rather than an apology or full accounting. He also revisits allegations about Trump’s first-term conduct, including ties to industries, foreign-government income, military actions, and policy reversals, presenting these as reasons Rogan should have opposed Trump earlier. The episode further criticizes Rogan’s comments about Texas politics and marijuana policy, portraying his positions as uninformed and contradictory. Kulinski concludes that Rogan’s influence and cultural relevance may be declining because audiences are rejecting what he describes as inconsistent attempts to separate Rogan from the political movement he helped popularize. The transcript is a partisan commentary and includes clips, reactions, profanity, and claims not independently substantiated here.",
+      "topics": [
+        "Joe Rogan and Trump",
+        "Political backtracking",
+        "Republican electoral losses",
+        "Texas politics and marijuana",
+        "Trump-era allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Rogan endorsed Trump and is now attempting to distance himself from that support.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            18,
+            21,
+            35,
+            129,
+            262,
+            266
+          ]
+        },
+        {
+          "claim": "Trump accepted substantial money or benefits from industries and foreign governments, and changed or ended related policies.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            133,
+            145,
+            149,
+            204,
+            220,
+            225
+          ]
+        },
+        {
+          "claim": "Trump’s first-term record included increased military activity and actions involving Iraq, Afghanistan, Syria, Somalia, Iran, and Yemen.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            162,
+            169,
+            182,
+            190
+          ]
+        },
+        {
+          "claim": "Rogan’s cultural relevance and podcast standing are declining despite continued large audiences.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            433,
+            438,
+            441,
+            472
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames Rogan’s recent moderation claims as backpedaling rather than accountability.",
+          "evidence_segment_indices": [
+            31,
+            35,
+            36,
+            106,
+            115
+          ],
+          "start_seconds": 67.84,
+          "end_seconds": 223.2
+        },
+        {
+          "point": "A featured Rogan clip says voters should remove leaders who break promises, create chaos, or fail to deliver.",
+          "evidence_segment_indices": [
+            62,
+            73,
+            76,
+            98,
+            105
+          ],
+          "start_seconds": 125.2,
+          "end_seconds": 200.56
+        },
+        {
+          "point": "Kulinski says Rogan remains more hostile toward Democrats than Republicans while defending Trump on some issues.",
+          "evidence_segment_indices": [
+            24,
+            26,
+            27,
+            453,
+            456
+          ],
+          "start_seconds": 50.8,
+          "end_seconds": 883.6
+        },
+        {
+          "point": "The episode criticizes Rogan’s interpretation of Texas’s political shift and marijuana policy.",
+          "evidence_segment_indices": [
+            338,
+            351,
+            362,
+            388,
+            418
+          ],
+          "start_seconds": 654.56,
+          "end_seconds": 810.0
+        },
+        {
+          "point": "Kulinski argues Rogan helped create or sustain MAGA’s influence and cannot easily disown that role.",
+          "evidence_segment_indices": [
+            245,
+            247,
+            263,
+            268
+          ],
+          "start_seconds": 487.68,
+          "end_seconds": 535.36
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "fc5ca86add2d6c38e0c52c52a484dd6215fcc3bf80f396e84a719fbb8c552558",
+      "transcript_captured_at": "2026-12-02T01:33:15.074393Z",
+      "summary_generated_at": "2026-12-02T01:38:23.984389Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains automatic-caption defects, profanity redactions, malformed words, and speaker-attribution ambiguity.",
+        "Many political and historical assertions are presented by Kulinski or quoted speakers without supporting documentation in the source.",
+        "The episode’s claims about elections, polling, policy outcomes, finances, and cultural relevance require independent verification.",
+        "The source captures commentary and selected clips rather than a complete record of the speakers’ views.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4611,601 +5296,6 @@
         "Financial, corporate, legal, and legislative assertions are presented through Parnas, Wired, the Wall Street Journal, or interviewees and are not independently established here.",
         "The source provides competing interview perspectives on Baja but does not include the bill text or a complete legislative record.",
         "The episode includes a substantial sponsored segment that is not relevant to the main overview.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "4vRNpObDXBM",
-      "title": "🚨 Americans REVOLT as Russia KIDNAPS Ukrainian Children, Trump SILENT Over HIS FRIEND!!",
-      "url": "https://www.youtube.com/watch?v=4vRNpObDXBM",
-      "published_at": "2026-11-30T15:10:57.000000Z",
-      "summary": "Aaron Parnas presents allegations that Ukrainian children were transferred to Russia and subjected to Russification and militarization, centering on a reported 10-month-old child and estimates of tens of thousands affected. He attributes the figures and descriptions to war-crimes investigator Nathaniel Raymond, a Ukrainian organization, testimony, and cited international proceedings. The episode describes alleged removals from institutions, checkpoints, and purported summer camps, where children were reportedly exposed to Russian language, history, military themes, and possible conscription. Parnas also discusses the International Criminal Court’s allegations against Vladimir Putin and Maria Lvova-Belova, while emphasizing that only a fraction of the children reportedly have returned. The presentation connects the issue to accountability, sanctions, and international efforts to reunite families. A shorter secondary segment alleges that Donald Trump’s media company faces substantial debt, falling share value, and investigations. The transcript is advocacy-oriented and includes overlapping, incomplete, and sometimes unclear captions, so its claims require independent verification.",
-      "topics": [
-        "Ukrainian children",
-        "Russification and militarization",
-        "International accountability",
-        "Trump media company"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Investigators estimate that as many as 38,000 Ukrainian children are or were in Russian custody.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56
-          ]
-        },
-        {
-          "claim": "Children were transferred through institutions, checkpoints, and camps and subjected to Russification or militarization.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            85,
-            86,
-            87,
-            88,
-            89
-          ]
-        },
-        {
-          "claim": "The International Criminal Court alleges that Vladimir Putin and Maria Lvova-Belova were responsible for unlawful deportation or transfer of Ukrainian children.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169
-          ]
-        },
-        {
-          "claim": "Approximately 2,800 Ukrainian children have returned out of tens of thousands.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            175,
-            176,
-            177,
-            178
-          ]
-        },
-        {
-          "claim": "Donald Trump's media company is nearly $900 million in debt and faces falling stock value and investigations.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode’s central focus is the reported transfer and treatment of Ukrainian children in Russian-controlled settings.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            16,
-            17,
-            18,
-            19,
-            20
-          ],
-          "start_seconds": 0.0,
-          "end_seconds": 46.599
-        },
-        {
-          "point": "Reported practices include language suppression, Russian cultural instruction, militarization, and possible military recruitment.",
-          "evidence_segment_indices": [
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            85,
-            86,
-            87,
-            103,
-            104,
-            105,
-            106,
-            107
-          ],
-          "start_seconds": 141.592,
-          "end_seconds": 251.894
-        },
-        {
-          "point": "The episode highlights international accountability and calls for children’s return through independent mechanisms.",
-          "evidence_segment_indices": [
-            111,
-            112,
-            113,
-            114,
-            121,
-            122,
-            123,
-            124,
-            125,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140
-          ],
-          "start_seconds": 256.394,
-          "end_seconds": 330.094
-        },
-        {
-          "point": "Parnas says relatively few children have returned and describes reported psychological harm.",
-          "evidence_segment_indices": [
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192
-          ],
-          "start_seconds": 402.495,
-          "end_seconds": 438.795
-        },
-        {
-          "point": "A secondary topic concerns alleged financial and legal problems at Trump’s media company.",
-          "evidence_segment_indices": [
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211
-          ],
-          "start_seconds": 447.195,
-          "end_seconds": 473.795
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "8ddd9eb8bfca555c648c69f6c05a2292e41e14dde732499b4bc48c9073968a13",
-      "transcript_captured_at": "2026-11-30T15:33:14.596036Z",
-      "summary_generated_at": "2026-11-30T15:38:32.315849Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is presented from the creator’s advocacy-oriented narration and embedded testimony, not independently verified source documentation.",
-        "Several captions are overlapping, incomplete, or garbled, including portions of quoted testimony and legal descriptions.",
-        "The material provides limited detail about methodologies, case selection, and corroboration for numerical estimates.",
-        "The episode’s discussion of the media company is brief and supplies no underlying financial or investigative documents.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "9l9-ftCrnAs",
-      "title": "I Guess I'm Becoming A Criminal...",
-      "url": "https://www.youtube.com/watch?v=9l9-ftCrnAs",
-      "published_at": "2026-11-30T01:32:11.000000Z",
-      "summary": "Mutahar argues that piracy can be morally defensible when subscription costs rise and digital purchases provide limited ownership. He frames a reported £180 BBC-related licensing proposal in the United Kingdom as an example of a possible additional burden on viewers, while repeatedly stressing that the proposal is unconfirmed and would not take effect, if adopted, until 2028 at the earliest. He criticizes streaming services for rotating content, restricting account sharing, and selling revocable licenses, citing a claimed removal of more than 550 films from PlayStation accounts as an illustration. He presents personal media servers such as Jellyfin as a way to preserve and access purchased or copied media without ongoing subscriptions. The episode also discusses a friend’s use of a backed-up game pending a PC release, which Mutahar treats as consistent with his broader argument about control and ownership. The source is primarily commentary and examples rather than independently documented reporting.",
-      "topics": [
-        "Piracy ethics",
-        "Streaming subscriptions",
-        "UK licensing proposal",
-        "Digital ownership",
-        "Media preservation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A proposed UK licensing change could impose an additional £180 annual fee connected to streaming or online viewing, with possible implementation no earlier than 2028.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            45,
-            48,
-            49,
-            78,
-            122,
-            143,
-            149
-          ]
-        },
-        {
-          "claim": "PlayStation and StudioCanal removed more than 550 films from users’ accounts.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            255,
-            256,
-            257,
-            258
-          ]
-        },
-        {
-          "claim": "UK rules require a television licence to watch live television or use BBC iPlayer.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            160,
-            161,
-            162
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Mutahar says piracy is morally acceptable to him when services are expensive, restrictive, or fail to preserve access.",
-          "evidence_segment_indices": [
-            6,
-            7,
-            8,
-            234,
-            341,
-            494,
-            535,
-            536
-          ],
-          "start_seconds": 12.32,
-          "end_seconds": 1168.88
-        },
-        {
-          "point": "He criticizes the accumulation of multiple streaming subscriptions and predicts that substantial new fees would likely be passed to consumers.",
-          "evidence_segment_indices": [
-            16,
-            27,
-            78,
-            79,
-            214,
-            217,
-            218
-          ],
-          "start_seconds": 34.0,
-          "end_seconds": 482.639
-        },
-        {
-          "point": "He argues that digital purchases often function as licenses rather than permanent ownership, citing removals and changing catalogs.",
-          "evidence_segment_indices": [
-            246,
-            247,
-            254,
-            317,
-            320,
-            335,
-            338
-          ],
-          "start_seconds": 538.64,
-          "end_seconds": 733.36
-        },
-        {
-          "point": "Jellyfin is presented as a self-hosted alternative for organizing and streaming a personal media collection across devices.",
-          "evidence_segment_indices": [
-            341,
-            345,
-            353,
-            363,
-            374,
-            380,
-            390,
-            391
-          ],
-          "start_seconds": 735.68,
-          "end_seconds": 849.68
-        },
-        {
-          "point": "The episode’s discussion of the proposed fee remains speculative; Mutahar explicitly says it is not confirmed.",
-          "evidence_segment_indices": [
-            121,
-            122,
-            143,
-            144,
-            147,
-            148
-          ],
-          "start_seconds": 267.759,
-          "end_seconds": 328.08
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "9eb67d1df37461857eeeb16de613d7624f64288cfaf903df4253fce422bbc2a5",
-      "transcript_captured_at": "2026-11-30T03:03:13.568375Z",
-      "summary_generated_at": "2026-11-30T03:08:22.302661Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic caption source with profanity redactions, laughter markers, overlaps, and occasional recognition errors.",
-        "The licensing proposal, fee amount, timing, and cited media removals are presented as reported or personal examples and are not independently established here.",
-        "The episode provides commentary and anecdotes rather than source documents, legal text, or corroborating evidence.",
-        "Some terms and amounts are ambiguous in the captions, including references to possible YouTube taxes and a later annual fee example.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "ScetqNkHmBY",
-      "title": "‘EXPOSED’ - MAGA Quietly RECRUITS Americans for 'COLD CIVIL WAR,' this is URGENT!!",
-      "url": "https://www.youtube.com/watch?v=ScetqNkHmBY",
-      "published_at": "2026-11-29T19:30:32.000000Z",
-      "summary": "Aaron Parnas presents American Ascent as a newly announced right-wing advocacy nonprofit recruiting young Americans for what its website calls a “cold civil war,” and argues that its funding and personnel warrant scrutiny. He says the group is backed by an initial $12 million from investor Thomas Klingenstein, who also chairs the Claremont Institute and has donated heavily to conservative political committees. The episode links American Ascent’s leadership and stated goals to figures and institutions associated, in the creator’s account, with efforts challenging the 2020 election and building a future conservative staffing pipeline. Parnas also connects the initiative to broader political messaging he characterizes as borrowing from right-wing or white-nationalist themes, drawing on a PBS report about administration communications, ICE recruitment imagery, QAnon language, and demographic rhetoric. The episode relies heavily on cited reporting and excerpts, while arguing that the organization’s limited public filings make its activities difficult to assess. Several transcript errors and compressed references leave details requiring verification.",
-      "topics": [
-        "American Ascent",
-        "Conservative political funding",
-        "Election-related legal activism",
-        "Political staffing pipelines",
-        "Right-wing messaging"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "American Ascent was announced in November and had an initial $12 million backing from Thomas Klingenstein.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            25,
-            26,
-            27,
-            42,
-            43,
-            51,
-            52
-          ]
-        },
-        {
-          "claim": "Klingenstein chairs and substantially funds the Claremont Institute, which was involved in efforts contesting the 2020 election.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            53,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69
-          ]
-        },
-        {
-          "claim": "Klingenstein donated about $12 million to political committees during the cited midterm cycle, mostly to super PACs.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            81,
-            82,
-            83,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            95,
-            96
-          ]
-        },
-        {
-          "claim": "American Ascent’s leadership and associated networks are intended to recruit and train future candidates, staffers, and appointees before 2028.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            101,
-            102,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames American Ascent as a new nonprofit recruiting young Americans around a “cold civil war” theme.",
-          "evidence_segment_indices": [
-            2,
-            3,
-            4,
-            5,
-            15,
-            25,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41
-          ],
-          "start_seconds": 3.84,
-          "end_seconds": 90.56
-        },
-        {
-          "point": "The episode follows the reported money trail from Klingenstein to American Ascent, Claremont, and political committees.",
-          "evidence_segment_indices": [
-            42,
-            43,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            79,
-            80,
-            81,
-            82,
-            87,
-            88,
-            89,
-            90
-          ],
-          "start_seconds": 88.72,
-          "end_seconds": 201.68
-        },
-        {
-          "point": "Parnas argues that the initiative reflects a longer-term effort to cultivate aligned political personnel ahead of 2028.",
-          "evidence_segment_indices": [
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            114,
-            115,
-            116,
-            117,
-            118,
-            120,
-            121,
-            122,
-            123
-          ],
-          "start_seconds": 226.959,
-          "end_seconds": 275.04
-        },
-        {
-          "point": "A PBS excerpt is used to connect administration messaging and recruitment imagery with themes the report describes as right-wing or white-nationalist.",
-          "evidence_segment_indices": [
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            147,
-            148,
-            149,
-            150,
-            156,
-            157,
-            160,
-            161,
-            162,
-            164,
-            165,
-            166,
-            171,
-            175,
-            176,
-            181,
-            182
-          ],
-          "start_seconds": 295.68,
-          "end_seconds": 405.6
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a493fb37fb652b54aeefde1e057241b0f03537e3678dbcc5618efd768c5fcdff",
-      "transcript_captured_at": "2026-11-29T21:33:15.689888Z",
-      "summary_generated_at": "2026-11-29T21:38:25.816726Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains numerous apparent caption or speech-recognition defects, including malformed names, legal terms, and phrases.",
-        "The episode presents allegations and interpretations through the creator and cited reporting; the transcript alone does not independently establish them.",
-        "Several references to filings, donations, election activity, and PBS reporting are compressed and would require checking the original sources.",
-        "The source provides limited detail about American Ascent’s actual operations beyond its website language, reported funding, and planned fellowship.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
