@@ -1,11 +1,230 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T23:42:00.611180Z",
+  "generated_at": "2026-12-02T01:12:00.605368Z",
   "reporting_window": {
-    "start": "2026-11-24T23:42:00.611180Z",
-    "end": "2026-12-01T23:42:00.611180Z"
+    "start": "2026-11-25T01:12:00.605368Z",
+    "end": "2026-12-02T01:12:00.605368Z"
   },
   "episodes": [
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "Mdea5uKHAqw",
+      "title": "Democrats Will Literally Never Miss an Opportunity to Disappoint You",
+      "url": "https://www.youtube.com/watch?v=Mdea5uKHAqw",
+      "published_at": "2026-12-02T00:21:36.000000Z",
+      "summary": "Mike Figueredo argues that Senate Democrats’ reported 38–2 reelection of Chuck Schumer demonstrates, in his view, the party’s unwillingness to confront Donald Trump or meet progressive expectations. He criticizes the secret-ballot process, questions why senators supported Schumer without publicly disclosed concessions, and portrays Republicans’ reactions as evidence that Schumer is viewed as politically useful to them. The episode also cites a reported vote by 10 Democratic senators to confirm a Trump judicial nominee, presenting that action as another example of Democratic cooperation with Republican priorities. Figueredo broadens the critique to House leadership, committee assignments, permitting legislation, and Elizabeth Warren’s political record, while making numerous allegations and predictions about future elections and policy outcomes. Despite describing the political situation as bleak, he rejects disengagement and argues that socialists should organize within the Democratic Party rather than rely on third parties, which he considers structurally disadvantaged. The transcript contains substantial profanity, sarcasm, and caption errors, limiting independent interpretation.",
+      "topics": [
+        "Democratic leadership",
+        "Chuck Schumer",
+        "Progressive strategy",
+        "Judicial confirmations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Senate Democrats reelected Chuck Schumer as leader by a 38–2 vote.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            16,
+            17
+          ]
+        },
+        {
+          "claim": "Ten Democratic senators voted with Republicans to confirm Kyle Rearen to a lifetime federal district court position in Alaska.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269
+          ]
+        },
+        {
+          "claim": "The creator states that Schumer gave senators no assurances or promises in exchange for their votes.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Figueredo interprets Schumer’s reelection as evidence that Democrats will not meaningfully challenge Trump.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "start_seconds": 16.88,
+          "end_seconds": 92.799
+        },
+        {
+          "point": "He argues that the secret ballot obscured some senators’ choices and calls for the remaining votes to be identified.",
+          "evidence_segment_indices": [
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ],
+          "start_seconds": 175.12,
+          "end_seconds": 205.36
+        },
+        {
+          "point": "He presents Democratic support for a Trump judicial nominee as another example of cooperation that disappoints voters.",
+          "evidence_segment_indices": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287
+          ],
+          "start_seconds": 506.96,
+          "end_seconds": 573.36
+        },
+        {
+          "point": "Despite his criticism, he advocates continued organizing within the Democratic Party and rejects political disengagement.",
+          "evidence_segment_indices": [
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            448,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463
+          ],
+          "start_seconds": 849.279,
+          "end_seconds": 913.92
+        },
+        {
+          "point": "He attributes repeated Democratic failures to corporate control and predicts future electoral disappointments.",
+          "evidence_segment_indices": [
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326
+          ],
+          "start_seconds": 602.24,
+          "end_seconds": 649.839
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6556968d1fa46716c2cc1310c3b68449d75d61fdd82bc73a0f259434c826a79c",
+      "transcript_captured_at": "2026-12-02T01:03:13.138475Z",
+      "summary_generated_at": "2026-12-02T01:08:25.921763Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "Automatic captions contain numerous apparent transcription errors, including names, offices, and policy references.",
+        "The source presents opinions, allegations, sarcasm, and predictions alongside reported events; the transcript alone does not establish their accuracy.",
+        "Several cited names and political details are difficult to identify confidently because of caption defects.",
+        "Coverage is limited to the creator’s account and selected quoted remarks, without corroborating sources or opposing perspectives.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4987,238 +5206,6 @@
         "The episode presents allegations and interpretations through the creator and cited reporting; the transcript alone does not independently establish them.",
         "Several references to filings, donations, election activity, and PBS reporting are compressed and would require checking the original sources.",
         "The source provides limited detail about American Ascent’s actual operations beyond its website language, reported funding, and planned fellowship.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "IJsRmffwb7Q",
-      "title": "‘COMPLETE MELTDOWN’ - Trump ATTACKS Fox News as He ISOLATES Himself From FORMER Allies",
-      "url": "https://www.youtube.com/watch?v=IJsRmffwb7Q",
-      "published_at": "2026-11-29T17:04:44.000000Z",
-      "summary": "Aaron Parnas frames a dispute between Donald Trump and Fox News around whether a technology should be called “super intelligence” or artificial intelligence. He says Trump criticized Fox host Shannon Bream and suggested SEC Chair Paul Atkins would make his preferred terminology mandatory, while Fox commentator Brit Hume rejected that idea. The episode places the terminology dispute alongside reported cybersecurity incidents, including an alleged FBI information-system breach, technology outages, and concerns about federal agencies’ compliance with cybersecurity standards. It also highlights competing political reactions: Laura Ingraham urges Republicans to remain aligned with Trump, while a Democratic congressman attacks the administration’s leadership, treatment of military personnel, and alleged racism. Parnas presents these developments as evidence of political conflict and institutional vulnerability, but the supplied transcript does not independently establish the reported breaches, compliance figures, personnel decisions, or accusations. The material is a commentary episode containing quoted news clips and partisan assertions rather than independently verified reporting.",
-      "topics": [
-        "Trump-Fox News dispute",
-        "Artificial intelligence terminology",
-        "Cybersecurity concerns",
-        "Republican strategy",
-        "Criticism of the administration"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The FBI experienced a recent breach involving the National Crime Information Center, described as a second breach in recent months.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            48,
-            49,
-            95,
-            96,
-            97
-          ]
-        },
-        {
-          "claim": "Only five of 22 agencies were complying with cybersecurity standards, according to a report cited in the episode.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            88,
-            89,
-            90
-          ]
-        },
-        {
-          "claim": "A Friday Agriculture Department breach affected farmer payments.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            54,
-            55,
-            56,
-            57
-          ]
-        },
-        {
-          "claim": "Paul Atkins would make the term “super intelligence” mandatory.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            33,
-            34,
-            35,
-            36,
-            37,
-            38
-          ]
-        },
-        {
-          "claim": "A Democratic congressman alleges that soldiers rely on food banks and accuses the administration of racism and misconduct.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            163,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            189,
-            190,
-            191
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas says Trump publicly criticized Fox News over its use of “artificial intelligence” rather than “super intelligence.”",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41
-          ],
-          "start_seconds": 64.64,
-          "end_seconds": 101.2
-        },
-        {
-          "point": "Fox commentator Brit Hume responds that people and government agencies should not be required to use Trump’s preferred term.",
-          "evidence_segment_indices": [
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112
-          ],
-          "start_seconds": 219.76,
-          "end_seconds": 247.04
-        },
-        {
-          "point": "The episode links the dispute to reported outages, hacks, infrastructure vulnerabilities, and calls for greater AI regulation.",
-          "evidence_segment_indices": [
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77
-          ],
-          "start_seconds": 123.28,
-          "end_seconds": 173.519
-        },
-        {
-          "point": "Laura Ingraham argues Republicans should continue supporting Trump and adapt their electoral strategy to modern campaigning.",
-          "evidence_segment_indices": [
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137
-          ],
-          "start_seconds": 247.04,
-          "end_seconds": 314.32
-        },
-        {
-          "point": "A Democratic speaker sharply criticizes Trump administration officials and alleges failures affecting troops and people of color.",
-          "evidence_segment_indices": [
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182
-          ],
-          "start_seconds": 365.919,
-          "end_seconds": 421.68
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "19bb7dbc426ca6eaace0e1f9b6cd525e7a496a24e3b4c3f21d74730b2f5d3b15",
-      "transcript_captured_at": "2026-11-29T18:03:15.992734Z",
-      "summary_generated_at": "2026-11-29T18:08:24.722019Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping captions, apparent transcription errors, and unclear names or titles.",
-        "Reported breaches, agency statistics, personnel actions, and allegations are presented through quoted clips or commentary and require independent verification.",
-        "The source provides only one episode’s framing and does not establish the broader political or technical context.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
