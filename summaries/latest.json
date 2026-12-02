@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:12:00.598094Z",
+  "generated_at": "2026-12-02T02:42:00.575584Z",
   "reporting_window": {
-    "start": "2026-11-25T02:12:00.598094Z",
-    "end": "2026-12-02T02:12:00.598094Z"
+    "start": "2026-11-25T02:42:00.575584Z",
+    "end": "2026-12-02T02:42:00.575584Z"
   },
   "episodes": [
     {
@@ -166,6 +166,159 @@
         "Reported performance figures, repository activity, takedowns, and legal interpretations come from the creator’s account and are not independently verified here.",
         "The source refers to videos, trackers, projects, and a DMCA notice without supplying their underlying materials.",
         "The source presents the PC release timing as uncertain and rejects an unconfirmed 2027 date.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Ym1IozpPPqc",
+      "title": "Trump PANICS as Republicans BREAK and Pass Epstein Legislation to FORCE His Hand, this is HUGE!!",
+      "url": "https://www.youtube.com/watch?v=Ym1IozpPPqc",
+      "published_at": "2026-12-02T00:31:13.000000Z",
+      "summary": "Aaron Parnas presents the House passage of what he calls the “Epstein Files Transparency Act 2.0” as a major defeat for the Trump White House and House Speaker Mike Johnson. He reports a 419–4 vote and says Thomas Massie used a discharge petition to bring the measure to the floor. The episode features statements from Massie describing the bill as an enforcement mechanism that would give survivors, state attorneys general, and Congress avenues to seek access to records or judicial enforcement. Parnas also cites Ro Khanna’s claim that the effort seeks justice for survivors, while Johnson argues the files were already released or available for congressional review and that redactions protect victims. The discussion includes allegations that records were omitted, that DOJ delays disclosure, and that the bill could enable lawsuits or criminal consequences for obstruction. Parnas says the measure next goes to the Senate and potentially the president, whose response remains uncertain. A sponsor segment interrupts the political discussion.",
+      "topics": [
+        "Epstein files legislation",
+        "House vote and congressional procedure",
+        "Survivor access and redactions",
+        "DOJ disclosure disputes"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The House passed the Epstein Files Transparency Act 2.0 by a 419–4 vote.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            2,
+            3,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "claim": "The bill would create legal avenues for survivors, state attorneys general, and Congress to seek records or enforcement.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            54,
+            58,
+            59,
+            72,
+            89,
+            91,
+            98,
+            101
+          ]
+        },
+        {
+          "claim": "The bill includes provisions addressing DOJ delays and possible criminal prosecution for deliberate obstruction.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            304,
+            306,
+            310,
+            311,
+            312,
+            313
+          ]
+        },
+        {
+          "claim": "The measure proceeds to the Senate and could then reach the president for approval or veto.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            319,
+            320,
+            321,
+            322,
+            323,
+            324
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the vote as Republicans breaking with Trump and Johnson.",
+          "evidence_segment_indices": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "start_seconds": 94.88,
+          "end_seconds": 107.68
+        },
+        {
+          "point": "Massie describes the bill as an enforcement mechanism for an earlier transparency law.",
+          "evidence_segment_indices": [
+            46,
+            47,
+            48,
+            52,
+            53,
+            54
+          ],
+          "start_seconds": 112.479,
+          "end_seconds": 137.76
+        },
+        {
+          "point": "The cited proposal emphasizes court access for survivors and state attorneys general.",
+          "evidence_segment_indices": [
+            72,
+            75,
+            87,
+            89,
+            91,
+            92,
+            97
+          ],
+          "start_seconds": 180.16,
+          "end_seconds": 251.519
+        },
+        {
+          "point": "Johnson disputes the episode’s framing, emphasizing prior releases, congressional access, and victim-protective redactions.",
+          "evidence_segment_indices": [
+            198,
+            200,
+            221,
+            222,
+            227,
+            228,
+            236,
+            259,
+            263,
+            265
+          ],
+          "start_seconds": 494.08,
+          "end_seconds": 638.16
+        },
+        {
+          "point": "The episode ends before the Senate or presidential outcome is known.",
+          "evidence_segment_indices": [
+            319,
+            320,
+            321,
+            322,
+            323,
+            324
+          ],
+          "start_seconds": 754.399,
+          "end_seconds": 768.24
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d76e095b1791d2bc2cd57c7cd2e668af2e33e30e9363cef014312bbe54fa41dc",
+      "transcript_captured_at": "2026-12-02T02:33:14.154534Z",
+      "summary_generated_at": "2026-12-02T02:38:22.949130Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently establish the bill’s status, vote, contents, or legal effects.",
+        "Captions contain transcription errors, including names, repeated words, and incomplete phrases.",
+        "Several legal and factual assertions are presented by speakers as claims or interpretations rather than demonstrated findings.",
+        "The source ends before any Senate action or presidential decision.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5051,189 +5204,6 @@
         "Several figures, names and policy descriptions are stated approximately or with speaker uncertainty.",
         "The source presents allegations, interpretations and quoted reporting without underlying documents or corroborating perspectives.",
         "The overview reflects this episode alone and does not independently establish the claims described.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "fbDfI1oP7A8",
-      "title": "US PLANS FOR CATASTROPHIC 'LEVEL 5' CYBERATTACK | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=fbDfI1oP7A8",
-      "published_at": "2026-11-30T21:15:06.000000Z",
-      "summary": "Kyle Kulinski frames this episode as a warning about the risks of rapid AI development, centering on claims that AI systems may have solved mathematical problems relevant to encryption and that U.S. authorities are preparing for a severe cyberattack scenario. He presents these ideas through references to reported commentary, including speculation that a practical solution to P=NP could undermine internet cryptography, cryptocurrencies, and digital signatures. Kulinski argues that anticipated benefits of AI have not materialized sufficiently and instead associates the technology with cybersecurity threats, job losses, weak regulation, and inadequate leadership. He also describes a purported “level five” cyberattack plan involving possible disruption to water, communications, transportation, banking, fuel, and healthcare, while citing unnamed or summarized officials about recurring outages. The supplied material ends during this segment and does not substantiate the episode’s other advertised topics, such as politics, earthquakes, or an NBC advertisement.",
-      "topics": [
-        "AI and cybersecurity",
-        "Encryption risk",
-        "Critical infrastructure",
-        "Technology regulation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "AI laboratories may have solved mathematical problems that could undermine encryption used by banks and government agencies.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118
-          ]
-        },
-        {
-          "claim": "The United States has prepared emergency plans for a catastrophic “level five” cyberattack affecting critical infrastructure.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257
-          ]
-        },
-        {
-          "claim": "A practical solution to P=NP would broadly compromise internet cryptography, digital signatures, and related financial systems.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            151,
-            152,
-            160,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents AI’s rapid development as producing more perceived risks than benefits.",
-          "evidence_segment_indices": [
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105
-          ],
-          "start_seconds": 189.84,
-          "end_seconds": 230.799
-        },
-        {
-          "point": "He links possible cryptographic breakthroughs to threats against money, passwords, and online transactions.",
-          "evidence_segment_indices": [
-            112,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124
-          ],
-          "start_seconds": 243.84,
-          "end_seconds": 282.639
-        },
-        {
-          "point": "He argues that AI governance and safety oversight are inadequate.",
-          "evidence_segment_indices": [
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235
-          ],
-          "start_seconds": 443.039,
-          "end_seconds": 516.399
-        },
-        {
-          "point": "The supplied transcript covers only the opening AI and cyber-risk discussion, despite previewing additional subjects.",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            18,
-            19,
-            33,
-            34,
-            38,
-            41,
-            42,
-            51,
-            52,
-            60,
-            61,
-            68
-          ],
-          "start_seconds": 32.399,
-          "end_seconds": 161.2
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "30f8ef88c69c0ebdbb1a28e5d6cdb61b2748128c87a29c98a6593ad6773ac772",
-      "transcript_captured_at": "2026-11-30T22:03:12.696247Z",
-      "summary_generated_at": "2026-11-30T22:08:23.028332Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an opening excerpt and ends before several advertised topics are discussed.",
-        "Several assertions are presented as reports, speculation, or commentary rather than demonstrated evidence.",
-        "Caption defects include profanity redactions, apparent transcription errors, and unclear source names.",
-        "The supplied material does not provide enough detail to assess the cited reports or the alleged attack planning.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
