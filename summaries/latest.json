@@ -1,11 +1,630 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:42:00.641743Z",
+  "generated_at": "2026-12-02T23:42:00.688920Z",
   "reporting_window": {
-    "start": "2026-11-25T22:42:00.641743Z",
-    "end": "2026-12-02T22:42:00.641743Z"
+    "start": "2026-11-25T23:42:00.688920Z",
+    "end": "2026-12-02T23:42:00.688920Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "TP_ff0QHiHY",
+      "title": "Netanyahu PANICS As THE END IS NEAR!! | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=TP_ff0QHiHY",
+      "published_at": "2026-12-02T22:25:27.000000Z",
+      "summary": "Kyle Kulinski discusses reports that Benjamin Netanyahu could lose the Israeli premiership to a coalition led by opposition figure Gadi Eisenkot, while emphasizing that the reported transition had not yet been verified. The episode presents negotiations involving Eisenkot, Naftali Bennett, Arab parties, and ultra-Orthodox parties, alongside Netanyahu’s calls for protests and an unsuccessful proposal for rotating leadership. Kulinski attributes Netanyahu’s political vulnerability partly to corruption cases and argues that losing office could expose him to domestic legal consequences. He also discusses allegations that Netanyahu sought to influence US policy on a possible strike against Iran, including claims that Donald Trump delayed action pending formation of a new Israeli government. Kulinski portrays Eisenkot as a limited change from Netanyahu, citing Eisenkot’s military record and alleged association with the “Dahiya Doctrine.” The episode remains commentary-driven, includes strongly evaluative language, and relies on cited reports, clips, and unverified claims rather than independently established outcomes.",
+      "topics": [
+        "Israeli coalition negotiations",
+        "Netanyahu’s political vulnerability",
+        "Possible Iran escalation",
+        "US-Israel policy",
+        "Eisenkot’s political record"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Gadi Eisenkot was close to forming a coalition government that could remove Netanyahu from office.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            15,
+            18,
+            20,
+            45,
+            50,
+            63,
+            64,
+            109,
+            120,
+            122
+          ]
+        },
+        {
+          "claim": "Netanyahu called supporters to protest outside the Knesset and proposed a rotating premiership during coalition negotiations.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            26,
+            27,
+            83,
+            85,
+            86,
+            123,
+            154,
+            161,
+            162,
+            179,
+            180
+          ]
+        },
+        {
+          "claim": "Netanyahu faced multiple corruption cases whose consequences could intensify after leaving office.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "claim": "Trump delayed or opposed a potential Israeli strike on Iran pending formation of a new Israeli government.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            241,
+            242,
+            243,
+            244,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            288,
+            289,
+            290
+          ]
+        },
+        {
+          "claim": "A leaked message described planned Israeli strikes on Iranian facilities without US involvement.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            336,
+            339,
+            340,
+            341,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode’s central forecast is that Netanyahu may soon be replaced, but the speaker notes that the outcome was not verified at the time of recording.",
+          "evidence_segment_indices": [
+            16,
+            17,
+            25,
+            106,
+            107,
+            108,
+            109,
+            110,
+            119,
+            120,
+            121,
+            122
+          ],
+          "start_seconds": 36.32,
+          "end_seconds": 258.32
+        },
+        {
+          "point": "Potential coalition partners include Bennett, Arab parties, and ultra-Orthodox parties, each presenting different political and policy tradeoffs.",
+          "evidence_segment_indices": [
+            20,
+            21,
+            22,
+            45,
+            50,
+            52,
+            53,
+            54,
+            55,
+            183,
+            184,
+            185,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            219,
+            220,
+            221,
+            227,
+            228
+          ],
+          "start_seconds": 46.64,
+          "end_seconds": 461.039
+        },
+        {
+          "point": "Kulinski interprets Netanyahu’s protest appeal and power-sharing proposal as efforts to preserve political influence.",
+          "evidence_segment_indices": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            154,
+            155,
+            156,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ],
+          "start_seconds": 179.44,
+          "end_seconds": 338.32
+        },
+        {
+          "point": "The episode argues that a change in leadership might not substantially change Israeli military policy, particularly toward Iran and Palestinians.",
+          "evidence_segment_indices": [
+            241,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            265,
+            371,
+            372,
+            375,
+            376,
+            377,
+            378,
+            392,
+            393
+          ],
+          "start_seconds": 479.36,
+          "end_seconds": 781.279
+        },
+        {
+          "point": "The discussion mixes reported developments with commentary, allegations, predictions, and strongly partisan characterizations.",
+          "evidence_segment_indices": [
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            142,
+            143,
+            144,
+            351,
+            352,
+            353,
+            354,
+            435,
+            436,
+            437,
+            440
+          ],
+          "start_seconds": 147.76,
+          "end_seconds": 863.76
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d741dcf095280058d60dc8979fcdf288fc036f810f3164559aedd3147d22eeaf",
+      "transcript_captured_at": "2026-12-02T23:33:26.240504Z",
+      "summary_generated_at": "2026-12-02T23:39:07.938171Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains frequent caption errors and uncertain spellings of names, parties, outlets, and doctrines.",
+        "The episode discusses rapidly changing events and explicitly states that the reported coalition had not yet been verified.",
+        "Several political, military, and corruption-related assertions are presented as allegations, interpretations, or attributed reports rather than established facts.",
+        "The overview reflects only the supplied episode transcript and does not establish subsequent outcomes or independently verify cited reporting.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "BQCE6U5Ty40",
+      "title": "BIBLICAL FLOOD HITS LA (Mega El-Nino & Climate Change Are Here) | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=BQCE6U5Ty40",
+      "published_at": "2026-12-02T21:52:26.000000Z",
+      "summary": "The creator argues that severe flooding in Southern California illustrates the growing consequences of extreme weather and climate change. He describes heavy rain, rapidly rising rivers, flooded homes, impassable roads, mudslides, submerged vehicles, evacuations, and search-and-rescue efforts, while emphasizing that the available footage captures an unfolding event rather than its final toll. The episode links the storm to a purportedly strong El Niño and broader warming, citing reported rainfall totals in Los Angeles County, Ventura County, and Death Valley. The creator also contends that wildfire-scarred areas and dry soils worsen flooding impacts. He then broadens the discussion to global temperature anomalies and alleged political inaction, criticizing the Trump administration, Republicans, and some Democrats for supporting fossil-fuel and infrastructure policies he says could intensify climate risks. The segment is strongly editorial and pessimistic, relying heavily on quoted media reports, social-media posts, visuals, and the creator’s interpretations; several specific measurements, causal claims, and policy descriptions require independent verification.",
+      "topics": [
+        "Southern California flooding",
+        "Extreme weather and climate change",
+        "El Niño and rainfall records",
+        "Climate policy and fossil fuels"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Southern California storm produced the reported rainfall totals, flooding, evacuations, infrastructure failures, and search-and-rescue operations described in the episode.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            22,
+            25,
+            26,
+            128,
+            130,
+            138,
+            140,
+            159,
+            162,
+            167,
+            169,
+            190,
+            194,
+            200,
+            213,
+            216,
+            220,
+            335,
+            338,
+            339
+          ]
+        },
+        {
+          "claim": "The storm was directly tied to an unusually strong El Niño and climate change, as presented by the creator.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            16,
+            17,
+            18,
+            19,
+            362,
+            363,
+            364
+          ]
+        },
+        {
+          "claim": "The episode’s cited global temperature records, including a November monthly average exceeding 2°C above pre-industrial levels, are accurate.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            350,
+            352,
+            358,
+            359,
+            369,
+            372,
+            373,
+            374,
+            375,
+            376
+          ]
+        },
+        {
+          "claim": "The political and legislative actions described by the creator—including changes to renewable-energy projects and permitting reform—occurred as characterized.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            390,
+            394,
+            395,
+            401,
+            404,
+            416,
+            446,
+            449,
+            450,
+            457,
+            460,
+            464
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode focuses on flash flooding, damaged roads and bridges, flooded homes, mudslides, submerged vehicles, and emergency responses in Southern California.",
+          "evidence_segment_indices": [
+            48,
+            63,
+            97,
+            101,
+            128,
+            130,
+            159,
+            162,
+            165,
+            169,
+            170,
+            216,
+            287,
+            288
+          ],
+          "start_seconds": 106.0,
+          "end_seconds": 600.56
+        },
+        {
+          "point": "The creator says dry or desert conditions leave limited soil capacity to absorb sudden rainfall, intensifying runoff and flooding.",
+          "evidence_segment_indices": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            343,
+            344
+          ],
+          "start_seconds": 154.879,
+          "end_seconds": 730.72
+        },
+        {
+          "point": "The creator uses reported rainfall records and temperature anomalies to argue that extreme conditions are becoming more frequent and severe.",
+          "evidence_segment_indices": [
+            320,
+            321,
+            322,
+            323,
+            324,
+            335,
+            338,
+            339,
+            346,
+            350,
+            356,
+            358,
+            380,
+            381
+          ],
+          "start_seconds": 669.2,
+          "end_seconds": 809.44
+        },
+        {
+          "point": "The episode shifts from weather coverage to criticism of fossil-fuel policy and perceived political inaction on climate change.",
+          "evidence_segment_indices": [
+            385,
+            388,
+            390,
+            410,
+            416,
+            421,
+            445,
+            449,
+            450,
+            453,
+            464,
+            472,
+            474
+          ],
+          "start_seconds": 812.959,
+          "end_seconds": 1013.279
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3f462745860acb314dd682130447ee30482831eb65b55b44909db9a31e7cd414",
+      "transcript_captured_at": "2026-12-02T23:33:20.778436Z",
+      "summary_generated_at": "2026-12-02T23:38:44.378826Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a commentary episode combining narration with quoted news coverage, social-media posts, and video clips; the underlying materials are not independently available here.",
+        "Some captions contain profanity redactions, transcription errors, overlapping speech, and unclear names or bill references.",
+        "The episode provides no confirmed death toll and explicitly says official numbers were unavailable at the time of discussion.",
+        "Several numerical, causal, historical, and policy claims are presented without enough sourcing in the transcript to establish their accuracy.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "W5V2TSZ1J4M",
+      "title": "Trump Has OVAL OFFICE MELTDOWN In MEETING FROM HELL!! | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=W5V2TSZ1J4M",
+      "published_at": "2026-12-02T21:10:06.000000Z",
+      "summary": "Kyle Kulinski argues that Donald Trump’s White House appearance reflected vanity, political messaging, and unresolved questions about policy and leadership. He interprets Trump’s remarks about the White House, a Nobel Peace Prize, tariffs, Iran, Nvidia, and foreign leaders as evidence of self-promotion, shifting claims, and blame directed at predecessors. Kulinski also alleges that Trump’s statements about resolving wars, attracting investment, creating jobs, and tariff effects are inaccurate, while suggesting that tariff-related decisions may have benefited corporations. He presents Trump’s comments on Iran as signaling reduced interest in negotiations and warns that tensions could escalate. The episode further discusses Trump’s defense of Nvidia CEO Jensen Huang and Kulinski’s allegation that sensitive technology may have reached China. The segment ends with criticism of ceremonial honors and gifts presented to Trump by a foreign leader. The excerpt is commentary-driven and contains no independent corroboration of its factual allegations.",
+      "topics": [
+        "Trump’s White House remarks",
+        "Tariffs and economic claims",
+        "Iran and foreign policy",
+        "Nvidia and China",
+        "Political commentary"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump’s claims about resolving multiple wars, creating jobs, and attracting $20 trillion in investment are inaccurate.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            155,
+            165,
+            176,
+            183,
+            185,
+            206,
+            210,
+            220,
+            224,
+            226
+          ]
+        },
+        {
+          "claim": "Tariff-related actions resulted in refunds to companies while consumers bore the costs.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            234,
+            240,
+            244,
+            247,
+            248
+          ]
+        },
+        {
+          "claim": "Sensitive Nvidia chips were provided to China and the matter involved potential wrongdoing or official intervention.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            313,
+            318,
+            319,
+            320,
+            321,
+            358,
+            360,
+            364,
+            368
+          ]
+        },
+        {
+          "claim": "Trump’s comments indicated that the United States was no longer seeking an agreement with Iran.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            259,
+            261,
+            266,
+            269,
+            276,
+            277
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames Trump’s event as focused on personal recognition, including a Nobel Prize and named infrastructure.",
+          "evidence_segment_indices": [
+            104,
+            116,
+            138,
+            143,
+            145,
+            163,
+            170,
+            171
+          ],
+          "start_seconds": 206.4,
+          "end_seconds": 344.56
+        },
+        {
+          "point": "The commentary challenges Trump’s account of tariffs, manufacturing, investment, and market performance.",
+          "evidence_segment_indices": [
+            195,
+            205,
+            210,
+            213,
+            216,
+            220,
+            226,
+            232,
+            235
+          ],
+          "start_seconds": 382.16,
+          "end_seconds": 460.16
+        },
+        {
+          "point": "Kulinski interprets Trump’s Iran remarks as signaling a dangerous diplomatic standoff.",
+          "evidence_segment_indices": [
+            259,
+            266,
+            273,
+            276,
+            284,
+            286
+          ],
+          "start_seconds": 504.8,
+          "end_seconds": 557.92
+        },
+        {
+          "point": "The episode criticizes Trump’s defense of Nvidia’s CEO and his attribution of related concerns to the Biden administration.",
+          "evidence_segment_indices": [
+            324,
+            331,
+            337,
+            344,
+            358,
+            377,
+            381
+          ],
+          "start_seconds": 625.68,
+          "end_seconds": 741.839
+        },
+        {
+          "point": "The closing discussion mocks a foreign leader’s reported honors and gift to Trump as part of a personality-centered spectacle.",
+          "evidence_segment_indices": [
+            405,
+            419,
+            436,
+            442,
+            479,
+            480,
+            484
+          ],
+          "start_seconds": 785.6,
+          "end_seconds": 946.959
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "951fbaea35617d1de4d6091496d2d8cf18ee2e1732caee88966be211fdcc867f",
+      "transcript_captured_at": "2026-12-02T23:33:15.522470Z",
+      "summary_generated_at": "2026-12-02T23:38:23.408759Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a partisan commentary segment rather than an independently verified report.",
+        "Several captions contain profanity redactions, transcription errors, and ambiguous proper names.",
+        "Allegations about health, classified technology, tariff profiteering, and foreign-policy responsibility are presented without supporting documentation in the excerpt.",
+        "The excerpt covers only the creator’s commentary and does not establish the underlying events independently.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4336,664 +4955,6 @@
         "The source provides no underlying poll methodology, search data, election documentation, or external corroboration for its numerical and event-based claims.",
         "The episode is strongly opinionated and uses sarcasm, insults, and predictions; those interpretations should not be treated as neutral findings.",
         "The supplied material includes an unrelated opening segment about an AI television program before the main commentary begins.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "iJ1vm1wg8yM",
-      "title": "‘THEY HAVE SYMPTOMS’: Scientist SOUNDS ALARM Over Toxic Lead In Iowa!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=iJ1vm1wg8yM",
-      "published_at": "2026-11-30T23:45:22.000000Z",
-      "summary": "Kyle Kulinski argues that an Iowa disposal operation involving older lead-containing munitions was unnecessarily detonated after officials canceled an alternative removal contract. He alleges the resulting plume contaminated farmland and that authorities minimized the risk using monitors unable to detect larger lead particles or positioned inconsistently with the wind. The episode features a CNN interview in which an unnamed expert says nearby residents reported odors and symptoms, and compares the situation with East Palestine and post-9/11 air-quality assurances. Kulinski broadens the discussion into a criticism of Republican environmental policy, regulatory capture, and what he describes as government indifference to long-term public-health effects. He predicts possible future consequences for downwind soil, farms, and residents, drawing parallels with leaded gasoline and depleted-uranium controversies. The transcript provides no documentary evidence, official responses, technical measurements, or independent confirmation of these allegations, and several terms and names are unclear in the captions.",
-      "topics": [
-        "Iowa lead-munitions disposal",
-        "Environmental monitoring and public health",
-        "EPA accountability",
-        "Regulatory capture",
-        "Long-term contamination risks"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "An Iowa contract for non-detonation disposal was canceled by the Trump administration, leading to an explosive disposal operation.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "claim": "Government monitors could not detect large lead particles and were positioned on a trajectory inconsistent with the detonation-time winds.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82
-          ]
-        },
-        {
-          "claim": "Residents near the facility reported odors and symptoms, according to an expert interviewed by CNN.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            121,
-            122,
-            123,
-            124,
-            126,
-            127,
-            128,
-            137,
-            138,
-            139
-          ]
-        },
-        {
-          "claim": "The operation contaminated Iowa farmland or will cause long-term illness, deaths, or soil damage.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            157,
-            158,
-            167,
-            168,
-            169,
-            170,
-            215,
-            216,
-            217,
-            221,
-            222,
-            223,
-            224,
-            267,
-            303,
-            304,
-            305
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames the Iowa incident as an avoidable hazardous-munitions disposal decision and alleges officials concealed its risks.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            10,
-            13,
-            14,
-            15,
-            29,
-            33,
-            34
-          ],
-          "start_seconds": 0.16,
-          "end_seconds": 73.119
-        },
-        {
-          "point": "He cites an unnamed CNN guest’s account of residents smelling something and reporting symptoms.",
-          "evidence_segment_indices": [
-            116,
-            117,
-            118,
-            121,
-            126,
-            127,
-            128,
-            137,
-            138
-          ],
-          "start_seconds": 242.799,
-          "end_seconds": 290.16
-        },
-        {
-          "point": "The commentary compares alleged official reassurance in Iowa with East Palestine and post-9/11 environmental-health controversies.",
-          "evidence_segment_indices": [
-            41,
-            42,
-            43,
-            50,
-            51,
-            52,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136
-          ],
-          "start_seconds": 82.64,
-          "end_seconds": 285.52
-        },
-        {
-          "point": "Kulinski connects the episode to broader criticisms of weakened regulation, corporate influence, and delayed recognition of environmental harms.",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            23,
-            87,
-            88,
-            89,
-            100,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            227,
-            228,
-            229
-          ],
-          "start_seconds": 43.84,
-          "end_seconds": 487.599
-        },
-        {
-          "point": "The closing argument urges follow-up over years to assess effects on downwind farms, soil, and residents.",
-          "evidence_segment_indices": [
-            208,
-            209,
-            210,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224
-          ],
-          "start_seconds": 442.0,
-          "end_seconds": 477.36
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "5dd78845a3af015eee0f09290893c3c315d473792ccb8327961e49b0b2273365",
-      "transcript_captured_at": "2026-12-01T02:03:24.351223Z",
-      "summary_generated_at": "2026-12-01T02:08:48.820566Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is the sole source and does not include documents, measurements, or independent corroboration.",
-        "Captions contain profanity redactions, apparent transcription errors, and ambiguous terms such as the munition type and some names.",
-        "The CNN guest is not identified in the supplied transcript, and their statements are reported without supporting evidence here.",
-        "Predictions about future health, agricultural, and soil impacts are presented as commentary or allegations, not established outcomes.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ApZnv3fYdl8",
-      "title": "World PANICS As 174 Earthquakes ERUPT & DISASTER LOOMS!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ApZnv3fYdl8",
-      "published_at": "2026-11-30T23:15:22.000000Z",
-      "summary": "Kyle Kulinski argues that a cluster of earthquakes and severe weather creates an alarming moment, while emphasizing that the available evidence does not establish a shared cause or imminent catastrophe. The episode discusses a reported magnitude-5.0 earthquake near Los Angeles, aftershocks, and reported inspections of infrastructure, while noting that no severe injuries or critical-infrastructure damage had been reported at the time described. Kulinski highlights claims of roughly 120 to 174 earthquakes, larger events near Alaska and Mexico, and a stated probability that another moderate quake could occur. A seismologist explains that any earthquake can later be classified as a foreshock, but only about 5% are followed by a larger event within three days and no distinctive precursor is known. The discussion then turns to El Niño-related flood, mudslide, and debris-flow warnings in Southern California, broader coastal storms, and a reported study concerning tsunami potential along the Cascadia fault. Kulinski presents these developments as interconnected warning signs, while much of the segment relies on quoted reports and his own speculation.",
-      "topics": [
-        "Earthquakes and aftershocks",
-        "El Niño and flooding",
-        "Cascadia tsunami risk",
-        "Disaster forecasting"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A magnitude-5.0 earthquake occurred near Los Angeles, followed by aftershocks including one of magnitude 4.5.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            15,
-            17,
-            20,
-            30,
-            32,
-            33
-          ]
-        },
-        {
-          "claim": "There were approximately 120 to 174 earthquakes across the Los Angeles region or globally over the stated period.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            118,
-            119,
-            120,
-            121,
-            122
-          ]
-        },
-        {
-          "claim": "A seismologist stated that about 5% of earthquakes are followed by a larger event within three days.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137
-          ]
-        },
-        {
-          "claim": "A 7.4 earthquake near Alaska and a 6.8 earthquake in southern Mexico occurred during the same period, with a tsunami warning associated with the Alaska event.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164
-          ]
-        },
-        {
-          "claim": "A reported study found evidence relevant to tsunami generation along the Cascadia subduction zone and suggested major future ruptures may be likely.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on Kulinski’s interpretation of earthquakes and extreme weather as converging warning signs.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            173,
-            174,
-            175,
-            176,
-            177
-          ],
-          "start_seconds": 0.0,
-          "end_seconds": 356.0
-        },
-        {
-          "point": "The Los Angeles earthquake report described aftershocks, ongoing infrastructure inspections, and no severe injuries reported at that time.",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            30,
-            32,
-            33,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76
-          ],
-          "start_seconds": 39.12,
-          "end_seconds": 147.04
-        },
-        {
-          "point": "The seismologist says foreshock status cannot be identified from distinctive characteristics and that larger follow-up quakes are uncommon.",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148
-          ],
-          "start_seconds": 255.68,
-          "end_seconds": 288.96
-        },
-        {
-          "point": "The weather discussion links reported Southern California evacuation warnings to flooding, mudslides, debris flows, and strong El Niño conditions.",
-          "evidence_segment_indices": [
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203
-          ],
-          "start_seconds": 353.28,
-          "end_seconds": 412.16
-        },
-        {
-          "point": "The closing discussion raises a reported Cascadia tsunami scenario involving potentially very large waves.",
-          "evidence_segment_indices": [
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            245,
-            246,
-            247,
-            248,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262
-          ],
-          "start_seconds": 478.319,
-          "end_seconds": 541.04
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "6183bf5081feb7fb9d8c7908b7976e3a57a35f1813cb9fa493579959f4e15681",
-      "transcript_captured_at": "2026-12-01T02:03:15.392996Z",
-      "summary_generated_at": "2026-12-01T02:08:26.646470Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, including malformed words and occasional missing profanity markers.",
-        "Several numerical and event claims are presented through quoted media reports or Kulinski’s recollection and are not independently established here.",
-        "The source does not provide enough context to determine whether the earthquakes, storms, El Niño, and tsunami risk are causally connected.",
-        "The episode’s coverage is selective and primarily focused on alarming developments rather than a complete risk assessment.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "jT2g-U_vPqg",
-      "title": "Ro Khanna GRILLED After Cenk Uygur Endorses Him For President | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=jT2g-U_vPqg",
-      "published_at": "2026-11-30T22:45:11.000000Z",
-      "summary": "Kyle Kulinski argues that Cenk Uygur’s endorsement of Ro Khanna, made before Khanna has formally announced a presidential campaign, prompted disproportionate scrutiny on Meet the Press. Kulinski characterizes Kristen Welker’s questions about Uygur’s past statements as an attempt to associate Khanna with controversial views, while acknowledging that Uygur’s provocative history made such scrutiny predictable. The episode includes excerpts in which Khanna explains that he appreciates Uygur’s support but does not agree with him on every issue, and emphasizes his opposition to foreign wars and certain military aid. Kulinski praises Khanna’s policy message but criticizes what he sees as hesitant answers, especially regarding 9/11 and Afghanistan. He also discusses Khanna’s rebranded website, reported polling weakness, an AI-edited family photograph, stock-trading controversy, and support for Hakeem Jeffries. The episode ends with Kulinski predicting intensified attacks and warning that Khanna must avoid further political missteps.",
-      "topics": [
-        "Ro Khanna’s potential 2028 campaign",
-        "Cenk Uygur’s endorsement",
-        "Media scrutiny and guilt by association",
-        "Foreign policy and military aid",
-        "Campaign positioning and controversies"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Uygur endorsed Khanna before Khanna formally announced a presidential run.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            11,
-            15,
-            18,
-            54,
-            423,
-            424
-          ]
-        },
-        {
-          "claim": "Khanna’s website was rebranded around themes including economic patriotism, Medicare for All, taxing billionaires, and no foreign wars.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            426,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434,
-            435,
-            436
-          ]
-        },
-        {
-          "claim": "Khanna was polling at about 1% or less and faced controversies involving an AI-edited photograph and stock trading connected to a family member or blind trust.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            449,
-            450,
-            451,
-            456,
-            461,
-            462,
-            463,
-            468,
-            473,
-            474,
-            480,
-            481,
-            482,
-            483,
-            485,
-            486,
-            487,
-            488
-          ]
-        },
-        {
-          "claim": "Khanna supported or worked on positions involving opposition to foreign wars, military aid to Israel, and the Iran war powers resolution.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            121,
-            122,
-            123,
-            124,
-            126,
-            127,
-            128,
-            129,
-            365,
-            366,
-            369,
-            370,
-            371,
-            372,
-            373,
-            375,
-            376,
-            377,
-            378,
-            379
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski says the endorsement became a major Thanksgiving news story and may have been strategically timed.",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33
-          ],
-          "start_seconds": 50.399,
-          "end_seconds": 73.439
-        },
-        {
-          "point": "The episode contrasts Welker’s questioning with Khanna’s explanation that he values Uygur’s support without sharing all his views.",
-          "evidence_segment_indices": [
-            117,
-            119,
-            120,
-            129,
-            130,
-            131,
-            132
-          ],
-          "start_seconds": 244.239,
-          "end_seconds": 277.04
-        },
-        {
-          "point": "Kulinski says Khanna’s answers were substantively acceptable but too defensive and hesitant.",
-          "evidence_segment_indices": [
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395
-          ],
-          "start_seconds": 275.36,
-          "end_seconds": 781.04
-        },
-        {
-          "point": "Kulinski argues that candidates supported by outsider left-wing commentators should expect scrutiny of their associates and past statements.",
-          "evidence_segment_indices": [
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            229,
-            230,
-            231,
-            232,
-            233,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417
-          ],
-          "start_seconds": 443.599,
-          "end_seconds": 828.639
-        },
-        {
-          "point": "Kulinski criticizes Khanna’s support for Hakeem Jeffries as inconsistent with an outsider-left positioning.",
-          "evidence_segment_indices": [
-            510,
-            511,
-            512,
-            513,
-            514,
-            515,
-            516,
-            517,
-            518,
-            519,
-            520,
-            521,
-            522,
-            523,
-            524,
-            525,
-            526,
-            533,
-            534,
-            535,
-            536,
-            537,
-            538
-          ],
-          "start_seconds": 1012.079,
-          "end_seconds": 1071.44
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "80c2eac2dfea07f13e2d77471b86fa945445a805c8826b86183945821179b3ff",
-      "transcript_captured_at": "2026-12-01T00:03:22.029309Z",
-      "summary_generated_at": "2026-12-01T00:08:47.365108Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The automatic captions contain frequent name errors, including variants of Uygur and Khanna, plus profanity redactions.",
-        "The episode is commentary and excerpts rather than independent reporting; allegations about polling, media conduct, advertisements, photographs, trading, and political records are presented without supporting documents.",
-        "Several references are ambiguous or truncated, including claims about prior media coverage, specific polls, and the identities or details of some political figures.",
-        "The supplied transcript does not establish whether Khanna ultimately announced a campaign or whether the episode’s predictions occurred.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
