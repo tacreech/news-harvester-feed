@@ -1,11 +1,218 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T23:42:00.688920Z",
+  "generated_at": "2026-12-03T00:12:00.623900Z",
   "reporting_window": {
-    "start": "2026-11-25T23:42:00.688920Z",
-    "end": "2026-12-02T23:42:00.688920Z"
+    "start": "2026-11-26T00:12:00.623900Z",
+    "end": "2026-12-03T00:12:00.623900Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "sQzk5_tafds",
+      "title": "My Country Has Been Hacked...",
+      "url": "https://www.youtube.com/watch?v=sQzk5_tafds",
+      "published_at": "2026-12-02T23:01:35.000000Z",
+      "summary": "Mutahar discusses reports of unauthorized activity in Canadian government networks and uses them to frame a broader warning about AI-assisted cyberattacks. He says automated tools such as Artex, Cyber Strike AI, PentAGI, and Rex could lower the technical barrier to attacking systems by accelerating reconnaissance, exploitation, and other tasks. Demonstrations described in the episode are presented as occurring in legal “war game” environments, while Mutahar repeatedly warns viewers not to target real people, governments, or websites. He argues that inexpensive model access and downloadable tools could let attackers launch many simultaneous attempts with limited human oversight, although he also notes that these systems can be noisy, hallucinate, and remain more effective when guided by knowledgeable operators. The episode further discusses defensive honeypots designed to observe or contain such agents. Mutahar concludes that governments and cybersecurity agencies may face growing pressure as AI-enabled attacks become cheaper and more scalable. These claims are presented through commentary and cited examples, not independently established within the transcript.",
+      "topics": [
+        "AI-assisted cyberattacks",
+        "Canadian government networks",
+        "Autonomous hacking tools",
+        "Cybersecurity defenses"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Canadian government networks experienced unauthorized activity, including an alleged breach affecting an export-control-related system.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            34,
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "claim": "Threat actors are using automated or AI-enabled tools such as Artex, Cyber Strike AI, PentAGI, and Rex to increase the speed and scale of cyber activity.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            78,
+            80,
+            81,
+            82,
+            86,
+            87,
+            89,
+            90,
+            91,
+            92,
+            95,
+            96,
+            97
+          ]
+        },
+        {
+          "claim": "AI-enabled attackers have affected banking or government targets in multiple countries, including South Korea, Canada, the United States, France, and the United Kingdom.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            222,
+            223,
+            224,
+            353,
+            354,
+            355,
+            356,
+            357
+          ]
+        },
+        {
+          "claim": "Some sources cited by Mutahar predict a near-term shift toward attacks requiring minimal or no human involvement.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Mutahar connects the reported Canadian incident to concerns about increasingly accessible AI-enabled cyber tools.",
+          "evidence_segment_indices": [
+            23,
+            24,
+            30,
+            31,
+            34,
+            78,
+            80,
+            81
+          ],
+          "start_seconds": 46.96,
+          "end_seconds": 171.04
+        },
+        {
+          "point": "He describes demonstrations using legal cyber ranges and emphasizes that unauthorized hacking remains illegal.",
+          "evidence_segment_indices": [
+            145,
+            147,
+            148,
+            149,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            161,
+            162
+          ],
+          "start_seconds": 312.0,
+          "end_seconds": 358.16
+        },
+        {
+          "point": "The episode argues that low-cost model access could enable attacks to be launched concurrently against many targets.",
+          "evidence_segment_indices": [
+            201,
+            203,
+            204,
+            214,
+            217,
+            218,
+            219,
+            220,
+            277,
+            278,
+            280,
+            282,
+            283,
+            284,
+            285
+          ],
+          "start_seconds": 441.84,
+          "end_seconds": 633.279
+        },
+        {
+          "point": "Mutahar notes both the danger and limitations of these systems, including detectable traffic and hallucinated findings.",
+          "evidence_segment_indices": [
+            186,
+            188,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            292,
+            293,
+            294,
+            295,
+            301,
+            302
+          ],
+          "start_seconds": 407.199,
+          "end_seconds": 666.8
+        },
+        {
+          "point": "Defensive honeypots are presented as a way to study or contain autonomous agents without unauthorized counterattacks.",
+          "evidence_segment_indices": [
+            403,
+            404,
+            405,
+            408,
+            411,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            424,
+            425,
+            426
+          ],
+          "start_seconds": 887.279,
+          "end_seconds": 949.68
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "cf3b8f190cbfdca1a463e221c4abc4c0b0bf3b9c536e40a00dd9f5b820762731",
+      "transcript_captured_at": "2026-12-03T00:03:12.419646Z",
+      "summary_generated_at": "2026-12-03T00:08:25.332322Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is automatic captions with profanity redactions, laughter markers, overlapping segments, and several unclear tool or product names.",
+        "The episode attributes several technical claims and forecasts to external organizations or writers, but the transcript does not provide independently checkable documentation.",
+        "The source covers Mutahar’s commentary and demonstrations only; it does not establish the underlying incidents, tool capabilities, or predictions as verified facts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4792,169 +4999,6 @@
         "Several allegations and political interpretations are attributed to Kulinski or quoted media and are not independently established by the source.",
         "The excerpt does not identify the documentary or provide enough context to assess its claims.",
         "The source covers one commentator’s account and advocacy, not a complete record of the leadership contest or senators’ positions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "StxIauOzFCE",
-      "title": "Fed Up Republicans Now Lashing Out at Trump Over His Childish Antics",
-      "url": "https://www.youtube.com/watch?v=StxIauOzFCE",
-      "published_at": "2026-12-01T00:01:22.000000Z",
-      "summary": "The creator argues that Donald Trump’s campaign to replace “artificial intelligence” with “super intelligence” has become a symbol of declining influence, especially as conservative commentators and some Republicans mock the effort. The episode presents Trump’s posts criticizing Fox News and the Wall Street Journal, then interprets the dispute as evidence that he is prioritizing language policing over substantive concerns about AI. It also connects the controversy to reported search trends, approval figures, polling, election results, and claims that Republicans increasingly want a post-Trump direction. The creator further contends that Trump’s political relevance is weakening and predicts that his era is nearing its end. The discussion includes commentary about partisan strategy, public anxiety over AI, and a Republican convention demonstration involving a live elephant. Much of the episode is argumentative and sarcastic, while several numerical claims and references to polls, elections, public sentiment, and institutional actions are presented without underlying documentation in the supplied transcript.",
-      "topics": [
-        "Trump and AI terminology",
-        "Republican criticism of Trump",
-        "Political influence and relevance",
-        "Polling and public sentiment",
-        "AI concerns"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump criticized Fox News and the Wall Street Journal for using “artificial intelligence” and promoted “super intelligence” instead.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            17,
-            18,
-            20,
-            31,
-            32,
-            36
-          ]
-        },
-        {
-          "claim": "A CNN discussion cited Google searches as showing greater interest in “artificial intelligence” than “super intelligence” across all states.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            183,
-            184,
-            185,
-            186,
-            187,
-            188
-          ]
-        },
-        {
-          "claim": "The episode cites polling that 52% of Republicans want a non-Trumpian party figure in 2028 and that Trump’s AI approval rating is 30%.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            214,
-            215,
-            216,
-            317,
-            318,
-            319,
-            320
-          ]
-        },
-        {
-          "claim": "The episode claims that Trump-related searches fell 48%, MAGA reached its lowest favorability rating in October 2026, and was 41 points underwater.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames Trump’s preferred AI terminology as a failed political rebranding effort.",
-          "evidence_segment_indices": [
-            51,
-            52,
-            53,
-            148,
-            149,
-            150,
-            151,
-            152
-          ],
-          "start_seconds": 115.759,
-          "end_seconds": 321.28
-        },
-        {
-          "point": "Several conservative figures and media personalities are portrayed as mocking or rejecting the terminology campaign.",
-          "evidence_segment_indices": [
-            67,
-            68,
-            69,
-            73,
-            74,
-            75,
-            76,
-            80,
-            81,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100
-          ],
-          "start_seconds": 148.319,
-          "end_seconds": 222.239
-        },
-        {
-          "point": "The episode links the dispute to broader claims of Republican distancing from Trump and declining political relevance.",
-          "evidence_segment_indices": [
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252
-          ],
-          "start_seconds": 502.56,
-          "end_seconds": 532.24
-        },
-        {
-          "point": "The creator predicts that Trump’s influence will continue to diminish, while acknowledging that he could still cause substantial damage.",
-          "evidence_segment_indices": [
-            301,
-            302,
-            303,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311,
-            312,
-            313,
-            314
-          ],
-          "start_seconds": 631.12,
-          "end_seconds": 664.24
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "9ff47ebf38e2719e58b24ffe50e9cd924b81725b375485db591d9038cd15935b",
-      "transcript_captured_at": "2026-12-01T01:33:12.433958Z",
-      "summary_generated_at": "2026-12-01T01:38:24.894153Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption errors, malformed names, profanity placeholders, and overlapping or fragmentary segments.",
-        "The source provides no underlying poll methodology, search data, election documentation, or external corroboration for its numerical and event-based claims.",
-        "The episode is strongly opinionated and uses sarcasm, insults, and predictions; those interpretations should not be treated as neutral findings.",
-        "The supplied material includes an unrelated opening segment about an AI television program before the main commentary begins.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
