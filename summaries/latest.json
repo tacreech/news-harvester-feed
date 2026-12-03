@@ -1,11 +1,412 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:12:00.618343Z",
+  "generated_at": "2026-12-03T23:12:00.599882Z",
   "reporting_window": {
-    "start": "2026-11-26T22:12:00.618343Z",
-    "end": "2026-12-03T22:12:00.618343Z"
+    "start": "2026-11-26T23:12:00.599882Z",
+    "end": "2026-12-03T23:12:00.599882Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "N4AsIdkIPDs",
+      "title": "Russia Drops ‘NUCLEAR SURVIVAL GUIDE’ As ALL HELL BREAKS LOOSE | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=N4AsIdkIPDs",
+      "published_at": "2026-12-03T22:00:25.000000Z",
+      "summary": "Kyle Kulinski argues that a Russian nuclear-survival manual reflects a worsening international climate, while acknowledging that reports of a possible Russian nuclear-armed satellite remain unconfirmed. He describes the 272-page book’s reported guidance on recognizing an attack, preparing supplies, dealing with contamination, and surviving in shelters. The episode connects these claims to broader concerns about the Russia-Ukraine war, possible escalation involving nuclear weapons, and tensions among major powers. Kulinski then shifts to an alleged warning from U.S. authorities and technology companies that AI may threaten encryption, speculating about consequences for banking, infrastructure, and nuclear security. He presents these issues alongside climate change, El Niño, war, institutional decline, and generational economic grievances as overlapping risks. Much of the latter discussion is commentary and prediction rather than documented reporting, including claims about AI-driven job losses and the likelihood of catastrophic outcomes. The transcript ends with a broad warning that multiple crises are converging, followed by a channel engagement request.",
+      "topics": [
+        "Nuclear preparedness",
+        "Russia and space weapons",
+        "AI and encryption",
+        "Geopolitical escalation",
+        "Climate and societal risks"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The reported Russian publisher is releasing a 272-page nuclear-survival guide covering attack recognition, emergency supplies, contamination, and shelter survival.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "claim": "Western intelligence reportedly assessed that Russia could launch a nuclear-armed satellite as early as December, but the preparations and launch were not independently confirmed.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ]
+        },
+        {
+          "claim": "The U.S. Defense Intelligence Agency reportedly said Russia was developing a satellite designed to carry a nuclear weapon.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            50,
+            51,
+            52,
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        {
+          "claim": "Top AI companies allegedly told the U.S. government they had made discoveries that could threaten encryption.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode opens with the reported publication of a Russian nuclear-disaster survival manual.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            11,
+            12,
+            13,
+            14
+          ],
+          "start_seconds": 0.16,
+          "end_seconds": 35.92
+        },
+        {
+          "point": "Kulinski emphasizes that reports of a Russian nuclear-armed satellite lack independent confirmation and that Russia denies the allegations.",
+          "evidence_segment_indices": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "start_seconds": 94.4,
+          "end_seconds": 158.959
+        },
+        {
+          "point": "He frames possible nuclear escalation as connected to the Russia-Ukraine war and wider geopolitical tensions.",
+          "evidence_segment_indices": [
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ],
+          "start_seconds": 164.48,
+          "end_seconds": 198.72
+        },
+        {
+          "point": "The discussion broadens to alleged AI threats to encryption, economic disruption, climate change, El Niño, and institutional decline.",
+          "evidence_segment_indices": [
+            162,
+            163,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            248,
+            249,
+            250,
+            251,
+            252,
+            256
+          ],
+          "start_seconds": 333.6,
+          "end_seconds": 519.599
+        },
+        {
+          "point": "Kulinski concludes with an emphatic warning that audiences face multiple overlapping crises.",
+          "evidence_segment_indices": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            306,
+            307,
+            308,
+            309
+          ],
+          "start_seconds": 516.479,
+          "end_seconds": 644.24
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "2d13197214487dbfd24fc29f29cebd6ad76796722d032861b3ad0d1aef4445c8",
+      "transcript_captured_at": "2026-12-03T23:03:29.793435Z",
+      "summary_generated_at": "2026-12-03T23:09:29.827167Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied transcript and does not independently verify cited publications, intelligence assessments, or AI-related warnings.",
+        "The transcript contains caption defects and likely transcription errors, including names, places, and some technical wording.",
+        "Several later statements are Kulinski’s opinions, speculation, or rhetorical predictions rather than established evidence.",
+        "The excerpt provides limited source detail for the alleged encryption warning and related claims about job losses and climate records.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "gThZbC24IKA",
+      "title": "Joe Rogan Says He’s DONE Talking Politics | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=gThZbC24IKA",
+      "published_at": "2026-12-03T21:30:06.000000Z",
+      "summary": "Kyle Kulinski argues that Joe Rogan’s stated decision to stop discussing politics reflects reputational and political pressure rather than a settled change in approach. Kulinski portrays Rogan as having moved from earlier support for Bernie Sanders-style policies to endorsing Donald Trump, while continuing to present himself as politically moderate. He characterizes Rogan’s interviews and commentary as inconsistent, especially when Rogan appears receptive to ideologically opposing guests. The episode focuses on Rogan’s exchange about avoiding political guests and Kulinski’s prediction that the decision will not last. Kulinski also contends that Rogan’s retreat follows declining cultural relevance and audience standing, though the supplied material provides no independent data for those claims. The commentary includes extensive criticism of Trump, Rogan, and other podcast figures, including allegations about government conduct, corruption, and political reversals. These allegations are presented within Kulinski’s monologue and are not independently established by the transcript.",
+      "topics": [
+        "Joe Rogan’s political retreat",
+        "Kyle Kulinski’s criticism",
+        "Podcast political influence",
+        "Trump endorsement fallout"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Rogan said he no longer wanted to discuss politics or host politicians at large scale.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            163,
+            168,
+            174,
+            177,
+            182,
+            184
+          ]
+        },
+        {
+          "claim": "Kulinski attributes Rogan’s political shift partly to a right-wing friend group and social-media environment.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            22,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "claim": "Kulinski says Rogan endorsed Trump after previously expressing reservations about interviewing or supporting him.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346
+          ]
+        },
+        {
+          "claim": "Kulinski links Rogan’s stated retreat to declining numbers, cultural relevance, and podcast rankings.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            390,
+            391,
+            395,
+            396,
+            397,
+            398,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski presents Rogan as politically contradictory, contrasting earlier Bernie-aligned positions with later Trump support.",
+          "evidence_segment_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            14,
+            20,
+            21,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283
+          ],
+          "start_seconds": 11.04,
+          "end_seconds": 587.12
+        },
+        {
+          "point": "Rogan’s excerpted remarks express opposition to political discussion and large-scale political guests because of associated baggage.",
+          "evidence_segment_indices": [
+            168,
+            172,
+            174,
+            175,
+            176,
+            177,
+            178,
+            180,
+            181,
+            182,
+            183,
+            184
+          ],
+          "start_seconds": 359.12,
+          "end_seconds": 389.759
+        },
+        {
+          "point": "Kulinski predicts Rogan will resume political commentary and interprets the announcement as an attempt to move past recent controversy.",
+          "evidence_segment_indices": [
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            268,
+            269,
+            270,
+            271,
+            272,
+            359,
+            360,
+            361,
+            385,
+            386,
+            387,
+            388,
+            389,
+            404,
+            405,
+            406,
+            407
+          ],
+          "start_seconds": 516.0,
+          "end_seconds": 818.32
+        },
+        {
+          "point": "The episode relies heavily on Kulinski’s evaluative language and allegations rather than presenting corroborating sources.",
+          "evidence_segment_indices": [
+            17,
+            18,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111
+          ],
+          "start_seconds": 36.0,
+          "end_seconds": 241.12
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "c98a39ddd6f925e034595bb2abea3fc1268f4adb6c8375103bade76b19c96e14",
+      "transcript_captured_at": "2026-12-03T23:03:24.746333Z",
+      "summary_generated_at": "2026-12-03T23:09:08.046009Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is an automatic captioning output with profanity redactions, malformed words, and occasional unclear phrasing.",
+        "The source is a single commentator’s monologue plus a brief Rogan excerpt; it does not independently verify the political, legal, polling, or audience-related assertions.",
+        "Some references to dates, elections, rankings, and other podcast figures are underspecified in the transcript.",
+        "The supplied material does not establish whether Rogan’s stated policy change was permanent or subsequently followed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -226,6 +627,465 @@
         "The overview reflects the episode’s presentation and cited testimony only; it does not independently establish the allegations.",
         "Several claims are explicitly attributed to senators, reporters, or unnamed sources rather than supported by complete documentation in the supplied text.",
         "The source includes promotional material and repeated calls to subscribe, which are not substantive evidence.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "gx-7XogkLPU",
+      "title": "Billionaire Jensen Huang COLLAPSES As Senators BARBECUE HIM",
+      "url": "https://www.youtube.com/watch?v=gx-7XogkLPU",
+      "published_at": "2026-12-03T21:19:40.000000Z",
+      "summary": "Kyle Kulinski and a co-host discuss Jensen Huang’s reported Senate testimony about Nvidia chip sales, China, and national-security concerns. The episode highlights an exchange in which Senator Elizabeth Warren presses Huang about an earlier statement that he knew where Nvidia chips went, while Huang gives qualified answers and refers to the context of his prior remarks [17-48]. The hosts also discuss questioning by Senator John Kennedy concerning a Chinese businesswoman, possible intelligence risks, and whether Nvidia’s security procedures were adequate; Huang says he did not believe she was a spy and was unsure whether she had been vetted [91-148]. The presenters characterize the hearing as bipartisan scrutiny and argue that wealthy executives receive preferential treatment, while also alleging political and financial favoritism involving President Trump and administration officials [160-188,297-328]. A substantial portion is opinion and prediction: the hosts debate whether Huang could lose his position, face legal exposure, or remain protected, and criticize export policies and perceived corruption [197-247,351-388]. The transcript alone does not establish the underlying allegations.",
+      "topics": [
+        "Senate testimony",
+        "Nvidia chip exports",
+        "China and national security",
+        "Political favoritism",
+        "Billionaire accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode reports that Jensen Huang testified before the Senate about Nvidia chips reaching China and defended the truthfulness of an earlier statement about knowing where the chips went.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            11,
+            12,
+            17,
+            21,
+            23,
+            26,
+            30,
+            31,
+            32,
+            33,
+            36,
+            41,
+            44,
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "claim": "The episode reports allegations involving a Chinese businesswoman, possible intelligence connections, and uncertainty over whether she was vetted by security services.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            91,
+            94,
+            101,
+            103,
+            104,
+            105,
+            106,
+            107,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            117,
+            118,
+            138,
+            139,
+            141,
+            143,
+            145,
+            146
+          ]
+        },
+        {
+          "claim": "The hosts allege that Nvidia, Trump, and administration officials benefited financially or obstructed investigations related to chip sales.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            172,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            267,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280
+          ]
+        },
+        {
+          "claim": "The episode alleges that illegally smuggled chips were connected to systems used by Iran and that resulting activity contributed to danger for U.S. service members.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            321,
+            322,
+            324,
+            325,
+            326,
+            327,
+            328
+          ]
+        },
+        {
+          "claim": "The hosts predict that Huang could lose his Nvidia position or face legal consequences for allegedly lying under oath.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            197,
+            200,
+            201,
+            202,
+            207,
+            208,
+            209,
+            220,
+            221,
+            222,
+            235,
+            236,
+            237,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Warren’s questioning focuses on whether Huang’s earlier public statement about tracking chips was accurate.",
+          "evidence_segment_indices": [
+            17,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            44,
+            45,
+            46,
+            47
+          ],
+          "start_seconds": 28.32,
+          "end_seconds": 85.04
+        },
+        {
+          "point": "Kennedy questions Huang about espionage risks and whether a Chinese business associate should have prompted security concerns.",
+          "evidence_segment_indices": [
+            91,
+            94,
+            101,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            117,
+            118,
+            131,
+            133,
+            134,
+            135,
+            136,
+            138,
+            139,
+            140,
+            143
+          ],
+          "start_seconds": 178.239,
+          "end_seconds": 321.4
+        },
+        {
+          "point": "The presenters frame the hearing as unusually bipartisan and connect it to concerns about unequal accountability for billionaires.",
+          "evidence_segment_indices": [
+            75,
+            76,
+            77,
+            78,
+            85,
+            86,
+            87,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            367,
+            368,
+            369,
+            370,
+            377,
+            378
+          ],
+          "start_seconds": 145.92,
+          "end_seconds": 803.36
+        },
+        {
+          "point": "The discussion remains divided over whether political protection will preserve Huang’s position or whether further revelations could force consequences.",
+          "evidence_segment_indices": [
+            197,
+            198,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            220,
+            221,
+            222,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233
+          ],
+          "start_seconds": 426.0,
+          "end_seconds": 506.56
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "2e7b37cd3eadeb0381aa9af9d23ca133b5ca3f525b4e1196fab8aea2d3a6501c",
+      "transcript_captured_at": "2026-12-03T23:03:19.816771Z",
+      "summary_generated_at": "2026-12-03T23:08:48.408791Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains extensive caption defects, name errors, profanity redactions, fragmented speech, and overlapping segments.",
+        "The source is commentary about a hearing and does not independently document the hearing, allegations, laws, investigations, or reported events.",
+        "Several claims are presented as allegations, speculation, or predictions by the hosts rather than established facts.",
+        "The transcript does not provide complete context for the cited articles, testimony, political relationships, or export-control details.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "gjK-yzh-9xk",
+      "title": "CNN Explains TOTAL COLLAPSE Of JD Vance (Career Is Over) | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=gjK-yzh-9xk",
+      "published_at": "2026-12-03T21:00:17.000000Z",
+      "summary": "Kyle Kulinski argues that JD Vance’s apparent 2028 presidential soft launch was poorly timed and politically unconvincing. He portrays Vance as trying to present himself as an outsider while serving as vice president and remaining associated with the administration’s decisions. The episode highlights a CNN discussion claiming that Vance’s standing among potential Republican nominees fell from roughly 44% to 30%, while Marco Rubio rose from about 6% to 34% and moved ahead. Kulinski attributes this decline to Vance’s attempts to create distance from Donald Trump on foreign policy while retaining Trump’s support, arguing that Republican primary voters remain strongly aligned with both Trump and the Iran war. He also discusses the broader dilemma facing Republican candidates: close alignment may help in a primary but hurt in a general election, while separation may prevent primary success. The commentary concludes that Vance’s political prospects are severely weakened, though these assessments remain the creator’s interpretation of cited polling and political dynamics.",
+      "topics": [
+        "JD Vance’s 2028 prospects",
+        "Republican primary polling",
+        "Marco Rubio",
+        "Donald Trump’s influence",
+        "Campaign positioning"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A CNN-referenced poll showed JD Vance falling from about 44% to 30% among potential Republican nominees, while Marco Rubio rose to roughly 34% and moved ahead.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            72,
+            75,
+            76,
+            77,
+            143,
+            146,
+            147
+          ]
+        },
+        {
+          "claim": "The cited Republican voter polling reported 81% approval of Donald Trump and 76% support for the Iran war.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            224,
+            225,
+            226,
+            233,
+            234,
+            235,
+            254,
+            255
+          ]
+        },
+        {
+          "claim": "The episode states that Vance’s support was unusually weak compared with prior vice presidents seeking the presidency.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            155,
+            158,
+            164,
+            165,
+            166,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski criticizes Vance’s attempt to appear both independent of and aligned with the administration.",
+          "evidence_segment_indices": [
+            6,
+            8,
+            9,
+            16,
+            17,
+            90,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "start_seconds": 14.559,
+          "end_seconds": 215.28
+        },
+        {
+          "point": "The episode presents Vance’s polling decline and Rubio’s rise as evidence of weakened Republican-primary prospects.",
+          "evidence_segment_indices": [
+            69,
+            71,
+            72,
+            74,
+            75,
+            76,
+            77,
+            80,
+            85,
+            86,
+            87,
+            147,
+            148
+          ],
+          "start_seconds": 144.64,
+          "end_seconds": 314.24
+        },
+        {
+          "point": "Kulinski argues that distancing from Trump may alienate the Republican primary electorate.",
+          "evidence_segment_indices": [
+            216,
+            218,
+            225,
+            226,
+            233,
+            234,
+            237,
+            238,
+            243,
+            244,
+            245
+          ],
+          "start_seconds": 448.639,
+          "end_seconds": 494.72
+        },
+        {
+          "point": "The creator frames Republican candidates as caught between winning the primary through alignment and appealing to general-election voters through separation.",
+          "evidence_segment_indices": [
+            279,
+            281,
+            282,
+            283,
+            286,
+            287,
+            288,
+            289,
+            290
+          ],
+          "start_seconds": 558.08,
+          "end_seconds": 584.48
+        },
+        {
+          "point": "The closing assessment is that Vance’s path to the presidency is highly limited, according to Kulinski.",
+          "evidence_segment_indices": [
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338
+          ],
+          "start_seconds": 666.16,
+          "end_seconds": 693.6
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3dede038b51b99a483929b2b106123389edcc224defde3c9b3735e1726ed382d",
+      "transcript_captured_at": "2026-12-03T23:03:15.071012Z",
+      "summary_generated_at": "2026-12-03T23:08:23.578767Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is auto-generated and contains profanity redactions, transcription errors, and occasional unclear names or phrases.",
+        "Polling figures and historical comparisons are presented within the episode but are not independently verified here.",
+        "The source covers one commentator’s interpretation and a referenced CNN segment, not a complete account of the candidates’ prospects.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4239,910 +5099,6 @@
         "Captions contain transcription errors, including names, repeated words, and incomplete phrases.",
         "Several legal and factual assertions are presented by speakers as claims or interpretations rather than demonstrated findings.",
         "The source ends before any Senate action or presidential decision.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "Mdea5uKHAqw",
-      "title": "Democrats Will Literally Never Miss an Opportunity to Disappoint You",
-      "url": "https://www.youtube.com/watch?v=Mdea5uKHAqw",
-      "published_at": "2026-12-02T00:21:36.000000Z",
-      "summary": "Mike Figueredo argues that Senate Democrats’ reported 38–2 reelection of Chuck Schumer demonstrates, in his view, the party’s unwillingness to confront Donald Trump or meet progressive expectations. He criticizes the secret-ballot process, questions why senators supported Schumer without publicly disclosed concessions, and portrays Republicans’ reactions as evidence that Schumer is viewed as politically useful to them. The episode also cites a reported vote by 10 Democratic senators to confirm a Trump judicial nominee, presenting that action as another example of Democratic cooperation with Republican priorities. Figueredo broadens the critique to House leadership, committee assignments, permitting legislation, and Elizabeth Warren’s political record, while making numerous allegations and predictions about future elections and policy outcomes. Despite describing the political situation as bleak, he rejects disengagement and argues that socialists should organize within the Democratic Party rather than rely on third parties, which he considers structurally disadvantaged. The transcript contains substantial profanity, sarcasm, and caption errors, limiting independent interpretation.",
-      "topics": [
-        "Democratic leadership",
-        "Chuck Schumer",
-        "Progressive strategy",
-        "Judicial confirmations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Senate Democrats reelected Chuck Schumer as leader by a 38–2 vote.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            16,
-            17
-          ]
-        },
-        {
-          "claim": "Ten Democratic senators voted with Republicans to confirm Kyle Rearen to a lifetime federal district court position in Alaska.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269
-          ]
-        },
-        {
-          "claim": "The creator states that Schumer gave senators no assurances or promises in exchange for their votes.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Figueredo interprets Schumer’s reelection as evidence that Democrats will not meaningfully challenge Trump.",
-          "evidence_segment_indices": [
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            43,
-            44,
-            45,
-            46,
-            47
-          ],
-          "start_seconds": 16.88,
-          "end_seconds": 92.799
-        },
-        {
-          "point": "He argues that the secret ballot obscured some senators’ choices and calls for the remaining votes to be identified.",
-          "evidence_segment_indices": [
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105
-          ],
-          "start_seconds": 175.12,
-          "end_seconds": 205.36
-        },
-        {
-          "point": "He presents Democratic support for a Trump judicial nominee as another example of cooperation that disappoints voters.",
-          "evidence_segment_indices": [
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287
-          ],
-          "start_seconds": 506.96,
-          "end_seconds": 573.36
-        },
-        {
-          "point": "Despite his criticism, he advocates continued organizing within the Democratic Party and rejects political disengagement.",
-          "evidence_segment_indices": [
-            431,
-            432,
-            433,
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            448,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463
-          ],
-          "start_seconds": 849.279,
-          "end_seconds": 913.92
-        },
-        {
-          "point": "He attributes repeated Democratic failures to corporate control and predicts future electoral disappointments.",
-          "evidence_segment_indices": [
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311,
-            312,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326
-          ],
-          "start_seconds": 602.24,
-          "end_seconds": 649.839
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "6556968d1fa46716c2cc1310c3b68449d75d61fdd82bc73a0f259434c826a79c",
-      "transcript_captured_at": "2026-12-02T01:03:13.138475Z",
-      "summary_generated_at": "2026-12-02T01:08:25.921763Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "Automatic captions contain numerous apparent transcription errors, including names, offices, and policy references.",
-        "The source presents opinions, allegations, sarcasm, and predictions alongside reported events; the transcript alone does not establish their accuracy.",
-        "Several cited names and political details are difficult to identify confidently because of caption defects.",
-        "Coverage is limited to the creator’s account and selected quoted remarks, without corroborating sources or opposing perspectives.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "qn1dwsH-3cc",
-      "title": "Israel D*ck Suckers Are Getting Desperate | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=qn1dwsH-3cc",
-      "published_at": "2026-12-02T00:20:06.000000Z",
-      "summary": "Kyle Kulinski argues that supporters of the U.S.-Israel relationship are increasingly defending it through economic, security, and employment claims. He contrasts Mike Huckabee’s stated view that the partnership benefits American interests with his own contention that U.S. assistance is often effectively subsidized and that jobs should not justify continued military support. Kulinski then discusses claims about West Bank settlement expansion, alleged torture and mistreatment of Palestinian detainees, settler violence, and reported Israeli use of a Palestinian civilian as a human shield. He presents casualty figures attributed to Gaza health authorities and argues that the reported humanitarian toll contradicts descriptions of an ongoing ceasefire. The episode also alleges efforts to suppress criticism of Israel and asserts that public opinion, particularly among younger and Democratic Americans, is shifting against the relationship. The transcript is highly polemical, includes severe historical comparisons and profanity, and presents many cited reports and statistics without enough underlying documentation to independently assess them.",
-      "topics": [
-        "U.S.-Israel relations",
-        "Military aid and defense jobs",
-        "Gaza casualties and humanitarian conditions",
-        "West Bank settlements and alleged abuses",
-        "Public opinion and media criticism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Mike Huckabee said the U.S.-Israel partnership serves American interests through technology, arms purchases, jobs, and security considerations.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
-          ]
-        },
-        {
-          "claim": "Reports cited in the episode described Israeli use of a Palestinian civilian as a human shield during operations in Gaza.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            212,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            227,
-            228,
-            229,
-            230,
-            242,
-            243
-          ]
-        },
-        {
-          "claim": "Gaza Health Ministry figures cited in the episode reported deaths and injuries during the ceasefire and a larger cumulative toll since October 2023.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198
-          ]
-        },
-        {
-          "claim": "The episode cites reports of West Bank settlement construction, settler attacks, and alleged torture or abuse of Palestinian prisoners.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130
-          ]
-        },
-        {
-          "claim": "The episode asserts that public opinion is shifting away from Israel and that criticism is being suppressed through media and political influence.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski disputes the claim that Israel simply purchases U.S. weapons, emphasizing subsidies and American production involved in missile-defense systems.",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45
-          ],
-          "start_seconds": 64.239,
-          "end_seconds": 91.52
-        },
-        {
-          "point": "He criticizes employment-based defenses of military policy and compares them with arguments about preserving administrative jobs in health care.",
-          "evidence_segment_indices": [
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78
-          ],
-          "start_seconds": 107.36,
-          "end_seconds": 163.599
-        },
-        {
-          "point": "He presents allegations of continuing Palestinian civilian deaths, displacement, and shortages despite the described ceasefire.",
-          "evidence_segment_indices": [
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186
-          ],
-          "start_seconds": 342.639,
-          "end_seconds": 385.919
-        },
-        {
-          "point": "The episode concludes that Israel’s international and domestic political support is weakening, while opponents are attempting damage control.",
-          "evidence_segment_indices": [
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304
-          ],
-          "start_seconds": 559.2,
-          "end_seconds": 613.839
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "de823064903e3cb65145b7875995a431be963f19f66d964e4c8be3bba7d85b8a",
-      "transcript_captured_at": "2026-12-02T01:33:31.964336Z",
-      "summary_generated_at": "2026-12-02T01:39:12.564373Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is automatically captioned and contains substantial garbling, profanity redactions, name errors, and overlapping segments.",
-        "Many statistics and allegations are attributed to cited outlets or officials, but the underlying reports are not included here.",
-        "The episode’s strong rhetoric and historical analogies reflect the creator’s commentary and should not be treated as independently established findings.",
-        "Several references are ambiguous, including dates, publication names, and descriptions of legal or political actions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "fnR8JLyN7cs",
-      "title": "The T*rrorist President On Trial For Crimes Against Humanity | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=fnR8JLyN7cs",
-      "published_at": "2026-12-01T23:50:37.000000Z",
-      "summary": "Kyle Kulinski argues that Rodrigo Duterte’s presidency was defined by a violent anti-drug campaign, drawing on a BBC report and a video essay presented in the episode. The discussion describes allegations that police and vigilantes killed suspected drug users and dealers, with reported totals ranging from approximately 6,600 police-recorded deaths to more than 30,000 in human-rights estimates. It also recounts claims involving extrajudicial executions, pressure on critics, online propaganda, and Duterte’s political alliance with Ferdinand Marcos Jr. The episode then interprets Duterte’s arrest and International Criminal Court proceedings as evidence of selective international accountability, arguing that geopolitical alignment with China—not only alleged abuses—helped motivate the Marcos government’s actions. Kulinski extends the comparison to alleged U.S. attacks on suspected drug boats and suggests the Duterte case could establish a legal precedent affecting Donald Trump. The material is commentary built from quoted or summarized secondary sources; the transcript alone does not establish the accuracy of the allegations, casualty figures, legal status, or geopolitical interpretation.",
-      "topics": [
-        "Duterte’s anti-drug campaign",
-        "Extrajudicial-killing allegations",
-        "Political propaganda and populism",
-        "International Criminal Court proceedings",
-        "Geopolitical accountability"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Police-recorded deaths were approximately 6,600, while human-rights estimates exceeded 30,000.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            165,
-            166,
-            167
-          ]
-        },
-        {
-          "claim": "The International Criminal Court found reasonable grounds to believe Duterte headed a vigilante death squad and is pursuing related proceedings.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            368,
-            369,
-            379,
-            380
-          ]
-        },
-        {
-          "claim": "Duterte’s arrest was primarily driven by his alignment with China and Marcos’s closer alignment with the United States.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            380,
-            381,
-            382,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392
-          ]
-        },
-        {
-          "claim": "The alleged legal precedent could be used against Donald Trump over attacks on suspected drug boats.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            418,
-            419,
-            420,
-            422,
-            423,
-            424
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents Duterte as a leader who publicly endorsed lethal action against alleged drug offenders.",
-          "evidence_segment_indices": [
-            8,
-            9,
-            10,
-            11,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            69,
-            70,
-            71,
-            72,
-            79,
-            80,
-            81,
-            82
-          ],
-          "start_seconds": 21.92,
-          "end_seconds": 218.319
-        },
-        {
-          "point": "The featured account links the drug war to poor and otherwise vulnerable victims, disputed police narratives, and alleged executions.",
-          "evidence_segment_indices": [
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            216,
-            217,
-            218,
-            219
-          ],
-          "start_seconds": 435.52,
-          "end_seconds": 555.279
-        },
-        {
-          "point": "The episode describes a coordinated online operation intended to shape public opinion and intimidate critics.",
-          "evidence_segment_indices": [
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            287,
-            288,
-            289,
-            290
-          ],
-          "start_seconds": 597.839,
-          "end_seconds": 702.399
-        },
-        {
-          "point": "It portrays Duterte’s alliance with Marcos Jr. as a pragmatic partnership that later fractured.",
-          "evidence_segment_indices": [
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            350,
-            351,
-            352,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363
-          ],
-          "start_seconds": 791.36,
-          "end_seconds": 849.92
-        },
-        {
-          "point": "Kulinski compares Duterte’s conduct and possible accountability with actions he attributes to the Trump administration.",
-          "evidence_segment_indices": [
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            418,
-            419,
-            420,
-            422,
-            423,
-            424,
-            425,
-            426,
-            427,
-            428,
-            429
-          ],
-          "start_seconds": 934.399,
-          "end_seconds": 1012.48
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "e3e7df402a04d38e5005600c1c5cb9c1224540fc4f3fad3112c0ab736834d671",
-      "transcript_captured_at": "2026-12-02T01:33:23.785064Z",
-      "summary_generated_at": "2026-12-02T01:38:47.314385Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript mixes Kulinski’s commentary with excerpts from BBC and another video, so speaker attribution is sometimes unclear.",
-        "Several captions contain transcription errors, profanity placeholders, truncated sentences, and apparent name or word distortions.",
-        "Casualty estimates, legal proceedings, alleged state practices, and the geopolitical explanation are presented as source claims and require independent verification.",
-        "The excerpt provides limited context about the ICC case’s procedural status and does not establish any final judgment.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "9n3VMhWh4z0",
-      "title": "Joe Rogan DOGPILED For Backing Away From Trump | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=9n3VMhWh4z0",
-      "published_at": "2026-12-01T23:20:54.000000Z",
-      "summary": "Kyle Kulinski argues that Joe Rogan is trying to distance himself from Donald Trump after previously supporting and endorsing him, but remains politically aligned with Trump and disproportionately critical of Democrats. Kulinski contrasts Rogan’s recent commentary about Republican losses, broken promises, rising prices, and voter backlash with Rogan’s earlier support, saying this amounts to evasive backtracking rather than an apology or full accounting. He also revisits allegations about Trump’s first-term conduct, including ties to industries, foreign-government income, military actions, and policy reversals, presenting these as reasons Rogan should have opposed Trump earlier. The episode further criticizes Rogan’s comments about Texas politics and marijuana policy, portraying his positions as uninformed and contradictory. Kulinski concludes that Rogan’s influence and cultural relevance may be declining because audiences are rejecting what he describes as inconsistent attempts to separate Rogan from the political movement he helped popularize. The transcript is a partisan commentary and includes clips, reactions, profanity, and claims not independently substantiated here.",
-      "topics": [
-        "Joe Rogan and Trump",
-        "Political backtracking",
-        "Republican electoral losses",
-        "Texas politics and marijuana",
-        "Trump-era allegations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Rogan endorsed Trump and is now attempting to distance himself from that support.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            18,
-            21,
-            35,
-            129,
-            262,
-            266
-          ]
-        },
-        {
-          "claim": "Trump accepted substantial money or benefits from industries and foreign governments, and changed or ended related policies.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            133,
-            145,
-            149,
-            204,
-            220,
-            225
-          ]
-        },
-        {
-          "claim": "Trump’s first-term record included increased military activity and actions involving Iraq, Afghanistan, Syria, Somalia, Iran, and Yemen.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            162,
-            169,
-            182,
-            190
-          ]
-        },
-        {
-          "claim": "Rogan’s cultural relevance and podcast standing are declining despite continued large audiences.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            433,
-            438,
-            441,
-            472
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames Rogan’s recent moderation claims as backpedaling rather than accountability.",
-          "evidence_segment_indices": [
-            31,
-            35,
-            36,
-            106,
-            115
-          ],
-          "start_seconds": 67.84,
-          "end_seconds": 223.2
-        },
-        {
-          "point": "A featured Rogan clip says voters should remove leaders who break promises, create chaos, or fail to deliver.",
-          "evidence_segment_indices": [
-            62,
-            73,
-            76,
-            98,
-            105
-          ],
-          "start_seconds": 125.2,
-          "end_seconds": 200.56
-        },
-        {
-          "point": "Kulinski says Rogan remains more hostile toward Democrats than Republicans while defending Trump on some issues.",
-          "evidence_segment_indices": [
-            24,
-            26,
-            27,
-            453,
-            456
-          ],
-          "start_seconds": 50.8,
-          "end_seconds": 883.6
-        },
-        {
-          "point": "The episode criticizes Rogan’s interpretation of Texas’s political shift and marijuana policy.",
-          "evidence_segment_indices": [
-            338,
-            351,
-            362,
-            388,
-            418
-          ],
-          "start_seconds": 654.56,
-          "end_seconds": 810.0
-        },
-        {
-          "point": "Kulinski argues Rogan helped create or sustain MAGA’s influence and cannot easily disown that role.",
-          "evidence_segment_indices": [
-            245,
-            247,
-            263,
-            268
-          ],
-          "start_seconds": 487.68,
-          "end_seconds": 535.36
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "fc5ca86add2d6c38e0c52c52a484dd6215fcc3bf80f396e84a719fbb8c552558",
-      "transcript_captured_at": "2026-12-02T01:33:15.074393Z",
-      "summary_generated_at": "2026-12-02T01:38:23.984389Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains automatic-caption defects, profanity redactions, malformed words, and speaker-attribution ambiguity.",
-        "Many political and historical assertions are presented by Kulinski or quoted speakers without supporting documentation in the source.",
-        "The episode’s claims about elections, polling, policy outcomes, finances, and cultural relevance require independent verification.",
-        "The source captures commentary and selected clips rather than a complete record of the speakers’ views.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
