@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T16:42:00.715020Z",
+  "generated_at": "2026-12-03T17:12:00.748629Z",
   "reporting_window": {
-    "start": "2026-11-26T16:42:00.715020Z",
-    "end": "2026-12-03T16:42:00.715020Z"
+    "start": "2026-11-26T17:12:00.748629Z",
+    "end": "2026-12-03T17:12:00.748629Z"
   },
   "episodes": [
     {
@@ -206,6 +206,151 @@
         "Several names and company names appear inconsistently transcribed in the captions, including Huang or Hong and Nvidia-related entities.",
         "The supplied material previews testimony and cites reported statements, so the full congressional record and later developments are not included.",
         "Some quoted exchanges are captioned incompletely or with disfluencies, limiting confidence in exact wording.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "09VAYesadFM",
+      "title": "61 Democrats Join the GOP to Kneecap Their OWN AGENDA by Passing BAAJA",
+      "url": "https://www.youtube.com/watch?v=09VAYesadFM",
+      "published_at": "2026-12-03T14:59:59.000000Z",
+      "summary": "The creator argues that the American Affordability and Jobs Act (BAAJA) represents a major environmental and democratic setback, enabled by 46 House Democrats and 15 Senate Democrats who voted with Republicans. He says the legislation narrows environmental and historic-preservation reviews, limits court challenges, accelerates energy and data-center projects, and could expose taxpayers to damages when projects are delayed. The episode acknowledges that supporters present BAAJA as beneficial for labor, renewable energy, grid expansion, and electricity affordability, but contends those gains are outweighed by risks to clean water, tribal sovereignty, endangered species, and community control. The creator also criticizes the bill’s bipartisan branding and argues that “abundance” and deregulation provide ideological cover for corporate interests. He cites projected electricity savings of 3–5% by 2040 while emphasizing that the estimate is uncertain. The episode concludes that Democratic leadership failed to prevent defections and that corporate influence has made elections less capable of changing policy.",
+      "topics": [
+        "BAAJA legislation",
+        "Environmental regulation",
+        "Democratic congressional votes",
+        "Corporate influence",
+        "Electricity affordability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The legislation narrows environmental and historic-preservation reviews, restricts lawsuits, and limits courts’ ability to halt projects.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            295,
+            304,
+            319,
+            320,
+            321
+          ]
+        },
+        {
+          "claim": "BAAJA could allow developers to recover substantial construction costs from taxpayers when projects face delays or denials.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            54,
+            55,
+            56,
+            58,
+            329,
+            330
+          ]
+        },
+        {
+          "claim": "The bill could reduce electricity costs by approximately 3–5% by 2040, though the estimate is uncertain.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            365,
+            366,
+            367,
+            368,
+            389,
+            390
+          ]
+        },
+        {
+          "claim": "Forty-six House Democrats and 15 Senate Democrats voted for the legislation.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            15,
+            16,
+            29,
+            30
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames Democratic support for BAAJA as decisive to its passage and criticizes party leadership for failing to prevent defections.",
+          "evidence_segment_indices": [
+            12,
+            13,
+            14,
+            456,
+            457
+          ],
+          "start_seconds": 32.079,
+          "end_seconds": 960.079
+        },
+        {
+          "point": "The episode says BAAJA would speed development of fossil-fuel, renewable-energy, and data-center projects while weakening environmental oversight.",
+          "evidence_segment_indices": [
+            42,
+            43,
+            44,
+            65,
+            67,
+            157
+          ],
+          "start_seconds": 95.2,
+          "end_seconds": 344.4
+        },
+        {
+          "point": "Supporters’ stated benefits include grid expansion, higher data-center electricity charges, renewable deployment, and possible lower electricity costs.",
+          "evidence_segment_indices": [
+            359,
+            360,
+            362,
+            363,
+            366,
+            367
+          ],
+          "start_seconds": 743.04,
+          "end_seconds": 762.8
+        },
+        {
+          "point": "The creator argues that bipartisan and “abundance” rhetoric disguises a deregulatory agenda favoring corporations.",
+          "evidence_segment_indices": [
+            178,
+            179,
+            185,
+            186,
+            257,
+            258,
+            267
+          ],
+          "start_seconds": 382.72,
+          "end_seconds": 570.24
+        },
+        {
+          "point": "The episode presents the bill as evidence that corporate power limits the practical effect of electoral change.",
+          "evidence_segment_indices": [
+            495,
+            496,
+            514,
+            516,
+            520
+          ],
+          "start_seconds": 1034.88,
+          "end_seconds": 1087.76
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "5b815fdb8ef0b457a8c64d679e5482e5b0ad3d5234de461a01eb43056c8d7897",
+      "transcript_captured_at": "2026-12-03T17:03:16.086115Z",
+      "summary_generated_at": "2026-12-03T17:08:26.212495Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied transcript and does not independently verify the bill’s contents, vote counts, cited analyses, or political claims.",
+        "Several names and terms appear mistranscribed in the captions, including some legislators and commentators.",
+        "The transcript contains strongly evaluative language and predictions from the creator; those views are reported as opinions rather than established facts.",
+        "The cited electricity-cost modeling is described as uncertain in the source itself.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4734,240 +4879,6 @@
         "Polling, prediction-market figures, historical comparisons, and candidate voting-record descriptions are presented without methodology or source documents in the transcript.",
         "Many candidate assessments are Kulinski’s opinions and forecasts, not neutral measurements or confirmed campaign plans.",
         "The episode is source-only coverage and does not establish whether discussed candidates will run or how the field will develop.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "yI2c-o7p7AQ",
-      "title": "‘WE’LL COLLAPSE THE ECONOMY’: Iran Issues FATAL WARNING You Have To See To Believe | Kyle Kulinski",
-      "url": "https://www.youtube.com/watch?v=yI2c-o7p7AQ",
-      "published_at": "2026-12-01T21:16:19.000000Z",
-      "summary": "The creator argues that escalating US-Iranian confrontations around the Strait of Hormuz could develop into a broader war with severe economic consequences. He cites reported US claims that an Iranian unmanned vessel was preparing to lay mines, alongside Iranian reports that a US drone struck a fishing boat, while noting that it is unclear whether the accounts describe the same incident. The episode also presents claims of continuing attacks on shipping, US efforts to move or seize oil tankers, and recent missile and airstrike exchanges. A quoted Iranian official warns that a new US attack could prompt strikes on regional American economic targets, artificial-intelligence data centers, and other infrastructure, producing a prolonged conflict and major market disruption. The creator interprets these warnings as evidence that Iran retains options beyond direct military retaliation, including attacks on energy and communications infrastructure. He criticizes US and Israeli policy, questions the justification for the conflict, and urges de-escalation. The material consists largely of commentary and attributed reports rather than independently established evidence.",
-      "topics": [
-        "US-Iran tensions",
-        "Strait of Hormuz shipping",
-        "Economic escalation risks",
-        "Military strikes and retaliation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "US Central Command said it destroyed an Iranian unmanned surface vessel that was attempting to lay mines in the Strait of Hormuz.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            30,
-            31,
-            32,
-            33,
-            34
-          ]
-        },
-        {
-          "claim": "Iranian authorities reported that a US drone struck a fishing boat off southern Iran, killing or injuring occupants and leaving its owner missing.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            36,
-            37,
-            38,
-            39,
-            40,
-            41
-          ]
-        },
-        {
-          "claim": "Iran launched its largest recorded barrage of anti-ship missiles, hit several ships, and was met by multiple US airstrikes.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            98,
-            99,
-            100
-          ]
-        },
-        {
-          "claim": "An Iranian official warned that a new US war could target American economic assets, AI data centers, and regional infrastructure, causing an economic crisis worse than 1929.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129
-          ]
-        },
-        {
-          "claim": "US and Israeli forces previously attacked Iran after Iran offered nuclear concessions and international inspections.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231,
-            232
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode frames reported incidents involving a suspected mine-laying vessel and a fishing boat as signs of dangerous escalation, while acknowledging uncertainty about whether they were connected.",
-          "evidence_segment_indices": [
-            30,
-            31,
-            32,
-            33,
-            34,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44
-          ],
-          "start_seconds": 64.72,
-          "end_seconds": 99.52
-        },
-        {
-          "point": "The creator describes competing efforts to restrict or maintain shipping through the Strait of Hormuz and links them to oil prices and broader economic pressure.",
-          "evidence_segment_indices": [
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            67,
-            68,
-            69,
-            70
-          ],
-          "start_seconds": 96.56,
-          "end_seconds": 152.0
-        },
-        {
-          "point": "A quoted Iranian official threatens attacks on US economic targets and predicts prolonged conflict and severe market consequences if Washington attacks again.",
-          "evidence_segment_indices": [
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135
-          ],
-          "start_seconds": 245.519,
-          "end_seconds": 299.44
-        },
-        {
-          "point": "The creator argues that Iran could retaliate against energy, communications, and other infrastructure, and concludes by calling for the US to heed the warning.",
-          "evidence_segment_indices": [
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            248,
-            249,
-            250,
-            251
-          ],
-          "start_seconds": 335.28,
-          "end_seconds": 544.8
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "6b0ced291fc66338d7d311e20e14259e9da4bef8a93694ae3aa8fb65fb73a67b",
-      "transcript_captured_at": "2026-12-01T23:33:12.629695Z",
-      "summary_generated_at": "2026-12-01T23:38:27.201836Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, profanity redactions, duplicated phrasing, and apparent transcription errors.",
-        "The source does not independently establish the reported military incidents, casualty figures, shipping activity, or economic effects.",
-        "It is unclear whether the US and Iranian accounts of the unmanned vessel and fishing boat concern the same event.",
-        "The overview reflects one commentator’s framing and quoted reports, with limited source-only coverage of the wider conflict.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
