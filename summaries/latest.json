@@ -1,11 +1,277 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T17:12:00.748629Z",
+  "generated_at": "2026-12-03T18:42:00.711331Z",
   "reporting_window": {
-    "start": "2026-11-26T17:12:00.748629Z",
-    "end": "2026-12-03T17:12:00.748629Z"
+    "start": "2026-11-26T18:42:00.711331Z",
+    "end": "2026-12-03T18:42:00.711331Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "6Vc5Af2ek54",
+      "title": "‘National Security EMERGENCY’ — Trump MELTS DOWN as Jensen Huang THROWS White House UNDER THE BUS",
+      "url": "https://www.youtube.com/watch?v=6Vc5Af2ek54",
+      "published_at": "2026-12-03T17:24:50.000000Z",
+      "summary": "Aaron Parnas presents a commentary-driven account of a Senate hearing involving Nvidia CEO Jensen Huang, framing it as a major national-security confrontation and arguing that Huang’s testimony places pressure on the White House. The episode highlights Huang’s acknowledgment that computers containing Nvidia chips are being smuggled into China, while he maintains that Nvidia’s investigation did not establish that Mega Speed diverted chips. Senator Elizabeth Warren challenges Huang’s earlier public statements, questions Nvidia’s export-license representations, and alleges that he misled the public, investors, and the government; Huang disputes that characterization and says his statements were truthful. Other senators question whether President Trump and Vice President Vance provided relevant briefings or offered assistance, and they raise potential conflicts involving administration-linked investments. The hearing also covers Huang’s past relationship with a senior employee and whether Nvidia adequately assessed security risks connected to a major Chinese customer. The account relies on selected hearing excerpts and Parnas’s interpretation, with several allegations unresolved in the supplied transcript.",
+      "topics": [
+        "Senate hearing testimony",
+        "Nvidia chip diversion",
+        "China export controls",
+        "White House briefings",
+        "Corporate security and conflicts"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Huang testified that computers containing Nvidia chips were being smuggled into China, while maintaining that Mega Speed had not diverted chips there.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            76,
+            77,
+            78,
+            79,
+            84,
+            85,
+            86,
+            215,
+            216,
+            217
+          ]
+        },
+        {
+          "claim": "Warren alleged that Huang’s public statements and export-license representations misled the public, investors, or the federal government.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            191,
+            192,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263
+          ]
+        },
+        {
+          "claim": "The testimony indicated that Huang had not received a federal defensive briefing concerning allegations involving a person connected to the matter.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            322,
+            323,
+            324,
+            325,
+            328,
+            329,
+            330,
+            331,
+            332,
+            340,
+            341,
+            342,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            362
+          ]
+        },
+        {
+          "claim": "Huang testified that Vice President Vance offered access to the administration and possible assurances regarding Huang’s return as Nvidia CEO.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            373,
+            374,
+            375,
+            376,
+            377,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            394,
+            395
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the hearing as a national-security emergency and emphasizes bipartisan scrutiny of Huang.",
+          "evidence_segment_indices": [
+            0,
+            3,
+            4,
+            5,
+            14,
+            15,
+            16,
+            35,
+            36,
+            37
+          ],
+          "start_seconds": 0.4,
+          "end_seconds": 87.119
+        },
+        {
+          "point": "Huang described a complicated supply chain and acknowledged suspected smuggling, but denied that his earlier statements were lies.",
+          "evidence_segment_indices": [
+            84,
+            85,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            215,
+            216,
+            217,
+            231,
+            232,
+            246
+          ],
+          "start_seconds": 188.48,
+          "end_seconds": 610.56
+        },
+        {
+          "point": "Warren pressed Huang about prior statements, export applications, and Nvidia’s dealings involving China.",
+          "evidence_segment_indices": [
+            159,
+            160,
+            161,
+            162,
+            167,
+            168,
+            169,
+            194,
+            195,
+            196,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            257,
+            258,
+            259
+          ],
+          "start_seconds": 367.759,
+          "end_seconds": 641.44
+        },
+        {
+          "point": "Senators questioned whether senior administration officials withheld information, offered assistance, or had financial interests connected to Nvidia.",
+          "evidence_segment_indices": [
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            353,
+            354,
+            355,
+            356,
+            357,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            393,
+            400,
+            401,
+            412,
+            421
+          ],
+          "start_seconds": 817.44,
+          "end_seconds": 1014.56
+        },
+        {
+          "point": "The hearing also examined Huang’s workplace relationship and whether Nvidia recognized security risks involving a Chinese customer.",
+          "evidence_segment_indices": [
+            440,
+            441,
+            442,
+            443,
+            445,
+            446,
+            460,
+            461,
+            468,
+            469,
+            470,
+            471,
+            479,
+            480,
+            481,
+            482,
+            483,
+            485,
+            488,
+            489,
+            490,
+            493,
+            494,
+            528
+          ],
+          "start_seconds": 1054.4,
+          "end_seconds": 1305.679
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b1a9c0b62cb3bfb45b1d024d28ab785a7efb85fc64033e194f81fd0d307762f9",
+      "transcript_captured_at": "2026-12-03T18:33:15.652460Z",
+      "summary_generated_at": "2026-12-03T18:38:29.635271Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains inconsistent names, including variants of Huang, Wong, Hong, and Wang, and some committee-member names are unclear.",
+        "Several captions are fragmented or overlapping, making speaker attribution and exact wording uncertain.",
+        "The episode provides selected testimony and commentary only; the underlying hearing record, documents, and allegations are not independently verified here.",
+        "Some allegations are presented by senators or Parnas without a recorded resolution in the supplied material.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4696,189 +4962,6 @@
         "Captions contain apparent transcription defects and inconsistent renderings of USAID, including “USAD” and “USID.”",
         "Several reported figures and allegations are attributed to unnamed or briefly identified sources and require verification.",
         "The transcript gives limited context for the arrest video, Cuba planning report, space-weapons claim, and flooding report.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ivD72fb6M74",
-      "title": "‘NO SHOT’: Kyle Ranks 2028 Dem Candidates For President | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ivD72fb6M74",
-      "published_at": "2026-12-01T21:52:25.000000Z",
-      "summary": "Kyle Kulinski presents his analysis of a prospective 2028 Democratic presidential field, describing it as unusually open and arguing that dissatisfaction among Democrats could favor candidates offering something new. He reviews Kamala Harris and Pete Buttigieg as experienced contenders, emphasizing Harris’s reported national lead and support among Black Democrats while questioning whether her early advantage will last. He portrays Gavin Newsom and Josh Shapiro as strong in their home states but vulnerable nationally, particularly over perceived ideological positioning. Kulinski considers Alexandria Ocasio-Cortez and Jon Ossoff the strongest currently discussed “young gun” options, while suggesting an unknown outsider could ultimately reshape the race. He praises Ossoff’s political style but criticizes positions he attributes to Ossoff’s voting record. The episode also cites favorable Democratic general-election indicators and concludes with Kulinski’s personal preference for an outsider, especially a potential Abdul or Jon Stewart candidacy. These are commentary, forecasts, and source-reported polling claims rather than established outcomes.",
-      "topics": [
-        "2028 Democratic primary",
-        "Candidate rankings",
-        "Early polling",
-        "Political strategy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The cited polling shows Kamala Harris leading nationally at 18%, with 99% name recognition and 37% support among Black Democrats.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            58,
-            59,
-            60,
-            61,
-            65,
-            66,
-            167,
-            168,
-            169
-          ]
-        },
-        {
-          "claim": "The cited polling shows Gavin Newsom at 61% among California Democrats and Josh Shapiro at 62% among Pennsylvania Democrats, while Shapiro has 37% positive and 20% negative national ratings.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            304,
-            305,
-            306,
-            307,
-            326,
-            327,
-            331,
-            332,
-            475,
-            477,
-            478,
-            479
-          ]
-        },
-        {
-          "claim": "The episode attributes specific positions and votes on healthcare, immigration, surveillance, Palestine, and Israel to Jon Ossoff.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            717,
-            718,
-            719,
-            720,
-            721,
-            722,
-            723,
-            724,
-            725,
-            726
-          ]
-        },
-        {
-          "claim": "The episode cites a 66% prediction-market chance for Democrats to win the general election and a 15-point generic-Democrat advantage.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            791,
-            792,
-            793,
-            794,
-            799,
-            800,
-            801,
-            802,
-            803
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski says the field is unusually fragmented, with multiple Democrats having led national primary polling.",
-          "evidence_segment_indices": [
-            23,
-            24,
-            25,
-            757,
-            758,
-            759,
-            760,
-            761
-          ],
-          "start_seconds": 45.36,
-          "end_seconds": 1385.36
-        },
-        {
-          "point": "He argues that Harris’s early lead matters but may prove durable or illusory, citing historical examples and uncertainty about her candidacy.",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            100,
-            110,
-            111,
-            112,
-            143,
-            144,
-            145,
-            147,
-            158,
-            159,
-            160
-          ],
-          "start_seconds": 181.92,
-          "end_seconds": 306.16
-        },
-        {
-          "point": "He views home-state support as important for Newsom and Shapiro but insufficient for national viability.",
-          "evidence_segment_indices": [
-            297,
-            300,
-            304,
-            307,
-            315,
-            316,
-            326,
-            327,
-            447,
-            448,
-            449,
-            468,
-            469,
-            470
-          ],
-          "start_seconds": 541.519,
-          "end_seconds": 868.0
-        },
-        {
-          "point": "Kulinski ranks AOC and Ossoff highly while leaving room for an untested outsider to emerge.",
-          "evidence_segment_indices": [
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            510,
-            511,
-            543,
-            544,
-            545,
-            899,
-            900,
-            909,
-            910,
-            911,
-            912
-          ],
-          "start_seconds": 917.36,
-          "end_seconds": 1673.12
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "78a62ea4213e901d91da31eb4819567b840aa3f62b7e7b5cc779cc783cbcca48",
-      "transcript_captured_at": "2026-12-01T23:33:18.040216Z",
-      "summary_generated_at": "2026-12-01T23:38:48.618873Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains frequent captioning errors and garbled names, including references rendered as “John Oaf,” “Abdul,” and “Assaf.”",
-        "Polling, prediction-market figures, historical comparisons, and candidate voting-record descriptions are presented without methodology or source documents in the transcript.",
-        "Many candidate assessments are Kulinski’s opinions and forecasts, not neutral measurements or confirmed campaign plans.",
-        "The episode is source-only coverage and does not establish whether discussed candidates will run or how the field will develop.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
