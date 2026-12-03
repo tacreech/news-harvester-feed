@@ -1,11 +1,236 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T21:12:00.615000Z",
+  "generated_at": "2026-12-03T22:12:00.618343Z",
   "reporting_window": {
-    "start": "2026-11-26T21:12:00.615000Z",
-    "end": "2026-12-03T21:12:00.615000Z"
+    "start": "2026-11-26T22:12:00.618343Z",
+    "end": "2026-12-03T22:12:00.618343Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "tMzIEPdRzi8",
+      "title": "🚨 Congress BLOWS DOOR OPEN on Trump, China, and NVIDIA—a WATERSHED Moment is HERE!!",
+      "url": "https://www.youtube.com/watch?v=tMzIEPdRzi8",
+      "published_at": "2026-12-03T21:19:43.000000Z",
+      "summary": "The creator presents a congressional hearing involving Nvidia CEO Jensen Huang as a potential national-security and oversight controversy, while emphasizing that the episode’s allegations remain matters for investigation. He says senators questioned whether Nvidia chips were diverted to China, whether company disclosures about Singapore sales were adequate, and whether Huang reported a relationship relevant to his security clearance. The creator highlights bipartisan skepticism, including calls for testimony from senior administration officials, Nvidia board members, and Commerce Secretary Howard Lutnick. He also relays allegations that officials delayed or blocked export-control investigations and that President Trump influenced Huang’s return as CEO and negotiated terms related to chip sales. Huang, as presented in the captions, attributed diversion concerns to supply-chain leakages, defended Nvidia’s disclosures, and said lawyers advised him that the relationship did not require reporting. The episode concludes by framing subpoenas, documents, financial records, and additional hearings as the means to determine what happened and who knew what.",
+      "topics": [
+        "Nvidia and China chip controls",
+        "Congressional oversight",
+        "National-security allegations",
+        "Corporate disclosures",
+        "Trump administration accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Nvidia chips were smuggled or diverted to China, potentially through Singapore-linked intermediaries.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            7,
+            8,
+            120,
+            121,
+            122,
+            123,
+            124,
+            304,
+            305,
+            306,
+            307,
+            308,
+            570,
+            571,
+            578,
+            579,
+            580,
+            581
+          ]
+        },
+        {
+          "claim": "Trump administration officials allegedly delayed or blocked investigations into suspected Nvidia-chip exports to China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            183,
+            184,
+            185,
+            186,
+            187,
+            195,
+            196,
+            197,
+            198,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            467,
+            468,
+            469,
+            470,
+            471,
+            472
+          ]
+        },
+        {
+          "claim": "President Trump personally intervened in Huang’s return as Nvidia CEO and negotiated a government-related arrangement concerning H200 chip sales.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            421,
+            422,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444
+          ]
+        },
+        {
+          "claim": "Nvidia may have misled investors by changing or reducing disclosure of Singapore-related revenue while chip-diversion concerns were emerging.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534,
+            535,
+            536,
+            537,
+            550,
+            551,
+            552,
+            560,
+            561,
+            562,
+            568,
+            569,
+            572,
+            573,
+            574
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Senators from both parties questioned Huang’s credibility, supply-chain oversight, and relationship with a woman described in the episode as a suspected Chinese intelligence asset.",
+          "evidence_segment_indices": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            284,
+            285,
+            286,
+            287
+          ],
+          "start_seconds": 326.96,
+          "end_seconds": 754.8
+        },
+        {
+          "point": "Huang said he believed chips had been smuggled through supply-chain leakages and said attorneys advised him not to report the relationship on clearance forms.",
+          "evidence_segment_indices": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            263,
+            264,
+            265,
+            266,
+            267,
+            273
+          ],
+          "start_seconds": 308.16,
+          "end_seconds": 725.519
+        },
+        {
+          "point": "The episode says committees may seek testimony from Lutnick, Bessent, Rubio, Nvidia board members, and other witnesses, with a Lutnick subpoena reportedly approved by voice vote.",
+          "evidence_segment_indices": [
+            29,
+            30,
+            31,
+            32,
+            40,
+            41,
+            42,
+            43,
+            474,
+            477,
+            478,
+            480,
+            501,
+            502,
+            518,
+            519,
+            520,
+            521
+          ],
+          "start_seconds": 68.159,
+          "end_seconds": 1248.0
+        },
+        {
+          "point": "The creator identifies documents, communications, financial records, and future hearings as necessary to establish the facts.",
+          "evidence_segment_indices": [
+            633,
+            634,
+            635,
+            636,
+            637,
+            651,
+            652,
+            653,
+            654
+          ],
+          "start_seconds": 1517.52,
+          "end_seconds": 1566.559
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "91ced457941de98b6bf238991fc9207197232fd4b8b50bb23acd9320a106cddf",
+      "transcript_captured_at": "2026-12-03T22:03:12.387995Z",
+      "summary_generated_at": "2026-12-03T22:08:26.511678Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "Captions contain frequent name substitutions, transcription errors, overlapping speech, and incomplete phrases, so some identities and wording are ambiguous.",
+        "The overview reflects the episode’s presentation and cited testimony only; it does not independently establish the allegations.",
+        "Several claims are explicitly attributed to senators, reporters, or unnamed sources rather than supported by complete documentation in the supplied text.",
+        "The source includes promotional material and repeated calls to subscribe, which are not substantive evidence.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4918,166 +5143,6 @@
         "Many political and historical assertions are presented by Kulinski or quoted speakers without supporting documentation in the source.",
         "The episode’s claims about elections, polling, policy outcomes, finances, and cultural relevance require independent verification.",
         "The source captures commentary and selected clips rather than a complete record of the speakers’ views.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "8ZTmD-8uhhs",
-      "title": "WHAT THE F*CK IS HAKEEM JEFFRIES DOING | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=8ZTmD-8uhhs",
-      "published_at": "2026-12-01T22:50:13.000000Z",
-      "summary": "Kyle Kulinski critiques Hakeem Jeffries’ public image, political positioning, and proposed Democratic agenda. He characterizes Jeffries’ Instagram photos as awkward and argues that Jeffries appears to be trying to project an image that does not resonate with the presenter [1,7,16,48]. Kulinski contrasts Jeffries with Barack Obama, whom he describes as more naturally popular and able to cite policy achievements [52,57,65]. He criticizes Jeffries over alleged shifts on Medicare for All, support for Israel, corporate Democratic ties, and low approval ratings, while acknowledging that Jeffries’ stated agenda includes labor protections, campaign-finance changes, healthcare expansion, voting-rights measures, immigration reforms, and other proposals [75,89,111,134]. Kulinski argues Democrats should pursue more ambitious policies even if a Republican president is likely to veto them. He then cites polling that he says shows Democratic voters oppose the Iran war, view U.S. support for Israel as excessive, prioritize democracy and economic concerns, and favor stronger healthcare and immigration positions [207,235,346,365]. He concludes that Democratic leaders risk alienating their base and should more fully represent it.",
-      "topics": [
-        "Hakeem Jeffries",
-        "Democratic agenda",
-        "Voter polling",
-        "Israel and Iran policy",
-        "Healthcare and immigration"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Polling cited in the episode reports that 73% of Democratic House voters consider U.S. support for Israel too strong, compared with 45% in 2024.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            99,
-            365,
-            366,
-            367,
-            368
-          ]
-        },
-        {
-          "claim": "Polling cited in the episode reports that 95% of Democratic House voters viewed U.S. military action in Iran as the wrong decision.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            346,
-            347,
-            348
-          ]
-        },
-        {
-          "claim": "The episode states that as many as 2 million children lost food-benefit assistance after reported cuts.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            391,
-            392,
-            395,
-            396,
-            397
-          ]
-        },
-        {
-          "claim": "The episode states that Jeffries’ proposed agenda includes labor, healthcare, voting, immigration, tariff, and Supreme Court measures.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            111,
-            112,
-            114,
-            120,
-            123,
-            124,
-            126,
-            128,
-            131,
-            132
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski’s opening criticism focuses on Jeffries’ Instagram presentation and perceived lack of authenticity.",
-          "evidence_segment_indices": [
-            1,
-            7,
-            10,
-            16,
-            23,
-            38
-          ],
-          "start_seconds": 2.159,
-          "end_seconds": 83.2
-        },
-        {
-          "point": "He argues Jeffries’ political record and stated priorities do not match what Kulinski sees as the Democratic base’s preferences.",
-          "evidence_segment_indices": [
-            75,
-            76,
-            77,
-            80,
-            83,
-            100,
-            103,
-            138,
-            139
-          ],
-          "start_seconds": 147.92,
-          "end_seconds": 265.6
-        },
-        {
-          "point": "Kulinski favors pursuing maximal policy proposals, including Medicare for All, even when vetoes are expected.",
-          "evidence_segment_indices": [
-            142,
-            151,
-            152,
-            157,
-            163,
-            167,
-            177,
-            190
-          ],
-          "start_seconds": 266.72,
-          "end_seconds": 351.28
-        },
-        {
-          "point": "The cited polling is presented as showing a broad Democratic coalition motivated by opposition to Trump, corruption concerns, affordability, democracy, healthcare, and opposition to the Iran war.",
-          "evidence_segment_indices": [
-            223,
-            224,
-            235,
-            237,
-            255,
-            256,
-            346,
-            347
-          ],
-          "start_seconds": 406.8,
-          "end_seconds": 625.12
-        },
-        {
-          "point": "The episode concludes that Democratic leaders should respond more directly to their base to avoid squandering electoral opportunities.",
-          "evidence_segment_indices": [
-            402,
-            403,
-            407,
-            411,
-            412,
-            417,
-            418,
-            420
-          ],
-          "start_seconds": 721.04,
-          "end_seconds": 757.36
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "41813c862927a11ed2211548c8fd960d87b1d526b0003931c1d34224fb782acc",
-      "transcript_captured_at": "2026-12-01T23:33:28.191324Z",
-      "summary_generated_at": "2026-12-01T23:39:30.898756Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single commentary transcript and does not independently establish the accuracy of the polls, policy descriptions, or benefit-loss figures.",
-        "Several names, titles, and phrases appear mistranscribed in the captions, including references to Jeffries and other public figures.",
-        "The transcript summarizes or quotes external reporting without providing complete methodological details or source context.",
-        "The opening and much of the discussion are explicitly opinionated commentary rather than neutral reporting.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
