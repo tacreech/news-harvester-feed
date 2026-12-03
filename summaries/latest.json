@@ -1,11 +1,216 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:12:00.681127Z",
+  "generated_at": "2026-12-03T16:42:00.715020Z",
   "reporting_window": {
-    "start": "2026-11-26T03:12:00.681127Z",
-    "end": "2026-12-03T03:12:00.681127Z"
+    "start": "2026-11-26T16:42:00.715020Z",
+    "end": "2026-12-03T16:42:00.715020Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "gxc9UCHUfYE",
+      "title": "‘TRUMP’S WATERGATE’ — Congress EXPLODES as Major SPY SCANDAL Leads Right to the White House",
+      "url": "https://www.youtube.com/watch?v=gxc9UCHUfYE",
+      "published_at": "2026-12-03T15:07:06.000000Z",
+      "summary": "The creator presents an alleged national-security and political scandal involving Nvidia, China, and the Trump administration, framing it through the Watergate question of what the president knew and when. He says Nvidia CEO Jensen Huang was linked to a woman described as a suspected Chinese intelligence asset, that Trump pressured Nvidia’s board to reinstate Huang, and that Trump personally negotiated a government share of chip sales to China. The episode also recounts congressional questioning in which witnesses reportedly gave conflicting accounts, relied heavily on lawyers, deleted messages, and were allegedly encouraged by the White House to be “thoughtful” in testimony. The creator connects these allegations to concerns that advanced chips may have reached prohibited military users and argues that export controls are a national-security issue. He previews Huang’s public Senate testimony and suggests the unanswered question is whether Trump knew about the broader circumstances and when.",
+      "topics": [
+        "Nvidia and China",
+        "Trump administration",
+        "Congressional testimony",
+        "Export controls",
+        "National security"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator alleges that Trump pressured Nvidia’s board to reinstate Jensen Huang despite intelligence warnings about Huang’s relationship with a suspected Chinese asset.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            5,
+            8,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "claim": "The creator reports that Nvidia’s general counsel told investigators Trump negotiated a government share of H200 chip sales to China and that the administration used a tariff workaround.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ]
+        },
+        {
+          "claim": "The creator alleges that the White House instructed witnesses to be thoughtful in congressional testimony and that testimony contained contradictions and deleted messages.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ]
+        },
+        {
+          "claim": "The creator reports that Chinese researchers used Nvidia chips to train AI for a satellite system later sold to Iran and used around attacks on U.S. bases.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode frames the story as a possible Watergate-like scandal while emphasizing that the central question remains what Trump knew and when.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            18,
+            19,
+            237,
+            238,
+            239
+          ],
+          "start_seconds": 0.4,
+          "end_seconds": 561.839
+        },
+        {
+          "point": "Huang’s congressional testimony is presented as contested, with lawmakers questioning his knowledge, legal preparation, and account of compliance responsibilities.",
+          "evidence_segment_indices": [
+            38,
+            39,
+            40,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "start_seconds": 85.36,
+          "end_seconds": 191.92
+        },
+        {
+          "point": "The creator links the allegations to export-control risks, including possible diversion of advanced chips to prohibited military users.",
+          "evidence_segment_indices": [
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "start_seconds": 364.56,
+          "end_seconds": 527.839
+        },
+        {
+          "point": "The video is a preview and commentary segment that promises additional updates and a recap of Huang’s testimony.",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            240,
+            241,
+            242,
+            243
+          ],
+          "start_seconds": 62.399,
+          "end_seconds": 568.959
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "88622fcc58c05f59821e5ee4f10d91cbd40cf5bd607429450e7a4bec7cd75078",
+      "transcript_captured_at": "2026-12-03T16:33:18.728628Z",
+      "summary_generated_at": "2026-12-03T16:38:35.142565Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview reflects a single creator’s narration and attributed reports; it does not independently establish the allegations.",
+        "Several names and company names appear inconsistently transcribed in the captions, including Huang or Hong and Nvidia-related entities.",
+        "The supplied material previews testimony and cites reported statements, so the full congressional record and later developments are not included.",
+        "Some quoted exchanges are captioned incompletely or with disfluencies, limiting confidence in exact wording.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4763,249 +4968,6 @@
         "The source does not independently establish the reported military incidents, casualty figures, shipping activity, or economic effects.",
         "It is unclear whether the US and Iranian accounts of the unmanned vessel and fishing boat concern the same event.",
         "The overview reflects one commentator’s framing and quoted reports, with limited source-only coverage of the wider conflict.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "1atHdEqB_ns",
-      "title": "Trump PANICS As His Own Justice Dept FLIPS ON HIM!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=1atHdEqB_ns",
-      "published_at": "2026-12-01T20:45:11.000000Z",
-      "summary": "Kyle Kulinski argues that former and current government personnel may provide congressional Democrats with information for investigations into alleged misconduct in the Trump administration. He presents reporting that hundreds of people have applied or expressed interest in oversight roles, including some Justice Department personnel and other civil servants, while noting expected resistance from administration officials. Kulinski frames possible investigations around alleged family corruption, immigration enforcement, corporate conduct, and Epstein-related matters, and discusses a probe involving 1789 Capital and Donald Trump Jr. He also advocates state-level investigations, limits on presidential pardons, and Supreme Court reform. The episode’s opening preview additionally says it will cover Democratic presidential prospects, Elon Musk’s alleged connection to deaths, and criticism of Joe Rogan, but the supplied transcript focuses almost entirely on the oversight discussion. The evidence is limited to this excerpt and includes commentary, quoted reporting, and several unverified allegations rather than independently corroborated findings.",
-      "topics": [
-        "Trump administration oversight",
-        "Whistleblowers and investigations",
-        "Congressional staffing",
-        "Presidential pardons",
-        "Supreme Court reform"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Reporting cited by the creator says roughly 500 people applied for investigative and oversight staff roles connected to the House Judiciary Committee, with several hundred more submitting applications elsewhere.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166
-          ]
-        },
-        {
-          "claim": "The creator says applicants include current or former Justice Department personnel, former executive-branch civil servants, and private-sector attorneys.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181
-          ]
-        },
-        {
-          "claim": "The creator says congressional oversight plans include alleged Trump family self-dealing, immigration and customs enforcement, corporate conduct, Epstein-related matters, and a probe involving 1789 Capital.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205
-          ]
-        },
-        {
-          "claim": "The creator alleges that immigration enforcement officials violated court orders and constitutional protections and mistreated civilians.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on possible congressional investigations aided by former or current government personnel.",
-          "evidence_segment_indices": [
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88
-          ],
-          "start_seconds": 167.28,
-          "end_seconds": 192.8
-        },
-        {
-          "point": "A quoted former Justice official predicts more whistleblowers may come forward under a more receptive Congress.",
-          "evidence_segment_indices": [
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112
-          ],
-          "start_seconds": 191.36,
-          "end_seconds": 243.599
-        },
-        {
-          "point": "Administration representatives are described as warning that aggressive oversight could cross legal lines.",
-          "evidence_segment_indices": [
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223
-          ],
-          "start_seconds": 467.44,
-          "end_seconds": 485.44
-        },
-        {
-          "point": "Kulinski calls for stronger rules around pardons and reform of the Supreme Court.",
-          "evidence_segment_indices": [
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283
-          ],
-          "start_seconds": 570.16,
-          "end_seconds": 622.959
-        },
-        {
-          "point": "The excerpt ends with a call for accountability and continued oversight.",
-          "evidence_segment_indices": [
-            351,
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369
-          ],
-          "start_seconds": 753.2,
-          "end_seconds": 792.079
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b971ea2a042d8d870f2af41a91bbe10de3b5fd10abda85789921d45979eef500",
-      "transcript_captured_at": "2026-12-01T22:03:21.099774Z",
-      "summary_generated_at": "2026-12-01T22:08:49.831058Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The supplied material is an excerpt and does not substantiate the episode topics previewed at the beginning.",
-        "Several claims appear as the creator’s allegations or predictions, while other details are attributed to quoted or cited reporting.",
-        "Caption defects include profanity redactions, transcription errors, and ambiguous names or phrases.",
-        "No independent corroboration is provided in the source text.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
