@@ -1,11 +1,266 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T00:12:00.623900Z",
+  "generated_at": "2026-12-03T00:42:00.633636Z",
   "reporting_window": {
-    "start": "2026-11-26T00:12:00.623900Z",
-    "end": "2026-12-03T00:12:00.623900Z"
+    "start": "2026-11-26T00:42:00.633636Z",
+    "end": "2026-12-03T00:42:00.633636Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "lwBU4-hVxKU",
+      "title": "🚨Republicans Declare National SECURITY EMERGENCY as Trump’s Corruption is EXPOSED",
+      "url": "https://www.youtube.com/watch?v=lwBU4-hVxKU",
+      "published_at": "2026-12-02T23:30:26.000000Z",
+      "summary": "Aaron Parnas presents congressional scrutiny of Nvidia CEO Jensen Huang, the Trump administration, and Commerce Secretary Howard Lutnick as a possible national-security scandal. He says lawmakers were told Nvidia chips reached China, while Huang’s testimony was viewed by some members as incomplete and his national-security credibility damaged. The episode also attributes to Democratic and Republican lawmakers claims that the White House advised Huang on testimony, solicited a $25 million Nvidia donation, and later permitted H200 chip sales to China. Parnas highlights allegations that Huang deleted messages, that Trump pressed for Huang’s reinstatement, and that Trump initially sought a 50% share of licensed chip sales before accepting 25%. The video further reports that Senator John Kennedy may subpoena Lutnick over concerns about export-control enforcement. Trump is shown attributing the underlying problem to the Biden administration while defending broader chip sales. The presentation is commentary based on excerpts and claims from congressional discussions; it does not independently establish the allegations or resolve disputed details.",
+      "topics": [
+        "Nvidia and China chip sales",
+        "Congressional oversight",
+        "White House testimony guidance",
+        "Export-control enforcement"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Nvidia chips were diverted or sold to China, including H200 chips, despite prior denials.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            122,
+            123,
+            124,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "claim": "The White House provided guidance to Huang about his congressional testimony.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "claim": "The Trump administration solicited and received a $25 million Nvidia donation before allowing H200 sales to China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "claim": "Huang deleted correspondence, including messages with the president, and Trump intervened in his reinstatement without a formal exonerating investigation being known to Huang.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152
+          ]
+        },
+        {
+          "claim": "The Commerce Department may not be effectively enforcing export controls on advanced chips to China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            203,
+            204,
+            205,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            216,
+            217,
+            218,
+            219,
+            220,
+            227
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas says lawmakers questioned Huang’s candor and national-security understanding during Capitol Hill meetings.",
+          "evidence_segment_indices": [
+            19,
+            20,
+            21,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81
+          ],
+          "start_seconds": 39.6,
+          "end_seconds": 182.72
+        },
+        {
+          "point": "A Democratic lawmaker says Huang agreed to cooperate, preserve records, and provide access to employees and documents.",
+          "evidence_segment_indices": [
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107
+          ],
+          "start_seconds": 209.519,
+          "end_seconds": 249.599
+        },
+        {
+          "point": "Trump defended Huang and argued that selling chips broadly could prevent China from developing competing technology.",
+          "evidence_segment_indices": [
+            153,
+            154,
+            156,
+            157,
+            158,
+            159,
+            160,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            184,
+            185,
+            186
+          ],
+          "start_seconds": 377.199,
+          "end_seconds": 452.88
+        },
+        {
+          "point": "Republican lawmakers sought answers from Lutnick and raised the possibility of a subpoena.",
+          "evidence_segment_indices": [
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            216,
+            217,
+            218,
+            219
+          ],
+          "start_seconds": 461.759,
+          "end_seconds": 527.04
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6254a44a53bb76e2e8b3f32d18363d3ef257d334008d37e4a802ee163a52dda7",
+      "transcript_captured_at": "2026-12-03T00:33:16.454709Z",
+      "summary_generated_at": "2026-12-03T00:38:26.224622Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains inconsistent name spellings, including Huang/Wong and Lutnick/Nutnick.",
+        "Claims are presented through commentary and quoted congressional or presidential remarks, without independent corroboration.",
+        "The excerpt does not provide documentary evidence, full testimony, dates of decisions, or the legal status of any investigation.",
+        "Some captions are fragmented or ambiguous, limiting confidence in precise wording and attribution.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4786,219 +5041,6 @@
         "The transcript contains speech-recognition errors, including corrupted technical terms such as lattice-based cryptography and mislabeled or unclear names.",
         "The source presents Mutahar’s interpretation of referenced research and public statements; the underlying papers and announcements are not independently supplied.",
         "Several technical explanations are informal analogies, so exact scope and implications cannot be established from the transcript alone.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "vPlQfZZESac",
-      "title": "DON’T LET SCHUMER F*CKING WIN | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=vPlQfZZESac",
-      "published_at": "2026-12-01T00:15:11.000000Z",
-      "summary": "Kyle Kulinski argues that Senate Democrats should choose Chris Van Hollen over Chuck Schumer in the upcoming leadership vote. He cites a report attributed to Keith Edwards saying Van Hollen claimed more than 15 votes, while seven were public, compared with 17 public votes for Schumer. Kulinski urges viewers to contact senators and criticizes lawmakers he says have not publicly committed, including Elizabeth Warren and Ed Markey. He interprets Warren’s presumed position as motivated by a possible committee chairmanship and portrays Schumer as aligned with major donors and corporate interests. The episode then uses a documentary excerpt about the carried-interest loophole and Schumer’s fundraising to support Kulinski’s broader argument that Democratic leadership prioritizes money over progressive policy. He concludes that selecting Schumer would limit Democrats’ ability to deliver significant reforms and again calls for constituent pressure. The transcript is an automatic caption record containing names, numbers, and phrases that may be mistranscribed.",
-      "topics": [
-        "Senate Democratic leadership vote",
-        "Chris Van Hollen and Chuck Schumer",
-        "Progressive Democratic politics",
-        "Campaign finance and Wall Street"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Keith Edwards reportedly said Van Hollen claimed more than 15 votes, seven publicly, while Schumer had 17 public votes.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7
-          ]
-        },
-        {
-          "claim": "Kulinski alleges Schumer’s former staffers work as lobbyists for industries Democrats are expected to regulate.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137
-          ]
-        },
-        {
-          "claim": "The documentary excerpt alleges Schumer raised more than $1 million from hedge funds and private-equity firms while carried-interest legislation was pending.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306
-          ]
-        },
-        {
-          "claim": "Kulinski states that Schumer has a 13% approval rating.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski advocates for Van Hollen and asks viewers to contact their senators.",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            120,
-            121,
-            125,
-            126,
-            127,
-            128,
-            325,
-            326,
-            327,
-            328
-          ],
-          "start_seconds": 31.359,
-          "end_seconds": 676.959
-        },
-        {
-          "point": "He argues that Van Hollen’s reported support appears weaker than Schumer’s public backing.",
-          "evidence_segment_indices": [
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32
-          ],
-          "start_seconds": 54.8,
-          "end_seconds": 82.72
-        },
-        {
-          "point": "He criticizes Warren and Markey for not publicly stating their positions, while identifying Sanders and others as Van Hollen supporters.",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            72,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86
-          ],
-          "start_seconds": 98.799,
-          "end_seconds": 188.959
-        },
-        {
-          "point": "The episode links Democratic leadership selection to fundraising, donor influence, and Wall Street policy.",
-          "evidence_segment_indices": [
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169
-          ],
-          "start_seconds": 315.44,
-          "end_seconds": 365.36
-        },
-        {
-          "point": "A documentary excerpt is presented as evidence for criticism of Schumer’s handling of carried-interest legislation.",
-          "evidence_segment_indices": [
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            188,
-            189,
-            190,
-            192,
-            193,
-            194,
-            195,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            256,
-            257,
-            258,
-            259,
-            274
-          ],
-          "start_seconds": 384.479,
-          "end_seconds": 574.72
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "10c74d53ca1006f90867216a2e28ad9a350abafa471a458f242f4e391b580b32",
-      "transcript_captured_at": "2026-12-01T02:03:32.258720Z",
-      "summary_generated_at": "2026-12-01T02:09:10.691137Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is automatic captioning with garbled names, repeated words, profanity redactions, and malformed numbers.",
-        "Several allegations and political interpretations are attributed to Kulinski or quoted media and are not independently established by the source.",
-        "The excerpt does not identify the documentary or provide enough context to assess its claims.",
-        "The source covers one commentator’s account and advocacy, not a complete record of the leadership contest or senators’ positions.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
