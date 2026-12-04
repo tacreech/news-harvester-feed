@@ -1,11 +1,148 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T03:42:00.593739Z",
+  "generated_at": "2026-12-04T14:42:00.730684Z",
   "reporting_window": {
-    "start": "2026-11-27T03:42:00.593739Z",
-    "end": "2026-12-04T03:42:00.593739Z"
+    "start": "2026-11-27T14:42:00.730684Z",
+    "end": "2026-12-04T14:42:00.730684Z"
   },
   "episodes": [
+    {
+      "creator": "House of El – AI",
+      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
+      "video_id": "ccx8Z1Ieols",
+      "title": "Jensen Huang's Senate Disaster Just Put the AI Bubble on Death Watch",
+      "url": "https://www.youtube.com/watch?v=ccx8Z1Ieols",
+      "published_at": "2026-12-04T14:00:10.000000Z",
+      "summary": "The creator reviews a week of warnings, rumors, research releases, market reactions, and political scrutiny surrounding AI and cryptography. They describe claims that the NSA urged an immediate shift to new encryption, while technology companies issued a joint call to adopt new standards. The episode says Anthropic published four papers on lattice cryptography whose attack required a very large, nonexistent quantum computer, performed poorly at practical sizes, and did not weaken current security on ordinary computers. It also highlights ambiguity between those papers and warnings about elliptic-curve cryptography, which the creator says protects Bitcoin wallets. The discussion links reported Bitcoin losses and potential banking-transition costs to the uncertainty, then turns to Jensen Huang’s Senate testimony about Nvidia chips reaching China. The creator’s conclusion is that the research may matter for long-term confidence but does not show an immediate cryptographic collapse; they recommend calm migration to updateable, higher-security systems and waiting for expert review rather than reacting to hype.",
+      "topics": [
+        "AI and cryptography",
+        "Post-quantum encryption",
+        "Bitcoin security",
+        "Banking transition costs",
+        "Jensen Huang Senate hearing"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The NSA urged operators of sensitive systems to transition immediately to new encryption because of discoveries disclosed by AI companies.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            0,
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "claim": "Anthropic’s lattice-cryptography attack requires a large quantum computer, is impractical at current sizes, and has no demonstrated effect on ordinary-computer security.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            71,
+            77,
+            82,
+            329,
+            341,
+            364,
+            370
+          ]
+        },
+        {
+          "claim": "Bitcoin fell below $51,000, while an accelerated banking-encryption transition could cost about $25 billion compared with about $12 billion under a calmer transition.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            123,
+            124,
+            139,
+            142
+          ]
+        },
+        {
+          "claim": "Jensen Huang repeatedly said he did not recall or did not know answers during Senate questioning about Nvidia chips reaching China.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            172,
+            176,
+            181,
+            186
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode presents the week’s public messaging as urgent but unusually vague, with companies and officials withholding key details.",
+          "evidence_segment_indices": [
+            12,
+            15,
+            16,
+            88,
+            92,
+            93,
+            110,
+            120
+          ],
+          "start_seconds": 30.2,
+          "end_seconds": 284.994
+        },
+        {
+          "point": "The cited Anthropic work concerns post-quantum lattice schemes rather than the encryption currently used by the internet, according to the episode.",
+          "evidence_segment_indices": [
+            77,
+            79,
+            80,
+            81,
+            82
+          ],
+          "start_seconds": 179.292,
+          "end_seconds": 196.092
+        },
+        {
+          "point": "The creator distinguishes long-term cryptographic research concerns from an immediate emergency and argues that migration should continue without panic.",
+          "evidence_segment_indices": [
+            376,
+            377,
+            408,
+            417,
+            423,
+            501,
+            514,
+            515
+          ],
+          "start_seconds": 859.401,
+          "end_seconds": 1178.903
+        },
+        {
+          "point": "The episode connects cryptography uncertainty with Bitcoin exposure, banking preparedness, and scrutiny of Nvidia’s leadership and exports.",
+          "evidence_segment_indices": [
+            114,
+            115,
+            123,
+            135,
+            143,
+            167,
+            174,
+            197,
+            201
+          ],
+          "start_seconds": 266.794,
+          "end_seconds": 469.995
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "41897f83970577ec98f66e3cdc79d964b56132950ade1f7c665c0d67b3bc8287",
+      "transcript_captured_at": "2026-12-04T14:33:12.834486Z",
+      "summary_generated_at": "2026-12-04T14:38:24.809643Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied creator transcript and does not independently verify its cited events, figures, organizations, or quotations.",
+        "Several claims are presented as rumors, predictions, allegations, or interpretations, and the transcript sometimes provides no underlying documents or technical details.",
+        "The transcript contains overlapping caption segments and occasional wording defects, including a likely transcription error near the closing technical advice.",
+        "The episode includes a substantial sponsor segment, which is omitted from the overview as non-substantive to its main subject.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5294,197 +5431,6 @@
         "The episode discusses rapidly changing events and explicitly states that the reported coalition had not yet been verified.",
         "Several political, military, and corruption-related assertions are presented as allegations, interpretations, or attributed reports rather than established facts.",
         "The overview reflects only the supplied episode transcript and does not establish subsequent outcomes or independently verify cited reporting.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "BQCE6U5Ty40",
-      "title": "BIBLICAL FLOOD HITS LA (Mega El-Nino & Climate Change Are Here) | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=BQCE6U5Ty40",
-      "published_at": "2026-12-02T21:52:26.000000Z",
-      "summary": "The creator argues that severe flooding in Southern California illustrates the growing consequences of extreme weather and climate change. He describes heavy rain, rapidly rising rivers, flooded homes, impassable roads, mudslides, submerged vehicles, evacuations, and search-and-rescue efforts, while emphasizing that the available footage captures an unfolding event rather than its final toll. The episode links the storm to a purportedly strong El Niño and broader warming, citing reported rainfall totals in Los Angeles County, Ventura County, and Death Valley. The creator also contends that wildfire-scarred areas and dry soils worsen flooding impacts. He then broadens the discussion to global temperature anomalies and alleged political inaction, criticizing the Trump administration, Republicans, and some Democrats for supporting fossil-fuel and infrastructure policies he says could intensify climate risks. The segment is strongly editorial and pessimistic, relying heavily on quoted media reports, social-media posts, visuals, and the creator’s interpretations; several specific measurements, causal claims, and policy descriptions require independent verification.",
-      "topics": [
-        "Southern California flooding",
-        "Extreme weather and climate change",
-        "El Niño and rainfall records",
-        "Climate policy and fossil fuels"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Southern California storm produced the reported rainfall totals, flooding, evacuations, infrastructure failures, and search-and-rescue operations described in the episode.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            22,
-            25,
-            26,
-            128,
-            130,
-            138,
-            140,
-            159,
-            162,
-            167,
-            169,
-            190,
-            194,
-            200,
-            213,
-            216,
-            220,
-            335,
-            338,
-            339
-          ]
-        },
-        {
-          "claim": "The storm was directly tied to an unusually strong El Niño and climate change, as presented by the creator.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            6,
-            7,
-            8,
-            16,
-            17,
-            18,
-            19,
-            362,
-            363,
-            364
-          ]
-        },
-        {
-          "claim": "The episode’s cited global temperature records, including a November monthly average exceeding 2°C above pre-industrial levels, are accurate.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            350,
-            352,
-            358,
-            359,
-            369,
-            372,
-            373,
-            374,
-            375,
-            376
-          ]
-        },
-        {
-          "claim": "The political and legislative actions described by the creator—including changes to renewable-energy projects and permitting reform—occurred as characterized.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            390,
-            394,
-            395,
-            401,
-            404,
-            416,
-            446,
-            449,
-            450,
-            457,
-            460,
-            464
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode focuses on flash flooding, damaged roads and bridges, flooded homes, mudslides, submerged vehicles, and emergency responses in Southern California.",
-          "evidence_segment_indices": [
-            48,
-            63,
-            97,
-            101,
-            128,
-            130,
-            159,
-            162,
-            165,
-            169,
-            170,
-            216,
-            287,
-            288
-          ],
-          "start_seconds": 106.0,
-          "end_seconds": 600.56
-        },
-        {
-          "point": "The creator says dry or desert conditions leave limited soil capacity to absorb sudden rainfall, intensifying runoff and flooding.",
-          "evidence_segment_indices": [
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            343,
-            344
-          ],
-          "start_seconds": 154.879,
-          "end_seconds": 730.72
-        },
-        {
-          "point": "The creator uses reported rainfall records and temperature anomalies to argue that extreme conditions are becoming more frequent and severe.",
-          "evidence_segment_indices": [
-            320,
-            321,
-            322,
-            323,
-            324,
-            335,
-            338,
-            339,
-            346,
-            350,
-            356,
-            358,
-            380,
-            381
-          ],
-          "start_seconds": 669.2,
-          "end_seconds": 809.44
-        },
-        {
-          "point": "The episode shifts from weather coverage to criticism of fossil-fuel policy and perceived political inaction on climate change.",
-          "evidence_segment_indices": [
-            385,
-            388,
-            390,
-            410,
-            416,
-            421,
-            445,
-            449,
-            450,
-            453,
-            464,
-            472,
-            474
-          ],
-          "start_seconds": 812.959,
-          "end_seconds": 1013.279
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3f462745860acb314dd682130447ee30482831eb65b55b44909db9a31e7cd414",
-      "transcript_captured_at": "2026-12-02T23:33:20.778436Z",
-      "summary_generated_at": "2026-12-02T23:38:44.378826Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a commentary episode combining narration with quoted news coverage, social-media posts, and video clips; the underlying materials are not independently available here.",
-        "Some captions contain profanity redactions, transcription errors, overlapping speech, and unclear names or bill references.",
-        "The episode provides no confirmed death toll and explicitly says official numbers were unavailable at the time of discussion.",
-        "Several numerical, causal, historical, and policy claims are presented without enough sourcing in the transcript to establish their accuracy.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
