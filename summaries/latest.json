@@ -1,11 +1,241 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T00:42:00.618937Z",
+  "generated_at": "2026-12-04T03:42:00.593739Z",
   "reporting_window": {
-    "start": "2026-11-27T00:42:00.618937Z",
-    "end": "2026-12-04T00:42:00.618937Z"
+    "start": "2026-11-27T03:42:00.593739Z",
+    "end": "2026-12-04T03:42:00.593739Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "FLV68Y6Z24o",
+      "title": "‘TREASON’ — Congress DEMANDS Criminal Referral as Trump Grants Access to NUCLEAR Secrets",
+      "url": "https://www.youtube.com/watch?v=FLV68Y6Z24o",
+      "published_at": "2026-12-04T01:47:25.000000Z",
+      "summary": "Aaron Parnas argues that newly reported information about Jensen Huang’s alleged security clearance raises serious questions about access to classified nuclear-related information and contacts with Alice Wong, whom the episode describes as a suspected Chinese spy. The discussion cites CNN-reported claims that Huang received a Department of Energy clearance in 2019 and retained a high-level clearance as recently as March, while connecting Los Alamos and Nvidia’s work on supercomputing. Parnas also reviews Senate testimony in which Huang reportedly said his lawyers advised him that he did not need to disclose his relationship with Wong. Senators, including committee members from both parties, are portrayed as considering criminal referrals or further investigation, with Elizabeth Warren expected to seek additional testimony. The episode separately focuses on Commerce Secretary Howard Lutnick, Nvidia-chip exports to China, and a subpoena for his appearance. The material consists primarily of commentary, interview excerpts, and attributed reporting; it does not independently establish the allegations or legal conclusions described.",
+      "topics": [
+        "Security clearances and classified information",
+        "Senate investigations and possible referrals",
+        "Nvidia chips and China",
+        "Commerce Department oversight"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "CNN reportedly found that Jensen Huang received a highly restricted Department of Energy clearance in 2019 and retained a top-secret clearance as recently as March.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "claim": "The episode alleges that Huang had a relationship with Alice Wong and that Wong was suspected of espionage or involvement in routing Nvidia chips to China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "claim": "Senators were considering a criminal referral or further investigation into Huang’s testimony and conduct.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ]
+        },
+        {
+          "claim": "A committee issued a subpoena requiring Commerce Secretary Howard Lutnick to appear.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on reported details about Huang’s security clearance and alleged access to nuclear-related information.",
+          "evidence_segment_indices": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ],
+          "start_seconds": 9.599,
+          "end_seconds": 142.64
+        },
+        {
+          "point": "Parnas links the clearance issue to Huang’s reported testimony about disclosure of contact with Alice Wong.",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            40,
+            41,
+            42,
+            43
+          ],
+          "start_seconds": 44.96,
+          "end_seconds": 85.2
+        },
+        {
+          "point": "The discussion describes possible bipartisan Senate scrutiny, including renewed testimony and a potential referral to the Justice Department.",
+          "evidence_segment_indices": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            134,
+            135,
+            136,
+            155,
+            156,
+            157,
+            158
+          ],
+          "start_seconds": 220.48,
+          "end_seconds": 348.32
+        },
+        {
+          "point": "The episode also raises concerns about Nvidia-chip exports to China and calls for Lutnick to answer questions before the committee.",
+          "evidence_segment_indices": [
+            162,
+            163,
+            164,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            176,
+            177,
+            178,
+            179,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            192,
+            193
+          ],
+          "start_seconds": 352.479,
+          "end_seconds": 443.28
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "48d86005ecadf02e66a9adfaeb56bc493ef6cebbb96abe9cf202bcf87e94c7f3",
+      "transcript_captured_at": "2026-12-04T03:33:12.580385Z",
+      "summary_generated_at": "2026-12-04T03:38:26.211654Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains inconsistent name spellings, including Huang, Hong, and Wong, making some identities ambiguous.",
+        "Claims about espionage, classified access, chip diversion, and criminal conduct are presented as allegations or attributed reporting, not independently verified findings.",
+        "Some captions appear defective or garbled, particularly in quoted interview segments.",
+        "Coverage is limited to the supplied episode transcript and does not establish the underlying documents, testimony record, or legal status of any investigation.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5255,168 +5485,6 @@
         "Some captions contain profanity redactions, transcription errors, overlapping speech, and unclear names or bill references.",
         "The episode provides no confirmed death toll and explicitly says official numbers were unavailable at the time of discussion.",
         "Several numerical, causal, historical, and policy claims are presented without enough sourcing in the transcript to establish their accuracy.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "W5V2TSZ1J4M",
-      "title": "Trump Has OVAL OFFICE MELTDOWN In MEETING FROM HELL!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=W5V2TSZ1J4M",
-      "published_at": "2026-12-02T21:10:06.000000Z",
-      "summary": "Kyle Kulinski argues that Donald Trump’s White House appearance reflected vanity, political messaging, and unresolved questions about policy and leadership. He interprets Trump’s remarks about the White House, a Nobel Peace Prize, tariffs, Iran, Nvidia, and foreign leaders as evidence of self-promotion, shifting claims, and blame directed at predecessors. Kulinski also alleges that Trump’s statements about resolving wars, attracting investment, creating jobs, and tariff effects are inaccurate, while suggesting that tariff-related decisions may have benefited corporations. He presents Trump’s comments on Iran as signaling reduced interest in negotiations and warns that tensions could escalate. The episode further discusses Trump’s defense of Nvidia CEO Jensen Huang and Kulinski’s allegation that sensitive technology may have reached China. The segment ends with criticism of ceremonial honors and gifts presented to Trump by a foreign leader. The excerpt is commentary-driven and contains no independent corroboration of its factual allegations.",
-      "topics": [
-        "Trump’s White House remarks",
-        "Tariffs and economic claims",
-        "Iran and foreign policy",
-        "Nvidia and China",
-        "Political commentary"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump’s claims about resolving multiple wars, creating jobs, and attracting $20 trillion in investment are inaccurate.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            155,
-            165,
-            176,
-            183,
-            185,
-            206,
-            210,
-            220,
-            224,
-            226
-          ]
-        },
-        {
-          "claim": "Tariff-related actions resulted in refunds to companies while consumers bore the costs.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            234,
-            240,
-            244,
-            247,
-            248
-          ]
-        },
-        {
-          "claim": "Sensitive Nvidia chips were provided to China and the matter involved potential wrongdoing or official intervention.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            313,
-            318,
-            319,
-            320,
-            321,
-            358,
-            360,
-            364,
-            368
-          ]
-        },
-        {
-          "claim": "Trump’s comments indicated that the United States was no longer seeking an agreement with Iran.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            259,
-            261,
-            266,
-            269,
-            276,
-            277
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames Trump’s event as focused on personal recognition, including a Nobel Prize and named infrastructure.",
-          "evidence_segment_indices": [
-            104,
-            116,
-            138,
-            143,
-            145,
-            163,
-            170,
-            171
-          ],
-          "start_seconds": 206.4,
-          "end_seconds": 344.56
-        },
-        {
-          "point": "The commentary challenges Trump’s account of tariffs, manufacturing, investment, and market performance.",
-          "evidence_segment_indices": [
-            195,
-            205,
-            210,
-            213,
-            216,
-            220,
-            226,
-            232,
-            235
-          ],
-          "start_seconds": 382.16,
-          "end_seconds": 460.16
-        },
-        {
-          "point": "Kulinski interprets Trump’s Iran remarks as signaling a dangerous diplomatic standoff.",
-          "evidence_segment_indices": [
-            259,
-            266,
-            273,
-            276,
-            284,
-            286
-          ],
-          "start_seconds": 504.8,
-          "end_seconds": 557.92
-        },
-        {
-          "point": "The episode criticizes Trump’s defense of Nvidia’s CEO and his attribution of related concerns to the Biden administration.",
-          "evidence_segment_indices": [
-            324,
-            331,
-            337,
-            344,
-            358,
-            377,
-            381
-          ],
-          "start_seconds": 625.68,
-          "end_seconds": 741.839
-        },
-        {
-          "point": "The closing discussion mocks a foreign leader’s reported honors and gift to Trump as part of a personality-centered spectacle.",
-          "evidence_segment_indices": [
-            405,
-            419,
-            436,
-            442,
-            479,
-            480,
-            484
-          ],
-          "start_seconds": 785.6,
-          "end_seconds": 946.959
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "951fbaea35617d1de4d6091496d2d8cf18ee2e1732caee88966be211fdcc867f",
-      "transcript_captured_at": "2026-12-02T23:33:15.522470Z",
-      "summary_generated_at": "2026-12-02T23:38:23.408759Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a partisan commentary segment rather than an independently verified report.",
-        "Several captions contain profanity redactions, transcription errors, and ambiguous proper names.",
-        "Allegations about health, classified technology, tariff profiteering, and foreign-policy responsibility are presented without supporting documentation in the excerpt.",
-        "The excerpt covers only the creator’s commentary and does not establish the underlying events independently.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
