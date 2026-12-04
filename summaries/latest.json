@@ -1,11 +1,676 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T23:42:00.638530Z",
+  "generated_at": "2026-12-04T00:42:00.618937Z",
   "reporting_window": {
-    "start": "2026-11-26T23:42:00.638530Z",
-    "end": "2026-12-03T23:42:00.638530Z"
+    "start": "2026-11-27T00:42:00.618937Z",
+    "end": "2026-12-04T00:42:00.618937Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "xN0YJ7jxTvU",
+      "title": "Ben Shapiro COPES HARD Over IMPLOSION Of Daily Wire | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=xN0YJ7jxTvU",
+      "published_at": "2026-12-04T00:00:18.000000Z",
+      "summary": "Kyle Kulinski argues that Ben Shapiro is minimizing what he portrays as a serious decline at the Daily Wire. He contrasts Shapiro’s explanation—internal departures, Jordan Peterson’s illness, limited new programming, a post-election lull, and leadership changes—with his own claim that the company’s political alignment and content have alienated viewers. Kulinski disputes Shapiro’s characterization of recent output as a turnaround, particularly regarding the fantasy series “Pen Dragon Cycle,” and says the company’s audience and cultural influence have fallen sharply. He further argues that right-wing media is struggling because its political program has produced disappointing results, while left-wing politics continues to offer popular policy goals. The episode ends with Kulinski predicting that the Daily Wire may not regain its earlier relevance, though he acknowledges a recovery remains possible. The discussion is an adversarial commentary exchange, not an independently documented assessment of the company’s finances, audience metrics, projects, or political outcomes.",
+      "topics": [
+        "Daily Wire performance",
+        "Ben Shapiro",
+        "Conservative media",
+        "Political audience trends"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Kulinski claims the Daily Wire has experienced at least a 50% decline, possibly more, over roughly three years.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278
+          ]
+        },
+        {
+          "claim": "Shapiro attributes the Daily Wire’s difficult period to talent departures, reduced production, a political down cycle, and leadership changes.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ]
+        },
+        {
+          "claim": "Shapiro says the company achieved a major content turnaround after Mike Richards became CEO, while Kulinski disputes that assessment.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            161,
+            162,
+            163,
+            164,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "claim": "Kulinski claims that several political-media outlets gained views while right-wing outlets declined.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on a dispute over whether the Daily Wire’s recent difficulties reflect temporary conditions or deeper political and audience problems.",
+          "evidence_segment_indices": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "start_seconds": 147.68,
+          "end_seconds": 190.879
+        },
+        {
+          "point": "Shapiro’s quoted explanation emphasizes lost personalities, limited new projects, and organizational changes.",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            44,
+            45,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "start_seconds": 60.879,
+          "end_seconds": 125.119
+        },
+        {
+          "point": "Kulinski criticizes the company’s programming and ideological positioning, including its handling of political and cultural issues.",
+          "evidence_segment_indices": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193
+          ],
+          "start_seconds": 74.08,
+          "end_seconds": 372.24
+        },
+        {
+          "point": "Kulinski predicts diminished future influence but allows that a recovery is possible.",
+          "evidence_segment_indices": [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ],
+          "start_seconds": 530.399,
+          "end_seconds": 553.839
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "47332b6796fbb284600b49d5fa61fa3f794208158ee4237c37eadcaa4ea5f71e",
+      "transcript_captured_at": "2026-12-04T00:33:30.608791Z",
+      "summary_generated_at": "2026-12-04T00:39:10.678141Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping captions, profanity redactions, and apparent transcription defects.",
+        "Several statements are opinions, predictions, or allegations by Kulinski and are not independently substantiated in the source.",
+        "The source provides no supporting financial records, audience analytics, or external corroboration.",
+        "Some names, dates, titles, and organizational details are presented within quoted speech and may require verification.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "FNZ1EUiPX6I",
+      "title": "Fox News Says Ms. Rachel Is Hamas | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=FNZ1EUiPX6I",
+      "published_at": "2026-12-03T23:30:06.000000Z",
+      "summary": "Kyle Kulinski argues that criticism of children’s entertainer Ms. Rachel as a Hamas spokesperson is an absurd political smear. He presents a Fox News segment in which a commentator alleges that her messages are anti-Western and aligned with Hamas, then contrasts that characterization with her nursery-rhyme videos and child-focused audience. The episode also discusses reporting that Ms. Rachel supported Palestinian children, including Rahaf, a young Gaza survivor who lost both legs, and highlighted humanitarian conditions and fundraising efforts. Kulinski says her stated concern is for all children and interprets her public engagement as humanizing Palestinians in ways he believes challenge pro-Israel narratives. He further disputes broader claims about responsibility for violence in Gaza and the West Bank, presenting his own strongly worded view that Israel is the aggressor. The source is an opinion monologue that mixes quoted media excerpts, commentary, and geopolitical allegations; it does not independently establish the underlying claims.",
+      "topics": [
+        "Ms. Rachel controversy",
+        "Media criticism and political labeling",
+        "Children affected by the Gaza war",
+        "Israel-Palestine conflict",
+        "Commentary on advocacy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A Fox News commentator characterized Ms. Rachel as a Hamas spokesperson and alleged that her content was hateful and anti-Western.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "claim": "A CNN segment reportedly described Ms. Rachel’s contact with Rahaf, a Gaza child who lost both legs and was later medically evacuated to the United States.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            80,
+            81,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            96,
+            97
+          ]
+        },
+        {
+          "claim": "The episode says Ms. Rachel highlighted Gaza’s humanitarian crisis, launched a fundraiser for children, and faced backlash for speaking about Palestinian children.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ]
+        },
+        {
+          "claim": "The commentary alleges that an advocacy group called Stop Antisemitism labeled Ms. Rachel a Hamas mouthpiece and sought an investigation into her as a foreign agent.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            135,
+            136,
+            137,
+            207,
+            208,
+            209,
+            210
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski rejects the Hamas-labeling accusation and frames Ms. Rachel as a children’s entertainer whose content brings joy to young viewers.",
+          "evidence_segment_indices": [
+            23,
+            24,
+            25,
+            63,
+            64,
+            65,
+            66
+          ],
+          "start_seconds": 49.2,
+          "end_seconds": 141.992
+        },
+        {
+          "point": "The episode uses quoted reporting and interview excerpts to describe Ms. Rachel’s interaction with Rahaf and her stated concern for children of different backgrounds.",
+          "evidence_segment_indices": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            86,
+            87,
+            88,
+            89,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "start_seconds": 173.192,
+          "end_seconds": 442.495
+        },
+        {
+          "point": "Kulinski interprets Ms. Rachel’s Gaza advocacy as challenging narratives that dehumanize Palestinians, while presenting that interpretation as his own political analysis.",
+          "evidence_segment_indices": [
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177
+          ],
+          "start_seconds": 316.694,
+          "end_seconds": 361.894
+        },
+        {
+          "point": "The episode broadens its argument into a strongly stated critique of Israel’s conduct in Gaza and the West Bank.",
+          "evidence_segment_indices": [
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            260,
+            261,
+            262,
+            263
+          ],
+          "start_seconds": 487.195,
+          "end_seconds": 527.997
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "25e3b9b628d0d301cb1d52f80e9bf1cb0c5c7a4768acf19cdeebb9e3c2db6a9c",
+      "transcript_captured_at": "2026-12-04T00:33:23.020720Z",
+      "summary_generated_at": "2026-12-04T00:38:49.712565Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping segments, profanity redactions, fragments, and caption defects.",
+        "Several quoted excerpts are presented without full program context or independently verifiable sourcing.",
+        "The overview reflects the episode’s source material and does not establish disputed allegations about Ms. Rachel, Gaza, Israel, or the West Bank.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "7Tv0kIyV67A",
+      "title": "IOWA IS F*CKED | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=7Tv0kIyV67A",
+      "published_at": "2026-12-03T23:00:24.000000Z",
+      "summary": "Kyle Kulinski argues that an alleged Iowa lead- and radiation-related incident is being misrepresented as resolved, despite what he describes as unanswered questions about testing and contamination. He challenges claims that an independent analysis found no problem, asking where samples were taken, what equipment was used, and who funded the work. The episode features comments from chemical tester Scott Smith, who reportedly says residents have described animals avoiding the outdoors and people experiencing symptoms, while cautioning that those symptoms may have other causes. Kulinski and Smith question measurements taken outside an alleged plume, redactions in an EPA permit, possible contaminants beyond lead azide, and the use of grocery-store bags and disputed chain-of-custody procedures for samples. Kulinski frames the episode as evidence of institutional self-protection and criticizes the EPA and Republican environmental policy. The transcript presents allegations and commentary rather than independently verified test results, official documents, or corroborated medical and environmental findings.",
+      "topics": [
+        "Iowa environmental contamination",
+        "EPA testing and transparency",
+        "Lead azide and chemical hazards",
+        "Independent sampling methods"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "An independent report or analysis concluded that conditions in Iowa were safe or that there was no significant problem.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            1,
+            2,
+            3,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "claim": "Testing equipment or monitoring locations may have failed to detect contamination because some systems were outside the alleged plume.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        {
+          "claim": "EPA sampling allegedly used grocery-store ziplock bags and had chain-of-custody or methodological deficiencies.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ]
+        },
+        {
+          "claim": "People in the region reportedly experienced brain fog, headaches, and bloody noses, though the speaker acknowledges these symptoms may have other causes.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            142,
+            143,
+            144,
+            145,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "claim": "An EPA permit allegedly contains redacted references to chemicals beyond lead azide.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski questions the basis, locations, equipment, and funding of purportedly reassuring testing.",
+          "evidence_segment_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "start_seconds": 42.399,
+          "end_seconds": 65.28
+        },
+        {
+          "point": "Scott Smith says some residents reported animal behavior and health symptoms, while acknowledging uncertainty about causation.",
+          "evidence_segment_indices": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154
+          ],
+          "start_seconds": 81.759,
+          "end_seconds": 297.04
+        },
+        {
+          "point": "The discussion calls for testing beyond lead azide and greater disclosure of allegedly redacted permit information.",
+          "evidence_segment_indices": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            104,
+            105,
+            107,
+            108,
+            109,
+            110
+          ],
+          "start_seconds": 163.44,
+          "end_seconds": 214.4
+        },
+        {
+          "point": "The episode disputes sampling practices and emphasizes possible contamination of results through collection and custody procedures.",
+          "evidence_segment_indices": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            169,
+            170,
+            171,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ],
+          "start_seconds": 302.96,
+          "end_seconds": 350.56
+        },
+        {
+          "point": "Kulinski presents the issue as part of a broader argument that government agencies may prioritize reassurance and institutional protection.",
+          "evidence_segment_indices": [
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261
+          ],
+          "start_seconds": 390.56,
+          "end_seconds": 507.84
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "834e4967202fabb64a797c0647709a1c35dd8e7414b37e5d01117f1401e1717f",
+      "transcript_captured_at": "2026-12-04T00:33:14.995339Z",
+      "summary_generated_at": "2026-12-04T00:38:27.347843Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, profanity redactions, repetitions, and unclear technical terms.",
+        "The source does not provide the cited report, permit, laboratory records, or independent corroboration.",
+        "Several allegations are attributed to Kulinski or Smith, and Smith explicitly says reported symptoms may not be related to the alleged plume.",
+        "The episode’s claims about the incident, testing, contamination, and government conduct require verification from primary records and qualified experts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4752,512 +5417,6 @@
         "Several captions contain profanity redactions, transcription errors, and ambiguous proper names.",
         "Allegations about health, classified technology, tariff profiteering, and foreign-policy responsibility are presented without supporting documentation in the excerpt.",
         "The excerpt covers only the creator’s commentary and does not establish the underlying events independently.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "Hl2R1no9nAQ",
-      "title": "‘MAGA IS DEAD’ — White House LOSES CONTROL of Republicans in Congress in Historic Rebuke of Trump!!",
-      "url": "https://www.youtube.com/watch?v=Hl2R1no9nAQ",
-      "published_at": "2026-12-02T20:30:14.000000Z",
-      "summary": "Aaron Parnas argues that Republicans are increasingly distancing themselves from President Trump across Congress and conservative media, presenting this as a potentially significant loss of political support. He points to congressional disagreements over the Epstein files, Jared Kushner’s foreign-policy briefings, and Howard Lutnick’s proposed testimony. The episode portrays senators from both parties as challenging Kushner’s explanations about Ukraine and NATO, while Republicans reportedly supported releasing redacted Epstein files despite White House opposition. Parnas also highlights demands for Lutnick to testify publicly about export-control enforcement and conflicting accounts about whether he would appear in an open hearing or a transcribed interview. In the media sphere, the episode cites Joe Rogan expressing disinterest in discussing politics and Alex Jones declaring MAGA dead. Parnas concludes that these developments could leave Trump with fewer allies as he enters the final two years of his term. The transcript is a creator-led interpretation and does not independently establish the broader political conclusions.",
-      "topics": [
-        "Republican divisions",
-        "Congressional oversight",
-        "Jared Kushner",
-        "Howard Lutnick",
-        "Conservative media"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Republicans supported releasing redacted Epstein files despite White House opposition.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102
-          ]
-        },
-        {
-          "claim": "Jared Kushner received significant bipartisan pushback during a Capitol Hill briefing concerning Ukraine and NATO.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            60,
-            61,
-            62,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82
-          ]
-        },
-        {
-          "claim": "Howard Lutnick’s Senate testimony was subject to conflicting accounts and may have been changed from an open hearing to a transcribed interview.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210
-          ]
-        },
-        {
-          "claim": "Joe Rogan said he did not want to discuss politics on his podcast, and Alex Jones declared MAGA dead.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            233,
-            234,
-            235,
-            237,
-            240,
-            241,
-            242,
-            243,
-            244
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames Republican distancing from Trump as occurring in both Congress and conservative media.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            37,
-            38,
-            39,
-            40,
-            41
-          ],
-          "start_seconds": 0.8,
-          "end_seconds": 94.96
-        },
-        {
-          "point": "The episode discusses bipartisan criticism of Kushner’s foreign-policy role and claims of declining confidence in his effectiveness.",
-          "evidence_segment_indices": [
-            49,
-            50,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            65,
-            66,
-            67,
-            68,
-            83,
-            84,
-            85,
-            86,
-            87
-          ],
-          "start_seconds": 107.36,
-          "end_seconds": 209.92
-        },
-        {
-          "point": "Senator John Kennedy is quoted demanding Lutnick’s testimony about export-control enforcement involving China.",
-          "evidence_segment_indices": [
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            169,
-            170,
-            171
-          ],
-          "start_seconds": 341.12,
-          "end_seconds": 406.56
-        },
-        {
-          "point": "The episode concludes that Trump needs allies but appears, in the creator’s view, to have fewer of them.",
-          "evidence_segment_indices": [
-            42,
-            43,
-            44,
-            45,
-            46,
-            47
-          ],
-          "start_seconds": 93.119,
-          "end_seconds": 107.36
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a27f08b9e97461e3b5099b399d4b66925d919badd72c73e49fd9c709562e3fab",
-      "transcript_captured_at": "2026-12-02T22:33:15.733626Z",
-      "summary_generated_at": "2026-12-02T22:38:23.503307Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview reflects one creator’s presentation and source transcript only.",
-        "Several names and words appear mistranscribed, including references to Lutnick and other speakers.",
-        "Quoted exchanges are not independently verified here, and some transcript segments lack clear speaker labels.",
-        "The source does not provide enough context to assess the scale or durability of the alleged Republican breaks.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "f5LadpDUlLY",
-      "title": "🚨BREAKING: Republicans BREAK and UNANIMOUSLY Pass MAJOR Epstein Law, White House FURIOUS!!",
-      "url": "https://www.youtube.com/watch?v=f5LadpDUlLY",
-      "published_at": "2026-12-02T17:08:30.000000Z",
-      "summary": "Creator Aaron Parnas reports that the Senate unanimously advanced what he calls the Epstein Files Transparency Act 2.0 after the House reportedly approved it by a 419–4 vote. He says the measure would strengthen disclosure requirements, require written explanations for redactions, limit withholding based on legal privilege, and allow certain victims, prosecutors, officials, and lawmakers to sue the Justice Department over noncompliance. Parnas also claims the bill could impose criminal penalties for concealing or falsifying records and suggests veto-proof support exists, while questioning whether President Trump would veto it. The episode includes a sponsor segment, followed by remarks attributed to Nancy Mace, who frames the legislation as a response to alleged mistreatment of Epstein survivors and calls for Senate action. Thomas Massie is also heard acknowledging that lawmakers should have acted sooner. The account presents the legislation, vote totals, presidential reaction, and legal effects as reported claims requiring confirmation from official records and the bill text.",
-      "topics": [
-        "Epstein files legislation",
-        "Congressional voting",
-        "Government transparency",
-        "Survivor accountability"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Senate unanimously advanced the Epstein Files Transparency Act 2.0 and the House passed it 419–4.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            15,
-            27,
-            28,
-            91,
-            92
-          ]
-        },
-        {
-          "claim": "The bill would create expanded disclosure duties, written redaction justifications, and enforcement through federal lawsuits.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            39,
-            42,
-            55,
-            61,
-            65,
-            68,
-            69
-          ]
-        },
-        {
-          "claim": "The legislation would impose criminal penalties for specified conduct involving Epstein-related records.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            75,
-            79,
-            80,
-            81,
-            82,
-            83
-          ]
-        },
-        {
-          "claim": "The measure has veto-proof support and is headed to the president’s desk.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            20,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            234,
-            235
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas characterizes the vote as bipartisan and unusually broad.",
-          "evidence_segment_indices": [
-            1,
-            2,
-            15,
-            27,
-            28,
-            88,
-            90,
-            93,
-            94
-          ],
-          "start_seconds": 1.76,
-          "end_seconds": 216.64
-        },
-        {
-          "point": "The described bill includes limited exceptions for victim privacy and active investigations.",
-          "evidence_segment_indices": [
-            46,
-            47,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
-          ],
-          "start_seconds": 100.24,
-          "end_seconds": 121.28
-        },
-        {
-          "point": "Nancy Mace’s remarks focus on alleged government mistreatment of survivors and a demand for enforcement.",
-          "evidence_segment_indices": [
-            147,
-            150,
-            154,
-            155,
-            156,
-            166,
-            167,
-            178,
-            180,
-            181,
-            182,
-            183
-          ],
-          "start_seconds": 326.639,
-          "end_seconds": 418.319
-        },
-        {
-          "point": "Thomas Massie says lawmakers should have acted sooner and should delay no further.",
-          "evidence_segment_indices": [
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225
-          ],
-          "start_seconds": 495.52,
-          "end_seconds": 522.479
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "8795fee53c25904fa778b349201b8ed7d3143c150825c00a9c3076a25d75ecda",
-      "transcript_captured_at": "2026-12-02T18:33:12.878723Z",
-      "summary_generated_at": "2026-12-02T18:38:21.626893Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The episode is a single creator’s account; official legislative records and bill text are not included.",
-        "Captioning contains transcription errors, incomplete phrases, and ambiguous names.",
-        "Sponsor material interrupts the substantive discussion.",
-        "Claims about presidential views, prior enactments, vote totals, legal effects, and criminal penalties require independent verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "STWEXMGiR30",
-      "title": "'MASS SURVEILLANCE' — Trump Launches SECRET Plan to MONITOR All Americans, this is URGENT!!",
-      "url": "https://www.youtube.com/watch?v=STWEXMGiR30",
-      "published_at": "2026-12-02T15:11:41.000000Z",
-      "summary": "Aaron Parnas presents a strongly critical episode centered on what he characterizes as an ICE social-media monitoring program. He says an ICE privacy-impact assessment authorizes real-time monitoring across major platforms, daily reporting on posts viewed as negative or threatening, and collection without direct notice to individuals. Parnas argues the breadth of the plan could chill criticism and cites a former Homeland Security privacy officer’s objection. He then discusses reporting that a political fund used corporate donations to reimburse White House events, including a contribution linked to GEO Group, while noting the company’s ICE contracts and Trump’s reported trading of its stock. The episode also covers congressional questioning of Nvidia CEO Jensen Huang, whom Parnas says acknowledged that some chips were diverted to China. It closes with Joe Rogan saying he wants less involvement with politics, followed by Parnas’s interpretation of the timing. These accounts are presented through the creator’s narration and quoted material; the transcript alone does not independently establish the underlying reports or allegations.",
-      "topics": [
-        "ICE social-media monitoring",
-        "White House event funding",
-        "Nvidia chip diversion claims",
-        "Joe Rogan and politics"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "ICE authorized real-time social-media monitoring, including collection of criticism and reports without direct notice.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            6,
-            8,
-            12,
-            40,
-            53,
-            63,
-            75,
-            76
-          ]
-        },
-        {
-          "claim": "A political fund used corporate donations, including money linked to GEO Group, to reimburse White House events.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            100,
-            103,
-            108,
-            111,
-            114,
-            116,
-            118,
-            121
-          ]
-        },
-        {
-          "claim": "Nvidia CEO Jensen Huang acknowledged that some Nvidia chips were diverted to China during congressional questioning.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            142,
-            150,
-            159,
-            161,
-            162
-          ]
-        },
-        {
-          "claim": "Joe Rogan said he no longer wanted politicians or politics on his podcast.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            175,
-            180,
-            188,
-            192,
-            203
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames ICE monitoring as a broad surveillance initiative affecting major social platforms.",
-          "evidence_segment_indices": [
-            0,
-            6,
-            8,
-            40,
-            42,
-            44,
-            46
-          ],
-          "start_seconds": 0.16,
-          "end_seconds": 111.52
-        },
-        {
-          "point": "The episode highlights alleged monitoring of criticism, daily screenshots, and lack of direct notice.",
-          "evidence_segment_indices": [
-            48,
-            50,
-            52,
-            63,
-            65,
-            75,
-            77,
-            80
-          ],
-          "start_seconds": 111.52,
-          "end_seconds": 192.48
-        },
-        {
-          "point": "It connects corporate funding of White House events with GEO Group’s ICE-related business and contracts.",
-          "evidence_segment_indices": [
-            101,
-            108,
-            114,
-            116,
-            118,
-            120,
-            128,
-            131
-          ],
-          "start_seconds": 231.44,
-          "end_seconds": 302.8
-        },
-        {
-          "point": "It reports congressional scrutiny of Nvidia and discusses Rogan’s stated withdrawal from political discussions.",
-          "evidence_segment_indices": [
-            140,
-            142,
-            147,
-            160,
-            175,
-            188,
-            192
-          ],
-          "start_seconds": 318.32,
-          "end_seconds": 424.08
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "5a955577333affd6081087f1b8dc873a5119b0cfe19c5df5fb3c8c301584943c",
-      "transcript_captured_at": "2026-12-02T17:03:13.279742Z",
-      "summary_generated_at": "2026-12-02T17:08:22.814160Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not verify cited reporting, documents, financial records, or testimony.",
-        "Several names, organizations, and terms appear mistranscribed, including references to ICE, Nvidia, and other entities.",
-        "The transcript contains overlapping captions, omissions, and occasional unclear wording, limiting precise interpretation.",
-        "Some conclusions are the creator’s framing or allegations rather than independently established facts.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
