@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T16:42:00.751016Z",
+  "generated_at": "2026-12-04T17:12:00.875425Z",
   "reporting_window": {
-    "start": "2026-11-27T16:42:00.751016Z",
-    "end": "2026-12-04T16:42:00.751016Z"
+    "start": "2026-11-27T17:12:00.875425Z",
+    "end": "2026-12-04T17:12:00.875425Z"
   },
   "episodes": [
     {
@@ -245,6 +245,277 @@
         "The transcript contains caption defects, including garbled phrases, speaker-label ambiguity, and apparent recognition errors.",
         "The episode relies on attributed reports and quoted remarks; the source does not independently verify the allegations or intelligence claims.",
         "The legislative and economic descriptions are presented without supporting documents or methodological detail in the transcript.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "iiceaQXCEdo",
+      "title": "Hasan Piker’s Must-See Message for Disillusioned Leftists",
+      "url": "https://www.youtube.com/watch?v=iiceaQXCEdo",
+      "published_at": "2026-12-04T14:59:57.000000Z",
+      "summary": "The creator presents Hasan Piker’s message as an argument against political disengagement among disillusioned leftists. He says recent disappointments and Democratic failures can encourage despair, but argues that electoral participation, organizing, and mutual aid remain useful for building class consciousness. The creator attributes to Hasan a view of U.S. politics in which liberalism, conservatism, and fascism preserve capitalism through different strategies, while left-wing organization can constrain those outcomes. He also argues that recent socialist electoral successes and growing public discussion of issues such as Palestinian rights, Medicare for All, and abolishing ICE indicate movement over time, even if material conditions remain poor. The episode acknowledges that electoralism has serious limits and that organizing outside the two-party system may be reasonable. Its practical advice is to meet people where they are, explain structural causes of political frustration, support local mutual aid, protect one’s mental health, and return to participation rather than surrendering to hopelessness.",
+      "topics": [
+        "Left-wing political organizing",
+        "Electoral participation",
+        "Class consciousness",
+        "Mutual aid",
+        "Political disillusionment"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator says that a majority of the Democratic Party now supports Palestinian human rights, Medicare for All, and abolishing ICE.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            48,
+            49,
+            50,
+            51,
+            52
+          ]
+        },
+        {
+          "claim": "The creator and Hasan attribute recent increases in socialist electoral representation to sustained electoral organizing.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            69,
+            70,
+            74,
+            77,
+            78,
+            111,
+            112,
+            113
+          ]
+        },
+        {
+          "claim": "The creator says recent socialist electoral victories include preventing Andrew Cuomo from becoming New York City mayor and producing broader gains.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112
+          ]
+        },
+        {
+          "claim": "The creator says liberalism can become fascism when the left is disorganized and that accelerationism tends toward fascism.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            244,
+            245,
+            246
+          ]
+        },
+        {
+          "claim": "The creator says local mutual aid and individual organizing can contribute to broader political change and reduce hopelessness.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames despair as understandable but warns against abandoning politics altogether.",
+          "evidence_segment_indices": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            41,
+            42,
+            43,
+            44,
+            538,
+            539,
+            545,
+            546,
+            547
+          ],
+          "start_seconds": 40.16,
+          "end_seconds": 1277.6
+        },
+        {
+          "point": "He argues that electoral work can serve as an organizing vehicle despite the Democratic Party’s limitations.",
+          "evidence_segment_indices": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            86,
+            87,
+            88,
+            89,
+            90,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ],
+          "start_seconds": 163.12,
+          "end_seconds": 353.759
+        },
+        {
+          "point": "He presents socialist electoral gains as evidence of gradual movement-building, while acknowledging they will not automatically produce socialism or Medicare for All.",
+          "evidence_segment_indices": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            77,
+            78,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "start_seconds": 144.239,
+          "end_seconds": 304.4
+        },
+        {
+          "point": "The episode recommends practical local action, including mutual aid, community service, and conversations about capitalism.",
+          "evidence_segment_indices": [
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            472,
+            473,
+            474,
+            478,
+            479,
+            480,
+            481
+          ],
+          "start_seconds": 1084.08,
+          "end_seconds": 1143.2
+        },
+        {
+          "point": "The creator closes by encouraging political participation alongside rest, recovery, and attention to mental-health limits.",
+          "evidence_segment_indices": [
+            518,
+            519,
+            520,
+            521,
+            522,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            540,
+            541,
+            542,
+            543,
+            544,
+            549,
+            550,
+            551,
+            552,
+            553,
+            554,
+            555
+          ],
+          "start_seconds": 1212.0,
+          "end_seconds": 1294.799
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d6a3b899f6ce1c1da87b6474c6f3fe84ce5c35083d81957fea3015d3e7c90578",
+      "transcript_captured_at": "2026-12-04T17:03:17.315413Z",
+      "summary_generated_at": "2026-12-04T17:08:30.593832Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, profanity redactions, overlaps, and apparent recognition errors.",
+        "Several political claims are presented as the creator’s or quoted speakers’ interpretations rather than independently established findings.",
+        "The source is a single commentary episode and does not provide corroborating data for its historical, electoral, or polling assertions.",
+        "Some names and references in the transcript are unclear, limiting confident identification of every cited person or event.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5257,158 +5528,6 @@
         "The transcript is automatic captions with profanity redactions, laughter markers, overlapping segments, and several unclear tool or product names.",
         "The episode attributes several technical claims and forecasts to external organizations or writers, but the transcript does not provide independently checkable documentation.",
         "The source covers Mutahar’s commentary and demonstrations only; it does not establish the underlying incidents, tool capabilities, or predictions as verified facts.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "eXX2-3rgv3U",
-      "title": "JD Vance SH*TS HIMSELF In DESPERATE Wannabe President Speech!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=eXX2-3rgv3U",
-      "published_at": "2026-12-02T22:55:19.000000Z",
-      "summary": "Kyle Kulinski argues that JD Vance’s speech was an early, awkward attempt to position himself for a 2028 presidential campaign. He criticizes Vance for presenting himself as an outsider while serving as vice president and for defending or associating himself with policies Kulinski says harmed workers and consumers. The commentary focuses on tariffs, manufacturing, healthcare, inequality, data centers, and artificial intelligence. Kulinski contrasts Vance’s calls for Republicans to address healthcare and affordability with his interpretation of the administration’s record, including alleged effects on Medicaid coverage, insurance premiums, jobs, and taxation. He also argues that Vance’s AI concerns center on perceived ideological bias rather than environmental, labor, or security risks. Throughout, Kulinski portrays the speech as politically inconsistent: Vance proposes addressing problems while, in Kulinski’s view, remaining aligned with the leadership and interests responsible for them. The episode is primarily an opinionated reaction and includes strongly worded criticism rather than independently documented analysis.",
-      "topics": [
-        "JD Vance and 2028 positioning",
-        "Tariffs and manufacturing",
-        "Healthcare and affordability",
-        "AI, data centers, and political bias"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The speech was intended as a soft launch of a 2028 presidential campaign.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            5,
-            7,
-            36,
-            37,
-            534,
-            539
-          ]
-        },
-        {
-          "claim": "Administration policies eliminated or affected more than 15 million Medicaid recipients and increased premiums.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            260,
-            265,
-            266,
-            271,
-            274,
-            277
-          ]
-        },
-        {
-          "claim": "Tariffs were overturned by the Supreme Court and related refunds would go to corporations rather than affected individuals.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            160,
-            164,
-            170,
-            173
-          ]
-        },
-        {
-          "claim": "AI has eliminated 1.5 million white-collar jobs that otherwise would have existed.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            472,
-            473,
-            474,
-            475
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski says Vance cannot credibly present himself as an outsider while serving as vice president.",
-          "evidence_segment_indices": [
-            23,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32
-          ],
-          "start_seconds": 53.28,
-          "end_seconds": 75.2
-        },
-        {
-          "point": "The response challenges Vance’s tariff argument by proposing alternatives such as restricting outsourcing and regulating corporations.",
-          "evidence_segment_indices": [
-            143,
-            145,
-            149,
-            152,
-            154,
-            155,
-            156
-          ],
-          "start_seconds": 301.44,
-          "end_seconds": 331.52
-        },
-        {
-          "point": "Kulinski interprets Vance’s healthcare remarks as an attempt to shift responsibility for policy outcomes.",
-          "evidence_segment_indices": [
-            243,
-            255,
-            257,
-            260,
-            268,
-            276,
-            280
-          ],
-          "start_seconds": 488.479,
-          "end_seconds": 568.16
-        },
-        {
-          "point": "The episode argues that Vance’s AI critique emphasizes ideological bias while overlooking other risks.",
-          "evidence_segment_indices": [
-            443,
-            448,
-            452,
-            455,
-            461,
-            464,
-            470,
-            477,
-            482
-          ],
-          "start_seconds": 882.079,
-          "end_seconds": 980.16
-        },
-        {
-          "point": "Kulinski concludes that Vance lacks a clear political constituency and remains tied to Trumpism.",
-          "evidence_segment_indices": [
-            510,
-            519,
-            520,
-            524,
-            542,
-            544,
-            545,
-            546
-          ],
-          "start_seconds": 1042.48,
-          "end_seconds": 1116.24
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "588b3953ed5b586d8f7cf20dfef6430707d10ccc8d78a5a6bd7e24c21a806902",
-      "transcript_captured_at": "2026-12-03T01:03:13.808879Z",
-      "summary_generated_at": "2026-12-03T01:08:24.315325Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic captioning record with profanity redactions, transcription errors, and ambiguous names or terms.",
-        "The source presents one creator’s adversarial interpretation and does not provide independent corroboration.",
-        "Several quoted policy and numerical claims are incomplete in context and require verification against primary sources.",
-        "The transcript does not identify the speech’s venue, full date, or complete surrounding remarks.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
