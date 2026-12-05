@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T15:00:58.952304Z",
+  "generated_at": "2026-12-05T15:30:16.774794Z",
   "reporting_window": {
-    "start": "2026-11-28T15:00:58.952304Z",
-    "end": "2026-12-05T15:00:58.952304Z",
+    "start": "2026-11-28T15:30:16.774794Z",
+    "end": "2026-12-05T15:30:16.774794Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-05T15:00:57.688738Z",
+      "last_successful_poll": "2026-12-05T15:30:15.682233Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-05T15:00:57.886274Z",
+      "last_successful_poll": "2026-12-05T15:30:15.875104Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-05T15:00:58.091763Z",
+      "last_successful_poll": "2026-12-05T15:30:16.081462Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-05T15:00:58.475135Z",
+      "last_successful_poll": "2026-12-05T15:30:16.326349Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-05T15:00:58.740153Z",
+      "last_successful_poll": "2026-12-05T15:30:16.589239Z",
       "warnings": []
     }
   ],
@@ -1842,30 +1842,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "BjR8Xlcwwzc",
-      "title": "Indiana-based United Fidelity Bank has collapsed with $5.9 billion in assets",
-      "published_at": "2026-11-28T15:27:47.000000Z",
-      "url": "https://www.youtube.com/watch?v=BjR8Xlcwwzc",
-      "first_seen": "2026-11-28T16:00:59.427976Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "kqJK6eqSBFc",
-      "title": "'‘HE’S A CRIMINAL’ — Exposing the BOMBSHELL Trump Money Trail—Contractors, Illegal Spending, More",
-      "published_at": "2026-11-28T15:15:23.000000Z",
-      "url": "https://www.youtube.com/watch?v=kqJK6eqSBFc",
-      "first_seen": "2026-11-28T15:30:58.615236Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
     }
   ]
 }
