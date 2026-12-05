@@ -1,11 +1,165 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:12:00.612632Z",
+  "generated_at": "2026-12-05T02:12:00.625917Z",
   "reporting_window": {
-    "start": "2026-11-28T01:12:00.612632Z",
-    "end": "2026-12-05T01:12:00.612632Z"
+    "start": "2026-11-28T02:12:00.625917Z",
+    "end": "2026-12-05T02:12:00.625917Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "YRYJeS17dOc",
+      "title": "‘IT’S DISGUSTING!’: Congress Is F*CKED, Ex-Politician Says ",
+      "url": "https://www.youtube.com/watch?v=YRYJeS17dOc",
+      "published_at": "2026-12-05T01:00:25.000000Z",
+      "summary": "The former legislator argues that serving in Congress was highly stressful because lawmakers could pass major measures yet failed to raise the federal minimum wage, while money and concentrated power constrained policy choices. He attributes Democratic shortcomings to both internalized capitalist ideology and incentives tied to wealth and political power, rather than to a single cause. He also says symbolic representation, including the prospect of Hakeem Jeffries becoming the first Black House speaker, is insufficient without action on inequality, public schools, and Palestine. The discussion presents progressive organizing, independent media, small-dollar donors, and pressure from constituents as necessary to move establishment leaders. The speaker acknowledges recent political gains but warns that they may be squandered and says continued activism is essential. The excerpt closes with personal reflections on racism, family experiences, historical struggle, and his book’s contrast between exploitation and collective resistance. The source is an excerpt with rough captions and contains assertions not independently established here.",
+      "topics": [
+        "Congressional dysfunction",
+        "Political money and power",
+        "Progressive organizing",
+        "Representation and policy",
+        "Racism and activism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The federal minimum wage remained at $7.50 and could not be raised to $15 during the period discussed.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            19,
+            20,
+            28,
+            29
+          ]
+        },
+        {
+          "claim": "Human Rights Watch, B’Tselem, and the UN had characterized Israel as an apartheid state.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            61,
+            71,
+            72,
+            73
+          ]
+        },
+        {
+          "claim": "The speaker says nine Democrats failed to attend a vote to impeach Pete Hegseth and describes him as a war criminal.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            384,
+            385,
+            386,
+            387
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The interviewee describes congressional service as stressful and argues that legislative power is limited by money and concentrated influence.",
+          "evidence_segment_indices": [
+            12,
+            16,
+            19,
+            20,
+            58,
+            77,
+            80,
+            81
+          ],
+          "start_seconds": 21.2,
+          "end_seconds": 172.592
+        },
+        {
+          "point": "He presents ideology, wealth, and power as mutually reinforcing explanations for Democratic policy failures.",
+          "evidence_segment_indices": [
+            152,
+            156,
+            158,
+            162,
+            163,
+            175,
+            177,
+            178,
+            179,
+            180
+          ],
+          "start_seconds": 315.294,
+          "end_seconds": 390.995
+        },
+        {
+          "point": "He supports continued pressure on Hakeem Jeffries and says racial representation must be paired with substantive policy outcomes.",
+          "evidence_segment_indices": [
+            260,
+            261,
+            283,
+            284,
+            306,
+            308,
+            327,
+            329,
+            330,
+            331,
+            334,
+            335
+          ],
+          "start_seconds": 544.097,
+          "end_seconds": 709.498
+        },
+        {
+          "point": "The speakers urge organizing, independent media, donations, and constituent pressure after disappointing political outcomes.",
+          "evidence_segment_indices": [
+            433,
+            434,
+            438,
+            439,
+            449,
+            455,
+            479,
+            480,
+            481,
+            482,
+            483
+          ],
+          "start_seconds": 887.001,
+          "end_seconds": 998.702
+        },
+        {
+          "point": "The excerpt ends with personal testimony about racism and a call to persist in collective struggle.",
+          "evidence_segment_indices": [
+            520,
+            522,
+            523,
+            527,
+            528,
+            529,
+            532,
+            543,
+            544,
+            545,
+            550,
+            551
+          ],
+          "start_seconds": 1059.902,
+          "end_seconds": 1129.503
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "82860368af4634ea2e2b907e1433b119874090873dd898020bf99db941698a39",
+      "transcript_captured_at": "2026-12-05T02:03:20.641213Z",
+      "summary_generated_at": "2026-12-05T02:08:25.289228Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The excerpt uses automatic captions with omissions, profanity masking, repetitions, and apparent transcription errors.",
+        "Several names, bill references, vote counts, polling statements, and political events are presented only through the speakers’ account.",
+        "The selection is a short excerpt from a longer interview and may omit relevant context.",
+        "Attributions between interviewer and interviewee are not always explicit in the captions.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5282,211 +5436,6 @@
         "The transcript does not provide the bill text, roll-call record, court findings, or independent documentation for the allegations discussed.",
         "Statements about Trump, Epstein, alleged crimes, intelligence links, and Epstein’s death are presented as allegations or speculation and require independent verification.",
         "The source offers limited context about the legislation’s procedural status and the scope or definition of the referenced files.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "s11InePZuQs",
-      "title": "TRUMP’S SECRET CUBA WAR PLAN JUST LEAKED (They’re Mental) | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=s11InePZuQs",
-      "published_at": "2026-12-03T00:00:12.000000Z",
-      "summary": "Kyle Kulinski argues that the Trump administration is considering military action against Cuba, citing a reported review of options involving the 101st Airborne Division and noting that officials say no intervention has been authorized. He presents Trump’s reported openness to military action as evidence of escalating risk, while framing the alleged plan as an attempt at regime change and resource extraction. Kulinski also connects the Cuba discussion to his broader criticism of reported US strikes on boats near Ecuador and the Caribbean, alleging that fishermen were killed, survivors detained, and legal cases later collapsed. He portrays these events as evidence of unlawful violence and a breakdown of the rule of law. The episode further alleges that US officials are pursuing charges and public messaging against Cuban leaders as part of a wider intervention strategy. Much of the commentary is explicitly speculative or evaluative; the transcript provides no underlying documents, independent corroboration, or responses from the governments and institutions it criticizes.",
-      "topics": [
-        "Potential US military action against Cuba",
-        "Trump administration foreign policy",
-        "Reported strikes on fishing boats",
-        "Regime-change allegations",
-        "Rule-of-law criticism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Trump administration is weighing military options against Cuba, including an operation involving thousands of 101st Airborne troops.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16
-          ]
-        },
-        {
-          "claim": "Trump reportedly said he was open to military action against Cuba.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            59,
-            60,
-            61,
-            62,
-            63
-          ]
-        },
-        {
-          "claim": "US strikes on boats killed large numbers of people and involved detentions, while many related cases later lacked sufficient evidence.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            107,
-            108,
-            109,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            169,
-            170,
-            171,
-            174
-          ]
-        },
-        {
-          "claim": "US officials are using charges and public messaging involving Cuban leaders as part of a possible intervention strategy.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            224,
-            225,
-            226,
-            230,
-            231,
-            234,
-            235,
-            237,
-            238,
-            239,
-            240
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The report cited by Kulinski describes military options but does not establish authorization, targets, entry points, or mission details.",
-          "evidence_segment_indices": [
-            7,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19
-          ],
-          "start_seconds": 14.639,
-          "end_seconds": 42.0
-        },
-        {
-          "point": "Kulinski interprets the Cuba discussion as potential regime change and resource extraction, rather than presenting those conclusions as independently established.",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223
-          ],
-          "start_seconds": 39.76,
-          "end_seconds": 439.36
-        },
-        {
-          "point": "The episode expands its criticism to alleged attacks on boats and treatment of survivors near Ecuador and the Caribbean.",
-          "evidence_segment_indices": [
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            154,
-            155,
-            156
-          ],
-          "start_seconds": 161.68,
-          "end_seconds": 309.759
-        },
-        {
-          "point": "Kulinski predicts that further action involving Cuba is likely before Trump leaves office.",
-          "evidence_segment_indices": [
-            282,
-            283,
-            284,
-            285,
-            286
-          ],
-          "start_seconds": 551.36,
-          "end_seconds": 564.88
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "24c28e015ccb47eb8780b57059fdc70434e325bb011c36efe84dd9e492496cd1",
-      "transcript_captured_at": "2026-12-03T01:03:24.171844Z",
-      "summary_generated_at": "2026-12-03T01:09:08.087332Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a single commentator’s account and does not include the cited ABC, New York Times, court, or official source materials.",
-        "Several allegations about killings, torture, resource seizure, and political motives are presented without supporting documentation in the supplied evidence.",
-        "Automatic captions contain omissions, profanity placeholders, repetitions, and possible transcription errors.",
-        "The source does not establish whether reported military options were current, approved, or ultimately implemented.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
