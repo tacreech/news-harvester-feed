@@ -1,11 +1,193 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:42:00.734102Z",
+  "generated_at": "2026-12-05T21:12:00.618327Z",
   "reporting_window": {
-    "start": "2026-11-28T20:42:00.734102Z",
-    "end": "2026-12-05T20:42:00.734102Z"
+    "start": "2026-11-28T21:12:00.618327Z",
+    "end": "2026-12-05T21:12:00.618327Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "_TcPpGE6wGY",
+      "title": "It's All Collapsing Right Now...",
+      "url": "https://www.youtube.com/watch?v=_TcPpGE6wGY",
+      "published_at": "2026-12-05T19:47:50.000000Z",
+      "summary": "The creator argues that recent warnings about AI, cryptography, and post-quantum security are being communicated inconsistently: companies reportedly describe discovered weaknesses as non-immediate while also urging accelerated upgrades, and government messaging presents the issue as a significant threat. He connects this uncertainty to Bitcoin’s alleged sharp decline, suggesting that fears about compromised encryption could expose wallets, transactions, and other encrypted data. The episode emphasizes that some reported weaknesses supposedly affect only certain cryptographic systems and not post-quantum standards, while broader claims about advanced AI breaking encryption remain speculative in the provided material. The creator ultimately recommends that server operators and self-hosters consider post-quantum encryption, while acknowledging that the scale of the danger is unclear and that some coverage may be fearmongering. The discussion is commentary-driven and does not independently establish the cited market movement, institutional statements, technical findings, or causal links.",
+      "topics": [
+        "AI and cryptography",
+        "Post-quantum security",
+        "Bitcoin market fears",
+        "Government and industry messaging"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator reports that companies and government agencies have identified cryptographic weaknesses and are urging migration toward post-quantum cryptography.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            63,
+            64,
+            68,
+            74,
+            78,
+            102,
+            107,
+            108,
+            119,
+            124,
+            125
+          ]
+        },
+        {
+          "claim": "The creator attributes Bitcoin’s reported decline to fears that compromised encryption could expose private keys and enable unauthorized transactions.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            24,
+            25,
+            28,
+            29,
+            30,
+            31,
+            197,
+            199,
+            201,
+            205,
+            209,
+            214,
+            229
+          ]
+        },
+        {
+          "claim": "The creator says adversaries are collecting encrypted information for possible future decryption.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            151,
+            154,
+            155,
+            156,
+            163,
+            165,
+            167,
+            169
+          ]
+        },
+        {
+          "claim": "The creator suggests recent AI progress may have contributed to discoveries of weaknesses in cryptographic mathematics.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            320,
+            322,
+            323,
+            338,
+            340,
+            364,
+            365,
+            366
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the episode as an attempt to reduce panic while discussing reported encryption concerns.",
+          "evidence_segment_indices": [
+            1,
+            4,
+            5,
+            6,
+            17,
+            18,
+            21,
+            22
+          ],
+          "start_seconds": 2.159,
+          "end_seconds": 50.719
+        },
+        {
+          "point": "He highlights an apparent tension between assurances that the threat is not immediate and calls for rapid post-quantum migration.",
+          "evidence_segment_indices": [
+            64,
+            68,
+            70,
+            76,
+            77,
+            80,
+            81,
+            83,
+            86,
+            88
+          ],
+          "start_seconds": 143.04,
+          "end_seconds": 200.959
+        },
+        {
+          "point": "He argues that encryption failure could affect internet traffic, transferred files, critical infrastructure, and cryptocurrency security.",
+          "evidence_segment_indices": [
+            151,
+            152,
+            153,
+            169,
+            201,
+            209,
+            211,
+            428,
+            430,
+            434
+          ],
+          "start_seconds": 335.36,
+          "end_seconds": 945.839
+        },
+        {
+          "point": "His practical recommendation is for server operators and self-hosters to investigate post-quantum encryption options.",
+          "evidence_segment_indices": [
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408
+          ],
+          "start_seconds": 867.76,
+          "end_seconds": 887.199
+        },
+        {
+          "point": "The creator concludes that the danger may be overstated but should not be dismissed because the available information is incomplete.",
+          "evidence_segment_indices": [
+            292,
+            293,
+            294,
+            295,
+            395,
+            396,
+            398,
+            399,
+            422,
+            423,
+            424,
+            425
+          ],
+          "start_seconds": 629.76,
+          "end_seconds": 926.56
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "7fad3d8277c3f77c732cfbd72e3bb7955214d946401162a974a4607ea2f5f87f",
+      "transcript_captured_at": "2026-12-05T21:03:15.956551Z",
+      "summary_generated_at": "2026-12-05T21:08:25.663886Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains automatic-caption defects, profanity redactions, repetitions, and unclear technical names.",
+        "The source presents the creator’s interpretations and reported statements; it does not independently verify technical findings, market data, or causation.",
+        "Several claims are explicitly hypothetical or speculative, including future decryption capabilities and the reasons for Bitcoin’s movement.",
+        "The supplied material covers only this episode’s discussion and provides no external documentation or corroborating sources.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5272,151 +5454,6 @@
         "Several names and company names appear inconsistently transcribed in the captions, including Huang or Hong and Nvidia-related entities.",
         "The supplied material previews testimony and cites reported statements, so the full congressional record and later developments are not included.",
         "Some quoted exchanges are captioned incompletely or with disfluencies, limiting confidence in exact wording.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "09VAYesadFM",
-      "title": "61 Democrats Join the GOP to Kneecap Their OWN AGENDA by Passing BAAJA",
-      "url": "https://www.youtube.com/watch?v=09VAYesadFM",
-      "published_at": "2026-12-03T14:59:59.000000Z",
-      "summary": "The creator argues that the American Affordability and Jobs Act (BAAJA) represents a major environmental and democratic setback, enabled by 46 House Democrats and 15 Senate Democrats who voted with Republicans. He says the legislation narrows environmental and historic-preservation reviews, limits court challenges, accelerates energy and data-center projects, and could expose taxpayers to damages when projects are delayed. The episode acknowledges that supporters present BAAJA as beneficial for labor, renewable energy, grid expansion, and electricity affordability, but contends those gains are outweighed by risks to clean water, tribal sovereignty, endangered species, and community control. The creator also criticizes the bill’s bipartisan branding and argues that “abundance” and deregulation provide ideological cover for corporate interests. He cites projected electricity savings of 3–5% by 2040 while emphasizing that the estimate is uncertain. The episode concludes that Democratic leadership failed to prevent defections and that corporate influence has made elections less capable of changing policy.",
-      "topics": [
-        "BAAJA legislation",
-        "Environmental regulation",
-        "Democratic congressional votes",
-        "Corporate influence",
-        "Electricity affordability"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The legislation narrows environmental and historic-preservation reviews, restricts lawsuits, and limits courts’ ability to halt projects.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            295,
-            304,
-            319,
-            320,
-            321
-          ]
-        },
-        {
-          "claim": "BAAJA could allow developers to recover substantial construction costs from taxpayers when projects face delays or denials.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            54,
-            55,
-            56,
-            58,
-            329,
-            330
-          ]
-        },
-        {
-          "claim": "The bill could reduce electricity costs by approximately 3–5% by 2040, though the estimate is uncertain.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            365,
-            366,
-            367,
-            368,
-            389,
-            390
-          ]
-        },
-        {
-          "claim": "Forty-six House Democrats and 15 Senate Democrats voted for the legislation.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            15,
-            16,
-            29,
-            30
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames Democratic support for BAAJA as decisive to its passage and criticizes party leadership for failing to prevent defections.",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            456,
-            457
-          ],
-          "start_seconds": 32.079,
-          "end_seconds": 960.079
-        },
-        {
-          "point": "The episode says BAAJA would speed development of fossil-fuel, renewable-energy, and data-center projects while weakening environmental oversight.",
-          "evidence_segment_indices": [
-            42,
-            43,
-            44,
-            65,
-            67,
-            157
-          ],
-          "start_seconds": 95.2,
-          "end_seconds": 344.4
-        },
-        {
-          "point": "Supporters’ stated benefits include grid expansion, higher data-center electricity charges, renewable deployment, and possible lower electricity costs.",
-          "evidence_segment_indices": [
-            359,
-            360,
-            362,
-            363,
-            366,
-            367
-          ],
-          "start_seconds": 743.04,
-          "end_seconds": 762.8
-        },
-        {
-          "point": "The creator argues that bipartisan and “abundance” rhetoric disguises a deregulatory agenda favoring corporations.",
-          "evidence_segment_indices": [
-            178,
-            179,
-            185,
-            186,
-            257,
-            258,
-            267
-          ],
-          "start_seconds": 382.72,
-          "end_seconds": 570.24
-        },
-        {
-          "point": "The episode presents the bill as evidence that corporate power limits the practical effect of electoral change.",
-          "evidence_segment_indices": [
-            495,
-            496,
-            514,
-            516,
-            520
-          ],
-          "start_seconds": 1034.88,
-          "end_seconds": 1087.76
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "5b815fdb8ef0b457a8c64d679e5482e5b0ad3d5234de461a01eb43056c8d7897",
-      "transcript_captured_at": "2026-12-03T17:03:16.086115Z",
-      "summary_generated_at": "2026-12-03T17:08:26.212495Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies solely on the supplied transcript and does not independently verify the bill’s contents, vote counts, cited analyses, or political claims.",
-        "Several names and terms appear mistranscribed in the captions, including some legislators and commentators.",
-        "The transcript contains strongly evaluative language and predictions from the creator; those views are reported as opinions rather than established facts.",
-        "The cited electricity-cost modeling is described as uncertain in the source itself.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
