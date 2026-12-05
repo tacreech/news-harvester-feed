@@ -1,11 +1,174 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T21:42:00.631215Z",
+  "generated_at": "2026-12-05T01:12:00.612632Z",
   "reporting_window": {
-    "start": "2026-11-27T21:42:00.631215Z",
-    "end": "2026-12-04T21:42:00.631215Z"
+    "start": "2026-11-28T01:12:00.612632Z",
+    "end": "2026-12-05T01:12:00.612632Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "pATXJ4j2Lc0",
+      "title": "the impossible has happened...",
+      "url": "https://www.youtube.com/watch?v=pATXJ4j2Lc0",
+      "published_at": "2026-12-04T22:56:49.000000Z",
+      "summary": "Mutahar argues that Fortnite’s reported Linux availability through Proton marks a major shift for Linux gaming, while acknowledging that the arrangement requires supported distributions, security features, and a separate boot configuration. He presents Epic’s approach as relying on signed kernels, Secure Boot, TPM, measured boot, lockdown, and constrained eBPF programs rather than a conventional kernel driver, and describes his own testing as showing seven eBPF programs active during gameplay and inactive afterward. He also emphasizes trade-offs: Steam Deck hardware reportedly cannot meet the requirements, users may need an approved kernel, and custom kernel modules may be restricted. The episode frames anti-cheat compatibility as a major barrier to Linux adoption and suggests Fortnite could encourage other publishers to support the platform. Mutahar treats this as a consumer-choice and competition issue, arguing that broader game support could reduce Windows’ dominance, while conceding that the system remains restrictive and that further adoption by other games is speculative.",
+      "topics": [
+        "Linux gaming",
+        "Fortnite on Proton",
+        "Anti-cheat technology",
+        "eBPF and system security",
+        "Windows competition"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Fortnite is available on Linux through Proton in a beta release and can be played with the described setup.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            95,
+            101,
+            102,
+            103,
+            114
+          ]
+        },
+        {
+          "claim": "Epic’s Linux anti-cheat implementation does not load a kernel module and instead uses constrained eBPF alongside existing Linux security features.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            130,
+            131,
+            132,
+            133,
+            134,
+            176,
+            178,
+            385,
+            387,
+            388,
+            392,
+            398
+          ]
+        },
+        {
+          "claim": "Steam Deck hardware cannot satisfy the anti-cheat requirements because it lacks required Secure Boot and TPM support.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            115,
+            117,
+            118,
+            119,
+            120
+          ]
+        },
+        {
+          "claim": "Mutahar observed seven eBPF programs while Fortnite was running and found them inactive afterward.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            402,
+            406,
+            407,
+            408,
+            413,
+            414,
+            416,
+            417,
+            418
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode presents Fortnite’s reported Linux support as a significant development for Linux gaming.",
+          "evidence_segment_indices": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            191
+          ],
+          "start_seconds": 28.0,
+          "end_seconds": 419.919
+        },
+        {
+          "point": "The setup requires a supported kernel or distribution, functioning Secure Boot and TPM, and may involve dual booting.",
+          "evidence_segment_indices": [
+            141,
+            142,
+            143,
+            149,
+            153,
+            157,
+            158,
+            161,
+            162
+          ],
+          "start_seconds": 307.199,
+          "end_seconds": 359.36
+        },
+        {
+          "point": "The proposed anti-cheat model imposes restrictions on custom kernels and modules, creating a trade-off for users.",
+          "evidence_segment_indices": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            188,
+            192
+          ],
+          "start_seconds": 393.36,
+          "end_seconds": 422.08
+        },
+        {
+          "point": "Mutahar argues that compatibility with popular multiplayer games is important for Linux user adoption.",
+          "evidence_segment_indices": [
+            60,
+            61,
+            62,
+            63,
+            71,
+            72,
+            73
+          ],
+          "start_seconds": 136.959,
+          "end_seconds": 168.16
+        },
+        {
+          "point": "He speculates that broader support could encourage other publishers and give users an alternative to Windows.",
+          "evidence_segment_indices": [
+            314,
+            315,
+            316,
+            517,
+            523,
+            535,
+            538,
+            542
+          ],
+          "start_seconds": 701.519,
+          "end_seconds": 1225.36
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "93c7ebd62801f32bceba0c7046ab876fd1fa6ec49fdba0d572f048790fcd4a68",
+      "transcript_captured_at": "2026-12-05T01:03:12.860644Z",
+      "summary_generated_at": "2026-12-05T01:08:24.076492Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is an automatically transcribed monologue with numerous apparent caption errors and garbled names or technical terms.",
+        "Technical claims about anti-cheat, eBPF, supported hardware, and observed system behavior are presented through the creator’s account and are not independently verified here.",
+        "Predictions about adoption by other publishers and declining Windows dominance remain speculative within the episode.",
+        "The transcript does not establish the exact scope of supported distributions, hardware, game modes, or beta availability.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5324,201 +5487,6 @@
         "Several allegations about killings, torture, resource seizure, and political motives are presented without supporting documentation in the supplied evidence.",
         "Automatic captions contain omissions, profanity placeholders, repetitions, and possible transcription errors.",
         "The source does not establish whether reported military options were current, approved, or ultimately implemented.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "mDqThuvKofA",
-      "title": "DEMS NEED TO GET THEIR SH*T TOGETHER | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=mDqThuvKofA",
-      "published_at": "2026-12-02T23:30:26.000000Z",
-      "summary": "The creator argues that Democrats are squandering a favorable political moment by retaining leaders he portrays as ineffective and overly accommodating toward Republicans and President Trump. He highlights Chuck Schumer’s reelection as Senate Democratic leader, citing the reported vote and Trump’s positive reaction, and interprets the outcome as a return to “business as usual” rather than a mandate for more aggressive policy. The episode also discusses opposition to changing the filibuster and Democratic support or nonparticipation surrounding permitting reform, which the creator says could accelerate data-center and fossil-fuel projects. He predicts that Democrats will use narrow language to appear to restrict funding for offensive operations in Iran while preserving broad exceptions. The commentary concludes with a demand for policies including expanded healthcare, social programs, climate action, taxation of the wealthy, and ending wars. The presentation is strongly opinionated and relies substantially on quoted reporting, political statements, and the creator’s interpretations.",
-      "topics": [
-        "Democratic Party leadership",
-        "Senate strategy and filibuster",
-        "Permitting reform and energy policy",
-        "Iran war funding",
-        "Progressive policy demands"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Chuck Schumer was reelected as Senate Democratic leader by the reported vote margin, and Trump publicly said Schumer deserved the position.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            46,
-            47,
-            82,
-            91,
-            272,
-            275,
-            276
-          ]
-        },
-        {
-          "claim": "The permitting reform measure passed the House 213–210, with three Democrats reportedly joining Republicans and some Democrats not voting.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            217,
-            225,
-            227,
-            228,
-            230,
-            231,
-            232,
-            233,
-            235,
-            236
-          ]
-        },
-        {
-          "claim": "The episode says the permitting measure would make it easier to fast-track data centers and oil-and-gas infrastructure, while Trump opposed approving wind turbines.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            241,
-            242,
-            243,
-            244,
-            248,
-            249,
-            250,
-            256,
-            257,
-            258,
-            259
-          ]
-        },
-        {
-          "claim": "Democratic leaders are expected to pursue Iran funding restrictions containing a broad defensive-use exception, which the creator predicts would preserve war funding.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            355,
-            356,
-            357,
-            358,
-            361,
-            362,
-            368,
-            371,
-            372,
-            373,
-            374,
-            381,
-            382,
-            383,
-            384
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator links a reported Democratic favorability advantage to a perceived shift toward affordability, effectiveness, and delivery.",
-          "evidence_segment_indices": [
-            7,
-            8,
-            18,
-            19,
-            21,
-            27,
-            28,
-            29,
-            30
-          ],
-          "start_seconds": 17.6,
-          "end_seconds": 76.4
-        },
-        {
-          "point": "He criticizes the selection of Schumer and other leaders as a rejection of change and a failure to use political leverage.",
-          "evidence_segment_indices": [
-            39,
-            40,
-            47,
-            48,
-            53,
-            54,
-            56,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            104,
-            105
-          ],
-          "start_seconds": 91.439,
-          "end_seconds": 234.799
-        },
-        {
-          "point": "He argues that Democratic voters want a more assertive left-wing agenda, including healthcare expansion, economic protections, climate measures, and ending wars.",
-          "evidence_segment_indices": [
-            201,
-            202,
-            203,
-            204,
-            459,
-            466,
-            467,
-            468,
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478
-          ],
-          "start_seconds": 446.4,
-          "end_seconds": 999.92
-        },
-        {
-          "point": "The episode predicts Republicans may benefit if Democrats continue disappointing their base, despite the creator’s expectation that Trump will weaken the Republican Party.",
-          "evidence_segment_indices": [
-            497,
-            498,
-            499,
-            500,
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509
-          ],
-          "start_seconds": 1030.24,
-          "end_seconds": 1059.12
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "53a942d0b553e7ccb13090938e46413a6c0a1c79e32b5a8ebb8d41d4295143ce",
-      "transcript_captured_at": "2026-12-03T01:03:19.306615Z",
-      "summary_generated_at": "2026-12-03T01:08:46.969856Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains extensive automatic-caption defects, redactions, misrecognized names, and incomplete phrases.",
-        "Several numerical, legislative, polling, and quoted-reporting claims are presented without underlying documents or methodological details.",
-        "Predictions about future congressional behavior, election outcomes, and Iran funding remain the creator’s analysis rather than established results.",
-        "The overview reflects this episode’s source material only and does not independently establish the allegations or political characterizations.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
