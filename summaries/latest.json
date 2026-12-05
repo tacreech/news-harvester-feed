@@ -1,11 +1,217 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:12:00.625917Z",
+  "generated_at": "2026-12-05T18:12:00.665896Z",
   "reporting_window": {
-    "start": "2026-11-28T02:12:00.625917Z",
-    "end": "2026-12-05T02:12:00.625917Z"
+    "start": "2026-11-28T18:12:00.665896Z",
+    "end": "2026-12-05T18:12:00.665896Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "bS-415l0iEA",
+      "title": "'NOT OF SOUND MIND' -- Congress SOUNDS ALARM as Trump's Confusion Grows, What is Happening!?",
+      "url": "https://www.youtube.com/watch?v=bS-415l0iEA",
+      "published_at": "2026-12-05T16:01:09.000000Z",
+      "summary": "Aaron Parnas reviews several developments he presents as politically and financially significant. He focuses first on President Trump’s reference to a “November 3rd” election, which Parnas says appears to conflate the 2025 midterms with the 2024 presidential election; he also highlights Democratic Congressman Ted Lieu’s opinion that Trump is not of sound mind. Parnas then describes a reported $25 million payment by Trump Media to address a crypto-related margin call, linking the company’s exposure to Bitcoin’s reported decline. Additional segments cover Ukrainian President Volodymyr Zelenskyy’s criticism of Russia and an implied rebuke of Trump, planned congressional testimony by Commerce Secretary Howard Lutnick, and an F-16 that reportedly went down near Iran. The episode also recounts Trump’s claims about election outcomes, Iran, Greenland, Venezuela, and Republican approval, while noting that the cause of the aircraft loss was unknown in the presented material. The account is commentary based on cited reports and clips, not an independent verification of each claim.",
+      "topics": [
+        "Trump’s election remarks",
+        "Trump Media and Bitcoin exposure",
+        "Ukraine and Russia",
+        "Iran and military incident",
+        "Congressional politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump Media reportedly paid $25 million after receiving a crypto-lender margin call.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            106,
+            107,
+            108,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "claim": "Trump Media’s reported Bitcoin-backed loans and holdings created substantial financial exposure as Bitcoin declined.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            120,
+            121,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            151,
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "claim": "A Russian drone strike in Zaporizhzhia wounded five people, including two children, and a broader strike killed at least four people in Ukraine.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "claim": "An F-16 went down near Iran, but the cause was not established in the episode’s account.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            198,
+            199,
+            200,
+            201,
+            202
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas says Trump referred to November 3rd as an election he won, while the episode describes that date as the midterms and distinguishes it from the 2024 presidential election.",
+          "evidence_segment_indices": [
+            30,
+            35,
+            38,
+            39,
+            52,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "start_seconds": 59.5,
+          "end_seconds": 126.172
+        },
+        {
+          "point": "Parnas attributes the “not of sound mind” assessment to Congressman Ted Lieu rather than presenting it as an established medical finding.",
+          "evidence_segment_indices": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ],
+          "start_seconds": 132.092,
+          "end_seconds": 149.732
+        },
+        {
+          "point": "The episode links Trump Media’s reported margin call to Bitcoin-backed borrowing and a sharp reported cryptocurrency decline.",
+          "evidence_segment_indices": [
+            107,
+            110,
+            111,
+            112,
+            116,
+            117,
+            118,
+            119,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ],
+          "start_seconds": 216.992,
+          "end_seconds": 280.534
+        },
+        {
+          "point": "Zelenskyy’s remarks are presented as criticism of Russia and an indirect rebuke of Trump’s description of Vladimir Putin as a friend.",
+          "evidence_segment_indices": [
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            185,
+            186,
+            187
+          ],
+          "start_seconds": 364.174,
+          "end_seconds": 390.455
+        },
+        {
+          "point": "The episode closes with reported Ukraine-related violence, Lutnick’s upcoming testimony, and uncertainty over what caused the F-16 incident.",
+          "evidence_segment_indices": [
+            188,
+            189,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202
+          ],
+          "start_seconds": 388.975,
+          "end_seconds": 424.335
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "68039ad3dec40aafdbe1ce540807509da90408258d7102c8063dbeb1d9f980db",
+      "transcript_captured_at": "2026-12-05T18:03:13.154603Z",
+      "summary_generated_at": "2026-12-05T18:08:25.681136Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects and overlapping, fragmentary speech, especially in the closing exchange.",
+        "Several financial, election, military, and casualty claims are attributed to reports or speakers and require independent verification.",
+        "The source does not provide enough information to establish the cause of the aircraft loss or independently assess medical claims about Trump.",
+        "Coverage is limited to the creator’s selection and framing of clips and reported events.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5259,183 +5465,6 @@
         "The speaker uses tentative wording about the number and identities of affected churches, and some captions contain transcription errors.",
         "Several allegations about government support, attacks, casualties, sanctions, and broader conflict conditions require independent verification.",
         "The transcript provides little response from Israeli authorities or other parties beyond the quoted U.S. remarks.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "e5uy9Dl0dXM",
-      "title": "Trump FREAKS As New Epstein Files Law Delivers FATAL BLOW!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=e5uy9Dl0dXM",
-      "published_at": "2026-12-03T00:30:23.000000Z",
-      "summary": "Kyle Kulinski argues that the House’s reported passage of a second Epstein Files Transparency Act represents a significant challenge to the Trump administration and congressional Republicans. He says the measure would require the Justice Department to release additional records and create legal avenues for states, survivors, and lawmakers to seek withheld material. The episode highlights a near-unanimous vote, opposition from four Republican members, and Mike Johnson’s argument that existing disclosures were sufficient. Kulinski disputes Johnson’s account and frames the debate as a conflict between transparency and protecting politically connected figures. The discussion also includes severe allegations about Epstein’s activities, the Zorro Ranch, Donald Trump’s relationship with Epstein, and the circumstances of Epstein’s death. Kulinski presents these allegations as evidence of a broader cover-up and repeatedly predicts that further disclosures could have major political consequences. The source is an opinionated commentary program containing embedded news clips; its assertions are not independently verified here.",
-      "topics": [
-        "Epstein files transparency legislation",
-        "Congressional vote and DOJ disclosure",
-        "Trump and Epstein allegations",
-        "Mike Johnson’s response",
-        "Survivor access and privacy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The House passed a second Epstein Files Transparency Act by a near-unanimous vote, with four Republicans voting against it, and the bill proceeded to the Senate.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            37,
-            39,
-            41,
-            42,
-            46,
-            56
-          ]
-        },
-        {
-          "claim": "The legislation would allow state attorneys general, survivors, state prosecutors, and members of Congress to pursue or access additional Epstein-related records.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            50,
-            52,
-            53,
-            54,
-            55,
-            107,
-            109,
-            111,
-            113,
-            114
-          ]
-        },
-        {
-          "claim": "Only about half of the Epstein files had been released, while the Trump Justice Department withheld additional records.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            11,
-            12,
-            17,
-            18,
-            49,
-            53,
-            198,
-            203
-          ]
-        },
-        {
-          "claim": "The episode repeats allegations that Donald Trump was involved in Epstein-related sexual crimes and that Epstein was killed in federal custody.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            215,
-            218,
-            224,
-            225,
-            228,
-            231,
-            233,
-            372,
-            386,
-            392,
-            393
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that Epstein operated a broader intelligence-linked blackmail or honeypot operation involving prominent people and foreign governments.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            418,
-            424,
-            425,
-            427,
-            429,
-            430,
-            431,
-            439,
-            445,
-            448
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents the reported House vote as a major accountability development and emphasizes the small number of opposing Republicans.",
-          "evidence_segment_indices": [
-            0,
-            2,
-            21,
-            22,
-            33,
-            37,
-            39,
-            41
-          ],
-          "start_seconds": 0.24,
-          "end_seconds": 83.68
-        },
-        {
-          "point": "The discussion describes proposed legal tools for obtaining withheld records while stressing protections for survivors’ identities and welfare.",
-          "evidence_segment_indices": [
-            50,
-            52,
-            107,
-            109,
-            117,
-            118,
-            143,
-            144,
-            297,
-            302
-          ],
-          "start_seconds": 94.64,
-          "end_seconds": 565.2
-        },
-        {
-          "point": "Mike Johnson says the measure is unnecessary and maintains that files were already released or available for congressional review; Kulinski contests that account.",
-          "evidence_segment_indices": [
-            155,
-            157,
-            159,
-            198,
-            203,
-            208,
-            210,
-            246,
-            255,
-            263
-          ],
-          "start_seconds": 286.0,
-          "end_seconds": 493.68
-        },
-        {
-          "point": "The episode moves from legislative analysis into extensive, highly accusatory speculation about Trump, Epstein, and possible concealment of wrongdoing.",
-          "evidence_segment_indices": [
-            231,
-            235,
-            236,
-            391,
-            393,
-            394,
-            413,
-            448,
-            450
-          ],
-          "start_seconds": 431.68,
-          "end_seconds": 838.24
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d5e1ef6d3136be2fc1f0196e52f91f01add96a33172d4dd00567d5bb419d569d",
-      "transcript_captured_at": "2026-12-03T01:03:29.648374Z",
-      "summary_generated_at": "2026-12-03T01:09:31.403166Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a partisan commentary episode that mixes host claims, quoted officials, and embedded news footage.",
-        "Several captions contain transcription defects, including names, places, acronyms, and profanity placeholders.",
-        "The transcript does not provide the bill text, roll-call record, court findings, or independent documentation for the allegations discussed.",
-        "Statements about Trump, Epstein, alleged crimes, intelligence links, and Epstein’s death are presented as allegations or speculation and require independent verification.",
-        "The source offers limited context about the legislation’s procedural status and the scope or definition of the referenced files.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
