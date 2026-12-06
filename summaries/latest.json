@@ -1,11 +1,224 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T21:12:00.618327Z",
+  "generated_at": "2026-12-06T01:12:00.640140Z",
   "reporting_window": {
-    "start": "2026-11-28T21:12:00.618327Z",
-    "end": "2026-12-05T21:12:00.618327Z"
+    "start": "2026-11-29T01:12:00.640140Z",
+    "end": "2026-12-06T01:12:00.640140Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Bp2LA_m1aa4",
+      "title": "'NO RIGHT TO VOTE' -- DOJ Tells Supreme Court to ATTACK Voting Rights in MAJOR Shift!!",
+      "url": "https://www.youtube.com/watch?v=Bp2LA_m1aa4",
+      "published_at": "2026-12-05T23:07:45.000000Z",
+      "summary": "Aaron Parnas presents a commentary episode arguing that recent administration actions could affect voting rights, census data, and public accountability. He describes a Justice Department filing urging the Supreme Court to review a Pennsylvania rule on undated or incorrectly dated mail ballots, emphasizing the administration’s position that voting is not itself a constitutionally protected right. Parnas says voting-rights groups fear this approach could make election restrictions harder to challenge. He also reports, based on cited internal documents, that the Census Bureau may stop collecting race and ethnicity data and alter the population counts used for congressional apportionment, while noting opposing arguments about privacy and civil-rights enforcement. The episode then covers the reported Fort Hood execution of Nidal Hasan by firing squad, including a media witness’s account. Finally, Parnas discusses reports that the execution may have been filmed for possible Pentagon publication, while stressing that filming, presidential approval, and any release remained unclear in the source material.",
+      "topics": [
+        "Voting rights",
+        "Census policy",
+        "Military execution",
+        "Government accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The administration filed a Supreme Court brief supporting review of a Pennsylvania mail-ballot dating rule and argued that voting is not itself constitutionally protected.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            30,
+            31,
+            32,
+            33,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "claim": "The Census Bureau is planning to stop collecting race and ethnicity data and change the population-counting rules used for apportionment.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ]
+        },
+        {
+          "claim": "Nidal Hasan was executed by firing squad at Fort Hood, in what the episode describes as the first U.S. military execution since 1961.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134
+          ]
+        },
+        {
+          "claim": "Soldiers were reportedly instructed to film the execution from multiple angles for possible Pentagon publication, but whether it was filmed or released was unresolved.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on a Justice Department position concerning constitutional protections for voting and Pennsylvania mail ballots.",
+          "evidence_segment_indices": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "start_seconds": 60.22,
+          "end_seconds": 108.959
+        },
+        {
+          "point": "Parnas contrasts the administration’s census rationale with civil-rights advocates’ claim that demographic data is needed to document discrimination.",
+          "evidence_segment_indices": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111
+          ],
+          "start_seconds": 197.512,
+          "end_seconds": 229.152
+        },
+        {
+          "point": "A Fox News witness describes the Fort Hood firing-squad procedure and the episode reports that the execution followed a rejected request for delay.",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            154,
+            155,
+            156,
+            163,
+            164,
+            176,
+            177,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188
+          ],
+          "start_seconds": 281.454,
+          "end_seconds": 438.035
+        },
+        {
+          "point": "The possible recording and publication of execution footage are presented as unresolved developments to monitor.",
+          "evidence_segment_indices": [
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211
+          ],
+          "start_seconds": 438.035,
+          "end_seconds": 484.875
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "a1162da7981174f0cfd26b9485ff883dc1e786256d31553ab5a5b83a9cbc164c",
+      "transcript_captured_at": "2026-12-06T01:03:16.552301Z",
+      "summary_generated_at": "2026-12-06T01:08:24.569252Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied episode transcript and does not independently verify its reporting or cited documents.",
+        "Several captions contain transcription defects, including incomplete wording and repeated or overlapping phrases.",
+        "The episode distinguishes confirmed claims from unresolved questions about recording, approval, and publication of execution footage.",
+        "The source gives limited detail about the underlying court filing, census documents, and legal status of proposed rules.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5249,211 +5462,6 @@
         "Several captions are fragmented or overlapping, making speaker attribution and exact wording uncertain.",
         "The episode provides selected testimony and commentary only; the underlying hearing record, documents, and allegations are not independently verified here.",
         "Some allegations are presented by senators or Parnas without a recorded resolution in the supplied material.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "gxc9UCHUfYE",
-      "title": "‘TRUMP’S WATERGATE’ — Congress EXPLODES as Major SPY SCANDAL Leads Right to the White House",
-      "url": "https://www.youtube.com/watch?v=gxc9UCHUfYE",
-      "published_at": "2026-12-03T15:07:06.000000Z",
-      "summary": "The creator presents an alleged national-security and political scandal involving Nvidia, China, and the Trump administration, framing it through the Watergate question of what the president knew and when. He says Nvidia CEO Jensen Huang was linked to a woman described as a suspected Chinese intelligence asset, that Trump pressured Nvidia’s board to reinstate Huang, and that Trump personally negotiated a government share of chip sales to China. The episode also recounts congressional questioning in which witnesses reportedly gave conflicting accounts, relied heavily on lawyers, deleted messages, and were allegedly encouraged by the White House to be “thoughtful” in testimony. The creator connects these allegations to concerns that advanced chips may have reached prohibited military users and argues that export controls are a national-security issue. He previews Huang’s public Senate testimony and suggests the unanswered question is whether Trump knew about the broader circumstances and when.",
-      "topics": [
-        "Nvidia and China",
-        "Trump administration",
-        "Congressional testimony",
-        "Export controls",
-        "National security"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The creator alleges that Trump pressured Nvidia’s board to reinstate Jensen Huang despite intelligence warnings about Huang’s relationship with a suspected Chinese asset.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            5,
-            8,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69
-          ]
-        },
-        {
-          "claim": "The creator reports that Nvidia’s general counsel told investigators Trump negotiated a government share of H200 chip sales to China and that the administration used a tariff workaround.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150
-          ]
-        },
-        {
-          "claim": "The creator alleges that the White House instructed witnesses to be thoughtful in congressional testimony and that testimony contained contradictions and deleted messages.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205
-          ]
-        },
-        {
-          "claim": "The creator reports that Chinese researchers used Nvidia chips to train AI for a satellite system later sold to Iran and used around attacks on U.S. bases.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode frames the story as a possible Watergate-like scandal while emphasizing that the central question remains what Trump knew and when.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            18,
-            19,
-            237,
-            238,
-            239
-          ],
-          "start_seconds": 0.4,
-          "end_seconds": 561.839
-        },
-        {
-          "point": "Huang’s congressional testimony is presented as contested, with lawmakers questioning his knowledge, legal preparation, and account of compliance responsibilities.",
-          "evidence_segment_indices": [
-            38,
-            39,
-            40,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83
-          ],
-          "start_seconds": 85.36,
-          "end_seconds": 191.92
-        },
-        {
-          "point": "The creator links the allegations to export-control risks, including possible diversion of advanced chips to prohibited military users.",
-          "evidence_segment_indices": [
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224
-          ],
-          "start_seconds": 364.56,
-          "end_seconds": 527.839
-        },
-        {
-          "point": "The video is a preview and commentary segment that promises additional updates and a recap of Huang’s testimony.",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            240,
-            241,
-            242,
-            243
-          ],
-          "start_seconds": 62.399,
-          "end_seconds": 568.959
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "88622fcc58c05f59821e5ee4f10d91cbd40cf5bd607429450e7a4bec7cd75078",
-      "transcript_captured_at": "2026-12-03T16:33:18.728628Z",
-      "summary_generated_at": "2026-12-03T16:38:35.142565Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview reflects a single creator’s narration and attributed reports; it does not independently establish the allegations.",
-        "Several names and company names appear inconsistently transcribed in the captions, including Huang or Hong and Nvidia-related entities.",
-        "The supplied material previews testimony and cites reported statements, so the full congressional record and later developments are not included.",
-        "Some quoted exchanges are captioned incompletely or with disfluencies, limiting confidence in exact wording.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
