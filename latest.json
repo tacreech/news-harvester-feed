@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T17:00:24.480496Z",
+  "generated_at": "2026-12-07T17:30:23.226325Z",
   "reporting_window": {
-    "start": "2026-11-30T17:00:24.480496Z",
-    "end": "2026-12-07T17:00:24.480496Z",
+    "start": "2026-11-30T17:30:23.226325Z",
+    "end": "2026-12-07T17:30:23.226325Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-07T17:00:19.899018Z",
+      "last_successful_poll": "2026-12-07T17:30:19.883360Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-07T17:00:20.479178Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-07T17:30:21.065612Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-07T17:00:21.907858Z",
+      "last_successful_poll": "2026-12-07T17:30:21.269852Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-07T17:00:23.139845Z",
+      "last_successful_poll": "2026-12-07T17:30:21.709295Z",
       "warnings": []
     },
     {
@@ -50,11 +50,35 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-07T17:00:24.306185Z",
+      "last_successful_poll": "2026-12-07T17:30:23.093097Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "kwaTixFBY2g",
+      "title": "LIVE | Raging Perspectives with Aaron Parnas and Jessica Tarlov",
+      "published_at": "2026-12-07T17:20:53.000000Z",
+      "url": "https://www.youtube.com/watch?v=kwaTixFBY2g",
+      "first_seen": "2026-12-07T17:30:21.065612Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "_U9pLtYOTyI",
+      "title": "It gets worse, people need to know what’s happening.",
+      "published_at": "2026-12-07T17:11:54.000000Z",
+      "url": "https://www.youtube.com/watch?v=_U9pLtYOTyI",
+      "first_seen": "2026-12-07T17:30:21.065612Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -65,7 +89,7 @@
       "first_seen": "2026-12-07T15:30:49.306611Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "captions_ready"
     },
     {
       "creator": "Aaron Parnas",
@@ -1842,18 +1866,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "UXIU3duGWxc",
-      "title": "‘GOING BANKRUPT’ - Trump’s PRIZED Media Company COLLAPSING as Trump Family LOSES MILLIONS!!",
-      "published_at": "2026-11-30T17:30:07.000000Z",
-      "url": "https://www.youtube.com/watch?v=UXIU3duGWxc",
-      "first_seen": "2026-11-30T18:00:13.827902Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
     }
   ]
 }
