@@ -1,11 +1,195 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:42:00.611892Z",
+  "generated_at": "2026-12-07T17:12:00.633919Z",
   "reporting_window": {
-    "start": "2026-11-30T02:42:00.611892Z",
-    "end": "2026-12-07T02:42:00.611892Z"
+    "start": "2026-11-30T17:12:00.633919Z",
+    "end": "2026-12-07T17:12:00.633919Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "3OMW6HE2jd8",
+      "title": "'IMPEACHABLE OFFENSE' -- Trump STEALS Taxpayer Dollars for Vanity Projects in MAJOR Development",
+      "url": "https://www.youtube.com/watch?v=3OMW6HE2jd8",
+      "published_at": "2026-12-07T15:13:51.000000Z",
+      "summary": "Aaron Parnas argues that a $300 million TikTok privacy settlement was diverted into a National Park Service account supporting projects associated with President Trump, including a ballroom and arch, rather than reaching the Treasury or affected families. He presents the arrangement as potentially unconstitutional and an impeachable offense, while noting that the Justice Department says an internal legal memo supports it and a White House official says it was vetted. The episode also discusses a DHS watchdog report alleging that ICE recruits could repeatedly retake exams, including one recruit who passed after 32 attempts. Parnas reports that the United States shot down its own F-16 near the Strait of Hormuz amid Iranian threats and says the Defense Department is replacing “friendly fire” with “incorrect targeting.” Earlier, he cautions viewers against combining fencing, National Guard activity, and cabinet members’ military housing into unsupported broader conclusions. The overview reflects the episode’s claims and commentary only; the transcript provides no underlying documents or independent corroboration.",
+      "topics": [
+        "TikTok settlement funds",
+        "Presidential construction projects",
+        "ICE recruitment and testing",
+        "F-16 friendly-fire incident"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The $300 million TikTok settlement was deposited into a National Park Service account used for projects associated with President Trump, including a ballroom and arch.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            70,
+            71,
+            77,
+            78,
+            109,
+            112,
+            113,
+            115,
+            116,
+            117
+          ]
+        },
+        {
+          "claim": "The Justice Department has an unreleased internal memo supporting the legality of the settlement arrangement, which a White House official said was vetted.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            118,
+            119,
+            120,
+            124,
+            125,
+            126,
+            127,
+            128
+          ]
+        },
+        {
+          "claim": "A DHS watchdog report found that ICE recruits could retake exams indefinitely, including one recruit who passed after 32 attempts.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            222,
+            224,
+            225,
+            229,
+            230,
+            231,
+            232
+          ]
+        },
+        {
+          "claim": "The United States shot down its own F-16 near the Strait of Hormuz during a period of Iranian drone and missile threats.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas characterizes the settlement diversion as a possible violation of Congress’s control over federal spending and calls it an impeachable offense.",
+          "evidence_segment_indices": [
+            95,
+            96,
+            97,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            136,
+            137,
+            138,
+            139
+          ],
+          "start_seconds": 174.692,
+          "end_seconds": 254.094
+        },
+        {
+          "point": "The episode contrasts Democratic criticism with Congressman Marlon Stutzman’s defense that settlement-funded construction could avoid additional taxpayer costs.",
+          "evidence_segment_indices": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            158,
+            166,
+            167,
+            178,
+            179,
+            191,
+            197,
+            198,
+            204,
+            205,
+            206,
+            207,
+            208
+          ],
+          "start_seconds": 261.094,
+          "end_seconds": 393.595
+        },
+        {
+          "point": "Parnas says White House fencing and cabinet members’ military housing are not, based on the episode’s account, evidence of a newly connected larger development.",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            45,
+            46,
+            47,
+            48,
+            52,
+            53,
+            54,
+            55
+          ],
+          "start_seconds": 55.7,
+          "end_seconds": 109.099
+        },
+        {
+          "point": "The Defense Department is described as replacing the phrase “friendly fire” with “incorrect targeting.”",
+          "evidence_segment_indices": [
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ],
+          "start_seconds": 457.695,
+          "end_seconds": 482.695
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "89a10828d05823c3ff606c93cdc794759342a95ee43c91536cab596a70e853c4",
+      "transcript_captured_at": "2026-12-07T17:03:13.310406Z",
+      "summary_generated_at": "2026-12-07T17:08:24.336420Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is an episode’s commentary and attributed reporting, not primary documentation or independent verification.",
+        "Several captions contain transcription defects, including duplicated words and malformed phrasing.",
+        "The transcript does not establish the legal status of the settlement arrangement or the accuracy of the cited reports.",
+        "The opening discussion is presented as a caution against inferring broader conclusions from separate developments.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5281,176 +5465,6 @@
         "The source is commentary about a hearing and does not independently document the hearing, allegations, laws, investigations, or reported events.",
         "Several claims are presented as allegations, speculation, or predictions by the hosts rather than established facts.",
         "The transcript does not provide complete context for the cited articles, testimony, political relationships, or export-control details.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "gjK-yzh-9xk",
-      "title": "CNN Explains TOTAL COLLAPSE Of JD Vance (Career Is Over) | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=gjK-yzh-9xk",
-      "published_at": "2026-12-03T21:00:17.000000Z",
-      "summary": "Kyle Kulinski argues that JD Vance’s apparent 2028 presidential soft launch was poorly timed and politically unconvincing. He portrays Vance as trying to present himself as an outsider while serving as vice president and remaining associated with the administration’s decisions. The episode highlights a CNN discussion claiming that Vance’s standing among potential Republican nominees fell from roughly 44% to 30%, while Marco Rubio rose from about 6% to 34% and moved ahead. Kulinski attributes this decline to Vance’s attempts to create distance from Donald Trump on foreign policy while retaining Trump’s support, arguing that Republican primary voters remain strongly aligned with both Trump and the Iran war. He also discusses the broader dilemma facing Republican candidates: close alignment may help in a primary but hurt in a general election, while separation may prevent primary success. The commentary concludes that Vance’s political prospects are severely weakened, though these assessments remain the creator’s interpretation of cited polling and political dynamics.",
-      "topics": [
-        "JD Vance’s 2028 prospects",
-        "Republican primary polling",
-        "Marco Rubio",
-        "Donald Trump’s influence",
-        "Campaign positioning"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A CNN-referenced poll showed JD Vance falling from about 44% to 30% among potential Republican nominees, while Marco Rubio rose to roughly 34% and moved ahead.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            72,
-            75,
-            76,
-            77,
-            143,
-            146,
-            147
-          ]
-        },
-        {
-          "claim": "The cited Republican voter polling reported 81% approval of Donald Trump and 76% support for the Iran war.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            224,
-            225,
-            226,
-            233,
-            234,
-            235,
-            254,
-            255
-          ]
-        },
-        {
-          "claim": "The episode states that Vance’s support was unusually weak compared with prior vice presidents seeking the presidency.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            155,
-            158,
-            164,
-            165,
-            166,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski criticizes Vance’s attempt to appear both independent of and aligned with the administration.",
-          "evidence_segment_indices": [
-            6,
-            8,
-            9,
-            16,
-            17,
-            90,
-            94,
-            95,
-            96,
-            97,
-            98
-          ],
-          "start_seconds": 14.559,
-          "end_seconds": 215.28
-        },
-        {
-          "point": "The episode presents Vance’s polling decline and Rubio’s rise as evidence of weakened Republican-primary prospects.",
-          "evidence_segment_indices": [
-            69,
-            71,
-            72,
-            74,
-            75,
-            76,
-            77,
-            80,
-            85,
-            86,
-            87,
-            147,
-            148
-          ],
-          "start_seconds": 144.64,
-          "end_seconds": 314.24
-        },
-        {
-          "point": "Kulinski argues that distancing from Trump may alienate the Republican primary electorate.",
-          "evidence_segment_indices": [
-            216,
-            218,
-            225,
-            226,
-            233,
-            234,
-            237,
-            238,
-            243,
-            244,
-            245
-          ],
-          "start_seconds": 448.639,
-          "end_seconds": 494.72
-        },
-        {
-          "point": "The creator frames Republican candidates as caught between winning the primary through alignment and appealing to general-election voters through separation.",
-          "evidence_segment_indices": [
-            279,
-            281,
-            282,
-            283,
-            286,
-            287,
-            288,
-            289,
-            290
-          ],
-          "start_seconds": 558.08,
-          "end_seconds": 584.48
-        },
-        {
-          "point": "The closing assessment is that Vance’s path to the presidency is highly limited, according to Kulinski.",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338
-          ],
-          "start_seconds": 666.16,
-          "end_seconds": 693.6
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3dede038b51b99a483929b2b106123389edcc224defde3c9b3735e1726ed382d",
-      "transcript_captured_at": "2026-12-03T23:03:15.071012Z",
-      "summary_generated_at": "2026-12-03T23:08:23.578767Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is auto-generated and contains profanity redactions, transcription errors, and occasional unclear names or phrases.",
-        "Polling figures and historical comparisons are presented within the episode but are not independently verified here.",
-        "The source covers one commentator’s interpretation and a referenced CNN segment, not a complete account of the candidates’ prospects.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
