@@ -1,11 +1,173 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T20:42:00.614515Z",
+  "generated_at": "2026-12-08T21:12:00.613830Z",
   "reporting_window": {
-    "start": "2026-12-01T20:42:00.614515Z",
-    "end": "2026-12-08T20:42:00.614515Z"
+    "start": "2026-12-01T21:12:00.613830Z",
+    "end": "2026-12-08T21:12:00.613830Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "2wnEMrEOsVA",
+      "title": "AI IS F*CKED | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=2wnEMrEOsVA",
+      "published_at": "2026-12-08T20:30:06.000000Z",
+      "summary": "Kyle Kulinski frames the episode around his view that AI development is accelerating faster than society can safely manage. He discusses reported pauses in cryptography research by Google, OpenAI, and Anthropic at the NSA’s request, along with possible restrictions on public models and security-clearance requirements. He presents AI-enabled cyberattacks, threats to critical infrastructure, and potential weapons development as reasons for urgent government coordination, while arguing that regulation demonstrates governments can intervene. Kulinski then turns to creative work, citing a reported fully AI-generated feature film and debate over whether such productions reduce human labor. He argues that AI’s economic incentives could displace workers, intensify inequality, and impose environmental costs, while acknowledging that the technology’s capabilities are genuine. The episode closes with his warning that synthetic media can mislead audiences and his concern that AI’s benefits are being overstated relative to its social harms. The transcript records commentary and quoted reports but does not independently establish the underlying claims.",
+      "topics": [
+        "AI regulation and cryptography",
+        "Cybersecurity and catastrophic risk",
+        "Automation and employment",
+        "AI-generated film and media",
+        "Synthetic media and social impacts"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Reuters reportedly said Google, OpenAI, and Anthropic paused or froze cryptography research following an NSA request, with additional rules under consideration.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            38,
+            43,
+            44,
+            45,
+            46,
+            47,
+            76,
+            81,
+            86
+          ]
+        },
+        {
+          "claim": "An MI6 leader reportedly called for crisis hotlines with China because of potentially catastrophic AI-related risks.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            162,
+            163,
+            164,
+            165,
+            166,
+            179,
+            181,
+            208,
+            210
+          ]
+        },
+        {
+          "claim": "The FBI reportedly warned that threat actors had used advanced AI to conduct largely automated agentic cyberattacks.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            220,
+            221,
+            222
+          ]
+        },
+        {
+          "claim": "CBS reportedly described Gods Don’t Give Gifts as a feature film whose images were created with AI and which used fewer human workers than typical productions.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            311,
+            312,
+            324,
+            325
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski argues that government intervention can limit dangerous AI research and challenges claims that unrestricted development is unavoidable.",
+          "evidence_segment_indices": [
+            97,
+            103,
+            104,
+            114,
+            118,
+            119,
+            120,
+            121
+          ],
+          "start_seconds": 188.492,
+          "end_seconds": 239.792
+        },
+        {
+          "point": "He links AI to possible cyber, infrastructure, weapons, employment, and environmental risks, presenting these as interconnected social concerns.",
+          "evidence_segment_indices": [
+            139,
+            140,
+            141,
+            181,
+            184,
+            185,
+            208,
+            221,
+            222,
+            236,
+            241,
+            414,
+            415
+          ],
+          "start_seconds": 269.794,
+          "end_seconds": 824.999
+        },
+        {
+          "point": "The episode uses AI-generated filmmaking and synthetic images as examples of changing creative labor and increasing difficulty distinguishing real from fabricated media.",
+          "evidence_segment_indices": [
+            264,
+            273,
+            284,
+            287,
+            332,
+            336,
+            354,
+            357,
+            443,
+            448,
+            459
+          ],
+          "start_seconds": 501.897,
+          "end_seconds": 909.101
+        },
+        {
+          "point": "Kulinski says AI’s capabilities are real but contends its negative social consequences may be understated relative to its promised benefits.",
+          "evidence_segment_indices": [
+            460,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            473,
+            474,
+            475,
+            476
+          ],
+          "start_seconds": 907.601,
+          "end_seconds": 942.701
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "463513dde6cf567349d7c9c1abd2c206dfe0089965a828a2aaac7103c0663740",
+      "transcript_captured_at": "2026-12-08T21:03:13.302147Z",
+      "summary_generated_at": "2026-12-08T21:08:25.548469Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not verify cited reporting, organizations, incidents, or quoted statements.",
+        "Several captions contain redactions, transcription errors, overlapping speech, and ambiguous names, including portions of the MI6 discussion.",
+        "The transcript preserves Kulinski’s interpretations and allegations alongside excerpts from reported material; attribution should not be read as confirmation.",
+        "The supplied excerpt covers the episode’s introduction, main AI discussion, and closing promotion, so other episode content may be absent.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5046,169 +5208,6 @@
         "Several names, bill references, vote counts, polling statements, and political events are presented only through the speakers’ account.",
         "The selection is a short excerpt from a longer interview and may omit relevant context.",
         "Attributions between interviewer and interviewee are not always explicit in the captions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "pATXJ4j2Lc0",
-      "title": "the impossible has happened...",
-      "url": "https://www.youtube.com/watch?v=pATXJ4j2Lc0",
-      "published_at": "2026-12-04T22:56:49.000000Z",
-      "summary": "Mutahar argues that Fortnite’s reported Linux availability through Proton marks a major shift for Linux gaming, while acknowledging that the arrangement requires supported distributions, security features, and a separate boot configuration. He presents Epic’s approach as relying on signed kernels, Secure Boot, TPM, measured boot, lockdown, and constrained eBPF programs rather than a conventional kernel driver, and describes his own testing as showing seven eBPF programs active during gameplay and inactive afterward. He also emphasizes trade-offs: Steam Deck hardware reportedly cannot meet the requirements, users may need an approved kernel, and custom kernel modules may be restricted. The episode frames anti-cheat compatibility as a major barrier to Linux adoption and suggests Fortnite could encourage other publishers to support the platform. Mutahar treats this as a consumer-choice and competition issue, arguing that broader game support could reduce Windows’ dominance, while conceding that the system remains restrictive and that further adoption by other games is speculative.",
-      "topics": [
-        "Linux gaming",
-        "Fortnite on Proton",
-        "Anti-cheat technology",
-        "eBPF and system security",
-        "Windows competition"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Fortnite is available on Linux through Proton in a beta release and can be played with the described setup.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            95,
-            101,
-            102,
-            103,
-            114
-          ]
-        },
-        {
-          "claim": "Epic’s Linux anti-cheat implementation does not load a kernel module and instead uses constrained eBPF alongside existing Linux security features.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            130,
-            131,
-            132,
-            133,
-            134,
-            176,
-            178,
-            385,
-            387,
-            388,
-            392,
-            398
-          ]
-        },
-        {
-          "claim": "Steam Deck hardware cannot satisfy the anti-cheat requirements because it lacks required Secure Boot and TPM support.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            115,
-            117,
-            118,
-            119,
-            120
-          ]
-        },
-        {
-          "claim": "Mutahar observed seven eBPF programs while Fortnite was running and found them inactive afterward.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            402,
-            406,
-            407,
-            408,
-            413,
-            414,
-            416,
-            417,
-            418
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode presents Fortnite’s reported Linux support as a significant development for Linux gaming.",
-          "evidence_segment_indices": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            191
-          ],
-          "start_seconds": 28.0,
-          "end_seconds": 419.919
-        },
-        {
-          "point": "The setup requires a supported kernel or distribution, functioning Secure Boot and TPM, and may involve dual booting.",
-          "evidence_segment_indices": [
-            141,
-            142,
-            143,
-            149,
-            153,
-            157,
-            158,
-            161,
-            162
-          ],
-          "start_seconds": 307.199,
-          "end_seconds": 359.36
-        },
-        {
-          "point": "The proposed anti-cheat model imposes restrictions on custom kernels and modules, creating a trade-off for users.",
-          "evidence_segment_indices": [
-            180,
-            181,
-            182,
-            183,
-            184,
-            188,
-            192
-          ],
-          "start_seconds": 393.36,
-          "end_seconds": 422.08
-        },
-        {
-          "point": "Mutahar argues that compatibility with popular multiplayer games is important for Linux user adoption.",
-          "evidence_segment_indices": [
-            60,
-            61,
-            62,
-            63,
-            71,
-            72,
-            73
-          ],
-          "start_seconds": 136.959,
-          "end_seconds": 168.16
-        },
-        {
-          "point": "He speculates that broader support could encourage other publishers and give users an alternative to Windows.",
-          "evidence_segment_indices": [
-            314,
-            315,
-            316,
-            517,
-            523,
-            535,
-            538,
-            542
-          ],
-          "start_seconds": 701.519,
-          "end_seconds": 1225.36
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "93c7ebd62801f32bceba0c7046ab876fd1fa6ec49fdba0d572f048790fcd4a68",
-      "transcript_captured_at": "2026-12-05T01:03:12.860644Z",
-      "summary_generated_at": "2026-12-05T01:08:24.076492Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is an automatically transcribed monologue with numerous apparent caption errors and garbled names or technical terms.",
-        "Technical claims about anti-cheat, eBPF, supported hardware, and observed system behavior are presented through the creator’s account and are not independently verified here.",
-        "Predictions about adoption by other publishers and declining Windows dominance remain speculative within the episode.",
-        "The transcript does not establish the exact scope of supported distributions, hardware, game modes, or beta availability.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
