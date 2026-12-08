@@ -1,11 +1,165 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:42:00.612366Z",
+  "generated_at": "2026-12-08T15:42:00.611708Z",
   "reporting_window": {
-    "start": "2026-12-01T02:42:00.612366Z",
-    "end": "2026-12-08T02:42:00.612366Z"
+    "start": "2026-12-01T15:42:00.611708Z",
+    "end": "2026-12-08T15:42:00.611708Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "Vvu4TZjjm_Y",
+      "title": "BREAKING: AOC ANNOUNCES SENATE RUN!!",
+      "url": "https://www.youtube.com/watch?v=Vvu4TZjjm_Y",
+      "published_at": "2026-12-08T15:07:59.000000Z",
+      "summary": "Kyle Kulinski reports that Alexandria Ocasio-Cortez has announced her intention to run for the U.S. Senate in New York in 2028, following Chuck Schumer’s stated decision not to seek reelection. Ocasio-Cortez’s announcement frames her political project around working-class priorities, opposition to big-money influence, universal health care, and dignity, while saying she will provide more campaign details in the new year. She also says her immediate focus remains congressional work, including Medicare for all, campaign-finance reform, ending wars, and opposition to the Trump administration. Kulinski interprets the Senate bid as a strategic choice that avoids the scrutiny of a presidential campaign and argues that Ocasio-Cortez would likely become a highly progressive senator and win the seat. He also speculates about possible 2028 presidential alternatives, favoring Abdul while mentioning several other figures. The source is a commentary segment combining a quoted announcement with Kulinski’s analysis; its predictions, characterizations, and political assessments are not independently established here.",
+      "topics": [
+        "Ocasio-Cortez Senate campaign",
+        "New York 2028 election",
+        "Progressive politics",
+        "2028 presidential possibilities"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Ocasio-Cortez announced her intention to run for the U.S. Senate in New York in 2028.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            58,
+            59,
+            60
+          ]
+        },
+        {
+          "claim": "Chuck Schumer announced that he would not seek reelection in 2028.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Ocasio-Cortez presents her political agenda as focused on working-class Americans, reducing big-money influence, universal health care, and dignity.",
+          "evidence_segment_indices": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "start_seconds": 27.1,
+          "end_seconds": 46.599
+        },
+        {
+          "point": "She says a formal campaign launch and additional details will come in the new year.",
+          "evidence_segment_indices": [
+            80,
+            81,
+            82
+          ],
+          "start_seconds": 173.592,
+          "end_seconds": 180.292
+        },
+        {
+          "point": "She identifies Medicare for all, campaign-finance reform, ending wars, and opposition to the Trump administration as current priorities.",
+          "evidence_segment_indices": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89
+          ],
+          "start_seconds": 178.092,
+          "end_seconds": 194.892
+        },
+        {
+          "point": "Kulinski argues that the Senate race is a safer strategic path than a presidential campaign and predicts she would likely win and legislate effectively.",
+          "evidence_segment_indices": [
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            317,
+            318,
+            319
+          ],
+          "start_seconds": 297.494,
+          "end_seconds": 650.998
+        },
+        {
+          "point": "Kulinski discusses several possible progressive 2028 presidential candidates and says he currently favors Abdul.",
+          "evidence_segment_indices": [
+            198,
+            199,
+            200,
+            201,
+            202,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            249,
+            250,
+            273,
+            274,
+            275
+          ],
+          "start_seconds": 409.995,
+          "end_seconds": 567.397
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "34f9c5351824222180333e016fbbb7315a2ab52b0f11d30625a9d7b337574da0",
+      "transcript_captured_at": "2026-12-08T15:33:13.661555Z",
+      "summary_generated_at": "2026-12-08T15:38:23.420992Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently verify the announcement, retirement decision, or electoral predictions.",
+        "Caption defects include profanity redactions, false starts, unclear names, and at least one apparent year inconsistency.",
+        "Some commentary references prior events and people without enough context in the supplied segments to assess the underlying claims.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
@@ -5097,250 +5251,6 @@
         "The source provides no linked court ruling, economic release, or other documents for independent assessment.",
         "Some claims about legal authorization, Epstein-related records, and cybersecurity are attributed statements rather than verified findings.",
         "The episode’s references to dates, institutions, and numerical data should be checked against primary sources.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "Vk_bWFrQbQ0",
-      "title": "‘THE UNTHINKABLE’ — Trump Allies FEAR Impeachment as Republicans Abandon White House Over NVIDIA!!",
-      "url": "https://www.youtube.com/watch?v=Vk_bWFrQbQ0",
-      "published_at": "2026-12-04T15:07:32.000000Z",
-      "summary": "Aaron Parnas presents a commentary episode arguing that reported Republican concerns about Nvidia-related national-security issues could make impeachment discussion less unthinkable. He cites an Axios report alleging that a Trump ally privately reviewed the Senate votes potentially needed to remove the president, and highlights public criticism and investigative actions by Republican lawmakers. The episode also contrasts Trump’s statements about Jensen Huang: Trump reportedly defended Huang’s leadership and Nvidia’s strategic importance while saying Huang had made a mistake. Parnas then discusses Trump’s uncertainty about signing an Epstein files bill, including the possibility of a pocket veto, while relaying Trump’s own claims about the documents. Finally, the episode focuses on reported employment data showing a loss of 6,000 jobs, downward revisions to earlier figures, and contrasting growth commentary. The material is presented primarily through commentary, quoted remarks, and attributed reports; the transcript alone does not establish the underlying allegations, legislative status, intelligence findings, or economic data independently.",
-      "topics": [
-        "Trump and impeachment speculation",
-        "Nvidia and national security",
-        "Epstein files legislation",
-        "Employment data and economic outlook"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump allies reportedly discussed the possibility of Republican support for impeachment if Nvidia-related national-security concerns were substantiated.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            23,
-            24,
-            25,
-            26,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35
-          ]
-        },
-        {
-          "claim": "Republican lawmakers publicly criticized the administration or pursued action involving Nvidia-related testimony and oversight.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
-          ]
-        },
-        {
-          "claim": "Trump and Vice President Vance were reportedly involved in supporting Jensen Huang’s continued leadership of Nvidia despite national-security concerns.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            61,
-            62,
-            63,
-            64,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88
-          ]
-        },
-        {
-          "claim": "The episode reports that the United States lost 6,000 jobs, versus expectations of more than 80,000 additions, with prior figures revised downward.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            213,
-            214,
-            215,
-            216,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames impeachment as a possibility discussed by some Trump allies, contingent on findings about Nvidia and national security.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            23,
-            24,
-            25,
-            26,
-            28,
-            29,
-            30,
-            31
-          ],
-          "start_seconds": 0.3,
-          "end_seconds": 60.599
-        },
-        {
-          "point": "The episode highlights Republican criticism, subpoenas, and questioning involving administration officials and Nvidia leadership.",
-          "evidence_segment_indices": [
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
-          ],
-          "start_seconds": 75.5,
-          "end_seconds": 102.199
-        },
-        {
-          "point": "Trump’s remarks portray Huang as important to Nvidia and U.S. technological competition, while acknowledging a mistake and ongoing questioning.",
-          "evidence_segment_indices": [
-            104,
-            105,
-            111,
-            112,
-            113,
-            115,
-            120,
-            121,
-            125,
-            126,
-            127,
-            128,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142
-          ],
-          "start_seconds": 184.192,
-          "end_seconds": 271.094
-        },
-        {
-          "point": "The episode discusses uncertainty over Trump’s response to the Epstein files bill and outlines the claimed pocket-veto process.",
-          "evidence_segment_indices": [
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            160,
-            165,
-            166,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212
-          ],
-          "start_seconds": 285.894,
-          "end_seconds": 414.295
-        },
-        {
-          "point": "Reported employment figures and revisions are presented as evidence of weakening labor-market conditions, alongside differing growth indicators.",
-          "evidence_segment_indices": [
-            213,
-            214,
-            215,
-            216,
-            218,
-            219,
-            220,
-            228,
-            229,
-            230,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248
-          ],
-          "start_seconds": 412.295,
-          "end_seconds": 506.697
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "8ef515b8bc1faa10ab496f8a9d1637c65d59c9c98bb93a9fde1fabc65253ca08",
-      "transcript_captured_at": "2026-12-04T16:33:16.646764Z",
-      "summary_generated_at": "2026-12-04T16:38:27.853782Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, including garbled phrases, speaker-label ambiguity, and apparent recognition errors.",
-        "The episode relies on attributed reports and quoted remarks; the source does not independently verify the allegations or intelligence claims.",
-        "The legislative and economic descriptions are presented without supporting documents or methodological detail in the transcript.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
