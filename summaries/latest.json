@@ -1,11 +1,707 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T21:12:00.613830Z",
+  "generated_at": "2026-12-08T23:12:00.622945Z",
   "reporting_window": {
-    "start": "2026-12-01T21:12:00.613830Z",
-    "end": "2026-12-08T21:12:00.613830Z"
+    "start": "2026-12-01T23:12:00.622945Z",
+    "end": "2026-12-08T23:12:00.622945Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "BVR9gjafZww",
+      "title": "JD Vance Is So F*CKING HORNY To Be President | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=BVR9gjafZww",
+      "published_at": "2026-12-08T22:00:02.000000Z",
+      "summary": "Kyle Kulinski argues that JD Vance’s promotional video is an unusually early and transparent attempt to position himself for a 2028 presidential campaign. Kulinski portrays Vance as trying to remain loyal to Donald Trump while signaling limited disagreement, creating what he describes as a confused political identity. He contrasts Vance’s optimistic language about borders, industry, family life, and economic opportunity with allegations that policies supported by Vance have harmed health coverage, rural hospitals, and household finances. Kulinski also argues that Peter Thiel’s support is central to Vance’s political rise and potential campaign. The episode’s broader thesis is that Vance lacks a stable constituency: Kulinski says factions on the right distrust him, while voters elsewhere reject his association with the Trump administration. He predicts a major anti-Republican wave and dismisses the video as ineffective political messaging. These conclusions are the creator’s commentary; the transcript alone does not establish the polling, policy, funding, or electoral claims discussed.",
+      "topics": [
+        "JD Vance’s 2028 positioning",
+        "Republican coalition and polling",
+        "Peter Thiel’s political influence",
+        "Healthcare and economic policy",
+        "Political messaging"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Kulinski says public opinion favors the Democratic Party over the Republican Party by 15 points and that JD Vance’s standing has declined relative to Marco Rubio.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that policies supported by Vance could cause more than 15 million people to lose Medicaid coverage, remove Obamacare subsidies, and contribute to up to 742 rural hospital closures.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that Vance supported an illegal war against Iran and approved an expansive military approach.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            107,
+            108,
+            109,
+            110,
+            111
+          ]
+        },
+        {
+          "claim": "Kulinski says Peter Thiel effectively created or handpicked Vance and would fund a Vance presidential campaign.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131
+          ]
+        },
+        {
+          "claim": "Kulinski predicts a major anti-Republican wave in the United States over the next two years.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The featured video presents themes of border security, industrial investment, family formation, homeownership, dignified work, and freedom.",
+          "evidence_segment_indices": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "start_seconds": 96.8,
+          "end_seconds": 147.392
+        },
+        {
+          "point": "Kulinski interprets the video as a soft launch for a 2028 campaign by a sitting vice president.",
+          "evidence_segment_indices": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            91,
+            92,
+            93,
+            169,
+            170,
+            171,
+            172
+          ],
+          "start_seconds": 85.599,
+          "end_seconds": 360.294
+        },
+        {
+          "point": "Kulinski argues that Vance has no natural constituency because different conservative factions and voters outside the right reject him for different reasons.",
+          "evidence_segment_indices": [
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198
+          ],
+          "start_seconds": 362.094,
+          "end_seconds": 409.195
+        },
+        {
+          "point": "The episode ends by mocking the video’s reception and presenting hostile online reactions as evidence of weak appeal.",
+          "evidence_segment_indices": [
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            261,
+            262,
+            263,
+            264,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284
+          ],
+          "start_seconds": 500.297,
+          "end_seconds": 564.397
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "63d7e0cde8707aff2de37ecd5d7828edc09c602af169fb2125c6cb375b7fc4c3",
+      "transcript_captured_at": "2026-12-08T23:03:25.442142Z",
+      "summary_generated_at": "2026-12-08T23:09:11.875462Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single opinion-program transcript, so its interpretations and predictions are not independent reporting.",
+        "Several captions contain obscured profanity and occasional transcription defects, which may affect precise wording.",
+        "Polling, healthcare, hospital, war, funding, and electoral assertions are presented without supporting documentation in the transcript.",
+        "The featured campaign video is represented only through captions; visual context and full production details are unavailable.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "6TlNnpIhcQE",
+      "title": "Even For Fox News This Lie Is Crazy | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=6TlNnpIhcQE",
+      "published_at": "2026-12-08T21:30:12.000000Z",
+      "summary": "Kyle Kulinski argues that a Fox News report about Christians fearing church attacks in Nazareth creates a misleading impression by discussing Muslim population growth while, he says, omitting that the attacks referenced occurred in the West Bank and were attributed to suspected Israeli settlers. He characterizes the report as demographic fearmongering and connects it to broader allegations of settler violence, territorial expansion, and media bias. Kulinski also criticizes U.S. officials for condemning the reported incidents without changing policy, and alleges that American support enables abuses. He further speculates, without insider information, that personnel connected to the Fox News account may have ties to Israeli intelligence or funding. The episode concludes by broadening its criticism to Fox News’s history and reputation, citing the Dominion settlement as an example of alleged dishonesty. The supplied transcript contains only the creator’s commentary and excerpts, so the underlying incidents, demographic figures, institutional claims, and allegations require independent verification.",
+      "topics": [
+        "West Bank church attacks",
+        "Fox News framing",
+        "Demographic fearmongering",
+        "Israeli settler violence",
+        "U.S. policy and media"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The church attacks referenced in the Fox News report occurred in the West Bank and were carried out by suspected Israeli settlers.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ]
+        },
+        {
+          "claim": "Fox News’s report created the impression that Muslims were responsible for attacks on churches while omitting relevant context.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            140,
+            141,
+            142,
+            143,
+            144
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that the Israeli government supports or enables settler violence and territorial expansion.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ]
+        },
+        {
+          "claim": "Kulinski speculates that personnel behind the Fox News account may work for or receive support from Mossad or Israel.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ]
+        },
+        {
+          "claim": "Fox News paid $787 million in litigation related to false claims about the 2020 election and Dominion Voting Systems.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the episode as a critique of Fox News’s coverage of Christian fears and church attacks.",
+          "evidence_segment_indices": [
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "start_seconds": 172.792,
+          "end_seconds": 202.992
+        },
+        {
+          "point": "He contrasts Fox News’s demographic discussion with a community-note account attributing the referenced attacks to suspected Israeli settlers.",
+          "evidence_segment_indices": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ],
+          "start_seconds": 200.092,
+          "end_seconds": 315.994
+        },
+        {
+          "point": "He alleges that U.S. media and political institutions minimize or redirect attention from Israeli settler violence.",
+          "evidence_segment_indices": [
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207
+          ],
+          "start_seconds": 397.795,
+          "end_seconds": 427.895
+        },
+        {
+          "point": "He advocates cutting funding and imposing stronger action against what he calls Israeli state terrorism.",
+          "evidence_segment_indices": [
+            209,
+            210,
+            211,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221
+          ],
+          "start_seconds": 427.895,
+          "end_seconds": 455.195
+        },
+        {
+          "point": "The episode ends with a broader condemnation of Fox News and a call for viewers to subscribe.",
+          "evidence_segment_indices": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275
+          ],
+          "start_seconds": 470.795,
+          "end_seconds": 560.197
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "21d02a41e35749f4186ee929461b623b2245dab980b95c638c79106ed92bfed5",
+      "transcript_captured_at": "2026-12-08T23:03:18.488950Z",
+      "summary_generated_at": "2026-12-08T23:08:49.318075Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript uses hedging such as “I believe” and “I think” when describing the number and identity of churches involved.",
+        "The supplied material is a single creator’s commentary plus quoted media excerpts, not independent reporting or source documents.",
+        "The transcript does not identify the specific Fox News post, community note, churches, dates, or officials in enough detail to independently assess the claims.",
+        "Some captions contain profanity placeholders, repeated wording, and apparent transcription defects.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "O7sTRAX-6Kw",
+      "title": "Nick Fuentes F*cked Around & Found Out | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=O7sTRAX-6Kw",
+      "published_at": "2026-12-08T21:00:08.000000Z",
+      "summary": "Kyle Kulinski argues that Nick Fuentes faced social consequences after reportedly being removed from a Chicago restaurant, while emphasizing that a widely circulated image of the incident was AI-generated and should not be treated as evidence. Kulinski says the reported amount of ground beef thrown at Fuentes may have been overstated and notes that he had not reviewed Fuentes’s full account. The episode then contrasts Fuentes’s warnings about a possible left-wing takeover and “purge” with his requests for right-wing officials to restrict or investigate opponents. Kulinski characterizes those remarks as contradictory, particularly given Fuentes’s alleged past hostility toward some officials he now invokes. He also argues that public tolerance for explicit white nationalism has changed, linking that shift in his interpretation to Trumpism and a claimed Democratic electoral “blue wave.” Much of the segment consists of commentary, sarcasm, and quoted or paraphrased statements; the transcript alone does not establish the underlying event, political results, or allegations about officials.",
+      "topics": [
+        "Nick Fuentes restaurant incident",
+        "AI-generated imagery and verification",
+        "Political rhetoric and alleged contradictions",
+        "Social consequences of extremism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Nick Fuentes was removed from a Chicago restaurant and a worker threw ground beef at him.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            36,
+            41,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "claim": "Democrats achieved a 13.5% victory margin compared with Trump winning by 1.5% in 2024.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            85,
+            86,
+            87,
+            88,
+            89
+          ]
+        },
+        {
+          "claim": "The episode attributes specific policies, statements, or conduct to Stephen Miller, Kash Patel, and other officials.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            227,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            252,
+            253
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski says the circulating incident image is AI-generated and urges viewers to treat apparently realistic images skeptically.",
+          "evidence_segment_indices": [
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "start_seconds": 35.2,
+          "end_seconds": 60.7
+        },
+        {
+          "point": "He acknowledges that the reported restaurant incident may have been exaggerated and that he had not reviewed Fuentes’s complete perspective.",
+          "evidence_segment_indices": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "start_seconds": 67.9,
+          "end_seconds": 93.5
+        },
+        {
+          "point": "Kulinski presents Fuentes’s warnings about a coming purge or terror as inconsistent with his calls for action against the political left.",
+          "evidence_segment_indices": [
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            167,
+            171,
+            172,
+            173,
+            192,
+            193,
+            194,
+            199,
+            200,
+            203,
+            204,
+            205,
+            206,
+            207
+          ],
+          "start_seconds": 287.894,
+          "end_seconds": 398.495
+        },
+        {
+          "point": "The commentary argues that explicit white nationalism has become more socially acceptable, then suggests that social standards may be reasserting themselves.",
+          "evidence_segment_indices": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            74,
+            75,
+            76,
+            77,
+            85,
+            89,
+            90,
+            91,
+            92,
+            93
+          ],
+          "start_seconds": 91.199,
+          "end_seconds": 180.892
+        },
+        {
+          "point": "Kulinski closes by accusing Fuentes of inconsistency toward officials he previously opposed or criticized.",
+          "evidence_segment_indices": [
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342
+          ],
+          "start_seconds": 607.597,
+          "end_seconds": 648.898
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "bc6a5a0175cc3de7f7ade6f8384193ada793fc0c843b8063285b5e44b7706cba",
+      "transcript_captured_at": "2026-12-08T23:03:13.424523Z",
+      "summary_generated_at": "2026-12-08T23:08:25.517732Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains redacted profanity and overlapping caption segments.",
+        "The restaurant event is presented through quoted or paraphrased reporting, with limited firsthand detail.",
+        "The source includes sarcasm and contested characterizations that are not independently established here.",
+        "The transcript does not provide enough context to verify the referenced election figures or allegations about public officials.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4630,584 +5326,6 @@
         "The source presents the creator’s interpretations and reported statements; it does not independently verify technical findings, market data, or causation.",
         "Several claims are explicitly hypothetical or speculative, including future decryption capabilities and the reasons for Bitcoin’s movement.",
         "The supplied material covers only this episode’s discussion and provides no external documentation or corroborating sources.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ASZW452pbpA",
-      "title": "Trump's Dementia TAKES OVER In HORRIFYING MOMENT!!",
-      "url": "https://www.youtube.com/watch?v=ASZW452pbpA",
-      "published_at": "2026-12-05T18:37:35.000000Z",
-      "summary": "Kyle Kulinski argues that a speech in which Trump referred to winning an election on November 3 shows serious cognitive problems, while acknowledging that the episode is presented through commentary and clipped captions rather than independent medical evidence. He cites additional examples he interprets as confusion, verbal errors, anger, and apparent sleepiness, then presents an edited compilation of alleged past mistakes. The episode also discusses several unrelated political and foreign-policy developments. Kulinski reports that an F-16 was shot down over the Strait of Hormuz and says officials attributed it to friendly fire, while explicitly allowing that account might be inaccurate. He criticizes Trump’s reported appointment of Mike Waltz, repeats speculation about Waltz’s connections to Israel, and compares alleged handling of classified information by Trump and John Bolton. Across these topics, the creator uses strongly evaluative language and makes allegations about military events, officials, legal conduct, and political power. The transcript alone does not establish the accuracy of those claims or the medical interpretation of Trump’s behavior.",
-      "topics": [
-        "Trump speech and alleged cognitive decline",
-        "Edited compilation of verbal mistakes",
-        "Strait of Hormuz military incident",
-        "Mike Waltz and classified information",
-        "John Bolton prosecution"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "An F-16 was shot down over the Strait of Hormuz, the pilot was rescued, and officials attributed the incident to friendly fire.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            188,
-            189,
-            190,
-            191,
-            200,
-            201,
-            202,
-            203,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213
-          ]
-        },
-        {
-          "claim": "Mike Waltz was appointed chief of staff and had previously been involved in SignalGate and leaked sensitive information to Netanyahu.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski interprets Trump’s election remark as evidence of cognitive decline.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17
-          ],
-          "start_seconds": 0.8,
-          "end_seconds": 41.7
-        },
-        {
-          "point": "He cites alleged recurring sleepiness, verbal substitutions, name mix-ups, and disorganized statements.",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48
-          ],
-          "start_seconds": 69.599,
-          "end_seconds": 108.4
-        },
-        {
-          "point": "The episode includes an edited compilation that Kulinski presents as further evidence of decline.",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83
-          ],
-          "start_seconds": 136.092,
-          "end_seconds": 184.192
-        },
-        {
-          "point": "Kulinski contrasts Bolton’s reported classified-information sentence with allegations about Trump’s handling of classified material.",
-          "evidence_segment_indices": [
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298
-          ],
-          "start_seconds": 568.697,
-          "end_seconds": 627.798
-        },
-        {
-          "point": "The creator argues that selective legal enforcement undermines confidence in the system.",
-          "evidence_segment_indices": [
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335
-          ],
-          "start_seconds": 677.398,
-          "end_seconds": 705.198
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d1db6a5d20bc4aebd320bf7c2dc6fe110241b22f61819a3a9d0f80a54effeac9",
-      "transcript_captured_at": "2026-12-05T20:33:16.920872Z",
-      "summary_generated_at": "2026-12-05T20:38:26.244275Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping, fragmented, and partially unintelligible captions, including redacted profanity markers.",
-        "The compilation’s clips are not independently sourced or dated in the transcript.",
-        "Medical conclusions about cognitive decline are the creator’s interpretation and are not supported here by clinical evidence.",
-        "The military, political, legal, and alleged intelligence-related claims are source-only assertions requiring independent verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "bS-415l0iEA",
-      "title": "'NOT OF SOUND MIND' -- Congress SOUNDS ALARM as Trump's Confusion Grows, What is Happening!?",
-      "url": "https://www.youtube.com/watch?v=bS-415l0iEA",
-      "published_at": "2026-12-05T16:01:09.000000Z",
-      "summary": "Aaron Parnas reviews several developments he presents as politically and financially significant. He focuses first on President Trump’s reference to a “November 3rd” election, which Parnas says appears to conflate the 2025 midterms with the 2024 presidential election; he also highlights Democratic Congressman Ted Lieu’s opinion that Trump is not of sound mind. Parnas then describes a reported $25 million payment by Trump Media to address a crypto-related margin call, linking the company’s exposure to Bitcoin’s reported decline. Additional segments cover Ukrainian President Volodymyr Zelenskyy’s criticism of Russia and an implied rebuke of Trump, planned congressional testimony by Commerce Secretary Howard Lutnick, and an F-16 that reportedly went down near Iran. The episode also recounts Trump’s claims about election outcomes, Iran, Greenland, Venezuela, and Republican approval, while noting that the cause of the aircraft loss was unknown in the presented material. The account is commentary based on cited reports and clips, not an independent verification of each claim.",
-      "topics": [
-        "Trump’s election remarks",
-        "Trump Media and Bitcoin exposure",
-        "Ukraine and Russia",
-        "Iran and military incident",
-        "Congressional politics"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump Media reportedly paid $25 million after receiving a crypto-lender margin call.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            106,
-            107,
-            108,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115
-          ]
-        },
-        {
-          "claim": "Trump Media’s reported Bitcoin-backed loans and holdings created substantial financial exposure as Bitcoin declined.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            120,
-            121,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            151,
-            152,
-            153,
-            154
-          ]
-        },
-        {
-          "claim": "A Russian drone strike in Zaporizhzhia wounded five people, including two children, and a broader strike killed at least four people in Ukraine.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194
-          ]
-        },
-        {
-          "claim": "An F-16 went down near Iran, but the cause was not established in the episode’s account.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            198,
-            199,
-            200,
-            201,
-            202
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas says Trump referred to November 3rd as an election he won, while the episode describes that date as the midterms and distinguishes it from the 2024 presidential election.",
-          "evidence_segment_indices": [
-            30,
-            35,
-            38,
-            39,
-            52,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60
-          ],
-          "start_seconds": 59.5,
-          "end_seconds": 126.172
-        },
-        {
-          "point": "Parnas attributes the “not of sound mind” assessment to Congressman Ted Lieu rather than presenting it as an established medical finding.",
-          "evidence_segment_indices": [
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72
-          ],
-          "start_seconds": 132.092,
-          "end_seconds": 149.732
-        },
-        {
-          "point": "The episode links Trump Media’s reported margin call to Bitcoin-backed borrowing and a sharp reported cryptocurrency decline.",
-          "evidence_segment_indices": [
-            107,
-            110,
-            111,
-            112,
-            116,
-            117,
-            118,
-            119,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133
-          ],
-          "start_seconds": 216.992,
-          "end_seconds": 280.534
-        },
-        {
-          "point": "Zelenskyy’s remarks are presented as criticism of Russia and an indirect rebuke of Trump’s description of Vladimir Putin as a friend.",
-          "evidence_segment_indices": [
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            185,
-            186,
-            187
-          ],
-          "start_seconds": 364.174,
-          "end_seconds": 390.455
-        },
-        {
-          "point": "The episode closes with reported Ukraine-related violence, Lutnick’s upcoming testimony, and uncertainty over what caused the F-16 incident.",
-          "evidence_segment_indices": [
-            188,
-            189,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202
-          ],
-          "start_seconds": 388.975,
-          "end_seconds": 424.335
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "68039ad3dec40aafdbe1ce540807509da90408258d7102c8063dbeb1d9f980db",
-      "transcript_captured_at": "2026-12-05T18:03:13.154603Z",
-      "summary_generated_at": "2026-12-05T18:08:25.681136Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects and overlapping, fragmentary speech, especially in the closing exchange.",
-        "Several financial, election, military, and casualty claims are attributed to reports or speakers and require independent verification.",
-        "The source does not provide enough information to establish the cause of the aircraft loss or independently assess medical claims about Trump.",
-        "Coverage is limited to the creator’s selection and framing of clips and reported events.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "YRYJeS17dOc",
-      "title": "‘IT’S DISGUSTING!’: Congress Is F*CKED, Ex-Politician Says ",
-      "url": "https://www.youtube.com/watch?v=YRYJeS17dOc",
-      "published_at": "2026-12-05T01:00:25.000000Z",
-      "summary": "The former legislator argues that serving in Congress was highly stressful because lawmakers could pass major measures yet failed to raise the federal minimum wage, while money and concentrated power constrained policy choices. He attributes Democratic shortcomings to both internalized capitalist ideology and incentives tied to wealth and political power, rather than to a single cause. He also says symbolic representation, including the prospect of Hakeem Jeffries becoming the first Black House speaker, is insufficient without action on inequality, public schools, and Palestine. The discussion presents progressive organizing, independent media, small-dollar donors, and pressure from constituents as necessary to move establishment leaders. The speaker acknowledges recent political gains but warns that they may be squandered and says continued activism is essential. The excerpt closes with personal reflections on racism, family experiences, historical struggle, and his book’s contrast between exploitation and collective resistance. The source is an excerpt with rough captions and contains assertions not independently established here.",
-      "topics": [
-        "Congressional dysfunction",
-        "Political money and power",
-        "Progressive organizing",
-        "Representation and policy",
-        "Racism and activism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The federal minimum wage remained at $7.50 and could not be raised to $15 during the period discussed.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            19,
-            20,
-            28,
-            29
-          ]
-        },
-        {
-          "claim": "Human Rights Watch, B’Tselem, and the UN had characterized Israel as an apartheid state.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            61,
-            71,
-            72,
-            73
-          ]
-        },
-        {
-          "claim": "The speaker says nine Democrats failed to attend a vote to impeach Pete Hegseth and describes him as a war criminal.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            384,
-            385,
-            386,
-            387
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The interviewee describes congressional service as stressful and argues that legislative power is limited by money and concentrated influence.",
-          "evidence_segment_indices": [
-            12,
-            16,
-            19,
-            20,
-            58,
-            77,
-            80,
-            81
-          ],
-          "start_seconds": 21.2,
-          "end_seconds": 172.592
-        },
-        {
-          "point": "He presents ideology, wealth, and power as mutually reinforcing explanations for Democratic policy failures.",
-          "evidence_segment_indices": [
-            152,
-            156,
-            158,
-            162,
-            163,
-            175,
-            177,
-            178,
-            179,
-            180
-          ],
-          "start_seconds": 315.294,
-          "end_seconds": 390.995
-        },
-        {
-          "point": "He supports continued pressure on Hakeem Jeffries and says racial representation must be paired with substantive policy outcomes.",
-          "evidence_segment_indices": [
-            260,
-            261,
-            283,
-            284,
-            306,
-            308,
-            327,
-            329,
-            330,
-            331,
-            334,
-            335
-          ],
-          "start_seconds": 544.097,
-          "end_seconds": 709.498
-        },
-        {
-          "point": "The speakers urge organizing, independent media, donations, and constituent pressure after disappointing political outcomes.",
-          "evidence_segment_indices": [
-            433,
-            434,
-            438,
-            439,
-            449,
-            455,
-            479,
-            480,
-            481,
-            482,
-            483
-          ],
-          "start_seconds": 887.001,
-          "end_seconds": 998.702
-        },
-        {
-          "point": "The excerpt ends with personal testimony about racism and a call to persist in collective struggle.",
-          "evidence_segment_indices": [
-            520,
-            522,
-            523,
-            527,
-            528,
-            529,
-            532,
-            543,
-            544,
-            545,
-            550,
-            551
-          ],
-          "start_seconds": 1059.902,
-          "end_seconds": 1129.503
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "82860368af4634ea2e2b907e1433b119874090873dd898020bf99db941698a39",
-      "transcript_captured_at": "2026-12-05T02:03:20.641213Z",
-      "summary_generated_at": "2026-12-05T02:08:25.289228Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The excerpt uses automatic captions with omissions, profanity masking, repetitions, and apparent transcription errors.",
-        "Several names, bill references, vote counts, polling statements, and political events are presented only through the speakers’ account.",
-        "The selection is a short excerpt from a longer interview and may omit relevant context.",
-        "Attributions between interviewer and interviewee are not always explicit in the captions.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
