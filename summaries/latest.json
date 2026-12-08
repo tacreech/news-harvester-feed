@@ -1,11 +1,196 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T15:42:00.611708Z",
+  "generated_at": "2026-12-08T16:42:00.645217Z",
   "reporting_window": {
-    "start": "2026-12-01T15:42:00.611708Z",
-    "end": "2026-12-08T15:42:00.611708Z"
+    "start": "2026-12-01T16:42:00.645217Z",
+    "end": "2026-12-08T16:42:00.645217Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Jjx8U6meZLo",
+      "title": "🚨 Pentagon Draws up Plans to Abandon NATO, Ukraine, and Canada—Russia CELEBRATES in Urgent Shift",
+      "url": "https://www.youtube.com/watch?v=Jjx8U6meZLo",
+      "published_at": "2026-12-08T15:09:19.000000Z",
+      "summary": "Aaron Parnas reports that the Pentagon is preparing options that could suspend U.S. support for Ukraine, redeploy troops from Europe and other regions, and exclude Canada from selected military exercises if a government shutdown occurs. He emphasizes that the reported memo remains unsigned and that a shutdown would not itself require such actions, while presenting the plans as evidence of a possible broader withdrawal from NATO commitments. The episode also describes Russia’s favorable reaction and President Volodymyr Zelenskyy’s appeal to maintain U.S. aid and troops in Europe. Parnas reports separate claims about Navy suicides and attempts, saying newly cited figures conflict with earlier administration denials, and discusses alleged financial effects involving Donald Trump’s Nvidia-related holdings. Finally, he covers Alexandria Ocasio-Cortez’s reported decision to pursue a New York Senate seat rather than the presidency, alongside commentators’ predictions that she would be favored. The account relies largely on reported drafts, attributed statements, and the creator’s interpretation.",
+      "topics": [
+        "U.S. defense policy and NATO",
+        "Ukraine aid and Russia",
+        "Canada-U.S. military relations",
+        "Navy mental-health claims",
+        "2028 Senate politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A draft Pentagon memo would suspend U.S. European Command activities supporting Ukraine and authorize troop redeployments if a government shutdown occurs.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            51,
+            54,
+            55,
+            57,
+            58,
+            59,
+            60
+          ]
+        },
+        {
+          "claim": "Pentagon plans would remove Canada from some U.S.-hosted exercises while reportedly leaving NATO operations and NORAD unaffected.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            113,
+            114,
+            115,
+            116,
+            117
+          ]
+        },
+        {
+          "claim": "Navy officials reported 14 suicide deaths and 124 attempts across nine carrier strike groups since the stated start of the Iran war.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            151,
+            152,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        {
+          "claim": "CNBC’s analysis reportedly found that Trump’s Nvidia-related investments lost roughly $104 million during a subsequent technology sell-off.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            175,
+            178,
+            179,
+            180,
+            181,
+            182
+          ]
+        },
+        {
+          "claim": "Alexandria Ocasio-Cortez announced plans to run for the U.S. Senate in New York rather than for president.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            190,
+            191,
+            192,
+            193,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The reported Pentagon memo is described as unsigned, and the creator notes that shutdown status alone would not force a military drawdown.",
+          "evidence_segment_indices": [
+            57,
+            58,
+            62,
+            64,
+            65,
+            66,
+            67
+          ],
+          "start_seconds": 110.3,
+          "end_seconds": 131.592
+        },
+        {
+          "point": "Zelenskyy is reported as urging continued U.S. aid and troop presence, while a Kremlin spokesperson welcomed the prospect of ending aid to Ukraine.",
+          "evidence_segment_indices": [
+            75,
+            76,
+            79,
+            80,
+            81,
+            82,
+            85,
+            86,
+            87,
+            88
+          ],
+          "start_seconds": 141.692,
+          "end_seconds": 166.992
+        },
+        {
+          "point": "The episode links Canada-related military restrictions to disputes over defense spending and possible F-35 purchases, while noting Canada’s stated commitment to North American defense.",
+          "evidence_segment_indices": [
+            132,
+            134,
+            135,
+            136,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            145,
+            146,
+            147,
+            148
+          ],
+          "start_seconds": 244.294,
+          "end_seconds": 276.894
+        },
+        {
+          "point": "The episode combines defense-policy reporting with domestic political coverage, including Navy personnel claims, Trump’s reported Nvidia holdings, and Ocasio-Cortez’s Senate plans.",
+          "evidence_segment_indices": [
+            149,
+            159,
+            160,
+            178,
+            181,
+            195,
+            196,
+            197
+          ],
+          "start_seconds": 274.994,
+          "end_seconds": 368.695
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "750e35b8f40b334128eeca27e1b1c7b08bf03a3fdd1c0a3b52687dd804ed114f",
+      "transcript_captured_at": "2026-12-08T16:33:15.618434Z",
+      "summary_generated_at": "2026-12-08T16:38:25.626459Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview is based solely on an automatically generated transcript and does not independently verify the cited reporting or documents.",
+        "Several transcript passages contain caption defects, including garbled names, dates, and phrases.",
+        "The reported Pentagon memo was described as unsigned, so its contents and implementation remained uncertain in the source.",
+        "Some conclusions, including political forecasts and interpretations of motives, are attributed to the creator or quoted commentators rather than established independently.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5014,243 +5199,6 @@
         "Several allegations are attributed to media reports, officials, aides, or ethics experts rather than independently demonstrated in the transcript.",
         "Automatic captions contain fragmented wording, corrections, and apparent numerical inconsistencies in the discussion of semiconductor investment figures.",
         "The transcript does not establish whether any described conduct violated law or ethics rules.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "QSRjz3UgXE4",
-      "title": "Court SHUTS DOOR on Trump’s Vanity Projects as Fox News SOUNDS ALARM!!",
-      "url": "https://www.youtube.com/watch?v=QSRjz3UgXE4",
-      "published_at": "2026-12-04T17:15:06.000000Z",
-      "summary": "Aaron Parnas presents the episode as an overview of pressures he says are facing the Trump administration, focusing on a proposed triumphal arch, economic data, the Epstein files, and cybersecurity. He says Judge Tanya Chutkan issued a preliminary injunction blocking the arch indefinitely, while noting that appeals remain possible and construction had not begun. The discussion describes Arlington National Cemetery’s significance and repeats claims that congressional authorization was lacking, though the transcript does not provide the court opinion or supporting documents. Parnas then highlights Fox Business commentary describing weak employment data, including a reported November payroll decline and downward revisions to earlier figures. The episode also includes President Trump’s denial of involvement with Epstein and his allegations concerning Democrats, which are presented as his statements rather than established findings. A final segment discusses warnings about AI, quantum computing, and cybersecurity; one interviewee characterizes the technical issue as not posing an immediate direct danger, while recommending vigilance. Caption errors and fragmented audio limit confidence in some details.",
-      "topics": [
-        "Trump administration projects",
-        "Arlington arch injunction",
-        "Employment data",
-        "Epstein-file statements",
-        "AI and cybersecurity"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Judge Tanya Chutkan issued a preliminary injunction indefinitely blocking construction of the proposed arch.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            85,
-            86,
-            87,
-            88,
-            93,
-            94,
-            95,
-            96,
-            97
-          ]
-        },
-        {
-          "claim": "The administration lacked required congressional authorization for the arch.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80
-          ]
-        },
-        {
-          "claim": "November nonfarm payrolls were reported as negative 6,000, with earlier employment figures revised downward.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175
-          ]
-        },
-        {
-          "claim": "The episode’s cited economic data indicate a worsening or unusually weak labor market.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            128,
-            129,
-            130,
-            134,
-            135,
-            144,
-            145,
-            150,
-            151,
-            184,
-            185,
-            210,
-            211,
-            212,
-            213
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the episode around several alleged pressures on the administration.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ],
-          "start_seconds": 0.3,
-          "end_seconds": 20.0
-        },
-        {
-          "point": "The arch case is distinguished from prior litigation because construction reportedly had not begun.",
-          "evidence_segment_indices": [
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117
-          ],
-          "start_seconds": 193.192,
-          "end_seconds": 220.892
-        },
-        {
-          "point": "Fox Business commentary discusses weak payroll figures, revisions, and limited sector growth.",
-          "evidence_segment_indices": [
-            133,
-            134,
-            135,
-            153,
-            154,
-            155,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213
-          ],
-          "start_seconds": 245.594,
-          "end_seconds": 445.095
-        },
-        {
-          "point": "Trump denies involvement with Epstein and makes allegations about Democrats; the episode does not independently establish them.",
-          "evidence_segment_indices": [
-            218,
-            219,
-            225,
-            226,
-            227,
-            235,
-            236,
-            240,
-            241,
-            246,
-            247,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            286,
-            287
-          ],
-          "start_seconds": 458.795,
-          "end_seconds": 609.697
-        },
-        {
-          "point": "The cybersecurity discussion combines concern about rapidly evolving technology with reassurance about immediate risk.",
-          "evidence_segment_indices": [
-            299,
-            300,
-            301,
-            317,
-            318,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373
-          ],
-          "start_seconds": 627.998,
-          "end_seconds": 778.099
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "62048da485a1f56f99f8d360d3a2133c1ab60e9caa08273a120342afe2a07f34",
-      "transcript_captured_at": "2026-12-04T18:03:13.299617Z",
-      "summary_generated_at": "2026-12-04T18:08:25.638654Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping captions, interruptions, missing words, and apparent recognition errors.",
-        "The source provides no linked court ruling, economic release, or other documents for independent assessment.",
-        "Some claims about legal authorization, Epstein-related records, and cybersecurity are attributed statements rather than verified findings.",
-        "The episode’s references to dates, institutions, and numerical data should be checked against primary sources.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
