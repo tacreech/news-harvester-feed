@@ -1,11 +1,237 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T16:42:00.645217Z",
+  "generated_at": "2026-12-08T20:42:00.614515Z",
   "reporting_window": {
-    "start": "2026-12-01T16:42:00.645217Z",
-    "end": "2026-12-08T16:42:00.645217Z"
+    "start": "2026-12-01T20:42:00.614515Z",
+    "end": "2026-12-08T20:42:00.614515Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "4Fz2MKf4bQk",
+      "title": "‘MAJOR INDICTMENT’ — National Security Emergency GROWS as Trump/China Secrets EXPOSED",
+      "url": "https://www.youtube.com/watch?v=4Fz2MKf4bQk",
+      "published_at": "2026-12-08T18:13:49.000000Z",
+      "summary": "Aaron Parnas presents allegations that links between MegaSpeed executives, Chinese intelligence, Nvidia chip transfers, and the Trump administration constitute a growing national-security concern. He says a newly unsealed Justice Department indictment alleges that a MegaSpeed-linked executive helped divert servers containing advanced Nvidia chips to China, while emphasizing that an indictment is not a conviction. The episode also highlights conflicting accounts about whether Nvidia CEO Jensen Huang knew where chips were deployed, including pointed Senate questioning. Parnas further argues that Trump was warned about alleged intelligence contacts involving a MegaSpeed executive but continued supporting Huang, and he connects Trump-family investments and Nvidia-related market movements to possible financial conflicts. Government officials quoted in the episode reject or qualify some premises, saying investigations do not establish criminal wrongdoing by Nvidia or Huang and warning that several claims rely on anonymous reporting. The episode closes by previewing congressional and executive-branch scrutiny.",
+      "topics": [
+        "Nvidia chip export allegations",
+        "MegaSpeed and Chinese intelligence",
+        "Trump administration conduct",
+        "Conflicts of interest",
+        "Congressional scrutiny"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A Justice Department indictment alleges that a MegaSpeed-linked executive conspired to divert servers containing Nvidia AI chips to China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        },
+        {
+          "claim": "Multiple MegaSpeed executives had direct contact with China's Ministry of State Security, and some may have acted as intelligence assets.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "claim": "Trump was warned about alleged intelligence contacts involving a MegaSpeed executive and nevertheless supported Nvidia's CEO.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245
+          ]
+        },
+        {
+          "claim": "Trump-related investments lost or gained the amounts described after Nvidia-related developments.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            445,
+            446,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on alleged chip diversion through MegaSpeed and its possible national-security implications.",
+          "evidence_segment_indices": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "start_seconds": 123.392,
+          "end_seconds": 190.492
+        },
+        {
+          "point": "Parnas distinguishes the indictment's allegations from a criminal conviction.",
+          "evidence_segment_indices": [
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100
+          ],
+          "start_seconds": 189.192,
+          "end_seconds": 204.992
+        },
+        {
+          "point": "Senate questioning challenged Huang's earlier statements about tracking Nvidia chip deployments.",
+          "evidence_segment_indices": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            149,
+            150,
+            151
+          ],
+          "start_seconds": 253.494,
+          "end_seconds": 313.094
+        },
+        {
+          "point": "Justice Department officials quoted say there is no evidence at present that Nvidia or Huang committed a crime.",
+          "evidence_segment_indices": [
+            311,
+            312,
+            313,
+            319,
+            320,
+            321,
+            322,
+            329,
+            330,
+            334,
+            339,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349
+          ],
+          "start_seconds": 623.598,
+          "end_seconds": 702.198
+        },
+        {
+          "point": "The episode previews further questioning of Rubio and Huang by congressional or intelligence officials.",
+          "evidence_segment_indices": [
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466
+          ],
+          "start_seconds": 907.301,
+          "end_seconds": 920.801
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d9a72bd15cd960e228f968dc787e0f5a4ab88bdc6281a1cf823cf2dc6ff67ba8",
+      "transcript_captured_at": "2026-12-08T20:33:13.706549Z",
+      "summary_generated_at": "2026-12-08T20:38:26.089798Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains frequent caption errors, duplicated words, and inconsistent names, including references to Alice Wang, Alice Huang, Jensen Huang, and Jensen Wang.",
+        "The overview reflects the episode's source material only; cited allegations and financial figures require independent verification.",
+        "Several claims are attributed to anonymous officials or media reporting, while quoted government officials dispute or qualify parts of the narrative.",
+        "A substantial mid-episode segment is a sponsor advertisement and is not relevant to the episode's substantive claims.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4983,222 +5209,6 @@
         "Technical claims about anti-cheat, eBPF, supported hardware, and observed system behavior are presented through the creator’s account and are not independently verified here.",
         "Predictions about adoption by other publishers and declining Windows dominance remain speculative within the episode.",
         "The transcript does not establish the exact scope of supported distributions, hardware, game modes, or beta availability.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "0KNVbGRLSBU",
-      "title": "‘FAMILY AFFAIR’ — Trump Family Launches MAJOR Scheme to PROFIT off America, CORRUPTION EXPOSED!",
-      "url": "https://www.youtube.com/watch?v=0KNVbGRLSBU",
-      "published_at": "2026-12-04T21:14:21.000000Z",
-      "summary": "Aaron Parnas presents what he characterizes as a potential ethics and influence controversy involving the Trump family and Commerce Secretary Howard Lutnick. He reports that Eric Trump co-leads Paragon Capital Partners, which is seeking substantial investment for technology, energy, and defense-related companies, and markets relationships with government and other powerful stakeholders as an investment advantage. Parnas also discusses a Commerce Department payment of $35 million to Vulcan Elements, a company in which Donald Trump Jr.’s firm reportedly invested, after the company received a waiver related to a spending requirement. The episode connects Lutnick to that decision and says some Republican lawmakers may support impeachment or removal, while congressional scrutiny also concerns Nvidia chip exports to China and Lutnick’s expected testimony. The video includes favorable remarks by Lutnick about President Trump and claims that the family’s political connections benefit related business interests. These allegations and reported events are presented through the creator’s framing and quoted or attributed sources; the transcript itself does not independently establish wrongdoing.",
-      "topics": [
-        "Trump family business interests",
-        "Paragon Capital Partners",
-        "Vulcan Elements payment",
-        "Howard Lutnick scrutiny",
-        "Nvidia chip exports"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Paragon Capital Partners, co-led and partly controlled by Eric Trump, sought nearly $200 million and reported collecting $144 million from investors.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            27,
-            28,
-            31,
-            32,
-            34,
-            35,
-            36,
-            38,
-            39
-          ]
-        },
-        {
-          "claim": "The Commerce Department paid Vulcan Elements $35 million after granting a waiver despite an alleged shortfall in required spending, and Donald Trump Jr.’s firm had invested in the company.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            77,
-            78,
-            79,
-            82,
-            83,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96
-          ]
-        },
-        {
-          "claim": "Republican senators or aides were considering impeachment or removal proceedings against Howard Lutnick, with a subpoena related to his testimony.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            104,
-            105,
-            106,
-            107,
-            108,
-            113,
-            114,
-            115,
-            214,
-            215,
-            216,
-            217,
-            221,
-            222
-          ]
-        },
-        {
-          "claim": "Paragon marketed access to government stakeholders and had reportedly invested in Blue Origin, though the transcript says it was not confirmed whether Eric Trump obtained special access.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            44,
-            45,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on the creator’s allegation that Trump-linked business activity may benefit from political access.",
-          "evidence_segment_indices": [
-            73,
-            74,
-            75,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237
-          ],
-          "start_seconds": 154.992,
-          "end_seconds": 548.297
-        },
-        {
-          "point": "Paragon is described as targeting technology, energy, space, and defense-related investments while emphasizing networks involving governments and major investors.",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            34,
-            45,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            57,
-            60,
-            61,
-            62,
-            63
-          ],
-          "start_seconds": 60.2,
-          "end_seconds": 137.732
-        },
-        {
-          "point": "The Vulcan payment is presented as a case involving a waiver and a prior investment by Donald Trump Jr.’s firm.",
-          "evidence_segment_indices": [
-            77,
-            78,
-            82,
-            83,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96
-          ],
-          "start_seconds": 164.812,
-          "end_seconds": 211.732
-        },
-        {
-          "point": "Lutnick faces reported congressional pressure while publicly praising President Trump’s trade and semiconductor policies.",
-          "evidence_segment_indices": [
-            104,
-            105,
-            106,
-            107,
-            121,
-            125,
-            126,
-            144,
-            145,
-            146,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173
-          ],
-          "start_seconds": 223.452,
-          "end_seconds": 389.195
-        },
-        {
-          "point": "The transcript includes competing political perspectives, including Lutnick’s defense of Trump policies and a senator’s concerns about Nvidia chips reaching China.",
-          "evidence_segment_indices": [
-            124,
-            125,
-            126,
-            127,
-            180,
-            181,
-            187,
-            191,
-            192,
-            197,
-            198,
-            202,
-            207,
-            208,
-            209
-          ],
-          "start_seconds": 261.773,
-          "end_seconds": 488.337
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "e2b21513d0ec21bcf2a4e2afd69344dfdf99e5d3d77808d9a1968a5f20562a40",
-      "transcript_captured_at": "2026-12-04T21:33:13.292434Z",
-      "summary_generated_at": "2026-12-04T21:38:27.327552Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single commentary video transcript and does not provide the underlying filings, contracts, or congressional records.",
-        "Several allegations are attributed to media reports, officials, aides, or ethics experts rather than independently demonstrated in the transcript.",
-        "Automatic captions contain fragmented wording, corrections, and apparent numerical inconsistencies in the discussion of semiconductor investment figures.",
-        "The transcript does not establish whether any described conduct violated law or ethics rules.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
