@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T01:42:00.601922Z",
+  "generated_at": "2026-12-08T02:12:00.612410Z",
   "reporting_window": {
-    "start": "2026-12-01T01:42:00.601922Z",
-    "end": "2026-12-08T01:42:00.601922Z"
+    "start": "2026-12-01T02:12:00.612410Z",
+    "end": "2026-12-08T02:12:00.612410Z"
   },
   "episodes": [
     {
@@ -238,6 +238,242 @@
         "Several allegations are attributed to Kulinski or cited media within the episode and are not independently established by this source.",
         "Some names, locations, casualty figures, and event descriptions are unclear or may be mistranscribed.",
         "The source covers one commentator’s presentation and does not include responses from the people or institutions criticized.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "c35sUdOxy6A",
+      "title": "They Want To Shut It Down Now...",
+      "url": "https://www.youtube.com/watch?v=c35sUdOxy6A",
+      "published_at": "2026-12-08T00:24:06.000000Z",
+      "summary": "Mutahar argues that emerging AI capabilities could threaten widely used encryption, while governments and technology companies appear to be calling for restrictions or pauses in related research. He presents this as a tension between public reassurance that no immediate danger exists and warnings that mathematical advances could eventually undermine protections for payments, messages, and stored data. The episode connects these concerns to historical examples he cites, including government control of cryptographic research, the Bernstein case, EternalBlue, and the proposed Clipper chip. Mutahar says these precedents make government assurances difficult to trust, particularly when agencies seek early access to significant AI-related findings. He also argues that restricting open-source models would be difficult because software and model weights can be downloaded and hosted independently. His broader position is that pauses may not prevent other countries or private actors from continuing development, while secrecy could leave the public unable to assess the actual risk. The transcript provides his interpretation, not corroborating documentation or independent confirmation.",
+      "topics": [
+        "AI and cryptography",
+        "Internet security",
+        "Government surveillance",
+        "Open-source software"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Mutahar says technology companies reported serious encryption-related weaknesses to the government while also stating that there was no immediate public threat.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "claim": "Mutahar says the NSA was considering restrictions or first review of significant AI-assisted cryptography research.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            50,
+            51,
+            52,
+            149,
+            150,
+            151,
+            152,
+            153,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176
+          ]
+        },
+        {
+          "claim": "Mutahar attributes the EternalBlue exploit to the NSA and says it was withheld from Microsoft for years before being exposed and patched.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ]
+        },
+        {
+          "claim": "Mutahar says the Clipper chip included a government-accessible backdoor and was abandoned by the mid-1990s.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            470,
+            471,
+            472,
+            473,
+            474,
+            475,
+            476
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames AI-enabled mathematical advances as a possible future threat to encryption, rather than presenting a confirmed current compromise.",
+          "evidence_segment_indices": [
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "start_seconds": 135.84,
+          "end_seconds": 242.239
+        },
+        {
+          "point": "He argues that government secrecy and past surveillance activity undermine public confidence in proposed cryptography controls.",
+          "evidence_segment_indices": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            277,
+            278,
+            318,
+            319,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330
+          ],
+          "start_seconds": 339.36,
+          "end_seconds": 719.839
+        },
+        {
+          "point": "He presents open-source distribution as difficult to halt because individuals can download and run models outside centralized control.",
+          "evidence_segment_indices": [
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441
+          ],
+          "start_seconds": 875.6,
+          "end_seconds": 956.72
+        },
+        {
+          "point": "The episode concludes that a unilateral research pause may not stop competing governments or private actors from continuing development.",
+          "evidence_segment_indices": [
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            386,
+            387,
+            388,
+            389,
+            397,
+            398,
+            399,
+            400,
+            401
+          ],
+          "start_seconds": 798.72,
+          "end_seconds": 871.519
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "354e9839c41c60ae04993b576e02b5f95f28868c7597c893e22cbe1674328b79",
+      "transcript_captured_at": "2026-12-08T02:03:14.733209Z",
+      "summary_generated_at": "2026-12-08T02:08:29.651117Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is an automatic captioning output with malformed words, omissions, profanity placeholders, and overlapping segments.",
+        "Specific names, technical terms, legal history, dates, and organizational actions are difficult to interpret reliably from captions alone.",
+        "The overview reflects the creator's presentation and does not independently establish that encryption weaknesses, agency requests, or pauses occurred.",
+        "The source excerpt does not identify the underlying joint statements, policies, studies, or documents in enough detail for verification.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5169,143 +5405,6 @@
         "Several political claims are presented as the creator’s or quoted speakers’ interpretations rather than independently established findings.",
         "The source is a single commentary episode and does not provide corroborating data for its historical, electoral, or polling assertions.",
         "Some names and references in the transcript are unclear, limiting confident identification of every cited person or event.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "House of El – AI",
-      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
-      "video_id": "ccx8Z1Ieols",
-      "title": "Jensen Huang's Senate Disaster Just Put the AI Bubble on Death Watch",
-      "url": "https://www.youtube.com/watch?v=ccx8Z1Ieols",
-      "published_at": "2026-12-04T14:00:10.000000Z",
-      "summary": "The creator reviews a week of warnings, rumors, research releases, market reactions, and political scrutiny surrounding AI and cryptography. They describe claims that the NSA urged an immediate shift to new encryption, while technology companies issued a joint call to adopt new standards. The episode says Anthropic published four papers on lattice cryptography whose attack required a very large, nonexistent quantum computer, performed poorly at practical sizes, and did not weaken current security on ordinary computers. It also highlights ambiguity between those papers and warnings about elliptic-curve cryptography, which the creator says protects Bitcoin wallets. The discussion links reported Bitcoin losses and potential banking-transition costs to the uncertainty, then turns to Jensen Huang’s Senate testimony about Nvidia chips reaching China. The creator’s conclusion is that the research may matter for long-term confidence but does not show an immediate cryptographic collapse; they recommend calm migration to updateable, higher-security systems and waiting for expert review rather than reacting to hype.",
-      "topics": [
-        "AI and cryptography",
-        "Post-quantum encryption",
-        "Bitcoin security",
-        "Banking transition costs",
-        "Jensen Huang Senate hearing"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The NSA urged operators of sensitive systems to transition immediately to new encryption because of discoveries disclosed by AI companies.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            0,
-            4,
-            6,
-            9
-          ]
-        },
-        {
-          "claim": "Anthropic’s lattice-cryptography attack requires a large quantum computer, is impractical at current sizes, and has no demonstrated effect on ordinary-computer security.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            71,
-            77,
-            82,
-            329,
-            341,
-            364,
-            370
-          ]
-        },
-        {
-          "claim": "Bitcoin fell below $51,000, while an accelerated banking-encryption transition could cost about $25 billion compared with about $12 billion under a calmer transition.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            123,
-            124,
-            139,
-            142
-          ]
-        },
-        {
-          "claim": "Jensen Huang repeatedly said he did not recall or did not know answers during Senate questioning about Nvidia chips reaching China.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            172,
-            176,
-            181,
-            186
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode presents the week’s public messaging as urgent but unusually vague, with companies and officials withholding key details.",
-          "evidence_segment_indices": [
-            12,
-            15,
-            16,
-            88,
-            92,
-            93,
-            110,
-            120
-          ],
-          "start_seconds": 30.2,
-          "end_seconds": 284.994
-        },
-        {
-          "point": "The cited Anthropic work concerns post-quantum lattice schemes rather than the encryption currently used by the internet, according to the episode.",
-          "evidence_segment_indices": [
-            77,
-            79,
-            80,
-            81,
-            82
-          ],
-          "start_seconds": 179.292,
-          "end_seconds": 196.092
-        },
-        {
-          "point": "The creator distinguishes long-term cryptographic research concerns from an immediate emergency and argues that migration should continue without panic.",
-          "evidence_segment_indices": [
-            376,
-            377,
-            408,
-            417,
-            423,
-            501,
-            514,
-            515
-          ],
-          "start_seconds": 859.401,
-          "end_seconds": 1178.903
-        },
-        {
-          "point": "The episode connects cryptography uncertainty with Bitcoin exposure, banking preparedness, and scrutiny of Nvidia’s leadership and exports.",
-          "evidence_segment_indices": [
-            114,
-            115,
-            123,
-            135,
-            143,
-            167,
-            174,
-            197,
-            201
-          ],
-          "start_seconds": 266.794,
-          "end_seconds": 469.995
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "41897f83970577ec98f66e3cdc79d964b56132950ade1f7c665c0d67b3bc8287",
-      "transcript_captured_at": "2026-12-04T14:33:12.834486Z",
-      "summary_generated_at": "2026-12-04T14:38:24.809643Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies solely on the supplied creator transcript and does not independently verify its cited events, figures, organizations, or quotations.",
-        "Several claims are presented as rumors, predictions, allegations, or interpretations, and the transcript sometimes provides no underlying documents or technical details.",
-        "The transcript contains overlapping caption segments and occasional wording defects, including a likely transcription error near the closing technical advice.",
-        "The episode includes a substantial sponsor segment, which is omitted from the overview as non-substantive to its main subject.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
