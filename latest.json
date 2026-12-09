@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T01:30:29.162846Z",
+  "generated_at": "2026-12-09T02:01:04.305460Z",
   "reporting_window": {
-    "start": "2026-12-02T01:30:29.162846Z",
-    "end": "2026-12-09T01:30:29.162846Z",
+    "start": "2026-12-02T02:01:04.305460Z",
+    "end": "2026-12-09T02:01:04.305460Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-09T01:30:25.979275Z",
+      "last_successful_poll": "2026-12-09T02:01:01.907742Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-09T01:30:26.236516Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-09T02:01:02.511466Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-09T01:30:26.445191Z",
+      "last_successful_poll": "2026-12-09T02:01:03.302519Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-09T01:30:27.645057Z",
+      "last_successful_poll": "2026-12-09T02:01:03.775704Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-09T01:30:29.025504Z",
+      "last_successful_poll": "2026-12-09T02:01:04.138930Z",
       "warnings": []
     }
   ],
@@ -113,7 +113,7 @@
       "first_seen": "2026-12-09T00:30:57.193181Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "captions_ready"
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -125,7 +125,7 @@
       "first_seen": "2026-12-09T00:30:56.479272Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "discovered"
+      "transcript_status": "captions_ready"
     },
     {
       "creator": "Aaron Parnas",
@@ -1842,18 +1842,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "xN2XsXDDUx8",
-      "title": "Rockstar Games Is Pissed...",
-      "published_at": "2026-12-02T01:33:32.000000Z",
-      "url": "https://www.youtube.com/watch?v=xN2XsXDDUx8",
-      "first_seen": "2026-12-02T02:00:20.421499Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
     }
   ]
 }
