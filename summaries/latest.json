@@ -1,11 +1,452 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T01:12:00.624581Z",
+  "generated_at": "2026-12-09T01:42:00.778122Z",
   "reporting_window": {
-    "start": "2026-12-02T01:12:00.624581Z",
-    "end": "2026-12-09T01:12:00.624581Z"
+    "start": "2026-12-02T01:42:00.778122Z",
+    "end": "2026-12-09T01:42:00.778122Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "wT8kHhidj5g",
+      "title": "DoorDash Just Leaked All Our Addresses...",
+      "url": "https://www.youtube.com/watch?v=wT8kHhidj5g",
+      "published_at": "2026-12-09T00:06:46.000000Z",
+      "summary": "Mutahar of SomeOrdinaryGamers argues that a reported DoorDash security incident exposed an unusually large amount of customer information, framing it as a warning about weak data protection and AI-assisted attacks. He says a sample allegedly contains names, addresses, email addresses, and phone numbers, while DoorDash reportedly described the affected data as contact information and said it had closed unauthorized access. He also discusses an alleged vulnerability in order tracking that could expose customer and Dasher details without authentication, and criticizes the handling of earlier security reports. The episode further connects the incident to broader concerns about companies using AI-generated code, the accessibility of offensive AI tools, and possible future restrictions on advanced models. Much of the presentation relies on reported figures, third-party claims, and the creator’s interpretation; the transcript does not independently establish the breach’s scope, attribution, persistence, or the technical claims. It concludes by urging viewers to reduce their digital footprint and remain alert for phishing or suspicious activity.",
+      "topics": [
+        "DoorDash data exposure",
+        "Security vulnerability reporting",
+        "AI-assisted cyberattacks",
+        "Consumer privacy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A DoorDash incident affected more than 270 million personal-information entries.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            34,
+            35,
+            176,
+            177
+          ]
+        },
+        {
+          "claim": "A released sample allegedly contains information from 6.9 million people and is part of a larger corpus exceeding 300 million rows.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        },
+        {
+          "claim": "DoorDash order-tracking endpoints allegedly exposed names, addresses, GPS coordinates, and phone numbers without authentication.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353
+          ]
+        },
+        {
+          "claim": "A vulnerability report was allegedly closed or mishandled despite potentially exposing customer addresses and Dasher contact details.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380
+          ]
+        },
+        {
+          "claim": "DoorDash said unauthorized actors used AI tools to access user information and that the access was shut down.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            212,
+            213,
+            214,
+            215
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator presents the incident as a major privacy failure involving delivery-related contact data.",
+          "evidence_segment_indices": [
+            245,
+            246,
+            247,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+          ],
+          "start_seconds": 565.519,
+          "end_seconds": 596.64
+        },
+        {
+          "point": "DoorDash is described as having brought in outside experts, coordinated with law enforcement, and claimed the vulnerability was patched.",
+          "evidence_segment_indices": [
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            286,
+            287,
+            288,
+            442,
+            443
+          ],
+          "start_seconds": 639.04,
+          "end_seconds": 1000.48
+        },
+        {
+          "point": "The episode links the alleged breach to broader concerns about AI-enabled attacks and insufficient human review of code and security reports.",
+          "evidence_segment_indices": [
+            224,
+            225,
+            226,
+            287,
+            288,
+            301,
+            302,
+            305,
+            306,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370
+          ],
+          "start_seconds": 521.519,
+          "end_seconds": 839.12
+        },
+        {
+          "point": "The creator recommends limiting digital exposure and watching for phishing or suspicious activity.",
+          "evidence_segment_indices": [
+            258,
+            259,
+            260,
+            556,
+            557,
+            558,
+            559,
+            560
+          ],
+          "start_seconds": 599.12,
+          "end_seconds": 1247.52
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b80e7d31ff18cd91c7da977513c5265592ab4c6d0594e39ff878ffba61811c1b",
+      "transcript_captured_at": "2026-12-09T01:33:14.201807Z",
+      "summary_generated_at": "2026-12-09T01:38:31.612321Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, profanity redactions, repetitions, and ambiguous wording that may affect exact interpretation.",
+        "The alleged attacker identity, breach size, data contents, technical mechanism, and remediation are presented through the creator’s account and quoted or paraphrased reports, not independently verified here.",
+        "The source provides only the episode transcript; it does not establish whether the reported exposure remained active or whether all cited figures refer to the same dataset.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "W5xxDDlT_dk",
+      "title": "‘All In’ Tech Bro FCKING HATES YOU & This Clip Proves It | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=W5xxDDlT_dk",
+      "published_at": "2026-12-09T00:00:25.000000Z",
+      "summary": "Kyle Kulinski argues that a clip from the All-In podcast reflects contempt for ordinary people’s privacy. He criticizes the hosts’ earlier support for Trump and portrays their later concern about inequality as opportunistic. The central excerpt presents a speaker, identified by Kulinski as Chamath, dismissing privacy concerns as mainly held by “non-normies,” asserting that most people have nothing to hide, and suggesting that public concern about surveillance is largely inconsequential. Kulinski responds that privacy is a basic human interest and challenges the logic by invoking search histories, financial information, and intimate personal matters. He connects the viewpoint to AI potentially weakening encryption and to surveillance-related companies and technology figures, while acknowledging that some of these connections are speculative. The episode concludes with broader accusations that the podcast promotes elite, pro-Trump and pro-technology perspectives, and imagines a future favoring wealthy people over ordinary citizens. The transcript contains profanity, overlapping dialogue, redactions, and limited context about the original clip.",
+      "topics": [
+        "Privacy and surveillance",
+        "AI and encryption",
+        "All-In podcast",
+        "Tech elites and politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The excerpted speaker is Chamath and expressed the positions attributed to him about privacy, surveillance, and encryption.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            30,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            39,
+            40,
+            41,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            76,
+            81,
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "claim": "All-In podcast participants previously supported Trump and later shifted toward discussing inequality after a blue electoral wave.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "claim": "The people discussed have connections to Palantir, Peter Thiel, or Flock and participate in a broader mass-surveillance industry.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "claim": "The broader group seeks a future involving cyborgs, downloaded consciousness, reduced human populations, and benefits concentrated among millionaires and billionaires.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames the episode as a critique of an All-In privacy discussion.",
+          "evidence_segment_indices": [
+            25,
+            26,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "start_seconds": 46.599,
+          "end_seconds": 76.199
+        },
+        {
+          "point": "The excerpted speaker argues that ordinary people generally have nothing to hide and that privacy concerns are marginal.",
+          "evidence_segment_indices": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "start_seconds": 74.5,
+          "end_seconds": 162.192
+        },
+        {
+          "point": "Kulinski counters that privacy protects personal, financial, and intimate information regardless of wrongdoing.",
+          "evidence_segment_indices": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            103,
+            104,
+            105,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            122,
+            123
+          ],
+          "start_seconds": 160.592,
+          "end_seconds": 233.592
+        },
+        {
+          "point": "He argues that treating AI as preferable to privacy could normalize weakened encryption and expanded surveillance.",
+          "evidence_segment_indices": [
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            232,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243
+          ],
+          "start_seconds": 319.294,
+          "end_seconds": 467.495
+        },
+        {
+          "point": "Kulinski extends the critique into allegations about elite politics, technology, and an unequal post-human future.",
+          "evidence_segment_indices": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            271,
+            272,
+            273
+          ],
+          "start_seconds": 404.995,
+          "end_seconds": 529.997
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "5dfacfebba03781c09307f0e295f1a230e1ca13d45ae6a8c8d8c6eb2ad09b2c0",
+      "transcript_captured_at": "2026-12-09T01:33:26.822673Z",
+      "summary_generated_at": "2026-12-09T01:38:57.709417Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is caption-derived and includes profanity redactions, overlapping speakers, and incomplete or unclear phrasing.",
+        "The original podcast clip is not provided, so speaker identity, context, tone, and exact wording cannot be independently assessed.",
+        "Several links between the privacy comments, companies, investors, and alleged motives are presented by Kulinski as speculation or accusation rather than established evidence.",
+        "The source covers one commentator’s interpretation and does not establish audience views, industry relationships, or broader public opinion.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4706,529 +5147,6 @@
         "Several captions contain transcription defects, including duplicated words and malformed phrasing.",
         "The transcript does not establish the legal status of the settlement arrangement or the accuracy of the cited reports.",
         "The opening discussion is presented as a caution against inferring broader conclusions from separate developments.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "qaidjG-Cxpg",
-      "title": "Trump Erects MASSIVE BARRIERS Around White House as Administration Faces MAJOR Troubles!!",
-      "url": "https://www.youtube.com/watch?v=qaidjG-Cxpg",
-      "published_at": "2026-12-07T01:40:34.000000Z",
-      "summary": "Aaron Parnas argues that newly expanded barriers around the White House reflect an undisclosed security concern and says President Trump may fear for his own and his family’s safety. The episode cites a National Park Service notice describing restricted access around several nearby parks and streets, attributing the measure to Secret Service guidance and “sensitive intelligence” requiring a secure perimeter. Parnas speculates that the intelligence could involve a threat from Iran, while acknowledging that its meaning is unknown. He also discusses a White House task force focused on declassifying records and its stated expiration date of December 31, 2026. The episode then turns to a televised interview concerning allegations involving Alice Wong, Jensen Wong, classified information, and possible national-security implications. In that exchange, a government official rejects conclusions based on leaks, anonymous reporting, and unverified assumptions. Parnas concludes that the coming week could be consequential for the administration, but the source provides no independent confirmation of the alleged threat, presidential fear, or security compromise.",
-      "topics": [
-        "White House security barriers",
-        "Secret Service intelligence",
-        "Government records task force",
-        "National-security allegations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The National Park Service expanded public-access restrictions around the White House at the direction of security authorities because of sensitive intelligence.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            37,
-            38,
-            49,
-            52,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61
-          ]
-        },
-        {
-          "claim": "President Trump is afraid for his own safety and his family’s safety, motivating the barriers.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31
-          ]
-        },
-        {
-          "claim": "A threat from Iran may explain the sensitive intelligence behind the restrictions.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64
-          ]
-        },
-        {
-          "claim": "National security may have been compromised through access to devices in a hotel room, as alleged during the interview.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            239,
-            240,
-            241,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on expanded barriers and restricted access around the White House complex.",
-          "evidence_segment_indices": [
-            2,
-            3,
-            8,
-            9,
-            10,
-            37,
-            38,
-            41,
-            42,
-            43,
-            44,
-            45,
-            47,
-            48
-          ],
-          "start_seconds": 3.4,
-          "end_seconds": 100.699
-        },
-        {
-          "point": "The cited notice says restrictions are intended to protect the White House, president, and officials by creating standoff distance.",
-          "evidence_segment_indices": [
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61
-          ],
-          "start_seconds": 99.099,
-          "end_seconds": 127.092
-        },
-        {
-          "point": "The source links a three-person task force to accelerated review and possible public release of government records.",
-          "evidence_segment_indices": [
-            68,
-            69,
-            70,
-            71,
-            75,
-            78,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91
-          ],
-          "start_seconds": 134.392,
-          "end_seconds": 189.392
-        },
-        {
-          "point": "An interview subject says officials cannot rely on leaks, anonymous claims, or unverified assumptions when assessing the allegations.",
-          "evidence_segment_indices": [
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            229,
-            230,
-            231,
-            232,
-            233
-          ],
-          "start_seconds": 297.294,
-          "end_seconds": 453.995
-        },
-        {
-          "point": "Parnas characterizes the upcoming week as potentially consequential for the administration.",
-          "evidence_segment_indices": [
-            256,
-            257,
-            258,
-            259
-          ],
-          "start_seconds": 489.497,
-          "end_seconds": 499.897
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "73e74fbe952f395c738bea0fca3c41a0e82ab51961ab6fd8aa9b0b41628a200a",
-      "transcript_captured_at": "2026-12-07T02:33:12.801646Z",
-      "summary_generated_at": "2026-12-07T02:38:25.110920Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source does not identify the sensitive intelligence or independently establish what threat prompted the restrictions.",
-        "The claims about presidential fear and a possible Iran-related threat are presented as Parnas’s speculation.",
-        "The interview transcript contains overlapping captions, interruptions, and incomplete phrases that limit precise attribution.",
-        "Allegations involving Alice Wong, Jensen Wong, devices, and national-security compromise remain disputed within the excerpt and are not independently verified here.",
-        "Coverage is limited to this episode’s narration and selected interview excerpts.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "q6b9BFXGv1Q",
-      "title": "GTA 6 On PC Is Now Playable...",
-      "url": "https://www.youtube.com/watch?v=q6b9BFXGv1Q",
-      "published_at": "2026-12-06T22:16:50.000000Z",
-      "summary": "The creator argues that an unofficial PC translation of GTA 6 has become playable only 13 days after an alleged Xbox build leak, while stressing that the software is unauthorized and that he does not endorse piracy. He describes reported performance around 20–40 frames per second, with some builds allegedly approaching 30 frames consistently and using frame generation, though stuttering, shader compilation, and demanding hardware remain limitations. The episode also discusses PlayStation 5 modding, revived or added features, and a rapidly expanding ecosystem of community forks that the creator says are repeatedly removed through Take-Two copyright actions. A major concern is security: he questions whether poorly audited, AI-assisted code could contain malware or create future attack vectors. The creator frames the episode less as a guide than as a discussion of software preservation, arguing that unofficial communities may offer more durable access than licensed platforms, while acknowledging the legal and ethical problems. He predicts that progress could pressure Rockstar to accelerate an official PC release, but presents that as speculation.",
-      "topics": [
-        "Unofficial PC translation",
-        "Emulation and preservation",
-        "Piracy and copyright enforcement",
-        "Software security",
-        "AI-assisted development"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "An unofficial PC build of GTA 6 reportedly reaches roughly 20–40 frames per second, with some versions near 30 frames and improved memory requirements.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            7,
-            8,
-            34,
-            35,
-            36,
-            37,
-            38,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            432,
-            433,
-            434,
-            435,
-            436,
-            437,
-            438
-          ]
-        },
-        {
-          "claim": "Take-Two has issued takedowns or DMCA actions against projects associated with the unofficial translation effort.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            135,
-            136,
-            137,
-            233,
-            234,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278
-          ]
-        },
-        {
-          "claim": "The creator says Claude or other AI-assisted workflows are materially contributing to the development of these translation layers.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            152,
-            153,
-            154,
-            158,
-            189,
-            190,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            414,
-            415,
-            516,
-            517,
-            581,
-            582,
-            583,
-            584
-          ]
-        },
-        {
-          "claim": "Community projects may expose users to malware or other security risks because their code is rapidly produced and insufficiently audited.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            570,
-            571,
-            572,
-            573,
-            574,
-            575,
-            576,
-            577
-          ]
-        },
-        {
-          "claim": "The creator predicts that an unofficial PC experience could approach or match an official PC release in the near future and might influence Rockstar or Take-Two's timetable.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            553,
-            554,
-            555,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            526,
-            527,
-            528
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator defines “playable” broadly, citing low-to-moderate frame rates and frame generation while acknowledging instability and stutter.",
-          "evidence_segment_indices": [
-            5,
-            6,
-            7,
-            8,
-            9,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60
-          ],
-          "start_seconds": 13.679,
-          "end_seconds": 125.28
-        },
-        {
-          "point": "He says the unofficial ecosystem is expanding through many forks, despite repeated project removals.",
-          "evidence_segment_indices": [
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143
-          ],
-          "start_seconds": 222.239,
-          "end_seconds": 298.4
-        },
-        {
-          "point": "The discussion connects unofficial ports with a broader argument about long-term game preservation and platform dependence.",
-          "evidence_segment_indices": [
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345
-          ],
-          "start_seconds": 597.76,
-          "end_seconds": 732.24
-        },
-        {
-          "point": "The creator repeatedly advises viewers not to download the ports, citing both illegality and uncertainty about their code.",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            23,
-            24,
-            25,
-            26,
-            377,
-            378,
-            379,
-            480,
-            481,
-            565,
-            566,
-            567,
-            568,
-            569,
-            594,
-            595,
-            596,
-            597
-          ],
-          "start_seconds": 30.16,
-          "end_seconds": 1287.28
-        },
-        {
-          "point": "Future performance, security consequences, legal responses, and any effect on an official PC release remain unresolved in the episode.",
-          "evidence_segment_indices": [
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            589,
-            590,
-            591,
-            592
-          ],
-          "start_seconds": 377.919,
-          "end_seconds": 1278.0
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "cf2867f523758eadf1b558495dfba81e917f1753cda19adb6f94525d33de75c2",
-      "transcript_captured_at": "2026-12-06T22:33:13.657215Z",
-      "summary_generated_at": "2026-12-06T22:38:29.601496Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify performance, leaks, takedowns, legal claims, or security incidents.",
-        "The transcript contains caption errors and unclear transcriptions, including inconsistent names for AI tools and project identifiers.",
-        "Several statements are framed as the creator's impressions, reports from others, or predictions rather than established facts.",
-        "Performance claims vary by build, hardware, settings, and whether frame generation is counted.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
