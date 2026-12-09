@@ -1,11 +1,170 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T01:42:00.778122Z",
+  "generated_at": "2026-12-09T02:12:00.346265Z",
   "reporting_window": {
-    "start": "2026-12-02T01:42:00.778122Z",
-    "end": "2026-12-09T01:42:00.778122Z"
+    "start": "2026-12-02T02:12:00.346265Z",
+    "end": "2026-12-09T02:12:00.346265Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "xwHEVTfVbO4",
+      "title": "Republicans SCRAMBLING as AOC Deals MAJOR BLOW to GOP’s 2028 Strategy",
+      "url": "https://www.youtube.com/watch?v=xwHEVTfVbO4",
+      "published_at": "2026-12-09T01:10:39.000000Z",
+      "summary": "Aaron Parnas presents Alexandria Ocasio-Cortez’s announced 2028 Senate campaign as a challenge to Republican hopes of competing for New York’s open seat. The episode highlights Ocasio-Cortez’s stated focus on working-class voters, generational change, reducing money’s influence in politics, and lowering costs. In interview excerpts, she says she chose to remain focused on New York rather than pursue a presidential run, while leaving room for broader organizing. She also disputes Republican criticism of her legislative record, asserting that Bernie Moreno supported her geothermal permitting bill, which she says became law. Republican figures quoted in the episode question her qualifications and electoral prospects, while Democratic figures express support; Pat Ryan predicts she will win, though he acknowledges voters must decide. The episode closes with Ocasio-Cortez’s campaign announcement video and her stated priorities, including Medicare for all and campaign-finance reform. Caption gaps and unclear speaker transitions limit independent assessment of several claims.",
+      "topics": [
+        "Ocasio-Cortez Senate campaign",
+        "New York 2028 politics",
+        "Working-class messaging",
+        "Republican criticism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Ocasio-Cortez says Bernie Moreno voted for her geothermal permitting bill, which was signed into law.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81
+          ]
+        },
+        {
+          "claim": "The episode states that Chuck Schumer announced he would not seek reelection, creating an open Senate contest.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            337,
+            338,
+            339,
+            340,
+            341
+          ]
+        },
+        {
+          "claim": "Pat Ryan predicts that Ocasio-Cortez will win the New York Senate race.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            248,
+            253,
+            254,
+            255,
+            256,
+            277,
+            278,
+            279,
+            280
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Ocasio-Cortez announced her intention to run for the United States Senate in 2028.",
+          "evidence_segment_indices": [
+            342,
+            343,
+            344,
+            345,
+            346
+          ],
+          "start_seconds": 763.299,
+          "end_seconds": 778.899
+        },
+        {
+          "point": "She frames the campaign around working-class voters, generational change, and limiting big-money influence.",
+          "evidence_segment_indices": [
+            111,
+            112,
+            113,
+            114,
+            117,
+            118,
+            119,
+            120,
+            121,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ],
+          "start_seconds": 233.492,
+          "end_seconds": 660.698
+        },
+        {
+          "point": "She says she was not ready to leave New York for a presidential campaign but would continue national organizing.",
+          "evidence_segment_indices": [
+            139,
+            140,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            150,
+            151,
+            152,
+            153
+          ],
+          "start_seconds": 304.394,
+          "end_seconds": 342.894
+        },
+        {
+          "point": "The episode includes both Republican criticism and Democratic endorsements of her candidacy.",
+          "evidence_segment_indices": [
+            188,
+            189,
+            191,
+            197,
+            198,
+            199,
+            200,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            248,
+            250,
+            251,
+            252
+          ],
+          "start_seconds": 417.095,
+          "end_seconds": 557.197
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "4658c7f05ea40bddd2e79e4e2754cfe6580deaafc81a31db93b5b67936676f41",
+      "transcript_captured_at": "2026-12-09T02:03:25.574125Z",
+      "summary_generated_at": "2026-12-09T02:08:29.695129Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, duplicated phrases, and incomplete sentences.",
+        "Several speaker changes are ambiguous, especially around interview questions and responses.",
+        "The overview reflects the episode’s transcript only and does not independently establish election, legislative, polling, or legal claims.",
+        "A sponsor segment interrupts the political discussion and is excluded from the substantive overview.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4963,190 +5122,6 @@
         "Several allegations are presented through the creator’s narration or excerpts from reported testimony; the transcript does not independently establish them.",
         "The intelligence discussion includes explicit limits because some information was described as classified.",
         "The sponsor segment interrupts the episode’s substantive narrative and is not relevant to the main claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "3OMW6HE2jd8",
-      "title": "'IMPEACHABLE OFFENSE' -- Trump STEALS Taxpayer Dollars for Vanity Projects in MAJOR Development",
-      "url": "https://www.youtube.com/watch?v=3OMW6HE2jd8",
-      "published_at": "2026-12-07T15:13:51.000000Z",
-      "summary": "Aaron Parnas argues that a $300 million TikTok privacy settlement was diverted into a National Park Service account supporting projects associated with President Trump, including a ballroom and arch, rather than reaching the Treasury or affected families. He presents the arrangement as potentially unconstitutional and an impeachable offense, while noting that the Justice Department says an internal legal memo supports it and a White House official says it was vetted. The episode also discusses a DHS watchdog report alleging that ICE recruits could repeatedly retake exams, including one recruit who passed after 32 attempts. Parnas reports that the United States shot down its own F-16 near the Strait of Hormuz amid Iranian threats and says the Defense Department is replacing “friendly fire” with “incorrect targeting.” Earlier, he cautions viewers against combining fencing, National Guard activity, and cabinet members’ military housing into unsupported broader conclusions. The overview reflects the episode’s claims and commentary only; the transcript provides no underlying documents or independent corroboration.",
-      "topics": [
-        "TikTok settlement funds",
-        "Presidential construction projects",
-        "ICE recruitment and testing",
-        "F-16 friendly-fire incident"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The $300 million TikTok settlement was deposited into a National Park Service account used for projects associated with President Trump, including a ballroom and arch.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            70,
-            71,
-            77,
-            78,
-            109,
-            112,
-            113,
-            115,
-            116,
-            117
-          ]
-        },
-        {
-          "claim": "The Justice Department has an unreleased internal memo supporting the legality of the settlement arrangement, which a White House official said was vetted.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            118,
-            119,
-            120,
-            124,
-            125,
-            126,
-            127,
-            128
-          ]
-        },
-        {
-          "claim": "A DHS watchdog report found that ICE recruits could retake exams indefinitely, including one recruit who passed after 32 attempts.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            222,
-            224,
-            225,
-            229,
-            230,
-            231,
-            232
-          ]
-        },
-        {
-          "claim": "The United States shot down its own F-16 near the Strait of Hormuz during a period of Iranian drone and missile threats.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas characterizes the settlement diversion as a possible violation of Congress’s control over federal spending and calls it an impeachable offense.",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            136,
-            137,
-            138,
-            139
-          ],
-          "start_seconds": 174.692,
-          "end_seconds": 254.094
-        },
-        {
-          "point": "The episode contrasts Democratic criticism with Congressman Marlon Stutzman’s defense that settlement-funded construction could avoid additional taxpayer costs.",
-          "evidence_segment_indices": [
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            158,
-            166,
-            167,
-            178,
-            179,
-            191,
-            197,
-            198,
-            204,
-            205,
-            206,
-            207,
-            208
-          ],
-          "start_seconds": 261.094,
-          "end_seconds": 393.595
-        },
-        {
-          "point": "Parnas says White House fencing and cabinet members’ military housing are not, based on the episode’s account, evidence of a newly connected larger development.",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            45,
-            46,
-            47,
-            48,
-            52,
-            53,
-            54,
-            55
-          ],
-          "start_seconds": 55.7,
-          "end_seconds": 109.099
-        },
-        {
-          "point": "The Defense Department is described as replacing the phrase “friendly fire” with “incorrect targeting.”",
-          "evidence_segment_indices": [
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254
-          ],
-          "start_seconds": 457.695,
-          "end_seconds": 482.695
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "89a10828d05823c3ff606c93cdc794759342a95ee43c91536cab596a70e853c4",
-      "transcript_captured_at": "2026-12-07T17:03:13.310406Z",
-      "summary_generated_at": "2026-12-07T17:08:24.336420Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an episode’s commentary and attributed reporting, not primary documentation or independent verification.",
-        "Several captions contain transcription defects, including duplicated words and malformed phrasing.",
-        "The transcript does not establish the legal status of the settlement arrangement or the accuracy of the cited reports.",
-        "The opening discussion is presented as a caution against inferring broader conclusions from separate developments.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
