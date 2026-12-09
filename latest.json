@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T00:30:58.131837Z",
+  "generated_at": "2026-12-09T01:00:23.439543Z",
   "reporting_window": {
-    "start": "2026-12-02T00:30:58.131837Z",
-    "end": "2026-12-09T00:30:58.131837Z",
+    "start": "2026-12-02T01:00:23.439543Z",
+    "end": "2026-12-09T01:00:23.439543Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,25 +14,25 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-09T00:30:56.479272Z",
+      "last_successful_poll": "2026-12-09T01:00:20.036291Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-09T00:30:56.897466Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-09T01:00:21.305338Z",
       "warnings": []
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-09T00:30:57.193181Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-09T01:00:21.670969Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-09T00:30:57.643605Z",
+      "last_successful_poll": "2026-12-09T01:00:22.072212Z",
       "warnings": []
     },
     {
@@ -50,11 +50,23 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-09T00:30:57.941105Z",
+      "last_successful_poll": "2026-12-09T01:00:23.265759Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "lRlWov3engM",
+      "title": "WE LIVE IN HELL | The Kyle Kulinski Show",
+      "published_at": "2026-12-09T00:30:15.000000Z",
+      "url": "https://www.youtube.com/watch?v=lRlWov3engM",
+      "first_seen": "2026-12-09T01:00:20.036291Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1815,30 +1827,6 @@
       "published_at": "2026-12-02T01:33:32.000000Z",
       "url": "https://www.youtube.com/watch?v=xN2XsXDDUx8",
       "first_seen": "2026-12-02T02:00:20.421499Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "TPRC9RZQDqU",
-      "title": "United states is running out of uncrustables.",
-      "published_at": "2026-12-02T00:34:22.000000Z",
-      "url": "https://www.youtube.com/watch?v=TPRC9RZQDqU",
-      "first_seen": "2026-12-02T01:00:20.859608Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "Ym1IozpPPqc",
-      "title": "Trump PANICS as Republicans BREAK and Pass Epstein Legislation to FORCE His Hand, this is HUGE!!",
-      "published_at": "2026-12-02T00:31:13.000000Z",
-      "url": "https://www.youtube.com/watch?v=Ym1IozpPPqc",
-      "first_seen": "2026-12-02T01:00:20.859608Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired"
