@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T02:12:00.346265Z",
+  "generated_at": "2026-12-09T02:42:00.418316Z",
   "reporting_window": {
-    "start": "2026-12-02T02:12:00.346265Z",
-    "end": "2026-12-09T02:12:00.346265Z"
+    "start": "2026-12-02T02:42:00.418316Z",
+    "end": "2026-12-09T02:42:00.418316Z"
   },
   "episodes": [
     {
@@ -160,6 +160,151 @@
         "Several speaker changes are ambiguous, especially around interview questions and responses.",
         "The overview reflects the episode’s transcript only and does not independently establish election, legislative, polling, or legal claims.",
         "A sponsor segment interrupts the political discussion and is excluded from the substantive overview.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "lRlWov3engM",
+      "title": "WE LIVE IN HELL | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=lRlWov3engM",
+      "published_at": "2026-12-09T00:30:15.000000Z",
+      "summary": "Kyle Kulinski argues that a televised report about charitable “giving machines” reflects systemic failure rather than a feel-good success story. The report describes machines operating in more than 80 U.S. cities, allowing people to fund specific needs, and attributes more than $70 million in donations over a decade to the initiative associated with the Church of Jesus Christ of Latter-day Saints. Kulinski questions whether donations reach their stated purposes and contends that private charity is being used to address problems he believes should be handled through public policy. He links the machines to broader concerns about homelessness, medical costs, poverty, wealth inequality, taxation, and government spending, while advocating a wealth tax and redistribution. He also compares the framing of the machines with workplace charity for employees facing illness, arguing that such stories normalize inadequate social protections. The episode presents these as political arguments and allegations; the transcript itself does not substantiate the financial, economic, or policy claims it mentions.",
+      "topics": [
+        "Charitable giving machines",
+        "Wealth inequality and taxation",
+        "Public welfare and social protections",
+        "Media framing and political commentary"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The giving machines operate in more than 80 U.S. cities and have generated more than $70 million over roughly a decade.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            4,
+            8,
+            22,
+            25,
+            31,
+            33
+          ]
+        },
+        {
+          "claim": "The initiative funded vaccines for 500,000 children and clothing for more than 100,000 people in the cited year.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "claim": "Kulinski cites figures about homelessness, Medicaid losses, food assistance, hospital closures, wealth distribution, and billionaire wealth origins.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            79,
+            87,
+            92,
+            97,
+            157,
+            167,
+            229,
+            246
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that tax revenue supports military actions, fossil-fuel and Wall Street subsidies, and billionaire tax cuts.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            195,
+            203,
+            207,
+            209,
+            210
+          ]
+        },
+        {
+          "claim": "Kulinski proposes a 5% wealth tax on people worth more than $50 million as a way to fund anti-poverty measures.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            160,
+            167,
+            171,
+            172,
+            184
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The report portrays giving machines as convenient, itemized charitable donation points.",
+          "evidence_segment_indices": [
+            26,
+            28,
+            29,
+            30,
+            57,
+            58
+          ],
+          "start_seconds": 52.2,
+          "end_seconds": 120.199
+        },
+        {
+          "point": "Kulinski’s central criticism is that charity should not substitute for taxation and public provision.",
+          "evidence_segment_indices": [
+            69,
+            70,
+            98,
+            100,
+            107,
+            109,
+            110
+          ],
+          "start_seconds": 136.292,
+          "end_seconds": 213.492
+        },
+        {
+          "point": "He frames workplace donations of leave for sick colleagues as evidence of inadequate social protections.",
+          "evidence_segment_indices": [
+            125,
+            130,
+            141,
+            144,
+            147,
+            150
+          ],
+          "start_seconds": 235.892,
+          "end_seconds": 286.194
+        },
+        {
+          "point": "The episode closes by characterizing the giving-machine story as dystopian rather than uplifting.",
+          "evidence_segment_indices": [
+            115,
+            123,
+            139,
+            152,
+            155,
+            264,
+            266
+          ],
+          "start_seconds": 217.392,
+          "end_seconds": 515.396
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "fe0cc17847b0778873ba1973606d8e79ac081d4de9fd46fe14984f464ce8650f",
+      "transcript_captured_at": "2026-12-09T02:33:16.613987Z",
+      "summary_generated_at": "2026-12-09T02:38:31.273985Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is an automatic captioning output with redacted profanity and occasional garbled or overlapping phrases.",
+        "Several numerical and geopolitical assertions are presented by the speakers without supporting sources in the transcript.",
+        "The summary reflects the episode’s claims and framing only; it does not independently verify the cited figures or allegations.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4887,241 +5032,6 @@
         "Several captions contain transcription defects, including unclear wording around nondeployed-group deaths and chemical names.",
         "The episode combines reported data, attributed statements, allegations, and commentary; causal relationships are not established by the transcript.",
         "Some excerpts are overlapping or incomplete, limiting precise attribution and context.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "UsEHKx0kly0",
-      "title": "‘SECRET AGREEMENT’ - Bombshell SECRET China Agreement EXPOSES Trump as Congress FLIPS!!",
-      "url": "https://www.youtube.com/watch?v=UsEHKx0kly0",
-      "published_at": "2026-12-07T17:47:30.000000Z",
-      "summary": "Aaron Parnas presents allegations and reported testimony concerning Nvidia CEO Jensen Huang, Donald Trump, and a non-public condition attached to Nvidia’s acquisition of Mellanox. The episode says Trump and Vice President JD Vance supported Huang’s return as CEO and publicly characterized him as cleared, while the Justice Department had not publicly described an investigation. It then reviews testimony attributed to Nvidia’s chief counsel and congressional questioning about an agreement with Chinese authorities not to move critical Mellanox technology to the United States. Parnas connects that issue to concerns about Chinese access to Nvidia-linked systems and to intelligence briefings involving Alice Wang, while acknowledging that some details remain classified or disputed. The episode portrays a conflict between the administration’s assurances to Nvidia and intelligence officials’ stated concern, and reports that some Republicans are discussing possible impeachment. It also includes a substantial sponsor segment for Aura Frames. The transcript alone provides the creator’s framing and excerpts, not independent confirmation of the underlying allegations or political consequences.",
-      "topics": [
-        "Nvidia and Jensen Huang",
-        "Mellanox acquisition agreement",
-        "US-China technology security",
-        "Trump administration scrutiny",
-        "Possible impeachment"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Nvidia agreed to a non-public condition associated with the Mellanox acquisition that restricted moving critical technology to the United States.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            64,
-            65,
-            77,
-            78,
-            81,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            95,
-            97,
-            98,
-            101,
-            116,
-            117,
-            118
-          ]
-        },
-        {
-          "claim": "US intelligence agencies identified concerns involving Alice Wang and briefed policymakers about them.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            216,
-            217,
-            218,
-            219,
-            220,
-            222,
-            223,
-            224,
-            225,
-            239,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            258,
-            259,
-            260
-          ]
-        },
-        {
-          "claim": "Trump and JD Vance assured Nvidia’s board that Huang did not pose a national-security risk and helped facilitate his return as CEO.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55
-          ]
-        },
-        {
-          "claim": "Republican lawmakers or Trump allies were counting votes for impeachment or considering removal related to the controversy.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            19,
-            20,
-            21,
-            22,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            295,
-            296
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode focuses on Nvidia’s acquisition of Mellanox and confidential conditions reportedly imposed by China’s regulator.",
-          "evidence_segment_indices": [
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            76,
-            77,
-            78,
-            81,
-            82,
-            83
-          ],
-          "start_seconds": 126.492,
-          "end_seconds": 170.492
-        },
-        {
-          "point": "A congressional exchange distinguishes Nvidia’s counsel’s description of the arrangement as non-public from a lawmaker’s description of it as secret.",
-          "evidence_segment_indices": [
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            93,
-            95,
-            97,
-            98,
-            101,
-            116,
-            117,
-            118,
-            120,
-            121,
-            122
-          ],
-          "start_seconds": 168.692,
-          "end_seconds": 257.594
-        },
-        {
-          "point": "The creator links Mellanox networking technology to concerns about Chinese AI capabilities and export-control effectiveness.",
-          "evidence_segment_indices": [
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            193,
-            194,
-            195
-          ],
-          "start_seconds": 348.494,
-          "end_seconds": 402.895
-        },
-        {
-          "point": "The episode contrasts administration assurances about Huang with intelligence officials’ stated concern and reports growing Republican criticism.",
-          "evidence_segment_indices": [
-            216,
-            217,
-            218,
-            219,
-            220,
-            222,
-            223,
-            224,
-            225,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            258,
-            259,
-            270,
-            271,
-            272,
-            273,
-            274,
-            276,
-            277
-          ],
-          "start_seconds": 443.595,
-          "end_seconds": 578.697
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "c1ec10098fa207658ef06518f6ee3914509dddcc93b354093b4e3aa77d59ba1d",
-      "transcript_captured_at": "2026-12-07T19:03:15.223969Z",
-      "summary_generated_at": "2026-12-07T19:08:26.110180Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping, fragmented, and occasionally defective captions, including repeated or unclear names and phrases.",
-        "Several allegations are presented through the creator’s narration or excerpts from reported testimony; the transcript does not independently establish them.",
-        "The intelligence discussion includes explicit limits because some information was described as classified.",
-        "The sponsor segment interrupts the episode’s substantive narrative and is not relevant to the main claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
