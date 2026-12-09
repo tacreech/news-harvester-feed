@@ -1,11 +1,178 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T17:12:00.686073Z",
+  "generated_at": "2026-12-09T18:12:00.633510Z",
   "reporting_window": {
-    "start": "2026-12-02T17:12:00.686073Z",
-    "end": "2026-12-09T17:12:00.686073Z"
+    "start": "2026-12-02T18:12:00.633510Z",
+    "end": "2026-12-09T18:12:00.633510Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "04Yz1tPk7vk",
+      "title": "Trump SCRAMBLES as BOMBSHELL Epstein Investigation Reveals Hidden Files, he’s IMPLICATED!!",
+      "url": "https://www.youtube.com/watch?v=04Yz1tPk7vk",
+      "published_at": "2026-12-09T16:59:51.000000Z",
+      "summary": "Creator Aaron Parnas argues that the public release of records concerning Jeffrey Epstein was incomplete and that significant material remains unavailable. He points to reported gaps involving FBI interview summaries, island-worker interviews, a banker interview, DEA records, alleged records concerning Donald Trump, material referencing Bill Barr, Bannon interview footage, and email attachments. Parnas says these omissions conflict with the intended requirements of the Epstein Files Transparency Act, while acknowledging that the underlying allegations and missing records do not establish wrongdoing. He also describes a proposed follow-up measure that would permit lawsuits over unlawful withholding or redaction and impose penalties on officials who conceal or falsify records. The episode includes President Trump’s stated denial of involvement with Epstein and his comments about other figures, followed by Parnas’s speculation that Trump may hesitate to sign the measure because of potential exposure for officials. The transcript presents these claims through the creator’s account of reporting and documents; it does not independently verify them.",
+      "topics": [
+        "Epstein records",
+        "Government transparency",
+        "Missing investigative files",
+        "Trump’s response"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A New York Times investigation identified numerous records, interviews, attachments, and video material that were absent from the public release.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            84,
+            88,
+            94,
+            96,
+            116,
+            124,
+            135,
+            137,
+            229,
+            242,
+            248,
+            251,
+            253
+          ]
+        },
+        {
+          "claim": "The DOJ released roughly 3 million pages while a prior statement described more than 6 million pages gathered.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            54,
+            56,
+            57,
+            60,
+            64,
+            65
+          ]
+        },
+        {
+          "claim": "A proposed Epstein files measure would authorize lawsuits and penalties concerning unlawful withholding, redaction, or falsification of records.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            293,
+            300,
+            302,
+            311,
+            334,
+            342
+          ]
+        },
+        {
+          "claim": "An unreleased intake form concerned an allegation of sexual assault involving Donald Trump at a Trump property in 1987.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            159,
+            163,
+            165,
+            169,
+            170
+          ]
+        },
+        {
+          "claim": "The DOJ possessed about 10 hours of Steve Bannon’s Epstein interview footage while only two hours were released.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            231,
+            236,
+            242,
+            243,
+            247,
+            248
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the episode around alleged gaps between records gathered and records made public.",
+          "evidence_segment_indices": [
+            5,
+            6,
+            64,
+            65,
+            88,
+            94,
+            95
+          ],
+          "start_seconds": 9.6,
+          "end_seconds": 188.992
+        },
+        {
+          "point": "Examples include absent FBI interviews, DEA material, bank-related interviews, and email attachments.",
+          "evidence_segment_indices": [
+            100,
+            116,
+            124,
+            137,
+            138,
+            251,
+            253
+          ],
+          "start_seconds": 193.992,
+          "end_seconds": 485.695
+        },
+        {
+          "point": "The discussion distinguishes missing records from proof that the allegations they may contain are true.",
+          "evidence_segment_indices": [
+            171,
+            176,
+            178,
+            179,
+            287,
+            288
+          ],
+          "start_seconds": 328.894,
+          "end_seconds": 551.097
+        },
+        {
+          "point": "The proposed legislation is described as creating legal remedies and penalties for improper withholding.",
+          "evidence_segment_indices": [
+            293,
+            302,
+            311,
+            334,
+            342
+          ],
+          "start_seconds": 556.697,
+          "end_seconds": 658.098
+        },
+        {
+          "point": "Trump denies involvement and says the issue has nothing to do with him; Parnas offers a different interpretation of Trump’s hesitation.",
+          "evidence_segment_indices": [
+            351,
+            358,
+            359,
+            386,
+            388,
+            389
+          ],
+          "start_seconds": 672.898,
+          "end_seconds": 755.299
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d11f8dd672d7a6aa6fdbf4cde75abd999b427e4b59ebf121fc22ab5b0e393e84",
+      "transcript_captured_at": "2026-12-09T18:03:13.060406Z",
+      "summary_generated_at": "2026-12-09T18:08:24.097218Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is source-only and does not independently establish the reported omissions or legislative status.",
+        "Several captions contain transcription defects, including duplicated words, malformed phrasing, and speaker transitions.",
+        "The episode includes a sponsor segment that is unrelated to the substantive discussion.",
+        "Descriptions of allegations and missing materials are attributed to Parnas or the reporting he cites, not treated as verified facts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4801,268 +4968,6 @@
         "Caption defects include profanity redactions, transcription errors and ambiguous phrasing.",
         "Allegations concerning war crimes, genocide, terrorism, public opinion and policy outcomes are not independently established in the source.",
         "Predictions about Eisenkot’s government and future foreign-policy reactions remain speculative.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ppDHDh1i7Vw",
-      "title": "AOC’s Reaction To Schumer Retiring Says It All.. | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ppDHDh1i7Vw",
-      "published_at": "2026-12-07T21:15:36.000000Z",
-      "summary": "Kyle Kulinski argues that Chuck Schumer’s decision not to seek reelection in 2028 reflects concern about losing a Democratic primary, though the transcript provides no independent confirmation of that motive. He reviews Schumer’s retirement explanation, including Schumer’s stated desire to leave on his own terms, and contrasts it with a purported poll showing Alexandria Ocasio-Cortez ahead of Schumer in a hypothetical Senate primary. Kulinski then examines Ocasio-Cortez’s favorable statement about Schumer and interprets its tone, alongside her attention to the Hudson Valley, as evidence that she may be preparing a Senate campaign and seeking Schumer’s endorsement. He criticizes both politicians over Iran, Israel and Gaza, artificial intelligence, and party leadership, presenting allegations about Schumer’s policy positions and relationships as his own interpretation. The episode also discusses supportive comments from Republican figures, a protest at Schumer’s office, and Kulinski’s preference for Ocasio-Cortez to pursue a Senate seat rather than a presidential nomination. The supplied captions are the sole evidence and do not establish the reported poll, statements, or political motives.",
-      "topics": [
-        "Schumer retirement",
-        "AOC Senate speculation",
-        "Democratic leadership",
-        "Iran and Israel policy",
-        "Progressive political strategy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Schumer will not seek reelection in 2028 and plans to retire after his current term.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76
-          ]
-        },
-        {
-          "claim": "A purported hypothetical 2028 Senate primary poll showed Ocasio-Cortez at roughly 50% and Schumer at roughly 25%.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39
-          ]
-        },
-        {
-          "claim": "Ocasio-Cortez may be preparing to run for Senate and seeking Schumer’s endorsement.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181
-          ]
-        },
-        {
-          "claim": "Schumer supports policies that would continue or enable the Iran war and support Israel in the conflict discussed.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111
-          ]
-        },
-        {
-          "claim": "Trump and Republican commentators expressed approval of Schumer’s leadership.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            369,
-            370,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            392,
-            393,
-            394
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski treats Schumer’s retirement as an attempt to avoid a potentially unfavorable primary, while Schumer publicly says he is leaving on his own terms.",
-          "evidence_segment_indices": [
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130
-          ],
-          "start_seconds": 106.699,
-          "end_seconds": 273.494
-        },
-        {
-          "point": "The episode contrasts Ocasio-Cortez’s praise of Schumer with Kulinski’s criticism of the absence of references to Iran, Israel, AI, or data centers.",
-          "evidence_segment_indices": [
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            190,
-            191,
-            192
-          ],
-          "start_seconds": 327.694,
-          "end_seconds": 392.995
-        },
-        {
-          "point": "Kulinski interprets Ocasio-Cortez’s statement and Hudson Valley outreach as signs of a possible statewide Senate campaign.",
-          "evidence_segment_indices": [
-            197,
-            198,
-            199,
-            200,
-            201,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222
-          ],
-          "start_seconds": 400.995,
-          "end_seconds": 454.595
-        },
-        {
-          "point": "The discussion includes criticism of Schumer’s leadership and references to supportive reactions from Republican figures and a protest at his office.",
-          "evidence_segment_indices": [
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            386,
-            387,
-            388,
-            389,
-            392,
-            393,
-            394,
-            418,
-            419,
-            420,
-            421,
-            422,
-            424,
-            425
-          ],
-          "start_seconds": 661.898,
-          "end_seconds": 836.999
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "f2ff79a548f59889fd748446100c010d33d639bf60dbacfab738bca783bc3daf",
-      "transcript_captured_at": "2026-12-07T21:33:17.397627Z",
-      "summary_generated_at": "2026-12-07T21:38:50.178003Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is an argumentative commentary episode, so motives and political judgments are presented by the creator rather than independently established.",
-        "The purported poll, approval rating, cited statements, and reported political actions are not independently documented in the supplied transcript.",
-        "Automatic captions contain profanity redactions, disfluencies, overlapping speech, and possible name or wording errors.",
-        "The transcript provides source-only coverage and does not include the underlying articles, poll methodology, full speeches, or video evidence referenced by the creator.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
