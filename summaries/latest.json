@@ -1,11 +1,201 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:42:00.645073Z",
+  "generated_at": "2026-12-10T23:42:00.655033Z",
   "reporting_window": {
-    "start": "2026-12-03T18:42:00.645073Z",
-    "end": "2026-12-10T18:42:00.645073Z"
+    "start": "2026-12-03T23:42:00.655033Z",
+    "end": "2026-12-10T23:42:00.655033Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "p7fgUjJDCfE",
+      "title": "🚨‘FALLING APART’ - Trump PANICS as He LOSES Power, Netanyahu OUSTED and Trump is NEXT",
+      "url": "https://www.youtube.com/watch?v=p7fgUjJDCfE",
+      "published_at": "2026-12-10T22:53:30.000000Z",
+      "summary": "Aaron Parnas argues that recent political setbacks show powerful leaders can quickly lose influence. He opens by claiming Benjamin Netanyahu was removed as Israel’s prime minister, then describes Gadi Eisenkot’s narrowly supported coalition, its dependence on Arab lawmakers, internal defections, and concessions on military-draft exemptions. Parnas presents Netanyahu’s criticism and prediction of the government’s collapse as evidence that the transition remains fragile. He then turns to Washington, alleging that Republicans lost control of Congress, legislation stalled, and a possible shutdown exposed divisions within the governing party. The episode also discusses a sharp market decline, persistent inflation, Federal Reserve rate decisions, and Donald Trump’s criticism of the Fed chair. Finally, Parnas reports alleged cyber breaches affecting an FBI portal, military networks, and an Air Force software platform, using these developments to argue that Trump’s administration is losing control. The source is commentary-driven and combines reported claims with the creator’s judgments about leadership and accountability.",
+      "topics": [
+        "Israeli government transition",
+        "U.S. congressional gridlock",
+        "Markets and inflation",
+        "Cybersecurity breaches"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Knesset approved a government led by Gadi Eisenkot by a vote of 58 to 50, ending Netanyahu’s latest term as prime minister.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "claim": "Republicans lost control of Congress and Democrats were expected to take control in January.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            84,
+            85,
+            86
+          ]
+        },
+        {
+          "claim": "A possible government shutdown was linked to failed funding legislation and disputes over defense, surveillance, and other provisions.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            90,
+            92,
+            99,
+            100,
+            108,
+            109,
+            110,
+            111,
+            113,
+            114
+          ]
+        },
+        {
+          "claim": "Cyber incidents allegedly exposed information through an FBI portal and affected U.S. cyber-command networks and an Air Force software platform.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            205,
+            206,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode frames Netanyahu’s reported removal as a challenge to the durability of entrenched leadership.",
+          "evidence_segment_indices": [
+            70,
+            76,
+            77,
+            78,
+            79
+          ],
+          "start_seconds": 146.592,
+          "end_seconds": 169.372
+        },
+        {
+          "point": "Eisenkot’s coalition is portrayed as unusually narrow and politically fragile.",
+          "evidence_segment_indices": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ],
+          "start_seconds": 89.839,
+          "end_seconds": 123.692
+        },
+        {
+          "point": "Parnas describes legislative failures and party defections as signs of weakening political control in Washington.",
+          "evidence_segment_indices": [
+            88,
+            89,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ],
+          "start_seconds": 181.892,
+          "end_seconds": 244.814
+        },
+        {
+          "point": "The creator connects market losses, inflation, and Trump’s dispute with the Federal Reserve to broader criticism of his economic leadership.",
+          "evidence_segment_indices": [
+            172,
+            174,
+            175,
+            176,
+            177,
+            178,
+            180,
+            181,
+            183,
+            184,
+            186,
+            187,
+            188,
+            189,
+            190,
+            192,
+            193,
+            194,
+            195,
+            196
+          ],
+          "start_seconds": 344.294,
+          "end_seconds": 397.695
+        },
+        {
+          "point": "The closing argument combines reported security incidents with Parnas’s broader claim that power is not permanent.",
+          "evidence_segment_indices": [
+            200,
+            202,
+            203,
+            204,
+            218,
+            228,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240
+          ],
+          "start_seconds": 401.895,
+          "end_seconds": 504.837
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3ba0d3e77d673d0fb3bb3a333411629015b99dfc2a3578125139099055b093f4",
+      "transcript_captured_at": "2026-12-10T23:33:12.958303Z",
+      "summary_generated_at": "2026-12-10T23:38:24.513330Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently verify its political, economic, or cybersecurity claims.",
+        "Several captions contain apparent transcription errors, awkward phrasing, or overlapping segments.",
+        "The source mixes reported events, quotations, predictions, commentary, and advocacy, so attribution is important.",
+        "The transcript includes a substantial sponsor segment that is omitted from the overview.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4916,235 +5106,6 @@
         "The transcript contains profanity redactions, overlapping captions, music, and speech attribution that may be imperfect.",
         "Kulinski’s claims about funding, ownership influence, casualty figures, and future media behavior are presented as allegations, opinions, or predictions rather than established facts.",
         "The excerpt does not provide the advertisement’s full text, placement records, funding documents, or responses from all named parties.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "BVR9gjafZww",
-      "title": "JD Vance Is So F*CKING HORNY To Be President | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=BVR9gjafZww",
-      "published_at": "2026-12-08T22:00:02.000000Z",
-      "summary": "Kyle Kulinski argues that JD Vance’s promotional video is an unusually early and transparent attempt to position himself for a 2028 presidential campaign. Kulinski portrays Vance as trying to remain loyal to Donald Trump while signaling limited disagreement, creating what he describes as a confused political identity. He contrasts Vance’s optimistic language about borders, industry, family life, and economic opportunity with allegations that policies supported by Vance have harmed health coverage, rural hospitals, and household finances. Kulinski also argues that Peter Thiel’s support is central to Vance’s political rise and potential campaign. The episode’s broader thesis is that Vance lacks a stable constituency: Kulinski says factions on the right distrust him, while voters elsewhere reject his association with the Trump administration. He predicts a major anti-Republican wave and dismisses the video as ineffective political messaging. These conclusions are the creator’s commentary; the transcript alone does not establish the polling, policy, funding, or electoral claims discussed.",
-      "topics": [
-        "JD Vance’s 2028 positioning",
-        "Republican coalition and polling",
-        "Peter Thiel’s political influence",
-        "Healthcare and economic policy",
-        "Political messaging"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Kulinski says public opinion favors the Democratic Party over the Republican Party by 15 points and that JD Vance’s standing has declined relative to Marco Rubio.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            27,
-            28,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that policies supported by Vance could cause more than 15 million people to lose Medicaid coverage, remove Obamacare subsidies, and contribute to up to 742 rural hospital closures.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that Vance supported an illegal war against Iran and approved an expansive military approach.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            107,
-            108,
-            109,
-            110,
-            111
-          ]
-        },
-        {
-          "claim": "Kulinski says Peter Thiel effectively created or handpicked Vance and would fund a Vance presidential campaign.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131
-          ]
-        },
-        {
-          "claim": "Kulinski predicts a major anti-Republican wave in the United States over the next two years.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            227,
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The featured video presents themes of border security, industrial investment, family formation, homeownership, dignified work, and freedom.",
-          "evidence_segment_indices": [
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73
-          ],
-          "start_seconds": 96.8,
-          "end_seconds": 147.392
-        },
-        {
-          "point": "Kulinski interprets the video as a soft launch for a 2028 campaign by a sitting vice president.",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            91,
-            92,
-            93,
-            169,
-            170,
-            171,
-            172
-          ],
-          "start_seconds": 85.599,
-          "end_seconds": 360.294
-        },
-        {
-          "point": "Kulinski argues that Vance has no natural constituency because different conservative factions and voters outside the right reject him for different reasons.",
-          "evidence_segment_indices": [
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198
-          ],
-          "start_seconds": 362.094,
-          "end_seconds": 409.195
-        },
-        {
-          "point": "The episode ends by mocking the video’s reception and presenting hostile online reactions as evidence of weak appeal.",
-          "evidence_segment_indices": [
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            261,
-            262,
-            263,
-            264,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284
-          ],
-          "start_seconds": 500.297,
-          "end_seconds": 564.397
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "63d7e0cde8707aff2de37ecd5d7828edc09c602af169fb2125c6cb375b7fc4c3",
-      "transcript_captured_at": "2026-12-08T23:03:25.442142Z",
-      "summary_generated_at": "2026-12-08T23:09:11.875462Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single opinion-program transcript, so its interpretations and predictions are not independent reporting.",
-        "Several captions contain obscured profanity and occasional transcription defects, which may affect precise wording.",
-        "Polling, healthcare, hospital, war, funding, and electoral assertions are presented without supporting documentation in the transcript.",
-        "The featured campaign video is represented only through captions; visual context and full production details are unavailable.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
