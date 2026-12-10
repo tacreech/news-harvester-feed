@@ -1,11 +1,228 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T02:42:00.598358Z",
+  "generated_at": "2026-12-10T16:12:00.631750Z",
   "reporting_window": {
-    "start": "2026-12-03T02:42:00.598358Z",
-    "end": "2026-12-10T02:42:00.598358Z"
+    "start": "2026-12-03T16:12:00.631750Z",
+    "end": "2026-12-10T16:12:00.631750Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "70BkhNA2gIA",
+      "title": "'RUTHLESS' -- Democrats Announce MASSIVE Investigations as Trump Officials FEAR the New Year!!",
+      "url": "https://www.youtube.com/watch?v=70BkhNA2gIA",
+      "published_at": "2026-12-10T15:25:20.000000Z",
+      "summary": "Aaron Parnas argues that several developments point to conflicts of interest and expanding scrutiny around the Trump administration. He highlights financial disclosures attributed to FBI Director Kash Patel, saying Patel bought a leveraged semiconductor fund on the day Trump paused tariffs, then sold after its value increased substantially; Parnas presents this as raising ethical and possible insider-trading questions. He also discusses claims that clemency applicants with money or political connections received favorable access, while Democrats promise aggressive investigations in the next Congress. Other segments describe investigations involving Nvidia, including potential penalties and criticism of Trump’s relationship with the company’s chief executive. Parnas further reports Vladimir Putin’s account that Trump requested protection for Coca-Cola assets in Russia, alongside Putin’s statements about the war in Ukraine. Finally, he describes a reported no-bid contract for a firm linked to January 6 rally organizers, framing the payments and political ties as another investigation target. The episode relies heavily on reported allegations and commentary rather than independently established findings.",
+      "topics": [
+        "Government ethics",
+        "Executive clemency",
+        "Nvidia investigations",
+        "Russia and Ukraine",
+        "Federal contracting"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Kash Patel purchased and later sold a leveraged semiconductor fund around the reported tariff pause, producing a substantial gain.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            28,
+            31,
+            34,
+            35,
+            44,
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "claim": "The FBI, SEC, Justice Department, and Commerce Department are investigating Nvidia, which warned of possible penalties or fines.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            57,
+            58,
+            59,
+            144,
+            145,
+            146,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154
+          ]
+        },
+        {
+          "claim": "Trump requested that Putin not seize Coca-Cola assets in Russia, according to Putin’s account.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
+          ]
+        },
+        {
+          "claim": "A January 6-linked firm received no-bid contracts totaling at least tens of millions of dollars for the 250th anniversary events.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            189,
+            190,
+            191,
+            192,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            208,
+            209,
+            210
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames Patel’s semiconductor-fund transactions as an ethics controversy and notes that the FBI was involved in a related Nvidia investigation.",
+          "evidence_segment_indices": [
+            48,
+            49,
+            50,
+            57,
+            58,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "start_seconds": 115.699,
+          "end_seconds": 159.312
+        },
+        {
+          "point": "The episode says the White House is reviewing paid assistance in clemency cases and alleges that wealth and connections influenced some pardons.",
+          "evidence_segment_indices": [
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            80,
+            81,
+            82,
+            83,
+            84,
+            90,
+            91,
+            92,
+            93,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103
+          ],
+          "start_seconds": 168.392,
+          "end_seconds": 237.092
+        },
+        {
+          "point": "Democratic lawmakers presented by the episode promise aggressive investigations when they return to power.",
+          "evidence_segment_indices": [
+            104,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            123,
+            124,
+            134,
+            135,
+            136
+          ],
+          "start_seconds": 234.492,
+          "end_seconds": 299.014
+        },
+        {
+          "point": "The report links Russia-related claims and a disputed no-bid event contract to broader concerns about presidential influence and accountability.",
+          "evidence_segment_indices": [
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            208
+          ],
+          "start_seconds": 372.255,
+          "end_seconds": 450.095
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "2f2dab9c42b687967bcbe25b709815a8281d866f88cb95715ce178403c497755",
+      "transcript_captured_at": "2026-12-10T16:03:13.317642Z",
+      "summary_generated_at": "2026-12-10T16:08:26.938729Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview reflects the episode’s narration and cited reports; the underlying claims were not independently checked.",
+        "Several captions contain transcription defects, including unclear wording around Nvidia, the SEC, and financial transactions.",
+        "Putin’s statements and the episode’s characterizations of investigations, contracts, pardons, and polling are presented as reported claims, not established findings.",
+        "The source provides limited responses from the people and institutions discussed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4990,230 +5207,6 @@
         "The supplied material is a single creator’s commentary plus quoted media excerpts, not independent reporting or source documents.",
         "The transcript does not identify the specific Fox News post, community note, churches, dates, or officials in enough detail to independently assess the claims.",
         "Some captions contain profanity placeholders, repeated wording, and apparent transcription defects.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "O7sTRAX-6Kw",
-      "title": "Nick Fuentes F*cked Around & Found Out | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=O7sTRAX-6Kw",
-      "published_at": "2026-12-08T21:00:08.000000Z",
-      "summary": "Kyle Kulinski argues that Nick Fuentes faced social consequences after reportedly being removed from a Chicago restaurant, while emphasizing that a widely circulated image of the incident was AI-generated and should not be treated as evidence. Kulinski says the reported amount of ground beef thrown at Fuentes may have been overstated and notes that he had not reviewed Fuentes’s full account. The episode then contrasts Fuentes’s warnings about a possible left-wing takeover and “purge” with his requests for right-wing officials to restrict or investigate opponents. Kulinski characterizes those remarks as contradictory, particularly given Fuentes’s alleged past hostility toward some officials he now invokes. He also argues that public tolerance for explicit white nationalism has changed, linking that shift in his interpretation to Trumpism and a claimed Democratic electoral “blue wave.” Much of the segment consists of commentary, sarcasm, and quoted or paraphrased statements; the transcript alone does not establish the underlying event, political results, or allegations about officials.",
-      "topics": [
-        "Nick Fuentes restaurant incident",
-        "AI-generated imagery and verification",
-        "Political rhetoric and alleged contradictions",
-        "Social consequences of extremism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Nick Fuentes was removed from a Chicago restaurant and a worker threw ground beef at him.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            36,
-            41,
-            43,
-            44,
-            45,
-            46
-          ]
-        },
-        {
-          "claim": "Democrats achieved a 13.5% victory margin compared with Trump winning by 1.5% in 2024.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            85,
-            86,
-            87,
-            88,
-            89
-          ]
-        },
-        {
-          "claim": "The episode attributes specific policies, statements, or conduct to Stephen Miller, Kash Patel, and other officials.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            227,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            252,
-            253
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski says the circulating incident image is AI-generated and urges viewers to treat apparently realistic images skeptically.",
-          "evidence_segment_indices": [
-            17,
-            18,
-            19,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30
-          ],
-          "start_seconds": 35.2,
-          "end_seconds": 60.7
-        },
-        {
-          "point": "He acknowledges that the reported restaurant incident may have been exaggerated and that he had not reviewed Fuentes’s complete perspective.",
-          "evidence_segment_indices": [
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47
-          ],
-          "start_seconds": 67.9,
-          "end_seconds": 93.5
-        },
-        {
-          "point": "Kulinski presents Fuentes’s warnings about a coming purge or terror as inconsistent with his calls for action against the political left.",
-          "evidence_segment_indices": [
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            167,
-            171,
-            172,
-            173,
-            192,
-            193,
-            194,
-            199,
-            200,
-            203,
-            204,
-            205,
-            206,
-            207
-          ],
-          "start_seconds": 287.894,
-          "end_seconds": 398.495
-        },
-        {
-          "point": "The commentary argues that explicit white nationalism has become more socially acceptable, then suggests that social standards may be reasserting themselves.",
-          "evidence_segment_indices": [
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            74,
-            75,
-            76,
-            77,
-            85,
-            89,
-            90,
-            91,
-            92,
-            93
-          ],
-          "start_seconds": 91.199,
-          "end_seconds": 180.892
-        },
-        {
-          "point": "Kulinski closes by accusing Fuentes of inconsistency toward officials he previously opposed or criticized.",
-          "evidence_segment_indices": [
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342
-          ],
-          "start_seconds": 607.597,
-          "end_seconds": 648.898
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "bc6a5a0175cc3de7f7ade6f8384193ada793fc0c843b8063285b5e44b7706cba",
-      "transcript_captured_at": "2026-12-08T23:03:13.424523Z",
-      "summary_generated_at": "2026-12-08T23:08:25.517732Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains redacted profanity and overlapping caption segments.",
-        "The restaurant event is presented through quoted or paraphrased reporting, with limited firsthand detail.",
-        "The source includes sarcasm and contested characterizations that are not independently established here.",
-        "The transcript does not provide enough context to verify the referenced election figures or allegations about public officials.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
