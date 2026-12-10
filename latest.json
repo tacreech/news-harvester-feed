@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T14:31:01.190851Z",
+  "generated_at": "2026-12-10T15:00:12.503358Z",
   "reporting_window": {
-    "start": "2026-12-03T14:31:01.190851Z",
-    "end": "2026-12-10T14:31:01.190851Z",
+    "start": "2026-12-03T15:00:12.503358Z",
+    "end": "2026-12-10T15:00:12.503358Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T14:30:59.959327Z",
+      "last_successful_poll": "2026-12-10T15:00:11.409230Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-10T14:31:00.154145Z",
+      "last_successful_poll": "2026-12-10T15:00:11.597373Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T14:31:00.356631Z",
+      "last_successful_poll": "2026-12-10T15:00:11.807188Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T14:31:00.579778Z",
+      "last_successful_poll": "2026-12-10T15:00:12.046213Z",
       "warnings": []
     },
     {
@@ -50,11 +50,23 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T14:31:01.008045Z",
+      "last_successful_poll": "2026-12-10T15:00:12.331251Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "HxVSxtjH0l8",
+      "title": "Trump continues to refuse to commit to signing the Epstein files bill.",
+      "published_at": "2026-12-10T14:36:15.000000Z",
+      "url": "https://www.youtube.com/watch?v=HxVSxtjH0l8",
+      "first_seen": "2026-12-10T15:00:11.597373Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1863,18 +1875,6 @@
       "published_at": "2026-12-03T15:07:06.000000Z",
       "url": "https://www.youtube.com/watch?v=gxc9UCHUfYE",
       "first_seen": "2026-12-03T15:30:20.279715Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "09VAYesadFM",
-      "title": "61 Democrats Join the GOP to Kneecap Their OWN AGENDA by Passing BAAJA",
-      "published_at": "2026-12-03T14:59:59.000000Z",
-      "url": "https://www.youtube.com/watch?v=09VAYesadFM",
-      "first_seen": "2026-12-03T15:30:20.833948Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired"
