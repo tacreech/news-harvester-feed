@@ -1,11 +1,277 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T00:42:00.618177Z",
+  "generated_at": "2026-12-10T01:42:00.645177Z",
   "reporting_window": {
-    "start": "2026-12-03T00:42:00.618177Z",
-    "end": "2026-12-10T00:42:00.618177Z"
+    "start": "2026-12-03T01:42:00.645177Z",
+    "end": "2026-12-10T01:42:00.645177Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "bZ5rHrU4glo",
+      "title": "We Have Little Time To Fight Back Now...",
+      "url": "https://www.youtube.com/watch?v=bZ5rHrU4glo",
+      "published_at": "2026-12-10T00:08:22.000000Z",
+      "summary": "The creator argues that the proposed Stop CSAM Act uses concern for children to justify measures he believes could weaken online privacy and encryption. He describes the bill as potentially exposing messaging and platform providers to civil lawsuits, removal orders, regulatory review, and substantial fines, while contending that encrypted services could face pressure to scan private communications or reduce their protections. He acknowledges that child exploitation is a serious problem and that criminal groups may use encrypted or self-hosted systems, but says weakening mainstream encryption could also endanger abuse survivors, journalists, dissidents, and ordinary users. The creator maintains that existing detection, reporting, and parental supervision practices already address some harms, and recommends contacting elected representatives to oppose the bill. The episode is an advocacy-oriented interpretation of quoted or paraphrased bill language, with legal and legislative claims presented from the creator’s perspective rather than independently established by the transcript.",
+      "topics": [
+        "Stop CSAM Act",
+        "Encryption and privacy",
+        "Online child safety",
+        "Platform liability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator says the Stop CSAM Act was incorporated into a fiscal-year 2027 National Defense Authorization package expected to receive a vote before year-end.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            85,
+            86,
+            88,
+            89,
+            90,
+            91,
+            92
+          ]
+        },
+        {
+          "claim": "The creator says the proposal could create civil liability, removal obligations, regulatory review, and fines for online providers, including providers using end-to-end encryption.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            98,
+            99,
+            100,
+            101,
+            105,
+            106,
+            107,
+            108,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            144,
+            158,
+            159,
+            164
+          ]
+        },
+        {
+          "claim": "The creator says the proposal could pressure services to weaken encryption and expose smaller or self-hosted platforms to disproportionate legal risk.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            296,
+            297,
+            298,
+            302,
+            304,
+            305,
+            306,
+            307,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322
+          ]
+        },
+        {
+          "claim": "The creator says existing platform detection and reporting systems identify suspected illegal material through hashing and refer cases to NCMEC and law enforcement.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            427,
+            428
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the episode around alleged emotional pressure in child-safety legislation and distinguishes opposition to the bill from opposition to protecting children.",
+          "evidence_segment_indices": [
+            7,
+            10,
+            11,
+            23,
+            24,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            585,
+            586,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595
+          ],
+          "start_seconds": 15.44,
+          "end_seconds": 1286.72
+        },
+        {
+          "point": "He explains end-to-end encryption as device-to-device encryption that prevents an intermediary from directly reading messages.",
+          "evidence_segment_indices": [
+            188,
+            189,
+            190,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212
+          ],
+          "start_seconds": 410.0,
+          "end_seconds": 474.08
+        },
+        {
+          "point": "He argues that private communications can protect people facing abusive partners, hostile governments, or threats related to journalism.",
+          "evidence_segment_indices": [
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257
+          ],
+          "start_seconds": 522.88,
+          "end_seconds": 570.8
+        },
+        {
+          "point": "He recommends parental involvement and direct communication with elected representatives as alternatives or responses to the bill.",
+          "evidence_segment_indices": [
+            443,
+            444,
+            445,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            476,
+            477,
+            478,
+            483,
+            484,
+            553,
+            554,
+            555,
+            556,
+            557,
+            558,
+            561,
+            562,
+            575
+          ],
+          "start_seconds": 959.279,
+          "end_seconds": 1242.559
+        },
+        {
+          "point": "The episode closes with the creator calling the bill harmful and alleging that it uses child protection as cover for surveillance and control.",
+          "evidence_segment_indices": [
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            595,
+            596,
+            597
+          ],
+          "start_seconds": 1261.28,
+          "end_seconds": 1291.039
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "4bb76fe668c6fe51d182d7a15f459c8ab4ab5d7bb120088b07db168b4cc4f2ac",
+      "transcript_captured_at": "2026-12-10T01:33:13.113893Z",
+      "summary_generated_at": "2026-12-10T01:38:29.495224Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is automatic captioning with profanity redactions, malformed words, and apparent acronym errors, including inconsistent renderings of CSAM/CESAM.",
+        "The source provides the creator’s interpretation and selected bill-language excerpts, not the complete legislative text or independent legal analysis.",
+        "Claims about legislative status, penalties, agency roles, existing reporting duties, and technical or enforcement effects require independent verification.",
+        "Some statements are predictions or rhetorical comparisons rather than testable descriptions of current policy.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4917,160 +5183,6 @@
         "Several transcript passages contain caption defects, including garbled names, dates, and phrases.",
         "The reported Pentagon memo was described as unsigned, so its contents and implementation remained uncertain in the source.",
         "Some conclusions, including political forecasts and interpretations of motives, are attributed to the creator or quoted commentators rather than established independently.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "Vvu4TZjjm_Y",
-      "title": "BREAKING: AOC ANNOUNCES SENATE RUN!!",
-      "url": "https://www.youtube.com/watch?v=Vvu4TZjjm_Y",
-      "published_at": "2026-12-08T15:07:59.000000Z",
-      "summary": "Kyle Kulinski reports that Alexandria Ocasio-Cortez has announced her intention to run for the U.S. Senate in New York in 2028, following Chuck Schumer’s stated decision not to seek reelection. Ocasio-Cortez’s announcement frames her political project around working-class priorities, opposition to big-money influence, universal health care, and dignity, while saying she will provide more campaign details in the new year. She also says her immediate focus remains congressional work, including Medicare for all, campaign-finance reform, ending wars, and opposition to the Trump administration. Kulinski interprets the Senate bid as a strategic choice that avoids the scrutiny of a presidential campaign and argues that Ocasio-Cortez would likely become a highly progressive senator and win the seat. He also speculates about possible 2028 presidential alternatives, favoring Abdul while mentioning several other figures. The source is a commentary segment combining a quoted announcement with Kulinski’s analysis; its predictions, characterizations, and political assessments are not independently established here.",
-      "topics": [
-        "Ocasio-Cortez Senate campaign",
-        "New York 2028 election",
-        "Progressive politics",
-        "2028 presidential possibilities"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Ocasio-Cortez announced her intention to run for the U.S. Senate in New York in 2028.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            58,
-            59,
-            60
-          ]
-        },
-        {
-          "claim": "Chuck Schumer announced that he would not seek reelection in 2028.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            50,
-            51,
-            52,
-            53,
-            54,
-            55
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Ocasio-Cortez presents her political agenda as focused on working-class Americans, reducing big-money influence, universal health care, and dignity.",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20
-          ],
-          "start_seconds": 27.1,
-          "end_seconds": 46.599
-        },
-        {
-          "point": "She says a formal campaign launch and additional details will come in the new year.",
-          "evidence_segment_indices": [
-            80,
-            81,
-            82
-          ],
-          "start_seconds": 173.592,
-          "end_seconds": 180.292
-        },
-        {
-          "point": "She identifies Medicare for all, campaign-finance reform, ending wars, and opposition to the Trump administration as current priorities.",
-          "evidence_segment_indices": [
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89
-          ],
-          "start_seconds": 178.092,
-          "end_seconds": 194.892
-        },
-        {
-          "point": "Kulinski argues that the Senate race is a safer strategic path than a presidential campaign and predicts she would likely win and legislate effectively.",
-          "evidence_segment_indices": [
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            317,
-            318,
-            319
-          ],
-          "start_seconds": 297.494,
-          "end_seconds": 650.998
-        },
-        {
-          "point": "Kulinski discusses several possible progressive 2028 presidential candidates and says he currently favors Abdul.",
-          "evidence_segment_indices": [
-            198,
-            199,
-            200,
-            201,
-            202,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            249,
-            250,
-            273,
-            274,
-            275
-          ],
-          "start_seconds": 409.995,
-          "end_seconds": 567.397
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "34f9c5351824222180333e016fbbb7315a2ab52b0f11d30625a9d7b337574da0",
-      "transcript_captured_at": "2026-12-08T15:33:13.661555Z",
-      "summary_generated_at": "2026-12-08T15:38:23.420992Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify the announcement, retirement decision, or electoral predictions.",
-        "Caption defects include profanity redactions, false starts, unclear names, and at least one apparent year inconsistency.",
-        "Some commentary references prior events and people without enough context in the supplied segments to assess the underlying claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
