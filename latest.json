@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T20:01:02.830748Z",
+  "generated_at": "2026-12-10T20:30:21.913634Z",
   "reporting_window": {
-    "start": "2026-12-03T20:01:02.830748Z",
-    "end": "2026-12-10T20:01:02.830748Z",
+    "start": "2026-12-03T20:30:21.913634Z",
+    "end": "2026-12-10T20:30:21.913634Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T20:01:00.843833Z",
+      "last_successful_poll": "2026-12-10T20:30:19.898850Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T20:01:01.060171Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-10T20:30:20.095115Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T20:01:01.284896Z",
+      "last_successful_poll": "2026-12-10T20:30:20.325305Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T20:01:01.550662Z",
+      "last_successful_poll": "2026-12-10T20:30:20.606584Z",
       "warnings": []
     },
     {
@@ -50,11 +50,23 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-10T20:01:02.683337Z",
+      "last_successful_poll": "2026-12-10T20:30:21.726901Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "SfydfVCkTWY",
+      "title": "Kelsey Grammer tells Americans struggling to get a second job.",
+      "published_at": "2026-12-10T20:02:30.000000Z",
+      "url": "https://www.youtube.com/watch?v=SfydfVCkTWY",
+      "first_seen": "2026-12-10T20:30:20.095115Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1842,18 +1854,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "7CTig3nYcN0",
-      "title": "MAGA Host Says TRUMP IS TOAST & Rubio/ Vance Should RESIGN!! | The Kyle Kulinski Show",
-      "published_at": "2026-12-03T20:30:12.000000Z",
-      "url": "https://www.youtube.com/watch?v=7CTig3nYcN0",
-      "first_seen": "2026-12-03T21:00:20.169408Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
     }
   ]
 }
