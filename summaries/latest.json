@@ -1,11 +1,192 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:12:00.631750Z",
+  "generated_at": "2026-12-10T18:42:00.645073Z",
   "reporting_window": {
-    "start": "2026-12-03T16:12:00.631750Z",
-    "end": "2026-12-10T16:12:00.631750Z"
+    "start": "2026-12-03T18:42:00.645073Z",
+    "end": "2026-12-10T18:42:00.645073Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "Tf0NqPkfOcs",
+      "title": "BREAKING: Netanyahu CRASHES OUT & Floats INSURRECTION",
+      "url": "https://www.youtube.com/watch?v=Tf0NqPkfOcs",
+      "published_at": "2026-12-10T16:44:00.000000Z",
+      "summary": "Kyle Kulinski argues that Benjamin Netanyahu, Itamar Ben-Gvir, and Likud appear to be resisting an impending transfer of power in Israel. He says Netanyahu claimed to be in a secret location, urged people to fill the streets, and called for IDF reservists to help prevent the transfer. Kulinski also reports that Ben-Gvir and Netanyahu attacked Gadi Eisenkot as aligned with Hamas, while characterizing Eisenkot as responsible for the Dahiya doctrine and disproportionate-force policies. He frames the episode as Israel’s version of a January 6-style crisis and compares Netanyahu’s conduct with Jair Bolsonaro’s political trajectory. Kulinski nevertheless allows that government institutions may complete the transfer, possibly under hostile circumstances. The commentary then broadens into criticism of Israel’s conduct and skepticism that a new leader would represent a meaningful policy change. The source is a short, highly opinionated monologue and does not independently establish the reported actions, political circumstances, or historical allegations.",
+      "topics": [
+        "Israel political crisis",
+        "Netanyahu and Ben-Gvir",
+        "Transfer of power",
+        "Dahiya doctrine",
+        "Political comparisons"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Netanyahu released videos claiming he was in a secret location, urged people to flood the streets, and called for action to prevent a transfer of power.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "claim": "Ben-Gvir and Netanyahu accused Gadi Eisenkot of supporting Hamas or threatening Israel.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "claim": "Gadi Eisenkot authored or was responsible for the Dahiya doctrine as described by Kulinski.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "claim": "Brazil imprisoned Bolsonaro for conduct related to a comparable January 6-style event.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski presents the situation as an attempted obstruction of an Israeli transfer of power.",
+          "evidence_segment_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            14,
+            17,
+            18,
+            19
+          ],
+          "start_seconds": 18.559,
+          "end_seconds": 62.84
+        },
+        {
+          "point": "He portrays Netanyahu and Ben-Gvir’s rhetoric as escalating the political confrontation.",
+          "evidence_segment_indices": [
+            12,
+            13,
+            14,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "start_seconds": 43.119,
+          "end_seconds": 77.0
+        },
+        {
+          "point": "He compares Netanyahu’s conduct with Bolsonaro and describes both as politically “Trumpified.”",
+          "evidence_segment_indices": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            52,
+            53
+          ],
+          "start_seconds": 109.639,
+          "end_seconds": 137.052
+        },
+        {
+          "point": "He acknowledges that government institutions may still carry out the transfer of power.",
+          "evidence_segment_indices": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "start_seconds": 137.052,
+          "end_seconds": 150.072
+        },
+        {
+          "point": "He argues that a change in leadership may not produce a substantial policy shift.",
+          "evidence_segment_indices": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100
+          ],
+          "start_seconds": 206.572,
+          "end_seconds": 232.732
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "ac3afdf53cb618bdc7d954efb33dc93d201d132acbe568f3d1ecaabbe9040a4e",
+      "transcript_captured_at": "2026-12-10T18:33:13.012130Z",
+      "summary_generated_at": "2026-12-10T18:38:24.179426Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single short commentary segment rather than primary reporting or corroborated documentation.",
+        "Several statements are opinions, rhetorical labels, or allegations attributed to Kulinski and require independent verification.",
+        "The transcript contains redacted profanity and informal phrasing that may obscure exact meaning.",
+        "The timing and identity of the referenced transfer of power are not fully specified in the excerpt.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4964,249 +5145,6 @@
         "Several captions contain obscured profanity and occasional transcription defects, which may affect precise wording.",
         "Polling, healthcare, hospital, war, funding, and electoral assertions are presented without supporting documentation in the transcript.",
         "The featured campaign video is represented only through captions; visual context and full production details are unavailable.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "6TlNnpIhcQE",
-      "title": "Even For Fox News This Lie Is Crazy | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=6TlNnpIhcQE",
-      "published_at": "2026-12-08T21:30:12.000000Z",
-      "summary": "Kyle Kulinski argues that a Fox News report about Christians fearing church attacks in Nazareth creates a misleading impression by discussing Muslim population growth while, he says, omitting that the attacks referenced occurred in the West Bank and were attributed to suspected Israeli settlers. He characterizes the report as demographic fearmongering and connects it to broader allegations of settler violence, territorial expansion, and media bias. Kulinski also criticizes U.S. officials for condemning the reported incidents without changing policy, and alleges that American support enables abuses. He further speculates, without insider information, that personnel connected to the Fox News account may have ties to Israeli intelligence or funding. The episode concludes by broadening its criticism to Fox News’s history and reputation, citing the Dominion settlement as an example of alleged dishonesty. The supplied transcript contains only the creator’s commentary and excerpts, so the underlying incidents, demographic figures, institutional claims, and allegations require independent verification.",
-      "topics": [
-        "West Bank church attacks",
-        "Fox News framing",
-        "Demographic fearmongering",
-        "Israeli settler violence",
-        "U.S. policy and media"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The church attacks referenced in the Fox News report occurred in the West Bank and were carried out by suspected Israeli settlers.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ]
-        },
-        {
-          "claim": "Fox News’s report created the impression that Muslims were responsible for attacks on churches while omitting relevant context.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            140,
-            141,
-            142,
-            143,
-            144
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that the Israeli government supports or enables settler violence and territorial expansion.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165
-          ]
-        },
-        {
-          "claim": "Kulinski speculates that personnel behind the Fox News account may work for or receive support from Mossad or Israel.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182
-          ]
-        },
-        {
-          "claim": "Fox News paid $787 million in litigation related to false claims about the 2020 election and Dominion Voting Systems.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the episode as a critique of Fox News’s coverage of Christian fears and church attacks.",
-          "evidence_segment_indices": [
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96
-          ],
-          "start_seconds": 172.792,
-          "end_seconds": 202.992
-        },
-        {
-          "point": "He contrasts Fox News’s demographic discussion with a community-note account attributing the referenced attacks to suspected Israeli settlers.",
-          "evidence_segment_indices": [
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ],
-          "start_seconds": 200.092,
-          "end_seconds": 315.994
-        },
-        {
-          "point": "He alleges that U.S. media and political institutions minimize or redirect attention from Israeli settler violence.",
-          "evidence_segment_indices": [
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207
-          ],
-          "start_seconds": 397.795,
-          "end_seconds": 427.895
-        },
-        {
-          "point": "He advocates cutting funding and imposing stronger action against what he calls Israeli state terrorism.",
-          "evidence_segment_indices": [
-            209,
-            210,
-            211,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221
-          ],
-          "start_seconds": 427.895,
-          "end_seconds": 455.195
-        },
-        {
-          "point": "The episode ends with a broader condemnation of Fox News and a call for viewers to subscribe.",
-          "evidence_segment_indices": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275
-          ],
-          "start_seconds": 470.795,
-          "end_seconds": 560.197
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "21d02a41e35749f4186ee929461b623b2245dab980b95c638c79106ed92bfed5",
-      "transcript_captured_at": "2026-12-08T23:03:18.488950Z",
-      "summary_generated_at": "2026-12-08T23:08:49.318075Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript uses hedging such as “I believe” and “I think” when describing the number and identity of churches involved.",
-        "The supplied material is a single creator’s commentary plus quoted media excerpts, not independent reporting or source documents.",
-        "The transcript does not identify the specific Fox News post, community note, churches, dates, or officials in enough detail to independently assess the claims.",
-        "Some captions contain profanity placeholders, repeated wording, and apparent transcription defects.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
