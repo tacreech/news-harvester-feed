@@ -1,11 +1,615 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T01:42:00.645177Z",
+  "generated_at": "2026-12-10T02:42:00.598358Z",
   "reporting_window": {
-    "start": "2026-12-03T01:42:00.645177Z",
-    "end": "2026-12-10T01:42:00.645177Z"
+    "start": "2026-12-03T02:42:00.598358Z",
+    "end": "2026-12-10T02:42:00.598358Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "XjF7wTUHf7g",
+      "title": "Zohran GOES TO WAR With Elon As GLOVES COME OFF!! | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=XjF7wTUHf7g",
+      "published_at": "2026-12-10T01:15:39.000000Z",
+      "summary": "Kyle Kulinski praises Zohran Mandani’s reported event as a forceful argument for taxing wealthy New Yorkers and expanding public services. The featured speech presents universal child care, free buses, higher city-worker wages, and reduced inequality as measures of progress, while arguing that taxing the rich can support economic growth. The speaker disputes warnings that wealthy residents will leave, citing claimed changes in New York’s millionaire population and tax revenue, and links progressive taxation to public services and business activity. Kulinski then endorses Mandani’s criticism of Elon Musk, repeating allegations about Tesla’s tax payments, taxpayer subsidies, government influence, and unrealized technology promises. He also frames wealth inequality as a policy choice rather than an economic inevitability, citing claims about wealth concentration and arguing that redistribution could improve workers’ incomes. The episode is strongly supportive of Mandani and highly critical of Musk; many numerical, historical, and legal assertions are presented without supporting documentation in the transcript.",
+      "topics": [
+        "Progressive taxation",
+        "Public services",
+        "Wealth inequality",
+        "Elon Musk criticism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "New York’s 2021 millionaire-tax increase was followed by more than 40% growth in the state’s millionaire population, while the top 1% were least likely to leave.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "claim": "The 2021 tax increase generates nearly $4 billion annually.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "claim": "Tesla reported more than $12.5 billion in U.S. income over three years while paying a 0.4% federal tax rate, or $48 million, and received $1.1 billion in taxpayer subsidies in one year.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "claim": "The top 1% effectively took $80 trillion from the bottom 90% since 1974, and the bottom 80% hold 7% of U.S. wealth.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            112,
+            113,
+            114,
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        {
+          "claim": "Musk received $38 billion from American taxpayers and his actions caused major losses to public programs and medical aid.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            179,
+            180,
+            181,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Mandani’s speech defines progress through universal child care, free transit, higher wages, and reduced inequality.",
+          "evidence_segment_indices": [
+            14,
+            15,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "start_seconds": 31.299,
+          "end_seconds": 83.72
+        },
+        {
+          "point": "The speech argues that progressive taxes can finance services and strengthen workforce participation and business activity.",
+          "evidence_segment_indices": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94
+          ],
+          "start_seconds": 172.132,
+          "end_seconds": 227.092
+        },
+        {
+          "point": "Kulinski endorses Mandani’s direct confrontation with Musk and repeats severe criticisms of Musk’s businesses and political conduct.",
+          "evidence_segment_indices": [
+            148,
+            149,
+            150,
+            152,
+            153,
+            155,
+            156,
+            157,
+            158,
+            168,
+            169,
+            170,
+            171,
+            179,
+            188,
+            189,
+            190,
+            191,
+            192,
+            198,
+            199,
+            200,
+            201,
+            202
+          ],
+          "start_seconds": 350.614,
+          "end_seconds": 486.215
+        },
+        {
+          "point": "Kulinski argues that inequality is changeable through taxation and redistribution rather than an unavoidable feature of economics.",
+          "evidence_segment_indices": [
+            133,
+            134,
+            135,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            262,
+            263
+          ],
+          "start_seconds": 315.594,
+          "end_seconds": 619.218
+        },
+        {
+          "point": "The episode closes by extending the argument to universal health care and rejecting market-based objections.",
+          "evidence_segment_indices": [
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338
+          ],
+          "start_seconds": 723.378,
+          "end_seconds": 767.539
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "e908a4025d37524535ddcb9ed9bb1475180298510df51baeaf46a74f85e2a231",
+      "transcript_captured_at": "2026-12-10T02:33:23.732897Z",
+      "summary_generated_at": "2026-12-10T02:39:08.042800Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains apparent caption or name errors, including repeated renderings of Mandani’s name as “Zoran.”",
+        "The episode excerpt mixes quoted speech with Kulinski’s commentary, and speaker boundaries are not always explicit.",
+        "Numerical, legal, and historical claims are source-only assertions and are not independently verified here.",
+        "Several passages contain profanity and strongly evaluative or accusatory language that reflects the speakers’ rhetoric rather than neutral findings.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "GUcsWMF7MmE",
+      "title": "AIPAC IS GIGA-F*CKED | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=GUcsWMF7MmE",
+      "published_at": "2026-12-10T00:45:25.000000Z",
+      "summary": "Kyle Kulinski argues that AIPAC’s call for the United States to avoid interfering in Israeli domestic politics is hypocritical, given what he portrays as AIPAC’s extensive influence on American elections and policy. He contrasts AIPAC’s statement with remarks attributed to U.S. Ambassador Mike Huckabee, who says the United States should engage Israel’s government without selecting or directing it. Kulinski also questions whether a possible government led by Gadi Eisenkot would represent a meaningful change, alleging that Eisenkot supports disproportionate warfare and shares broader territorial goals with other Israeli leaders. He further contends that AIPAC uses affiliated groups and political spending to advance pro-Israel positions while obscuring its involvement. The episode is an argumentative commentary segment rather than a documented investigation: the transcript supplies no corroborating records, detailed sourcing, or responses from AIPAC, Eisenkot, Huckabee, or the cited political figures. Several names and descriptions are presented only through the speaker’s framing, and caption omissions limit precision.",
+      "topics": [
+        "AIPAC and U.S. political influence",
+        "Israeli coalition politics",
+        "U.S.-Israel relations",
+        "Political lobbying and foreign influence"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "AIPAC creates affiliated groups or shell organizations to route political donations and conceal its involvement.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            46,
+            47,
+            48,
+            49,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "claim": "AIPAC has substantial influence over Democratic and Republican politicians’ positions on aid, weapons, subsidies, or intelligence sharing.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            65,
+            66,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "claim": "Gadi Eisenkot was associated with the Dahya doctrine and disproportionate warfare against civilian infrastructure.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146
+          ]
+        },
+        {
+          "claim": "Eisenkot accepted an arrangement with ultra-Orthodox parties involving exemption from compulsory military service.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            182,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode’s central argument is that AIPAC’s objection to outside interference in Israeli politics conflicts with its alleged role in U.S. politics.",
+          "evidence_segment_indices": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            25,
+            26,
+            27,
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          "start_seconds": 38.799,
+          "end_seconds": 177.292
+        },
+        {
+          "point": "AIPAC’s quoted statement says a prospective Israeli government should have time to establish its direction and that U.S. decision-makers should respect Israel’s democratic process.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "start_seconds": 12.699,
+          "end_seconds": 42.639
+        },
+        {
+          "point": "Huckabee is quoted as saying the ambassador should relate to the government Israel’s people choose, rather than select or direct it.",
+          "evidence_segment_indices": [
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121
+          ],
+          "start_seconds": 227.432,
+          "end_seconds": 252.534
+        },
+        {
+          "point": "Kulinski rejects the idea that Eisenkot’s leadership would necessarily produce a fundamental change in Israeli policy.",
+          "evidence_segment_indices": [
+            132,
+            133,
+            134,
+            135,
+            136,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166
+          ],
+          "start_seconds": 271.294,
+          "end_seconds": 349.934
+        },
+        {
+          "point": "Kulinski concludes by advocating that AIPAC be banned or required to register as a foreign lobby.",
+          "evidence_segment_indices": [
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ],
+          "start_seconds": 399.295,
+          "end_seconds": 425.675
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "17139d59b9dcf2f4c565268e5cd395a1c5d8aef34efe70ba4ca8a8d6a93e2453",
+      "transcript_captured_at": "2026-12-10T02:33:18.192151Z",
+      "summary_generated_at": "2026-12-10T02:38:43.940085Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is a single commentator’s presentation and does not independently establish the allegations it repeats.",
+        "Caption redactions and transcription errors obscure some wording and names.",
+        "The excerpt contains no supporting documents, campaign-finance records, or responses from the people and organizations criticized.",
+        "The source provides limited context about the reported Israeli coalition and the cited doctrines or political positions.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "L2bwHNGVy-s",
+      "title": "Kyle RESPONDS To Tim Miller’s Wild Chuck Schumer Take | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=L2bwHNGVy-s",
+      "published_at": "2026-12-10T00:15:25.000000Z",
+      "summary": "Kyle Kulinski responds to Tim Miller’s criticism of left-wing political commentary and Miller’s relatively favorable assessment of Chuck Schumer. Kulinski says he respects Miller but rejects the view that Schumer has meaningfully responded to progressive concerns, arguing that Democrats’ opposition to the Iran war is primarily rhetorical and may leave loopholes allowing continued military action. He points to reported negotiations over defense funding, war restrictions, oversight, and an investigative commission as evidence for his interpretation. Kulinski also disputes the claim that major left-wing commentators exist mainly to attack Democrats, saying their coverage still focuses more heavily on Republicans while holding Democratic leaders accountable when their actions conflict with stated goals. He credits proposed policies involving wages, health subsidies, Medicaid, food assistance, tariffs, and congressional stock trading, but criticizes the agenda’s omissions regarding Israel and Gaza, artificial intelligence, and data centers. The episode closes with his prediction that Democratic leadership could help Republicans regain power.",
+      "topics": [
+        "Tim Miller’s critique",
+        "Chuck Schumer",
+        "Iran war policy",
+        "Left-wing media criticism",
+        "Democratic agenda"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Kulinski alleges that Democratic leaders’ public opposition to the Iran war is largely performative and that legislative provisions could allow continued military action.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            41,
+            49,
+            61,
+            82,
+            277,
+            303,
+            321,
+            350
+          ]
+        },
+        {
+          "claim": "Kulinski cites claims about defense legislation, Pentagon audits, military spending, and proposed restrictions or oversight related to the Iran war.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            258,
+            262,
+            263,
+            264,
+            277,
+            278,
+            279,
+            288,
+            295,
+            303,
+            340,
+            346,
+            354
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that major left-wing shows devote most criticism to Republicans while also criticizing Democratic leadership when warranted.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            210,
+            214,
+            218,
+            220,
+            228,
+            230,
+            236,
+            237,
+            390,
+            432,
+            434,
+            438
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski praises Miller personally while directly rejecting Miller’s interpretation of Schumer’s record.",
+          "evidence_segment_indices": [
+            3,
+            4,
+            21,
+            23,
+            24
+          ],
+          "start_seconds": 5.759,
+          "end_seconds": 50.48
+        },
+        {
+          "point": "The central dispute concerns whether Democratic statements and negotiations represent genuine opposition to the Iran war or symbolic positioning.",
+          "evidence_segment_indices": [
+            35,
+            40,
+            41,
+            49,
+            96,
+            97,
+            309,
+            321
+          ],
+          "start_seconds": 68.159,
+          "end_seconds": 651.68
+        },
+        {
+          "point": "Kulinski says progressive commentators can support useful Democratic proposals while criticizing omissions and perceived contradictions.",
+          "evidence_segment_indices": [
+            365,
+            366,
+            378,
+            379,
+            382,
+            383,
+            388
+          ],
+          "start_seconds": 729.279,
+          "end_seconds": 771.839
+        },
+        {
+          "point": "Kulinski argues that accountability toward both parties is necessary and predicts current Democratic leadership could benefit Republicans.",
+          "evidence_segment_indices": [
+            399,
+            400,
+            403,
+            410,
+            413,
+            417
+          ],
+          "start_seconds": 789.92,
+          "end_seconds": 827.76
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6f1bfccc346e3e3dc8f80c3d536af5a97ed298be660549eb240185f5ea1ae47e",
+      "transcript_captured_at": "2026-12-10T02:33:13.324996Z",
+      "summary_generated_at": "2026-12-10T02:38:22.771386Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied automatic transcript and does not independently verify its political, legislative, financial, or polling claims.",
+        "Several captions contain transcription errors, profanity redactions, unclear names, and overlapping or incomplete phrasing.",
+        "Some cited statements are opinions, interpretations, predictions, or allegations by Kulinski or Miller rather than established facts.",
+        "The transcript provides limited surrounding context for the referenced bills, articles, polls, campaigns, and military events.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4610,579 +5214,6 @@
         "The restaurant event is presented through quoted or paraphrased reporting, with limited firsthand detail.",
         "The source includes sarcasm and contested characterizations that are not independently established here.",
         "The transcript does not provide enough context to verify the referenced election figures or allegations about public officials.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "2wnEMrEOsVA",
-      "title": "AI IS F*CKED | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=2wnEMrEOsVA",
-      "published_at": "2026-12-08T20:30:06.000000Z",
-      "summary": "Kyle Kulinski frames the episode around his view that AI development is accelerating faster than society can safely manage. He discusses reported pauses in cryptography research by Google, OpenAI, and Anthropic at the NSA’s request, along with possible restrictions on public models and security-clearance requirements. He presents AI-enabled cyberattacks, threats to critical infrastructure, and potential weapons development as reasons for urgent government coordination, while arguing that regulation demonstrates governments can intervene. Kulinski then turns to creative work, citing a reported fully AI-generated feature film and debate over whether such productions reduce human labor. He argues that AI’s economic incentives could displace workers, intensify inequality, and impose environmental costs, while acknowledging that the technology’s capabilities are genuine. The episode closes with his warning that synthetic media can mislead audiences and his concern that AI’s benefits are being overstated relative to its social harms. The transcript records commentary and quoted reports but does not independently establish the underlying claims.",
-      "topics": [
-        "AI regulation and cryptography",
-        "Cybersecurity and catastrophic risk",
-        "Automation and employment",
-        "AI-generated film and media",
-        "Synthetic media and social impacts"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Reuters reportedly said Google, OpenAI, and Anthropic paused or froze cryptography research following an NSA request, with additional rules under consideration.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            38,
-            43,
-            44,
-            45,
-            46,
-            47,
-            76,
-            81,
-            86
-          ]
-        },
-        {
-          "claim": "An MI6 leader reportedly called for crisis hotlines with China because of potentially catastrophic AI-related risks.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            162,
-            163,
-            164,
-            165,
-            166,
-            179,
-            181,
-            208,
-            210
-          ]
-        },
-        {
-          "claim": "The FBI reportedly warned that threat actors had used advanced AI to conduct largely automated agentic cyberattacks.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            220,
-            221,
-            222
-          ]
-        },
-        {
-          "claim": "CBS reportedly described Gods Don’t Give Gifts as a feature film whose images were created with AI and which used fewer human workers than typical productions.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            311,
-            312,
-            324,
-            325
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski argues that government intervention can limit dangerous AI research and challenges claims that unrestricted development is unavoidable.",
-          "evidence_segment_indices": [
-            97,
-            103,
-            104,
-            114,
-            118,
-            119,
-            120,
-            121
-          ],
-          "start_seconds": 188.492,
-          "end_seconds": 239.792
-        },
-        {
-          "point": "He links AI to possible cyber, infrastructure, weapons, employment, and environmental risks, presenting these as interconnected social concerns.",
-          "evidence_segment_indices": [
-            139,
-            140,
-            141,
-            181,
-            184,
-            185,
-            208,
-            221,
-            222,
-            236,
-            241,
-            414,
-            415
-          ],
-          "start_seconds": 269.794,
-          "end_seconds": 824.999
-        },
-        {
-          "point": "The episode uses AI-generated filmmaking and synthetic images as examples of changing creative labor and increasing difficulty distinguishing real from fabricated media.",
-          "evidence_segment_indices": [
-            264,
-            273,
-            284,
-            287,
-            332,
-            336,
-            354,
-            357,
-            443,
-            448,
-            459
-          ],
-          "start_seconds": 501.897,
-          "end_seconds": 909.101
-        },
-        {
-          "point": "Kulinski says AI’s capabilities are real but contends its negative social consequences may be understated relative to its promised benefits.",
-          "evidence_segment_indices": [
-            460,
-            464,
-            465,
-            466,
-            467,
-            468,
-            469,
-            473,
-            474,
-            475,
-            476
-          ],
-          "start_seconds": 907.601,
-          "end_seconds": 942.701
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "463513dde6cf567349d7c9c1abd2c206dfe0089965a828a2aaac7103c0663740",
-      "transcript_captured_at": "2026-12-08T21:03:13.302147Z",
-      "summary_generated_at": "2026-12-08T21:08:25.548469Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not verify cited reporting, organizations, incidents, or quoted statements.",
-        "Several captions contain redactions, transcription errors, overlapping speech, and ambiguous names, including portions of the MI6 discussion.",
-        "The transcript preserves Kulinski’s interpretations and allegations alongside excerpts from reported material; attribution should not be read as confirmation.",
-        "The supplied excerpt covers the episode’s introduction, main AI discussion, and closing promotion, so other episode content may be absent.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "4Fz2MKf4bQk",
-      "title": "‘MAJOR INDICTMENT’ — National Security Emergency GROWS as Trump/China Secrets EXPOSED",
-      "url": "https://www.youtube.com/watch?v=4Fz2MKf4bQk",
-      "published_at": "2026-12-08T18:13:49.000000Z",
-      "summary": "Aaron Parnas presents allegations that links between MegaSpeed executives, Chinese intelligence, Nvidia chip transfers, and the Trump administration constitute a growing national-security concern. He says a newly unsealed Justice Department indictment alleges that a MegaSpeed-linked executive helped divert servers containing advanced Nvidia chips to China, while emphasizing that an indictment is not a conviction. The episode also highlights conflicting accounts about whether Nvidia CEO Jensen Huang knew where chips were deployed, including pointed Senate questioning. Parnas further argues that Trump was warned about alleged intelligence contacts involving a MegaSpeed executive but continued supporting Huang, and he connects Trump-family investments and Nvidia-related market movements to possible financial conflicts. Government officials quoted in the episode reject or qualify some premises, saying investigations do not establish criminal wrongdoing by Nvidia or Huang and warning that several claims rely on anonymous reporting. The episode closes by previewing congressional and executive-branch scrutiny.",
-      "topics": [
-        "Nvidia chip export allegations",
-        "MegaSpeed and Chinese intelligence",
-        "Trump administration conduct",
-        "Conflicts of interest",
-        "Congressional scrutiny"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A Justice Department indictment alleges that a MegaSpeed-linked executive conspired to divert servers containing Nvidia AI chips to China.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95
-          ]
-        },
-        {
-          "claim": "Multiple MegaSpeed executives had direct contact with China's Ministry of State Security, and some may have acted as intelligence assets.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59
-          ]
-        },
-        {
-          "claim": "Trump was warned about alleged intelligence contacts involving a MegaSpeed executive and nevertheless supported Nvidia's CEO.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245
-          ]
-        },
-        {
-          "claim": "Trump-related investments lost or gained the amounts described after Nvidia-related developments.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            433,
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            445,
-            446,
-            447,
-            448,
-            449,
-            450,
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on alleged chip diversion through MegaSpeed and its possible national-security implications.",
-          "evidence_segment_indices": [
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92
-          ],
-          "start_seconds": 123.392,
-          "end_seconds": 190.492
-        },
-        {
-          "point": "Parnas distinguishes the indictment's allegations from a criminal conviction.",
-          "evidence_segment_indices": [
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100
-          ],
-          "start_seconds": 189.192,
-          "end_seconds": 204.992
-        },
-        {
-          "point": "Senate questioning challenged Huang's earlier statements about tracking Nvidia chip deployments.",
-          "evidence_segment_indices": [
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            149,
-            150,
-            151
-          ],
-          "start_seconds": 253.494,
-          "end_seconds": 313.094
-        },
-        {
-          "point": "Justice Department officials quoted say there is no evidence at present that Nvidia or Huang committed a crime.",
-          "evidence_segment_indices": [
-            311,
-            312,
-            313,
-            319,
-            320,
-            321,
-            322,
-            329,
-            330,
-            334,
-            339,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349
-          ],
-          "start_seconds": 623.598,
-          "end_seconds": 702.198
-        },
-        {
-          "point": "The episode previews further questioning of Rubio and Huang by congressional or intelligence officials.",
-          "evidence_segment_indices": [
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466
-          ],
-          "start_seconds": 907.301,
-          "end_seconds": 920.801
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d9a72bd15cd960e228f968dc787e0f5a4ab88bdc6281a1cf823cf2dc6ff67ba8",
-      "transcript_captured_at": "2026-12-08T20:33:13.706549Z",
-      "summary_generated_at": "2026-12-08T20:38:26.089798Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains frequent caption errors, duplicated words, and inconsistent names, including references to Alice Wang, Alice Huang, Jensen Huang, and Jensen Wang.",
-        "The overview reflects the episode's source material only; cited allegations and financial figures require independent verification.",
-        "Several claims are attributed to anonymous officials or media reporting, while quoted government officials dispute or qualify parts of the narrative.",
-        "A substantial mid-episode segment is a sponsor advertisement and is not relevant to the episode's substantive claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "Jjx8U6meZLo",
-      "title": "🚨 Pentagon Draws up Plans to Abandon NATO, Ukraine, and Canada—Russia CELEBRATES in Urgent Shift",
-      "url": "https://www.youtube.com/watch?v=Jjx8U6meZLo",
-      "published_at": "2026-12-08T15:09:19.000000Z",
-      "summary": "Aaron Parnas reports that the Pentagon is preparing options that could suspend U.S. support for Ukraine, redeploy troops from Europe and other regions, and exclude Canada from selected military exercises if a government shutdown occurs. He emphasizes that the reported memo remains unsigned and that a shutdown would not itself require such actions, while presenting the plans as evidence of a possible broader withdrawal from NATO commitments. The episode also describes Russia’s favorable reaction and President Volodymyr Zelenskyy’s appeal to maintain U.S. aid and troops in Europe. Parnas reports separate claims about Navy suicides and attempts, saying newly cited figures conflict with earlier administration denials, and discusses alleged financial effects involving Donald Trump’s Nvidia-related holdings. Finally, he covers Alexandria Ocasio-Cortez’s reported decision to pursue a New York Senate seat rather than the presidency, alongside commentators’ predictions that she would be favored. The account relies largely on reported drafts, attributed statements, and the creator’s interpretation.",
-      "topics": [
-        "U.S. defense policy and NATO",
-        "Ukraine aid and Russia",
-        "Canada-U.S. military relations",
-        "Navy mental-health claims",
-        "2028 Senate politics"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A draft Pentagon memo would suspend U.S. European Command activities supporting Ukraine and authorize troop redeployments if a government shutdown occurs.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            51,
-            54,
-            55,
-            57,
-            58,
-            59,
-            60
-          ]
-        },
-        {
-          "claim": "Pentagon plans would remove Canada from some U.S.-hosted exercises while reportedly leaving NATO operations and NORAD unaffected.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            113,
-            114,
-            115,
-            116,
-            117
-          ]
-        },
-        {
-          "claim": "Navy officials reported 14 suicide deaths and 124 attempts across nine carrier strike groups since the stated start of the Iran war.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            151,
-            152,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160
-          ]
-        },
-        {
-          "claim": "CNBC’s analysis reportedly found that Trump’s Nvidia-related investments lost roughly $104 million during a subsequent technology sell-off.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            175,
-            178,
-            179,
-            180,
-            181,
-            182
-          ]
-        },
-        {
-          "claim": "Alexandria Ocasio-Cortez announced plans to run for the U.S. Senate in New York rather than for president.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            190,
-            191,
-            192,
-            193,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The reported Pentagon memo is described as unsigned, and the creator notes that shutdown status alone would not force a military drawdown.",
-          "evidence_segment_indices": [
-            57,
-            58,
-            62,
-            64,
-            65,
-            66,
-            67
-          ],
-          "start_seconds": 110.3,
-          "end_seconds": 131.592
-        },
-        {
-          "point": "Zelenskyy is reported as urging continued U.S. aid and troop presence, while a Kremlin spokesperson welcomed the prospect of ending aid to Ukraine.",
-          "evidence_segment_indices": [
-            75,
-            76,
-            79,
-            80,
-            81,
-            82,
-            85,
-            86,
-            87,
-            88
-          ],
-          "start_seconds": 141.692,
-          "end_seconds": 166.992
-        },
-        {
-          "point": "The episode links Canada-related military restrictions to disputes over defense spending and possible F-35 purchases, while noting Canada’s stated commitment to North American defense.",
-          "evidence_segment_indices": [
-            132,
-            134,
-            135,
-            136,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            145,
-            146,
-            147,
-            148
-          ],
-          "start_seconds": 244.294,
-          "end_seconds": 276.894
-        },
-        {
-          "point": "The episode combines defense-policy reporting with domestic political coverage, including Navy personnel claims, Trump’s reported Nvidia holdings, and Ocasio-Cortez’s Senate plans.",
-          "evidence_segment_indices": [
-            149,
-            159,
-            160,
-            178,
-            181,
-            195,
-            196,
-            197
-          ],
-          "start_seconds": 274.994,
-          "end_seconds": 368.695
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "750e35b8f40b334128eeca27e1b1c7b08bf03a3fdd1c0a3b52687dd804ed114f",
-      "transcript_captured_at": "2026-12-08T16:33:15.618434Z",
-      "summary_generated_at": "2026-12-08T16:38:25.626459Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview is based solely on an automatically generated transcript and does not independently verify the cited reporting or documents.",
-        "Several transcript passages contain caption defects, including garbled names, dates, and phrases.",
-        "The reported Pentagon memo was described as unsigned, so its contents and implementation remained uncertain in the source.",
-        "Some conclusions, including political forecasts and interpretations of motives, are attributed to the creator or quoted commentators rather than established independently.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
