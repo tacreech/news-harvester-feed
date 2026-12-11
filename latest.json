@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T00:30:23.092022Z",
+  "generated_at": "2026-12-11T01:00:33.580859Z",
   "reporting_window": {
-    "start": "2026-12-04T00:30:23.092022Z",
-    "end": "2026-12-11T00:30:23.092022Z",
+    "start": "2026-12-04T01:00:33.580859Z",
+    "end": "2026-12-11T01:00:33.580859Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-11T00:30:19.911260Z",
+      "last_successful_poll": "2026-12-11T01:00:31.486537Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T00:30:21.076897Z",
+      "last_successful_poll": "2026-12-11T01:00:31.682335Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T00:30:21.282991Z",
+      "last_successful_poll": "2026-12-11T01:00:31.907808Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T00:30:22.636858Z",
+      "last_successful_poll": "2026-12-11T01:00:33.128067Z",
       "warnings": []
     },
     {
@@ -50,11 +50,23 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T00:30:22.900828Z",
+      "last_successful_poll": "2026-12-11T01:00:33.397479Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "SM64wgh-mp4",
+      "title": "Elon’s Brain Falls Out Of His Ass In Tim Pool Interview | The Kyle Kulinski Show",
+      "published_at": "2026-12-11T00:20:31.000000Z",
+      "url": "https://www.youtube.com/watch?v=SM64wgh-mp4",
+      "first_seen": "2026-12-11T01:00:31.486537Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -89,7 +101,7 @@
       "first_seen": "2026-12-11T00:00:21.662551Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "retryable_failure"
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
