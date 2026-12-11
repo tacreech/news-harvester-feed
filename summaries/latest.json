@@ -1,11 +1,759 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T01:12:00.621450Z",
+  "generated_at": "2026-12-11T02:12:00.600219Z",
   "reporting_window": {
-    "start": "2026-12-04T01:12:00.621450Z",
-    "end": "2026-12-11T01:12:00.621450Z"
+    "start": "2026-12-04T02:12:00.600219Z",
+    "end": "2026-12-11T02:12:00.600219Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "Hxp2oU-UTkM",
+      "title": "SCOTT COLOM NOOOOOOO | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=Hxp2oU-UTkM",
+      "published_at": "2026-12-11T01:15:01.000000Z",
+      "summary": "The creator argues that several newly elected Democratic senators may disappoint supporters, focusing especially on Scott Colom. He criticizes Colom for voting for Schumer after previously emphasizing regional diversity, for declining to call Israel’s conduct a genocide, and for advocating dialogue and peace without, in the creator’s view, adequately addressing accountability or power imbalances. The creator also questions whether campaign support from Schumer influenced Colom’s positions, presenting this as speculation rather than established fact. Colom’s account of the leadership contest is summarized as emphasizing caucus dynamics, procedural issues, healthcare, tariffs, and Iran policy; the creator contends that Colom failed to recognize substantive differences between Schumer and Van Hollen. The episode broadens its criticism to Democrats who preserve the filibuster, moderate their positions in red states, or prioritize compromise over policy delivery. The available material is a commentary transcript with overlapping captions and does not independently establish the factual claims discussed.",
+      "topics": [
+        "Democratic Senate leadership",
+        "Scott Colom’s positions",
+        "Israel-Gaza terminology and policy",
+        "Campaign influence speculation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Scott Colom voted for Schumer after previously suggesting he preferred different regional leadership.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            37,
+            39,
+            47,
+            50,
+            60
+          ]
+        },
+        {
+          "claim": "Colom received campaign support from Schumer while Angie Nixon reportedly received substantially less.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            187,
+            190,
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "claim": "The creator alleges that Colom’s support for Schumer may have been connected to campaign support or political expectations.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            193,
+            196,
+            197,
+            200,
+            201,
+            202
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames Colom as part of a broader pattern of Democratic candidates disappointing progressive supporters.",
+          "evidence_segment_indices": [
+            0,
+            3,
+            30,
+            31,
+            33
+          ],
+          "start_seconds": 0.28,
+          "end_seconds": 76.12
+        },
+        {
+          "point": "Colom describes Gaza as a humanitarian catastrophe but says he has difficulty using the term genocide.",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            86,
+            95,
+            155,
+            163,
+            165
+          ],
+          "start_seconds": 134.292,
+          "end_seconds": 333.854
+        },
+        {
+          "point": "The creator argues that accountability and justice are prerequisites for peace, rejecting an approach centered only on dialogue.",
+          "evidence_segment_indices": [
+            263,
+            267,
+            280,
+            284,
+            286,
+            288
+          ],
+          "start_seconds": 531.777,
+          "end_seconds": 583.577
+        },
+        {
+          "point": "Colom says the leadership discussion emphasized procedural matters and shared positions on several issues; the creator disputes that the candidates were substantively similar.",
+          "evidence_segment_indices": [
+            353,
+            358,
+            359,
+            361,
+            368,
+            376,
+            378,
+            381,
+            386,
+            394,
+            397,
+            403
+          ],
+          "start_seconds": 701.938,
+          "end_seconds": 783.199
+        },
+        {
+          "point": "The episode concludes by urging Democrats to deliver tangible policy results rather than rely on electoral or procedural explanations.",
+          "evidence_segment_indices": [
+            423,
+            426,
+            429,
+            431,
+            435,
+            446,
+            464,
+            465,
+            466
+          ],
+          "start_seconds": 823.319,
+          "end_seconds": 909.081
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "ca3967ee684e91a8c180d66c265d0b0da1f4ec68cf712dd47d8262c7ee12b9f9",
+      "transcript_captured_at": "2026-12-11T02:03:31.881863Z",
+      "summary_generated_at": "2026-12-11T02:09:28.225945Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping segments, caption truncation, profanity redactions, and apparent recognition errors.",
+        "Some names, policy references, and quoted statements may be mistranscribed; the source does not provide corroborating documents or full interview context.",
+        "Allegations about campaign funding, political influence, Gaza conditions, and legislative differences are presented through commentary and require independent verification.",
+        "The overview reflects only this episode’s transcript and does not establish the broader political context.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "ZGgj28YZYAY",
+      "title": "Trump’s Thugs Threaten World Leaders Like Mobsters | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=ZGgj28YZYAY",
+      "published_at": "2026-12-11T00:45:13.000000Z",
+      "summary": "Kyle Kulinski argues that U.S. conduct under the Trump administration resembles a “mobocracy,” combining coercion, militarism, corruption, and resource extraction. He focuses on an interview in which CIA Director John Ratcliffe appears to acknowledge that a person associated with the Maduro raid accompanied him to Havana and that Cuba was warned not to suffer Maduro’s fate. Kulinski interprets the exchange as an overt threat and criticizes the interviewer’s joking tone. He then alleges that the United States abducted Maduro, bombed Caracas, restricted his legal defense, and is taking Venezuelan resources for private benefit. Extending the argument to Cuba, he claims sanctions and pressure are intended to force political and economic capitulation, while comparing the approach with historical gangsterism and imperialism. He broadens the critique to other reported military actions and threats, concluding that U.S. foreign policy is now presented through raw force rather than democratic rhetoric. The episode ends with a call for accountability and a standard request to like and subscribe.",
+      "topics": [
+        "U.S. foreign policy",
+        "Cuba and Venezuela",
+        "CIA and coercive diplomacy",
+        "Trump administration",
+        "Political commentary"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator alleges that a Maduro raid operator accompanied the CIA director to a Havana meeting and that Cuba received an implied warning based on Maduro’s fate.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            28,
+            31,
+            33,
+            37,
+            40,
+            44,
+            45,
+            56
+          ]
+        },
+        {
+          "claim": "The creator alleges that U.S. forces bombed Caracas, abducted Maduro, restricted his access to funds and legal counsel, and are taking Venezuelan oil and gold.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            71,
+            72,
+            77,
+            81,
+            86,
+            88,
+            90,
+            96,
+            98,
+            103,
+            104
+          ]
+        },
+        {
+          "claim": "The creator claims that U.S. sanctions and pressure are causing severe shortages in Cuba and are intended to compel political and economic submission.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            106,
+            109,
+            110,
+            111,
+            112,
+            114,
+            130,
+            134,
+            148,
+            149,
+            153,
+            155
+          ]
+        },
+        {
+          "claim": "The creator alleges that U.S. forces have conducted or are conducting military actions across multiple countries and have killed more than 200 fishermen.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            175,
+            176,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski describes the current U.S. political order as a “mobocracy,” emphasizing alleged gangsterism, violence, and self-dealing.",
+          "evidence_segment_indices": [
+            0,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18
+          ],
+          "start_seconds": 0.259,
+          "end_seconds": 44.479
+        },
+        {
+          "point": "The episode centers on a Fox News interview about a CIA meeting in Havana and an alleged warning invoking Maduro’s fate.",
+          "evidence_segment_indices": [
+            20,
+            21,
+            28,
+            31,
+            37,
+            40,
+            44,
+            45
+          ],
+          "start_seconds": 44.479,
+          "end_seconds": 96.099
+        },
+        {
+          "point": "Kulinski interprets the exchange as evidence of coercive diplomacy and criticizes the audience’s laughter and the interviewer’s framing.",
+          "evidence_segment_indices": [
+            49,
+            50,
+            65,
+            66,
+            67,
+            68
+          ],
+          "start_seconds": 99.18,
+          "end_seconds": 141.692
+        },
+        {
+          "point": "He argues that U.S. foreign policy has abandoned democratic justifications in favor of openly stated force and threats.",
+          "evidence_segment_indices": [
+            195,
+            198,
+            202,
+            204,
+            205,
+            210
+          ],
+          "start_seconds": 408.975,
+          "end_seconds": 454.395
+        },
+        {
+          "point": "The episode closes with condemnation of alleged self-dealing and a call for accountability, followed by a subscription prompt.",
+          "evidence_segment_indices": [
+            212,
+            214,
+            216,
+            218,
+            232,
+            235,
+            236
+          ],
+          "start_seconds": 454.395,
+          "end_seconds": 507.997
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "e33595dacb53b34cd12c6b50a248984140e2956fb10e572a68f0d5d254129914",
+      "transcript_captured_at": "2026-12-11T02:03:26.801041Z",
+      "summary_generated_at": "2026-12-11T02:09:10.202682Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview reflects a single commentary transcript and does not independently establish the creator’s allegations.",
+        "Several captions contain redactions, profanity placeholders, repetitions, and incomplete phrasing.",
+        "The transcript does not provide documentary sources or enough context to verify the identities, events, casualty figures, legal status, or financial allegations discussed.",
+        "Some statements are rhetorical interpretations rather than clearly testable factual claims.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "SM64wgh-mp4",
+      "title": "Elon’s Brain Falls Out Of His Ass In Tim Pool Interview | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=SM64wgh-mp4",
+      "published_at": "2026-12-11T00:20:31.000000Z",
+      "summary": "The creator critiques excerpts from Tim Pool’s interview with Elon Musk, focusing on ambitious timelines, economic forecasts, political views, and claims about government spending. Musk predicts that SpaceX could land Starship on Mars within five or six years, discusses possible crewed lunar landings, and suggests a form of “universal epic income” could arrive within several years. The creator contrasts these statements with Musk’s acknowledged history of missed timelines, citing examples involving robots, autonomous vehicles, the Roadster, and other projects. The episode also highlights Musk’s comments that monarchy may be underrated and his defense of the Department of Government Efficiency’s work, which he characterizes as saving substantial taxpayer money. The creator disputes that assessment and alleges that cuts harmed public services, food assistance, research, inspections, and international aid. The discussion additionally covers Musk’s claim that widespread starvation is not occurring in the United States. The source is primarily commentary and clipped interview audio; its allegations and factual references are not independently established here.",
+      "topics": [
+        "Musk’s Mars and Moon timelines",
+        "Universal epic income",
+        "Missed technology predictions",
+        "Democracy and monarchy",
+        "Government cuts and hunger"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Musk said SpaceX could land Starship on Mars within five or six years and discussed possible crewed lunar landings around 2028.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            26,
+            27,
+            30,
+            32,
+            33,
+            41,
+            44,
+            45,
+            48,
+            49
+          ]
+        },
+        {
+          "claim": "The creator says Musk previously gave inaccurate or unfulfilled timelines involving robots, robotaxis, autonomous driving, the Roadster, solar roofs, and Hyperloop.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            121,
+            122,
+            126,
+            127,
+            130,
+            132,
+            134,
+            135,
+            140,
+            141,
+            142,
+            143,
+            156
+          ]
+        },
+        {
+          "claim": "Musk said DOGE identified waste and could save taxpayers roughly $100 billion to $200 billion annually.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            480,
+            484,
+            488,
+            490,
+            493,
+            495,
+            496,
+            497
+          ]
+        },
+        {
+          "claim": "The creator alleges that government cuts affected food assistance, public research, inspections, public workers, veterans, and other services.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            505,
+            506,
+            511,
+            514,
+            518,
+            523,
+            525,
+            537,
+            540,
+            542,
+            546,
+            548,
+            559
+          ]
+        },
+        {
+          "claim": "Musk said people are not starving in the United States because there is an excess of calories, while the creator disputes that characterization.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            214,
+            217,
+            228,
+            230,
+            257,
+            261,
+            265,
+            268,
+            272,
+            276,
+            281
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Musk presents short- to medium-term forecasts for Mars, lunar missions, and universal income.",
+          "evidence_segment_indices": [
+            26,
+            32,
+            44,
+            49,
+            296,
+            321,
+            323,
+            342,
+            344,
+            353
+          ],
+          "start_seconds": 50.639,
+          "end_seconds": 622.858
+        },
+        {
+          "point": "The creator frames Musk’s forecasts as part of a pattern of delayed or undelivered promises.",
+          "evidence_segment_indices": [
+            10,
+            12,
+            16,
+            18,
+            121,
+            122,
+            126,
+            128,
+            156,
+            159,
+            161
+          ],
+          "start_seconds": 23.239,
+          "end_seconds": 299.454
+        },
+        {
+          "point": "Musk expresses openness to monarchy and skepticism about democracy; the creator argues concentrated power is historically dangerous.",
+          "evidence_segment_indices": [
+            395,
+            401,
+            404,
+            407,
+            408,
+            410,
+            429,
+            431,
+            441,
+            444,
+            449,
+            467,
+            468
+          ],
+          "start_seconds": 685.698,
+          "end_seconds": 824.139
+        },
+        {
+          "point": "Musk describes DOGE as successful, while the creator portrays its alleged effects as harmful to public programs and services.",
+          "evidence_segment_indices": [
+            480,
+            484,
+            488,
+            496,
+            498,
+            505,
+            518,
+            537,
+            548,
+            562
+          ],
+          "start_seconds": 839.859,
+          "end_seconds": 996.762
+        },
+        {
+          "point": "The episode relies on adversarial commentary, satire, and selected interview excerpts rather than a balanced transcript or supporting documentation.",
+          "evidence_segment_indices": [
+            0,
+            2,
+            24,
+            34,
+            46,
+            66,
+            100,
+            124,
+            300,
+            373,
+            584
+          ],
+          "start_seconds": 0.28,
+          "end_seconds": 1041.722
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "7119c660a4d689e246fd2696f61b40dcc3c3965448ca0ee4bcd75525d7bd1a8f",
+      "transcript_captured_at": "2026-12-11T02:03:19.676319Z",
+      "summary_generated_at": "2026-12-11T02:08:49.943730Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains profanity redactions, apparent caption errors, and overlapping or malformed phrases.",
+        "Speaker attribution is occasionally unclear where clipped interview audio and commentary overlap.",
+        "Dates, outcomes, casualty estimates, budget figures, and policy effects are presented as claims in the source and require independent verification.",
+        "The source covers selected excerpts and commentary, not the complete interview or underlying records.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "PLIroV0WSdg",
+      "title": "Nick Fuentes Calls For Tucker’s Arrest | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=PLIroV0WSdg",
+      "published_at": "2026-12-10T23:50:11.000000Z",
+      "summary": "Kyle Kulinski argues that Nick Fuentes’s reported call to arrest Tucker Carlson and other commentators for speaking with representatives of governments involved in the war is an excessive position. Kulinski presents the disagreement as a conflict between national allegiance and the value of hearing opposing perspectives, saying interviews with Iranian officials can inform public opinion and potentially increase opposition to the war. He rejects describing the conflict as merely a “strategic mistake,” instead characterizing the war as illegal and immoral, while asserting that responsibility lies with Donald Trump and Benjamin Netanyahu. Kulinski also portrays Fuentes as inconsistently anti-war, alleging that he supports intervention closer to the United States. The discussion includes comparisons with interviews involving the Taliban and references to other online personalities whom Fuentes allegedly believes should be punished. Near the conclusion, Kulinski disputes the idea that Tucker retains broad support among Republican voters and says Fuentes’s proposed punishment for interviewing Iran’s foreign minister is unjustified. The transcript is commentary and contains unverified geopolitical claims and provocative language.",
+      "topics": [
+        "Nick Fuentes’s arrest proposal",
+        "Tucker Carlson’s Iran interview",
+        "War and intervention debate",
+        "Free speech and journalism",
+        "Political consistency"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Nick Fuentes called for Tucker Carlson and other commentators to be arrested or prosecuted for alleged collaboration with an enemy, including through interviews with Iranian officials.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            290,
+            291,
+            292,
+            293,
+            294,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367
+          ]
+        },
+        {
+          "claim": "The conflict began through an allegedly illegal attack by the United States and its allies, after Iran accepted strict nuclear-program restrictions.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            44,
+            45,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ]
+        },
+        {
+          "claim": "Fuentes allegedly supported a U.S. military operation in Venezuela involving bombing, deaths, abducting Nicolás Maduro, and taking Venezuelan resources.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ]
+        },
+        {
+          "claim": "The Republican base broadly dislikes Tucker Carlson and would place him near the bottom of a potential Republican presidential nomination field.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski says hearing an Iranian government perspective does not require accepting its claims as true.",
+          "evidence_segment_indices": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84
+          ],
+          "start_seconds": 138.559,
+          "end_seconds": 168.479
+        },
+        {
+          "point": "He argues that interviewing officials from an adversary can undermine support for war and serve the public.",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "start_seconds": 224.639,
+          "end_seconds": 259.678
+        },
+        {
+          "point": "Kulinski contrasts Fuentes’s anti-war rhetoric with what he describes as support for other interventionist actions.",
+          "evidence_segment_indices": [
+            197,
+            198,
+            199,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221
+          ],
+          "start_seconds": 383.759,
+          "end_seconds": 435.599
+        },
+        {
+          "point": "The episode ends with Kulinski calling Fuentes’s proposed punishment for Tucker a reach.",
+          "evidence_segment_indices": [
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368
+          ],
+          "start_seconds": 680.959,
+          "end_seconds": 695.919
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6080e5eab9948d97258ff9605b0b2cdb9cb7db1465986e5f40168d9c6b62dc0b",
+      "transcript_captured_at": "2026-12-11T02:03:13.078129Z",
+      "summary_generated_at": "2026-12-11T02:08:28.089716Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The material is a commentary transcript containing competing assertions, not independently verified reporting.",
+        "Several captions contain profanity redactions, transcription errors, speaker-label ambiguity, and overlapping segments.",
+        "References to current wars, military actions, casualties, nuclear negotiations, and political popularity require external verification.",
+        "The transcript does not provide the full original context or recording of Fuentes’s remarks.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4493,746 +5241,6 @@
         "Several captions contain transcription defects, including repeated words, missing words and malformed sentences.",
         "The source attributes some claims to media reports, unnamed allies, lawyers or doctors without providing the underlying documents or full context.",
         "The discussion of Natalie Harp explicitly leaves open whether some inconsistencies reflect misspeaking or confusion.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "7iXlWGDVibw",
-      "title": "Who the Hell is Going to be the Left’s 2028 Presidential Pick Now?",
-      "url": "https://www.youtube.com/watch?v=7iXlWGDVibw",
-      "published_at": "2026-12-09T14:59:46.000000Z",
-      "summary": "Mike Figueredo argues that Alexandria Ocasio-Cortez’s reported 2028 Senate bid removes the left’s strongest apparent presidential option and creates an uncertain search for a successor. He treats her Senate path as highly likely, while acknowledging that a presidential campaign would have offered the left a stronger chance despite greater risk. The episode rules out Bernie Sanders and another unnamed progressive figure as likely 2028 candidates, then considers possible alternatives, including labor leaders, Chris Van Hollen, and a progressive lawmaker presented as having ties to Bernie Sanders. Figueredo views Van Hollen as more progressive than many Democrats but questions his ability to win a primary. He presents the other lawmaker as having the strongest platform, including Medicare for All, economic redistribution, and antiwar policies, but argues that reported stock-trading activity could undermine credibility unless addressed. The discussion also evaluates Van Hollen’s statements on Gaza and genocide. Overall, the episode offers partisan commentary and predictions, not a verified forecast of the field or candidates’ prospects.",
-      "topics": [
-        "AOC’s Senate bid",
-        "2028 Democratic primary",
-        "Left-wing candidate field",
-        "Medicare for All",
-        "Political credibility"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A poll reportedly placed Ocasio-Cortez first in a 2028 Democratic presidential primary survey.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            38,
-            39,
-            40,
-            41,
-            42,
-            43
-          ]
-        },
-        {
-          "claim": "The episode says a poll found Pete Buttigieg was the second choice of voters supporting Ocasio-Cortez.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52
-          ]
-        },
-        {
-          "claim": "The discussion attributes stock-trading activity and possible conflict-of-interest concerns to the progressive lawmaker considered a potential candidate.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497
-          ]
-        },
-        {
-          "claim": "The episode presents specific executive actions as legally available for expanding Medicare coverage immediately.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            551,
-            552,
-            553,
-            554,
-            555,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566,
-            567,
-            568,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Figueredo says Ocasio-Cortez’s Senate decision leaves the left without an obvious presidential standard-bearer.",
-          "evidence_segment_indices": [
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37
-          ],
-          "start_seconds": 61.68,
-          "end_seconds": 89.119
-        },
-        {
-          "point": "He argues Sanders is unlikely to run and another progressive figure has indicated plans to remain in the Senate.",
-          "evidence_segment_indices": [
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            127,
-            128,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146
-          ],
-          "start_seconds": 242.159,
-          "end_seconds": 311.759
-        },
-        {
-          "point": "Van Hollen is portrayed as potentially workable for leftists but lacking the charisma or primary strength of Ocasio-Cortez.",
-          "evidence_segment_indices": [
-            356,
-            357,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            379
-          ],
-          "start_seconds": 746.32,
-          "end_seconds": 801.6
-        },
-        {
-          "point": "The episode portrays the unnamed progressive lawmaker as ideologically strong but vulnerable to trust and financial-conflict concerns.",
-          "evidence_segment_indices": [
-            546,
-            547,
-            548,
-            549,
-            550,
-            551,
-            552,
-            579,
-            580,
-            581,
-            582,
-            583,
-            584,
-            585,
-            586,
-            667,
-            668,
-            669,
-            670,
-            671,
-            672,
-            673,
-            674,
-            675
-          ],
-          "start_seconds": 1145.12,
-          "end_seconds": 1440.08
-        },
-        {
-          "point": "Figueredo treats a candidate’s position on Gaza as an important test of leftist leadership.",
-          "evidence_segment_indices": [
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            296,
-            297,
-            298,
-            303,
-            304,
-            305,
-            315,
-            316
-          ],
-          "start_seconds": 563.839,
-          "end_seconds": 668.399
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "22b1cd4784a4860ad826e06452cada6f5af53d10e67824ee06f69671110a4bd3",
-      "transcript_captured_at": "2026-12-09T17:03:13.731637Z",
-      "summary_generated_at": "2026-12-09T17:08:28.804707Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains extensive speech-recognition defects, including garbled names, terms, and organizations.",
-        "Several candidate identities are unclear from the captions, so the overview avoids resolving them independently.",
-        "Polls, policy claims, legal assertions, and allegations are reported only as claims discussed in the episode and require independent verification.",
-        "The source reflects the creator’s analysis and predictions and does not establish the eventual 2028 field or outcomes.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "xwHEVTfVbO4",
-      "title": "Republicans SCRAMBLING as AOC Deals MAJOR BLOW to GOP’s 2028 Strategy",
-      "url": "https://www.youtube.com/watch?v=xwHEVTfVbO4",
-      "published_at": "2026-12-09T01:10:39.000000Z",
-      "summary": "Aaron Parnas presents Alexandria Ocasio-Cortez’s announced 2028 Senate campaign as a challenge to Republican hopes of competing for New York’s open seat. The episode highlights Ocasio-Cortez’s stated focus on working-class voters, generational change, reducing money’s influence in politics, and lowering costs. In interview excerpts, she says she chose to remain focused on New York rather than pursue a presidential run, while leaving room for broader organizing. She also disputes Republican criticism of her legislative record, asserting that Bernie Moreno supported her geothermal permitting bill, which she says became law. Republican figures quoted in the episode question her qualifications and electoral prospects, while Democratic figures express support; Pat Ryan predicts she will win, though he acknowledges voters must decide. The episode closes with Ocasio-Cortez’s campaign announcement video and her stated priorities, including Medicare for all and campaign-finance reform. Caption gaps and unclear speaker transitions limit independent assessment of several claims.",
-      "topics": [
-        "Ocasio-Cortez Senate campaign",
-        "New York 2028 politics",
-        "Working-class messaging",
-        "Republican criticism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Ocasio-Cortez says Bernie Moreno voted for her geothermal permitting bill, which was signed into law.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81
-          ]
-        },
-        {
-          "claim": "The episode states that Chuck Schumer announced he would not seek reelection, creating an open Senate contest.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            337,
-            338,
-            339,
-            340,
-            341
-          ]
-        },
-        {
-          "claim": "Pat Ryan predicts that Ocasio-Cortez will win the New York Senate race.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            248,
-            253,
-            254,
-            255,
-            256,
-            277,
-            278,
-            279,
-            280
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Ocasio-Cortez announced her intention to run for the United States Senate in 2028.",
-          "evidence_segment_indices": [
-            342,
-            343,
-            344,
-            345,
-            346
-          ],
-          "start_seconds": 763.299,
-          "end_seconds": 778.899
-        },
-        {
-          "point": "She frames the campaign around working-class voters, generational change, and limiting big-money influence.",
-          "evidence_segment_indices": [
-            111,
-            112,
-            113,
-            114,
-            117,
-            118,
-            119,
-            120,
-            121,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302
-          ],
-          "start_seconds": 233.492,
-          "end_seconds": 660.698
-        },
-        {
-          "point": "She says she was not ready to leave New York for a presidential campaign but would continue national organizing.",
-          "evidence_segment_indices": [
-            139,
-            140,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            150,
-            151,
-            152,
-            153
-          ],
-          "start_seconds": 304.394,
-          "end_seconds": 342.894
-        },
-        {
-          "point": "The episode includes both Republican criticism and Democratic endorsements of her candidacy.",
-          "evidence_segment_indices": [
-            188,
-            189,
-            191,
-            197,
-            198,
-            199,
-            200,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            248,
-            250,
-            251,
-            252
-          ],
-          "start_seconds": 417.095,
-          "end_seconds": 557.197
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "4658c7f05ea40bddd2e79e4e2754cfe6580deaafc81a31db93b5b67936676f41",
-      "transcript_captured_at": "2026-12-09T02:03:25.574125Z",
-      "summary_generated_at": "2026-12-09T02:08:29.695129Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, duplicated phrases, and incomplete sentences.",
-        "Several speaker changes are ambiguous, especially around interview questions and responses.",
-        "The overview reflects the episode’s transcript only and does not independently establish election, legislative, polling, or legal claims.",
-        "A sponsor segment interrupts the political discussion and is excluded from the substantive overview.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "lRlWov3engM",
-      "title": "WE LIVE IN HELL | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=lRlWov3engM",
-      "published_at": "2026-12-09T00:30:15.000000Z",
-      "summary": "Kyle Kulinski argues that a televised report about charitable “giving machines” reflects systemic failure rather than a feel-good success story. The report describes machines operating in more than 80 U.S. cities, allowing people to fund specific needs, and attributes more than $70 million in donations over a decade to the initiative associated with the Church of Jesus Christ of Latter-day Saints. Kulinski questions whether donations reach their stated purposes and contends that private charity is being used to address problems he believes should be handled through public policy. He links the machines to broader concerns about homelessness, medical costs, poverty, wealth inequality, taxation, and government spending, while advocating a wealth tax and redistribution. He also compares the framing of the machines with workplace charity for employees facing illness, arguing that such stories normalize inadequate social protections. The episode presents these as political arguments and allegations; the transcript itself does not substantiate the financial, economic, or policy claims it mentions.",
-      "topics": [
-        "Charitable giving machines",
-        "Wealth inequality and taxation",
-        "Public welfare and social protections",
-        "Media framing and political commentary"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The giving machines operate in more than 80 U.S. cities and have generated more than $70 million over roughly a decade.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            4,
-            8,
-            22,
-            25,
-            31,
-            33
-          ]
-        },
-        {
-          "claim": "The initiative funded vaccines for 500,000 children and clothing for more than 100,000 people in the cited year.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            33,
-            34,
-            35
-          ]
-        },
-        {
-          "claim": "Kulinski cites figures about homelessness, Medicaid losses, food assistance, hospital closures, wealth distribution, and billionaire wealth origins.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            79,
-            87,
-            92,
-            97,
-            157,
-            167,
-            229,
-            246
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that tax revenue supports military actions, fossil-fuel and Wall Street subsidies, and billionaire tax cuts.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            195,
-            203,
-            207,
-            209,
-            210
-          ]
-        },
-        {
-          "claim": "Kulinski proposes a 5% wealth tax on people worth more than $50 million as a way to fund anti-poverty measures.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            160,
-            167,
-            171,
-            172,
-            184
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The report portrays giving machines as convenient, itemized charitable donation points.",
-          "evidence_segment_indices": [
-            26,
-            28,
-            29,
-            30,
-            57,
-            58
-          ],
-          "start_seconds": 52.2,
-          "end_seconds": 120.199
-        },
-        {
-          "point": "Kulinski’s central criticism is that charity should not substitute for taxation and public provision.",
-          "evidence_segment_indices": [
-            69,
-            70,
-            98,
-            100,
-            107,
-            109,
-            110
-          ],
-          "start_seconds": 136.292,
-          "end_seconds": 213.492
-        },
-        {
-          "point": "He frames workplace donations of leave for sick colleagues as evidence of inadequate social protections.",
-          "evidence_segment_indices": [
-            125,
-            130,
-            141,
-            144,
-            147,
-            150
-          ],
-          "start_seconds": 235.892,
-          "end_seconds": 286.194
-        },
-        {
-          "point": "The episode closes by characterizing the giving-machine story as dystopian rather than uplifting.",
-          "evidence_segment_indices": [
-            115,
-            123,
-            139,
-            152,
-            155,
-            264,
-            266
-          ],
-          "start_seconds": 217.392,
-          "end_seconds": 515.396
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "fe0cc17847b0778873ba1973606d8e79ac081d4de9fd46fe14984f464ce8650f",
-      "transcript_captured_at": "2026-12-09T02:33:16.613987Z",
-      "summary_generated_at": "2026-12-09T02:38:31.273985Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic captioning output with redacted profanity and occasional garbled or overlapping phrases.",
-        "Several numerical and geopolitical assertions are presented by the speakers without supporting sources in the transcript.",
-        "The summary reflects the episode’s claims and framing only; it does not independently verify the cited figures or allegations.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "wT8kHhidj5g",
-      "title": "DoorDash Just Leaked All Our Addresses...",
-      "url": "https://www.youtube.com/watch?v=wT8kHhidj5g",
-      "published_at": "2026-12-09T00:06:46.000000Z",
-      "summary": "Mutahar of SomeOrdinaryGamers argues that a reported DoorDash security incident exposed an unusually large amount of customer information, framing it as a warning about weak data protection and AI-assisted attacks. He says a sample allegedly contains names, addresses, email addresses, and phone numbers, while DoorDash reportedly described the affected data as contact information and said it had closed unauthorized access. He also discusses an alleged vulnerability in order tracking that could expose customer and Dasher details without authentication, and criticizes the handling of earlier security reports. The episode further connects the incident to broader concerns about companies using AI-generated code, the accessibility of offensive AI tools, and possible future restrictions on advanced models. Much of the presentation relies on reported figures, third-party claims, and the creator’s interpretation; the transcript does not independently establish the breach’s scope, attribution, persistence, or the technical claims. It concludes by urging viewers to reduce their digital footprint and remain alert for phishing or suspicious activity.",
-      "topics": [
-        "DoorDash data exposure",
-        "Security vulnerability reporting",
-        "AI-assisted cyberattacks",
-        "Consumer privacy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A DoorDash incident affected more than 270 million personal-information entries.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            34,
-            35,
-            176,
-            177
-          ]
-        },
-        {
-          "claim": "A released sample allegedly contains information from 6.9 million people and is part of a larger corpus exceeding 300 million rows.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75
-          ]
-        },
-        {
-          "claim": "DoorDash order-tracking endpoints allegedly exposed names, addresses, GPS coordinates, and phone numbers without authentication.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351,
-            352,
-            353
-          ]
-        },
-        {
-          "claim": "A vulnerability report was allegedly closed or mishandled despite potentially exposing customer addresses and Dasher contact details.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380
-          ]
-        },
-        {
-          "claim": "DoorDash said unauthorized actors used AI tools to access user information and that the access was shut down.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            212,
-            213,
-            214,
-            215
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator presents the incident as a major privacy failure involving delivery-related contact data.",
-          "evidence_segment_indices": [
-            245,
-            246,
-            247,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255
-          ],
-          "start_seconds": 565.519,
-          "end_seconds": 596.64
-        },
-        {
-          "point": "DoorDash is described as having brought in outside experts, coordinated with law enforcement, and claimed the vulnerability was patched.",
-          "evidence_segment_indices": [
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            286,
-            287,
-            288,
-            442,
-            443
-          ],
-          "start_seconds": 639.04,
-          "end_seconds": 1000.48
-        },
-        {
-          "point": "The episode links the alleged breach to broader concerns about AI-enabled attacks and insufficient human review of code and security reports.",
-          "evidence_segment_indices": [
-            224,
-            225,
-            226,
-            287,
-            288,
-            301,
-            302,
-            305,
-            306,
-            365,
-            366,
-            367,
-            368,
-            369,
-            370
-          ],
-          "start_seconds": 521.519,
-          "end_seconds": 839.12
-        },
-        {
-          "point": "The creator recommends limiting digital exposure and watching for phishing or suspicious activity.",
-          "evidence_segment_indices": [
-            258,
-            259,
-            260,
-            556,
-            557,
-            558,
-            559,
-            560
-          ],
-          "start_seconds": 599.12,
-          "end_seconds": 1247.52
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b80e7d31ff18cd91c7da977513c5265592ab4c6d0594e39ff878ffba61811c1b",
-      "transcript_captured_at": "2026-12-09T01:33:14.201807Z",
-      "summary_generated_at": "2026-12-09T01:38:31.612321Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, profanity redactions, repetitions, and ambiguous wording that may affect exact interpretation.",
-        "The alleged attacker identity, breach size, data contents, technical mechanism, and remediation are presented through the creator’s account and quoted or paraphrased reports, not independently verified here.",
-        "The source provides only the episode transcript; it does not establish whether the reported exposure remained active or whether all cited figures refer to the same dataset.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
