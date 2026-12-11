@@ -1,11 +1,204 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T17:42:00.749286Z",
+  "generated_at": "2026-12-11T18:42:00.750903Z",
   "reporting_window": {
-    "start": "2026-12-04T17:42:00.749286Z",
-    "end": "2026-12-11T17:42:00.749286Z"
+    "start": "2026-12-04T18:42:00.750903Z",
+    "end": "2026-12-11T18:42:00.750903Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "TFW8tooCeP4",
+      "title": "‘DROP DEAD’: Republican THREATENS REPORTER When Asked About US War Crimes!!",
+      "url": "https://www.youtube.com/watch?v=TFW8tooCeP4",
+      "published_at": "2026-12-11T17:21:15.000000Z",
+      "summary": "Kyle Kulinski of Secular Talk criticizes an exchange between reporter Prem Thakker and Rep. Dan Meuser, presenting it as an example of hostility toward press questions about alleged U.S. responsibility for civilian deaths in Iran. In the excerpt, Thakker asks who has been held accountable for a reported school strike that he describes as killing 120 children. Meuser responds by referring to Iranian actions, defending U.S. conduct as subject to review, and accusing Thakker of siding with Iran. The exchange ends with Meuser repeatedly telling the reporter to “drop dead” and do society a favor. Kulinski condemns Meuser’s remarks, uses highly derogatory language, and broadens his criticism to alleged U.S. attacks on civilian and medical infrastructure, other foreign-policy actions, and domestic detention practices. He urges viewers to contact Meuser’s office, while explicitly telling them not to make threats or do anything illegal. The excerpt provides commentary and disputed assertions but does not independently establish the underlying casualty or war-crime claims.",
+      "topics": [
+        "Press interaction",
+        "U.S.-Iran conflict",
+        "Civilian casualty allegations",
+        "Congressional rhetoric",
+        "Audience mobilization"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A U.S. strike on a school in Minab, Iran, killed at least 120 children.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "claim": "The strike involved repeated or “triple” attacks on the school.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            18,
+            19
+          ]
+        },
+        {
+          "claim": "More than 2,000 civilians were killed and at least 44 medical buildings were bombed in Iran.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            115,
+            116,
+            117,
+            118,
+            120,
+            121,
+            123
+          ]
+        },
+        {
+          "claim": "Meuser’s exchange constitutes a threat toward the reporter.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            79,
+            80,
+            81,
+            83,
+            85,
+            87,
+            88,
+            89,
+            90
+          ]
+        },
+        {
+          "claim": "Meuser supports or fails to oppose alleged abuses involving detention and torture in the United States.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            169,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Thakker identifies himself as an American journalist with Zeteo News and asks Meuser about accountability for the reported school strike.",
+          "evidence_segment_indices": [
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            41,
+            42
+          ],
+          "start_seconds": 60.08,
+          "end_seconds": 80.04
+        },
+        {
+          "point": "Meuser attributes responsibility to people who allegedly killed their own citizens, says schools were used as camouflage, and defends U.S. review of mistakes.",
+          "evidence_segment_indices": [
+            43,
+            44,
+            45,
+            46,
+            47,
+            53,
+            55,
+            56,
+            62,
+            63,
+            64,
+            65
+          ],
+          "start_seconds": 77.48,
+          "end_seconds": 127.092
+        },
+        {
+          "point": "The recorded exchange includes repeated commands from Meuser for Thakker to “drop dead” and do society a favor.",
+          "evidence_segment_indices": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85
+          ],
+          "start_seconds": 50.84,
+          "end_seconds": 157.012
+        },
+        {
+          "point": "Kulinski characterizes the exchange as contempt for journalism and expands his criticism to broader alleged U.S. military and foreign-policy conduct.",
+          "evidence_segment_indices": [
+            87,
+            88,
+            89,
+            90,
+            109,
+            110,
+            113,
+            114,
+            117,
+            120,
+            121,
+            126,
+            127,
+            132
+          ],
+          "start_seconds": 157.012,
+          "end_seconds": 252.634
+        },
+        {
+          "point": "Kulinski asks viewers to contact Meuser’s office but says they should make no threats and do nothing illegal.",
+          "evidence_segment_indices": [
+            151,
+            152,
+            154,
+            155,
+            156,
+            157,
+            159,
+            160,
+            206,
+            207,
+            208
+          ],
+          "start_seconds": 290.894,
+          "end_seconds": 424.395
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "0278f1ffc8820ff0bd79427d05f8767445d179400677b333f6a93f0d00b6c6c6",
+      "transcript_captured_at": "2026-12-11T18:33:18.234312Z",
+      "summary_generated_at": "2026-12-11T18:38:25.028932Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a commentary segment, not an independent investigation or corroborated record of the underlying events.",
+        "Casualty, bombing, detention, and accountability assertions are presented by speakers without supporting documentation in the excerpt.",
+        "Automatic captions contain overlaps, hesitations, omissions, and redacted profanity that may obscure exact wording.",
+        "The excerpt does not provide the full video, the original footage context, or responses from Meuser or other relevant parties.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5071,192 +5264,6 @@
         "Several allegations are speculative or rhetorically framed, including treason, secret-sharing, spy ties, and presidential protection.",
         "Caption defects include profanity redactions, overlapping speech, repeated phrases, and uncertain wording.",
         "The transcript does not provide enough context to determine the identities, dates, or factual circumstances behind the referenced testimony.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "neuyIH_KhyQ",
-      "title": "Obama Drops FATAL WARNING For Dems You Have To See To Believe | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=neuyIH_KhyQ",
-      "published_at": "2026-12-09T22:20:10.000000Z",
-      "summary": "Kyle Kulinski argues that Barack Obama’s support for eliminating the Senate filibuster reflects lessons from Obama’s presidency and a belief that the procedure obstructs effective governing. In the cited exchange, Obama says the Constitution already contains checks on majority power, while the filibuster is an extra rule that has historically been used to block civil-rights legislation. He acknowledges that ending it would let opposing parties pass unwanted laws, but says he would accept that risk to pursue measures such as stronger health-care subsidies, climate legislation, infrastructure, and financial reform. Kulinski presents this as an argument for Democrats to deliver more tangible results and criticizes lawmakers who campaign on policies that cannot pass under a 60-vote threshold. He also discusses alternatives, including restoring a talking filibuster. The episode includes competing Democratic views favoring compromise or caution, but Kulinski rejects those arguments and urges viewers to pressure Democratic senators. The transcript alone does not establish the accuracy of historical, legislative, or polling claims mentioned.",
-      "topics": [
-        "Senate filibuster",
-        "Democratic strategy",
-        "Obama presidency",
-        "Legislative obstruction"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Obama said the filibuster is not part of the Constitution’s design and was historically used to block civil-rights legislation.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            18,
-            24,
-            25,
-            26,
-            28,
-            32,
-            33,
-            34
-          ]
-        },
-        {
-          "claim": "Obama argued that eliminating the filibuster could have enabled stronger health-care, climate, infrastructure, government-reform, and financial-reform measures during his presidency.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83
-          ]
-        },
-        {
-          "claim": "Kulinski reported that 36 Democrats supported reforming or eliminating the filibuster, while two favored keeping it unchanged.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326
-          ]
-        },
-        {
-          "claim": "The episode states that FDR won four presidential elections and that Democrats held approximately 80% of both congressional chambers during his leadership.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            168,
-            169,
-            170,
-            171,
-            177,
-            178
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Obama endorsed eliminating the filibuster, while recognizing that opponents would also gain easier lawmaking power.",
-          "evidence_segment_indices": [
-            14,
-            15,
-            16,
-            48,
-            49,
-            50,
-            51,
-            52
-          ],
-          "start_seconds": 35.2,
-          "end_seconds": 144.101
-        },
-        {
-          "point": "Obama connected the filibuster to the difficulty of passing routine legislation and addressing complex modern problems.",
-          "evidence_segment_indices": [
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47
-          ],
-          "start_seconds": 93.239,
-          "end_seconds": 130.892
-        },
-        {
-          "point": "Kulinski interprets Obama’s remarks as evidence that Democrats should prioritize delivering campaign promises.",
-          "evidence_segment_indices": [
-            87,
-            88,
-            89,
-            90,
-            94,
-            95,
-            96,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110
-          ],
-          "start_seconds": 217.792,
-          "end_seconds": 270.694
-        },
-        {
-          "point": "The episode contrasts abolition with restoring a talking filibuster that requires senators to hold the floor.",
-          "evidence_segment_indices": [
-            365,
-            366,
-            367,
-            368,
-            369,
-            374,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            393,
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400
-          ],
-          "start_seconds": 745.459,
-          "end_seconds": 816.399
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "6aeacc132c041c5c0d0e4f85f4505cb24d8c7fe868d7afa8e0a3f82a14045fa5",
-      "transcript_captured_at": "2026-12-10T00:33:13.590354Z",
-      "summary_generated_at": "2026-12-10T00:38:25.207839Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a commentary episode featuring quoted remarks and the host’s interpretation, not an independent record of events.",
-        "Several political and historical claims are presented without supporting source material in the transcript.",
-        "Automatic captions contain omissions, profanity placeholders, repetitions, and possible name or wording errors.",
-        "The cited Democratic position counts and references to other reporting cannot be independently assessed from this source alone.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
