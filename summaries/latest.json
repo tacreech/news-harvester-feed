@@ -1,11 +1,260 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T16:12:00.736632Z",
+  "generated_at": "2026-12-11T17:42:00.749286Z",
   "reporting_window": {
-    "start": "2026-12-04T16:12:00.736632Z",
-    "end": "2026-12-11T16:12:00.736632Z"
+    "start": "2026-12-04T17:42:00.749286Z",
+    "end": "2026-12-11T17:42:00.749286Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "gMUYnP2K7l0",
+      "title": "‘BLOCKED’ — Congress GROWS A SPINE and Republicans Work to REJECT Trump’s War!!",
+      "url": "https://www.youtube.com/watch?v=gMUYnP2K7l0",
+      "published_at": "2026-12-11T16:55:53.000000Z",
+      "summary": "Aaron Parnas argues that opposition to the Trump administration’s Iran war is creating a bipartisan congressional funding problem and increasing political risks for Republicans. He highlights Democratic resistance to advancing the National Defense Authorization Act unless it restricts or excludes funding for the conflict, and cites a House war-powers resolution that he says passed 213–208. Thomas Massie is presented as supporting an end to the war while questioning whether Republicans will ultimately defund it. The episode also discusses alleged polling declines for Republicans, Donald Trump, and JD Vance, including a claimed 56-point drop in Vance’s net favorability among younger white non-college Ohioans. Secretary of State Marco Rubio is shown defending the administration’s position that there are no major combat operations, while describing restrictions on Iranian energy exports and protection of shipping in the Strait of Hormuz. The segment concludes with uncertainty about Mike Johnson’s future and argues that the war could shape Republican political prospects. These claims are presented through commentary, excerpts, and incomplete polling context.",
+      "topics": [
+        "Iran war and congressional funding",
+        "War powers resolution",
+        "Republican political prospects",
+        "JD Vance polling",
+        "Mike Johnson’s future"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A House war-powers resolution passed by a 213–208 vote.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            80,
+            81
+          ]
+        },
+        {
+          "claim": "The National Defense Authorization Act was blocked or paused over disagreement about funding the Iran war.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            14,
+            15,
+            16,
+            25,
+            26,
+            28,
+            29,
+            30,
+            31,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ]
+        },
+        {
+          "claim": "JD Vance’s net favorability among Ohio white non-college adults under 40 allegedly shifted from plus 33 in 2024 to minus 23.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            137,
+            138,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            151,
+            152
+          ]
+        },
+        {
+          "claim": "The administration stated that there were no major combat operations while describing energy and shipping restrictions involving Iran.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            166,
+            167,
+            168,
+            171,
+            172,
+            184,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames congressional opposition to Iran-war funding as increasingly bipartisan and politically consequential.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "start_seconds": 0.119,
+          "end_seconds": 30.239
+        },
+        {
+          "point": "Jeffries is quoted opposing additional funding unless Congress restricts the war’s continuation.",
+          "evidence_segment_indices": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58
+          ],
+          "start_seconds": 65.8,
+          "end_seconds": 125.292
+        },
+        {
+          "point": "The episode presents Massie’s comments as both support for ending the war and skepticism about Republican willingness to defund it.",
+          "evidence_segment_indices": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102
+          ],
+          "start_seconds": 168.392,
+          "end_seconds": 227.372
+        },
+        {
+          "point": "The program links alleged polling damage to Trump, Vance, and other Republicans considering 2028 campaigns.",
+          "evidence_segment_indices": [
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            127,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            146,
+            147,
+            148,
+            149,
+            150
+          ],
+          "start_seconds": 223.972,
+          "end_seconds": 321.754
+        },
+        {
+          "point": "Mike Johnson says his future role remains undecided despite reports discussed by the interviewer.",
+          "evidence_segment_indices": [
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224
+          ],
+          "start_seconds": 408.135,
+          "end_seconds": 462.175
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "2c6f06ad5943a1c76e4099e242ded5369acd401e0637c347306f7d26768f93c8",
+      "transcript_captured_at": "2026-12-11T17:33:13.505333Z",
+      "summary_generated_at": "2026-12-11T17:38:26.634066Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single commentary episode and does not provide independent documentation for its political, polling, or legislative claims.",
+        "Polling methodology, field dates, sample sizes, and the underlying survey are not included.",
+        "Several captions contain transcription errors, fragmented speech, and ambiguous speaker attribution.",
+        "The supplied material does not establish the final status of legislation, the war-powers resolution’s effect, or Mike Johnson’s eventual decision.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
@@ -5008,263 +5257,6 @@
         "Several political and historical claims are presented without supporting source material in the transcript.",
         "Automatic captions contain omissions, profanity placeholders, repetitions, and possible name or wording errors.",
         "The cited Democratic position counts and references to other reporting cannot be independently assessed from this source alone.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "apbnZ9hIx_E",
-      "title": "‘CRASHING OUT’ - Trump SPIRALS as Federal Reserve DEFIES Him After INTERFERENCE Attempts",
-      "url": "https://www.youtube.com/watch?v=apbnZ9hIx_E",
-      "published_at": "2026-12-09T22:08:36.000000Z",
-      "summary": "Aaron Parnas presents a strongly critical discussion of Donald Trump’s disputes with the Federal Reserve, an alleged Nvidia export-control scheme, government funding negotiations, Democratic strategy, and possible 2028 contenders. He says the Federal Reserve rejected Trump’s pressure to lower interest rates and instead raised them, attributing the decision to persistent inflation. The hosts discuss prosecutors’ indictment of a Chinese executive over alleged diversion of Nvidia-powered servers, while speculating about what administration officials knew and when. They argue that commercial incentives may be competing with national-security concerns, and predict that AI could produce a major crisis within two years. The episode also assesses a likely short-term funding deal, Democratic leverage after anticipated majorities, and claimed policy wins in defense and farm legislation. Later segments cover Alexandria Ocasio-Cortez’s Senate plans, possible Democratic presidential candidates, Barack Obama’s account of Elon Musk’s earlier AI warnings, and White House staffing changes. The transcript is commentary-driven and does not independently establish the factual allegations or predictions discussed.",
-      "topics": [
-        "Federal Reserve and interest rates",
-        "Nvidia exports and AI security",
-        "Government funding and congressional strategy",
-        "Democratic electoral politics",
-        "White House staffing"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Federal Reserve raised interest rates by 0.25 percentage points after rejecting pressure from Trump to lower them.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            6,
-            8,
-            9,
-            10,
-            11,
-            26,
-            27,
-            28,
-            29
-          ]
-        },
-        {
-          "claim": "Federal prosecutors charged a Chinese electronics executive with diverting Nvidia-powered servers to China through shell companies and brokers.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77
-          ]
-        },
-        {
-          "claim": "A Marco Rubio memo reportedly raised concerns about the export-control matter months before the indictment.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119
-          ]
-        },
-        {
-          "claim": "Trump threatened to withdraw aid from Ukraine and U.S. troops from allied countries during funding negotiations.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            297,
-            298,
-            299,
-            300,
-            301
-          ]
-        },
-        {
-          "claim": "Barack Obama said Elon Musk warned him in 2015 that artificial general intelligence could threaten humanity.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            748,
-            749,
-            750,
-            751,
-            752,
-            757,
-            758,
-            759,
-            763,
-            764,
-            766
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The opening frames Trump’s reaction to the Federal Reserve as a conflict over interest rates, inflation, and economic policy.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            6,
-            8,
-            9,
-            10,
-            11,
-            16,
-            17,
-            18,
-            19,
-            20,
-            28,
-            29
-          ],
-          "start_seconds": 0.079,
-          "end_seconds": 67.22
-        },
-        {
-          "point": "The hosts treat the Nvidia matter as an export-control and national-security controversy, while debating alleged official knowledge and corporate incentives.",
-          "evidence_segment_indices": [
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            78,
-            79,
-            95,
-            98,
-            99,
-            100,
-            102,
-            103,
-            104,
-            109,
-            110,
-            111,
-            124,
-            125,
-            126,
-            127,
-            128
-          ],
-          "start_seconds": 135.552,
-          "end_seconds": 263.254
-        },
-        {
-          "point": "They favor a short-term government funding measure and argue that Democrats may have greater leverage in a later shutdown fight.",
-          "evidence_segment_indices": [
-            318,
-            319,
-            320,
-            321,
-            324,
-            326,
-            327,
-            328,
-            329,
-            330,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388
-          ],
-          "start_seconds": 671.278,
-          "end_seconds": 813.419
-        },
-        {
-          "point": "The discussion highlights claimed Democratic policy wins and debates the party’s emerging presidential field, including Ocasio-Cortez and other possible contenders.",
-          "evidence_segment_indices": [
-            439,
-            440,
-            441,
-            445,
-            446,
-            447,
-            448,
-            451,
-            452,
-            459,
-            460,
-            469,
-            470,
-            471,
-            472,
-            477,
-            478,
-            502,
-            507,
-            508,
-            509,
-            510,
-            571,
-            572
-          ],
-          "start_seconds": 910.821,
-          "end_seconds": 1167.603
-        },
-        {
-          "point": "The episode closes with commentary on AI risk, White House personnel changes, Nancy Pelosi’s legacy, and audience questions.",
-          "evidence_segment_indices": [
-            748,
-            749,
-            750,
-            751,
-            752,
-            827,
-            828,
-            831,
-            832,
-            833,
-            834,
-            879,
-            880,
-            884,
-            885,
-            917,
-            918,
-            921,
-            933,
-            934,
-            935,
-            944,
-            945,
-            953
-          ],
-          "start_seconds": 1508.647,
-          "end_seconds": 1920.352
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "499c1ce4050037a5e17d9572f9cb5f33821e9edeec44bf373826a3d206405b2a",
-      "transcript_captured_at": "2026-12-09T23:33:13.378720Z",
-      "summary_generated_at": "2026-12-09T23:38:29.779896Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a commentary program and supplies no independent documents, links, or corroborating reporting for its factual assertions.",
-        "Several captions contain apparent recognition errors, including names, titles, and fragmented phrases.",
-        "Predictions about elections, shutdown timing, AI incidents, and officials’ motives are explicitly speculative.",
-        "Some allegations about export-control violations, financial benefit, and official knowledge are presented by the speakers without resolution in the source.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
