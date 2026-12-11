@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T18:30:37.279717Z",
+  "generated_at": "2026-12-11T19:00:39.553963Z",
   "reporting_window": {
-    "start": "2026-12-04T18:30:37.279717Z",
-    "end": "2026-12-11T18:30:37.279717Z",
+    "start": "2026-12-04T19:00:39.553963Z",
+    "end": "2026-12-11T19:00:39.553963Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T18:30:35.128208Z",
+      "last_successful_poll": "2026-12-11T19:00:36.388551Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T18:30:36.223370Z",
+      "last_successful_poll": "2026-12-11T19:00:36.623836Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T18:30:36.464944Z",
+      "last_successful_poll": "2026-12-11T19:00:36.867590Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T18:30:36.739203Z",
+      "last_successful_poll": "2026-12-11T19:00:38.073966Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T18:30:37.021755Z",
+      "last_successful_poll": "2026-12-11T19:00:39.334923Z",
       "warnings": []
     }
   ],
@@ -77,7 +77,7 @@
       "first_seen": "2026-12-11T18:00:33.970141Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "captions_ready"
     },
     {
       "creator": "Aaron Parnas",
@@ -1815,30 +1815,6 @@
       "published_at": "2026-12-04T21:14:21.000000Z",
       "url": "https://www.youtube.com/watch?v=0KNVbGRLSBU",
       "first_seen": "2026-12-04T21:30:45.656978Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "UE1TMJ7T92U",
-      "title": "Ex-Trump security adviser John Bolton is sentenced to prison for mishandling classified information.",
-      "published_at": "2026-12-04T18:51:49.000000Z",
-      "url": "https://www.youtube.com/watch?v=UE1TMJ7T92U",
-      "first_seen": "2026-12-04T19:30:20.316765Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "oAPlwsLIYvY",
-      "title": "BREAKING: JENSEN HUANG GRANTED NUCLEAR SECRETS!! JOBS REPORT DISASTER!!",
-      "published_at": "2026-12-04T18:40:23.000000Z",
-      "url": "https://www.youtube.com/watch?v=oAPlwsLIYvY",
-      "first_seen": "2026-12-04T19:30:20.078538Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired"
