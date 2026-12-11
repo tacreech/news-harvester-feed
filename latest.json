@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:00:28.888360Z",
+  "generated_at": "2026-12-11T15:30:13.707864Z",
   "reporting_window": {
-    "start": "2026-12-04T15:00:28.888360Z",
-    "end": "2026-12-11T15:00:28.888360Z",
+    "start": "2026-12-04T15:30:13.707864Z",
+    "end": "2026-12-11T15:30:13.707864Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T15:00:27.691504Z",
+      "last_successful_poll": "2026-12-11T15:30:12.011855Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T15:00:27.895666Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-11T15:30:12.256889Z",
       "warnings": []
     },
     {
@@ -32,16 +32,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T15:00:28.125304Z",
+      "last_successful_poll": "2026-12-11T15:30:12.492030Z",
       "warnings": []
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T15:00:28.399175Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-11T15:30:12.991649Z",
       "warnings": []
     },
     {
@@ -50,11 +50,35 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-11T15:00:28.699014Z",
+      "last_successful_poll": "2026-12-11T15:30:13.522677Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "1t7MvL4hNjk",
+      "title": "Zionists Get Desperate as Israel’s Pariah Status Solidifies",
+      "published_at": "2026-12-11T14:59:50.000000Z",
+      "url": "https://www.youtube.com/watch?v=1t7MvL4hNjk",
+      "first_seen": "2026-12-11T15:30:12.991649Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "KbZOvQNIerU",
+      "title": "'JUST FOLLOWING ORDERS' -- Trump Cabinet TURNS on EACH OTHER as Accountability is HERE!!",
+      "published_at": "2026-12-11T14:55:48.000000Z",
+      "url": "https://www.youtube.com/watch?v=KbZOvQNIerU",
+      "first_seen": "2026-12-11T15:30:12.256889Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued"
+    },
     {
       "creator": "House of El – AI",
       "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
@@ -1806,18 +1830,6 @@
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "Vk_bWFrQbQ0",
-      "title": "‘THE UNTHINKABLE’ — Trump Allies FEAR Impeachment as Republicans Abandon White House Over NVIDIA!!",
-      "published_at": "2026-12-04T15:07:32.000000Z",
-      "url": "https://www.youtube.com/watch?v=Vk_bWFrQbQ0",
-      "first_seen": "2026-12-04T15:30:20.409629Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired"
     }
   ]
 }
