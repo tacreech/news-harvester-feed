@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T18:00:13.829570Z",
+  "generated_at": "2026-12-12T18:30:25.639873Z",
   "reporting_window": {
-    "start": "2026-12-05T18:00:13.829570Z",
-    "end": "2026-12-12T18:00:13.829570Z",
+    "start": "2026-12-05T18:30:25.639873Z",
+    "end": "2026-12-12T18:30:25.639873Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T18:00:11.990845Z",
+      "last_successful_poll": "2026-12-12T18:30:24.444403Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T18:00:12.372760Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-12T18:30:24.654920Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T18:00:12.586630Z",
+      "last_successful_poll": "2026-12-12T18:30:24.865618Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T18:00:13.071293Z",
+      "last_successful_poll": "2026-12-12T18:30:25.088205Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T18:00:13.474077Z",
+      "last_successful_poll": "2026-12-12T18:30:25.316849Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "A79YpLCjyUA",
+      "title": "NEWS: Trump official arrested for stealing from passport database.",
+      "published_at": "2026-12-12T18:05:59.000000Z",
+      "url": "https://www.youtube.com/watch?v=A79YpLCjyUA",
+      "first_seen": "2026-12-12T18:30:24.654920Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -109,16 +131,16 @@
       "first_seen": "2026-12-12T16:30:12.069618Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -1328,7 +1350,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -3375,28 +3397,6 @@
         "transcript_completed": true,
         "previously_published": true,
         "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "lBshvRD_GWQ",
-      "title": "Donald Trump plans to drop race and ethnicity questions from upcoming census.",
-      "published_at": "2026-12-05T18:06:28.000000Z",
-      "url": "https://www.youtube.com/watch?v=lBshvRD_GWQ",
-      "first_seen": "2026-12-05T18:30:20.283711Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
       }
     }
   ]
