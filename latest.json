@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T16:30:13.268021Z",
+  "generated_at": "2026-12-12T16:48:35.681949Z",
   "reporting_window": {
-    "start": "2026-12-05T16:30:13.268021Z",
-    "end": "2026-12-12T16:30:13.268021Z",
+    "start": "2026-12-05T16:48:35.681949Z",
+    "end": "2026-12-12T16:48:35.681949Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -65,7 +65,17 @@
       "first_seen": "2026-12-12T16:30:12.306698Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -77,7 +87,17 @@
       "first_seen": "2026-12-12T16:30:12.069618Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -89,7 +109,17 @@
       "first_seen": "2026-12-12T16:00:12.357251Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -101,7 +131,17 @@
       "first_seen": "2026-12-12T15:30:52.247307Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -113,7 +153,17 @@
       "first_seen": "2026-12-12T14:30:53.107156Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -125,7 +175,17 @@
       "first_seen": "2026-12-12T01:30:52.791861Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -137,7 +197,17 @@
       "first_seen": "2026-12-12T01:00:12.445212Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -149,7 +219,17 @@
       "first_seen": "2026-12-12T01:00:12.238124Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -161,7 +241,17 @@
       "first_seen": "2026-12-12T00:00:12.612946Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -173,7 +263,17 @@
       "first_seen": "2026-12-12T00:00:12.612946Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -185,7 +285,17 @@
       "first_seen": "2026-12-12T00:00:12.612946Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -197,7 +307,17 @@
       "first_seen": "2026-12-11T22:30:25.026410Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -209,7 +329,17 @@
       "first_seen": "2026-12-11T22:00:44.043620Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -221,7 +351,17 @@
       "first_seen": "2026-12-11T20:30:41.284003Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -233,7 +373,17 @@
       "first_seen": "2026-12-11T20:00:12.019039Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "permanent_failure",
+        "summary_failure": "input_too_large",
+        "transcript_completed": true,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -245,7 +395,17 @@
       "first_seen": "2026-12-11T19:30:24.518838Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -257,7 +417,17 @@
       "first_seen": "2026-12-11T19:30:24.518838Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -269,7 +439,17 @@
       "first_seen": "2026-12-11T18:00:34.183878Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -281,7 +461,17 @@
       "first_seen": "2026-12-11T18:00:33.970141Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -293,7 +483,17 @@
       "first_seen": "2026-12-11T17:30:34.227577Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -305,7 +505,17 @@
       "first_seen": "2026-12-11T17:00:32.108769Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -317,7 +527,17 @@
       "first_seen": "2026-12-11T16:30:31.176691Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
@@ -329,7 +549,17 @@
       "first_seen": "2026-12-11T15:30:12.991649Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -341,7 +571,17 @@
       "first_seen": "2026-12-11T15:30:12.256889Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "House of El – AI",
@@ -353,7 +593,17 @@
       "first_seen": "2026-12-11T14:00:13.453881Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready"
+      "transcript_status": "captions_ready",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -365,7 +615,17 @@
       "first_seen": "2026-12-11T14:00:12.248922Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -377,7 +637,17 @@
       "first_seen": "2026-12-11T13:00:53.424105Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
@@ -389,7 +659,17 @@
       "first_seen": "2026-12-11T00:00:21.662551Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "permanent_failure"
+      "transcript_status": "permanent_failure",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -401,7 +681,17 @@
       "first_seen": "2026-12-11T02:30:20.141214Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -413,7 +703,17 @@
       "first_seen": "2026-12-11T02:00:01.136509Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -425,7 +725,17 @@
       "first_seen": "2026-12-11T01:30:20.041490Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -437,7 +747,17 @@
       "first_seen": "2026-12-11T01:30:20.252968Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -449,7 +769,17 @@
       "first_seen": "2026-12-11T01:30:20.041490Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -461,7 +791,17 @@
       "first_seen": "2026-12-11T01:00:31.486537Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -473,7 +813,17 @@
       "first_seen": "2026-12-11T00:30:19.911260Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -485,7 +835,17 @@
       "first_seen": "2026-12-11T00:00:21.180186Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -497,7 +857,17 @@
       "first_seen": "2026-12-11T00:00:19.989614Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -509,7 +879,17 @@
       "first_seen": "2026-12-11T00:00:21.395312Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -521,7 +901,17 @@
       "first_seen": "2026-12-10T23:00:21.475888Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -533,7 +923,17 @@
       "first_seen": "2026-12-10T23:00:20.969958Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -545,7 +945,17 @@
       "first_seen": "2026-12-10T22:30:21.273215Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -557,7 +967,17 @@
       "first_seen": "2026-12-10T22:30:19.951767Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -569,7 +989,17 @@
       "first_seen": "2026-12-10T21:30:25.038220Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -581,7 +1011,17 @@
       "first_seen": "2026-12-10T21:00:23.912270Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -593,7 +1033,17 @@
       "first_seen": "2026-12-10T20:30:20.095115Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -605,7 +1055,17 @@
       "first_seen": "2026-12-10T19:31:00.219742Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -617,7 +1077,17 @@
       "first_seen": "2026-12-09T00:00:56.562610Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "permanent_failure"
+      "transcript_status": "permanent_failure",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -629,7 +1099,17 @@
       "first_seen": "2026-12-10T18:30:18.954512Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -641,7 +1121,17 @@
       "first_seen": "2026-12-10T17:00:15.923302Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -653,7 +1143,17 @@
       "first_seen": "2026-12-10T17:00:15.729570Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -665,7 +1165,17 @@
       "first_seen": "2026-12-10T16:30:20.116528Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -677,7 +1187,17 @@
       "first_seen": "2026-12-10T15:30:20.608309Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -689,7 +1209,17 @@
       "first_seen": "2026-12-10T15:00:11.597373Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -701,7 +1231,17 @@
       "first_seen": "2026-12-10T14:31:00.154145Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -713,7 +1253,17 @@
       "first_seen": "2026-12-10T13:30:09.274318Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -725,7 +1275,17 @@
       "first_seen": "2026-12-10T02:00:19.940287Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -737,7 +1297,17 @@
       "first_seen": "2026-12-10T01:00:20.736484Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -749,7 +1319,17 @@
       "first_seen": "2026-12-10T01:00:20.915716Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -761,7 +1341,17 @@
       "first_seen": "2026-12-10T00:30:21.126315Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -773,7 +1363,17 @@
       "first_seen": "2026-12-10T00:30:19.900798Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -785,7 +1385,17 @@
       "first_seen": "2026-12-10T00:30:21.323971Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -797,7 +1407,17 @@
       "first_seen": "2026-12-10T00:00:20.200368Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -809,7 +1429,17 @@
       "first_seen": "2026-12-10T00:00:20.200368Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -821,7 +1451,17 @@
       "first_seen": "2026-12-09T23:30:19.917559Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -833,7 +1473,17 @@
       "first_seen": "2026-12-09T23:00:19.902749Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -845,7 +1495,17 @@
       "first_seen": "2026-12-09T22:30:20.300442Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -857,7 +1517,17 @@
       "first_seen": "2026-12-09T22:00:20.449309Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -869,7 +1539,17 @@
       "first_seen": "2026-12-09T21:30:20.864703Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -881,7 +1561,17 @@
       "first_seen": "2026-12-09T21:00:19.914677Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -893,7 +1583,17 @@
       "first_seen": "2026-12-09T21:00:20.121274Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -905,7 +1605,17 @@
       "first_seen": "2026-12-09T21:00:20.121274Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -917,7 +1627,17 @@
       "first_seen": "2026-12-09T19:30:21.032218Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -929,7 +1649,17 @@
       "first_seen": "2026-12-09T19:00:21.103907Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -941,7 +1671,17 @@
       "first_seen": "2026-12-09T18:00:34.483939Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -953,7 +1693,17 @@
       "first_seen": "2026-11-16T19:00:09.450731Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "permanent_failure"
+      "transcript_status": "permanent_failure",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -965,7 +1715,17 @@
       "first_seen": "2026-12-09T17:30:20.985990Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -977,7 +1737,17 @@
       "first_seen": "2026-12-09T17:30:20.985990Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -989,7 +1759,17 @@
       "first_seen": "2026-12-09T17:00:33.084183Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1001,7 +1781,17 @@
       "first_seen": "2026-12-09T15:31:00.300246Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
@@ -1013,7 +1803,17 @@
       "first_seen": "2026-12-09T15:31:00.867304Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1025,7 +1825,17 @@
       "first_seen": "2026-12-09T15:01:00.285397Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1037,7 +1847,17 @@
       "first_seen": "2026-12-09T14:00:20.115278Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1049,7 +1869,17 @@
       "first_seen": "2026-12-09T01:30:26.236516Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1061,7 +1891,17 @@
       "first_seen": "2026-12-09T01:30:26.236516Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1073,7 +1913,17 @@
       "first_seen": "2026-12-09T01:00:20.036291Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1085,7 +1935,17 @@
       "first_seen": "2026-12-09T00:30:56.897466Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -1097,7 +1957,17 @@
       "first_seen": "2026-12-09T00:30:57.193181Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1109,7 +1979,17 @@
       "first_seen": "2026-12-09T00:30:56.479272Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1121,7 +2001,17 @@
       "first_seen": "2026-12-09T00:00:55.431422Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1133,7 +2023,17 @@
       "first_seen": "2026-12-08T23:30:22.003366Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "permanent_failure",
+        "summary_failure": "source_copy_rejected",
+        "transcript_completed": true,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1145,7 +2045,17 @@
       "first_seen": "2026-12-08T23:30:20.831319Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1157,7 +2067,17 @@
       "first_seen": "2026-12-08T23:00:53.426696Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1169,7 +2089,17 @@
       "first_seen": "2026-12-08T22:30:20.157412Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1181,7 +2111,17 @@
       "first_seen": "2026-12-08T22:00:51.507627Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1193,7 +2133,17 @@
       "first_seen": "2026-12-08T22:00:51.507627Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1205,7 +2155,17 @@
       "first_seen": "2026-12-08T21:30:20.029394Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1217,7 +2177,17 @@
       "first_seen": "2026-12-08T21:00:20.108083Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1229,7 +2199,17 @@
       "first_seen": "2026-12-08T20:30:20.255061Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1241,7 +2221,17 @@
       "first_seen": "2026-12-08T20:00:47.055892Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1253,7 +2243,17 @@
       "first_seen": "2026-12-08T19:00:20.168400Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1265,7 +2265,17 @@
       "first_seen": "2026-12-08T18:30:20.147669Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1277,7 +2287,17 @@
       "first_seen": "2026-12-08T17:30:41.869807Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1289,7 +2309,17 @@
       "first_seen": "2026-12-08T17:00:40.329104Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1301,7 +2331,17 @@
       "first_seen": "2026-12-08T16:00:15.482595Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1313,7 +2353,17 @@
       "first_seen": "2026-12-08T15:30:20.888690Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1325,7 +2375,17 @@
       "first_seen": "2026-12-08T15:00:21.025503Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1337,7 +2397,17 @@
       "first_seen": "2026-12-08T13:30:33.028706Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1349,7 +2419,17 @@
       "first_seen": "2026-12-08T01:31:00.856909Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
@@ -1361,7 +2441,17 @@
       "first_seen": "2026-12-08T01:00:08.001934Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1373,7 +2463,17 @@
       "first_seen": "2026-12-08T01:00:07.226474Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -1385,7 +2485,17 @@
       "first_seen": "2026-12-08T01:00:07.628581Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1397,7 +2507,17 @@
       "first_seen": "2026-12-08T00:30:20.362825Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1409,7 +2529,17 @@
       "first_seen": "2026-12-08T00:00:04.786200Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1421,7 +2551,17 @@
       "first_seen": "2026-12-07T23:30:59.993419Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1433,7 +2573,17 @@
       "first_seen": "2026-12-07T23:00:21.138565Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1445,7 +2595,17 @@
       "first_seen": "2026-12-07T23:00:19.922262Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1457,7 +2617,17 @@
       "first_seen": "2026-12-07T22:30:20.361636Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1469,7 +2639,17 @@
       "first_seen": "2026-12-07T22:01:00.014792Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1481,7 +2661,17 @@
       "first_seen": "2026-12-07T21:30:59.411774Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1493,7 +2683,17 @@
       "first_seen": "2026-12-07T21:00:20.219532Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1505,7 +2705,17 @@
       "first_seen": "2026-12-07T20:30:21.987617Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1517,7 +2727,17 @@
       "first_seen": "2026-12-07T20:00:20.200746Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "youtube_listing",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1529,7 +2749,17 @@
       "first_seen": "2026-12-07T19:30:20.128389Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1541,7 +2771,17 @@
       "first_seen": "2026-12-07T18:30:37.749838Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1553,7 +2793,17 @@
       "first_seen": "2026-12-07T18:00:54.760007Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1565,7 +2815,17 @@
       "first_seen": "2026-12-07T17:30:21.065612Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "permanent_failure"
+      "transcript_status": "permanent_failure",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1577,7 +2837,17 @@
       "first_seen": "2026-12-07T17:30:21.065612Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1589,7 +2859,17 @@
       "first_seen": "2026-12-07T15:30:49.306611Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1601,7 +2881,17 @@
       "first_seen": "2026-12-07T15:30:49.306611Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1613,7 +2903,17 @@
       "first_seen": "2026-12-07T14:30:20.133472Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1625,7 +2925,17 @@
       "first_seen": "2026-12-07T04:30:20.221352Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1637,7 +2947,17 @@
       "first_seen": "2026-12-07T02:00:24.102444Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1649,7 +2969,17 @@
       "first_seen": "2026-12-07T00:01:00.153939Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -1661,7 +2991,17 @@
       "first_seen": "2026-12-06T22:31:00.627284Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1673,7 +3013,17 @@
       "first_seen": "2026-12-06T22:00:13.918542Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1685,7 +3035,17 @@
       "first_seen": "2026-12-06T20:01:00.427141Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1697,7 +3057,17 @@
       "first_seen": "2026-12-06T19:01:00.145342Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1709,7 +3079,17 @@
       "first_seen": "2026-12-06T18:00:57.855701Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1721,7 +3101,17 @@
       "first_seen": "2026-12-06T17:00:21.181161Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1733,7 +3123,17 @@
       "first_seen": "2026-12-06T16:01:00.205402Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1745,7 +3145,17 @@
       "first_seen": "2026-12-06T15:01:01.047359Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1757,7 +3167,17 @@
       "first_seen": "2026-12-06T14:30:20.966073Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1769,7 +3189,17 @@
       "first_seen": "2026-12-06T02:30:38.758322Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1781,7 +3211,17 @@
       "first_seen": "2026-12-06T00:30:34.215521Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1793,7 +3233,17 @@
       "first_seen": "2026-12-05T23:30:32.109736Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1805,7 +3255,17 @@
       "first_seen": "2026-12-05T22:30:30.351740Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1817,7 +3277,17 @@
       "first_seen": "2026-12-05T21:30:21.450890Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
@@ -1829,7 +3299,17 @@
       "first_seen": "2026-12-05T20:30:27.332436Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1841,7 +3321,17 @@
       "first_seen": "2026-12-05T19:30:21.128554Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Kyle Kulinski — Secular Talk",
@@ -1853,7 +3343,17 @@
       "first_seen": "2026-12-05T19:00:20.103042Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "expired"
+      "transcript_status": "expired",
+      "pipeline": {
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
+        "summary_failure": null,
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "archive"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1865,7 +3365,17 @@
       "first_seen": "2026-12-05T18:30:20.283711Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     },
     {
       "creator": "Aaron Parnas",
@@ -1877,7 +3387,17 @@
       "first_seen": "2026-12-05T17:30:21.350354Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued"
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
     }
   ]
 }
