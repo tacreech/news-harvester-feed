@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T21:00:14.244559Z",
+  "generated_at": "2026-12-12T21:30:32.637606Z",
   "reporting_window": {
-    "start": "2026-12-05T21:00:14.244559Z",
-    "end": "2026-12-12T21:00:14.244559Z",
+    "start": "2026-12-05T21:30:32.637606Z",
+    "end": "2026-12-12T21:30:32.637606Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T21:00:12.033446Z",
+      "last_successful_poll": "2026-12-12T21:30:30.942054Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T21:00:12.328995Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-12T21:30:31.377329Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T21:00:12.956728Z",
+      "last_successful_poll": "2026-12-12T21:30:31.663974Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T21:00:13.344218Z",
+      "last_successful_poll": "2026-12-12T21:30:31.890679Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-12T21:00:13.885531Z",
+      "last_successful_poll": "2026-12-12T21:30:32.272420Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "9hONvJMrgnk",
+      "title": "This is horrifying",
+      "published_at": "2026-12-12T21:23:53.000000Z",
+      "url": "https://www.youtube.com/watch?v=9hONvJMrgnk",
+      "first_seen": "2026-12-12T21:30:31.377329Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "tBe4XoqZokM",
+      "title": "🚨 Trump Official ARRESTED and J6er RUN Out of Town as Democrats Prepare BLUE TSUNAMI Agenda",
+      "published_at": "2026-12-12T21:15:40.000000Z",
+      "url": "https://www.youtube.com/watch?v=tBe4XoqZokM",
+      "first_seen": "2026-12-12T21:30:31.377329Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -2443,9 +2487,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -2465,9 +2509,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -3319,28 +3363,6 @@
       "published_at": "2026-12-05T22:07:57.000000Z",
       "url": "https://www.youtube.com/watch?v=S3-9EEyUba0",
       "first_seen": "2026-12-05T22:30:30.351740Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "jgQMnI-QQyk",
-      "title": "ICE is rapidly detaining more pregnant and postpartum women.",
-      "published_at": "2026-12-05T21:05:29.000000Z",
-      "url": "https://www.youtube.com/watch?v=jgQMnI-QQyk",
-      "first_seen": "2026-12-05T21:30:21.450890Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
