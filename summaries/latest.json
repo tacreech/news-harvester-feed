@@ -1,11 +1,158 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T22:42:00.685038Z",
+  "generated_at": "2026-12-13T02:12:00.752404Z",
   "reporting_window": {
-    "start": "2026-12-05T22:42:00.685038Z",
-    "end": "2026-12-12T22:42:00.685038Z"
+    "start": "2026-12-06T02:12:00.752404Z",
+    "end": "2026-12-13T02:12:00.752404Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "SESdXwJGIYs",
+      "title": "a state of emergency has been called...",
+      "url": "https://www.youtube.com/watch?v=SESdXwJGIYs",
+      "published_at": "2026-12-13T00:41:16.000000Z",
+      "summary": "Mutahar argues that escalating cyberattacks and the growing capabilities of AI tools are prompting an overly broad security response. He discusses an alleged state of emergency linked to coordinated AI-related incidents, while also mentioning an unverified airline passenger-data breach and claims that passport information may have been exposed. He then describes Nemesis as a serious IIS remote-code-execution vulnerability, saying it was patched but warning that attackers can use patch details to target systems that remain unupdated. Demonstrations of local AI models and agentic tools lead to his central argument: these systems can lower the barrier to defensive security work, but also accelerate capable attackers. Mutahar contends that proposed identity checks or registration for downloading local models would amount to government overreach and could concentrate useful capabilities among large companies and authorities. He closes by urging viewers to preserve access to open models, while acknowledging that AI-enabled threats are genuine and that the episode’s broader claims require independent verification.",
+      "topics": [
+        "AI-enabled cyberattacks",
+        "Open and local AI models",
+        "Cybersecurity vulnerabilities",
+        "Government regulation",
+        "Data breaches"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A U.S. state declared a state of emergency in response to coordinated AI-related cybersecurity incidents.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            2,
+            4,
+            16,
+            18
+          ]
+        },
+        {
+          "claim": "A breach exposed passenger information from roughly half a million people across several budget airlines.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            30,
+            32,
+            33
+          ]
+        },
+        {
+          "claim": "A security researcher accessed passport information associated with public figures and world leaders.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            42,
+            44,
+            45,
+            50
+          ]
+        },
+        {
+          "claim": "The Nemesis vulnerability enabled unauthenticated remote code execution through IIS and was patched by Microsoft.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            129,
+            131,
+            138,
+            141,
+            145
+          ]
+        },
+        {
+          "claim": "Attackers have used AI models to scale cyberattacks, including attacks on South Korean financial systems.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            391,
+            394,
+            397,
+            400
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator connects emergency declarations, breaches, and AI-assisted attacks as signs of escalating digital risk.",
+          "evidence_segment_indices": [
+            11,
+            16,
+            29,
+            112,
+            246
+          ],
+          "start_seconds": 27.039,
+          "end_seconds": 547.12
+        },
+        {
+          "point": "He presents Nemesis as an example of a critical vulnerability whose patch can help attackers identify unpatched systems.",
+          "evidence_segment_indices": [
+            131,
+            141,
+            176,
+            182,
+            190,
+            205
+          ],
+          "start_seconds": 284.72,
+          "end_seconds": 460.639
+        },
+        {
+          "point": "Local models and agentic tools are portrayed as useful for security analysis but potentially enabling misuse.",
+          "evidence_segment_indices": [
+            333,
+            353,
+            359,
+            367,
+            372,
+            404
+          ],
+          "start_seconds": 735.6,
+          "end_seconds": 892.32
+        },
+        {
+          "point": "He opposes identity checks and registration requirements for downloading local AI models, viewing them as overreach.",
+          "evidence_segment_indices": [
+            77,
+            87,
+            91,
+            100,
+            517
+          ],
+          "start_seconds": 167.68,
+          "end_seconds": 1130.64
+        },
+        {
+          "point": "He encourages viewers to preserve open models and prepare for tighter controls on access and distribution.",
+          "evidence_segment_indices": [
+            530,
+            539,
+            547,
+            552
+          ],
+          "start_seconds": 1154.32,
+          "end_seconds": 1205.52
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "e5db781e0c2c752d7cdec58bea61e2a7abd043f636d7616d0d4fbf89581e8c1c",
+      "transcript_captured_at": "2026-12-13T02:03:09.177135Z",
+      "summary_generated_at": "2026-12-13T02:08:22.701998Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "Automatic captions contain profanity masking, transcription errors, laughter, and misheard technical names.",
+        "The source does not identify the state, laws, breach disclosures, researchers, or affected systems precisely enough to establish context.",
+        "The episode mixes demonstrations, commentary, predictions, and allegations; several claims are explicitly presented as unverified or speculative.",
+        "This overview relies only on the supplied transcript and does not independently confirm external events or technical details.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5134,223 +5281,6 @@
         "Several statements are opinions, rhetorical labels, or allegations attributed to Kulinski and require independent verification.",
         "The transcript contains redacted profanity and informal phrasing that may obscure exact meaning.",
         "The timing and identity of the referenced transfer of power are not fully specified in the excerpt.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "70BkhNA2gIA",
-      "title": "'RUTHLESS' -- Democrats Announce MASSIVE Investigations as Trump Officials FEAR the New Year!!",
-      "url": "https://www.youtube.com/watch?v=70BkhNA2gIA",
-      "published_at": "2026-12-10T15:25:20.000000Z",
-      "summary": "Aaron Parnas argues that several developments point to conflicts of interest and expanding scrutiny around the Trump administration. He highlights financial disclosures attributed to FBI Director Kash Patel, saying Patel bought a leveraged semiconductor fund on the day Trump paused tariffs, then sold after its value increased substantially; Parnas presents this as raising ethical and possible insider-trading questions. He also discusses claims that clemency applicants with money or political connections received favorable access, while Democrats promise aggressive investigations in the next Congress. Other segments describe investigations involving Nvidia, including potential penalties and criticism of Trump’s relationship with the company’s chief executive. Parnas further reports Vladimir Putin’s account that Trump requested protection for Coca-Cola assets in Russia, alongside Putin’s statements about the war in Ukraine. Finally, he describes a reported no-bid contract for a firm linked to January 6 rally organizers, framing the payments and political ties as another investigation target. The episode relies heavily on reported allegations and commentary rather than independently established findings.",
-      "topics": [
-        "Government ethics",
-        "Executive clemency",
-        "Nvidia investigations",
-        "Russia and Ukraine",
-        "Federal contracting"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Kash Patel purchased and later sold a leveraged semiconductor fund around the reported tariff pause, producing a substantial gain.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            21,
-            22,
-            23,
-            24,
-            25,
-            28,
-            31,
-            34,
-            35,
-            44,
-            45,
-            46,
-            47
-          ]
-        },
-        {
-          "claim": "The FBI, SEC, Justice Department, and Commerce Department are investigating Nvidia, which warned of possible penalties or fines.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            57,
-            58,
-            59,
-            144,
-            145,
-            146,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154
-          ]
-        },
-        {
-          "claim": "Trump requested that Putin not seize Coca-Cola assets in Russia, according to Putin’s account.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178
-          ]
-        },
-        {
-          "claim": "A January 6-linked firm received no-bid contracts totaling at least tens of millions of dollars for the 250th anniversary events.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            189,
-            190,
-            191,
-            192,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            208,
-            209,
-            210
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames Patel’s semiconductor-fund transactions as an ethics controversy and notes that the FBI was involved in a related Nvidia investigation.",
-          "evidence_segment_indices": [
-            48,
-            49,
-            50,
-            57,
-            58,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66
-          ],
-          "start_seconds": 115.699,
-          "end_seconds": 159.312
-        },
-        {
-          "point": "The episode says the White House is reviewing paid assistance in clemency cases and alleges that wealth and connections influenced some pardons.",
-          "evidence_segment_indices": [
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            80,
-            81,
-            82,
-            83,
-            84,
-            90,
-            91,
-            92,
-            93,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103
-          ],
-          "start_seconds": 168.392,
-          "end_seconds": 237.092
-        },
-        {
-          "point": "Democratic lawmakers presented by the episode promise aggressive investigations when they return to power.",
-          "evidence_segment_indices": [
-            104,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            123,
-            124,
-            134,
-            135,
-            136
-          ],
-          "start_seconds": 234.492,
-          "end_seconds": 299.014
-        },
-        {
-          "point": "The report links Russia-related claims and a disputed no-bid event contract to broader concerns about presidential influence and accountability.",
-          "evidence_segment_indices": [
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            208
-          ],
-          "start_seconds": 372.255,
-          "end_seconds": 450.095
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "2f2dab9c42b687967bcbe25b709815a8281d866f88cb95715ce178403c497755",
-      "transcript_captured_at": "2026-12-10T16:03:13.317642Z",
-      "summary_generated_at": "2026-12-10T16:08:26.938729Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview reflects the episode’s narration and cited reports; the underlying claims were not independently checked.",
-        "Several captions contain transcription defects, including unclear wording around Nvidia, the SEC, and financial transactions.",
-        "Putin’s statements and the episode’s characterizations of investigations, contracts, pardons, and polling are presented as reported claims, not established findings.",
-        "The source provides limited responses from the people and institutions discussed.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
