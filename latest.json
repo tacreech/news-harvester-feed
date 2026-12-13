@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T11:30:13.197377Z",
+  "generated_at": "2026-12-13T12:00:55.537358Z",
   "reporting_window": {
-    "start": "2026-12-06T11:30:13.197377Z",
-    "end": "2026-12-13T11:30:13.197377Z",
+    "start": "2026-12-06T12:00:55.537358Z",
+    "end": "2026-12-13T12:00:55.537358Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-13T11:30:11.979697Z",
+      "last_successful_poll": "2026-12-13T12:00:52.989994Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-13T11:30:12.174071Z",
+      "last_successful_poll": "2026-12-13T12:00:54.217573Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-13T11:30:12.367819Z",
+      "last_successful_poll": "2026-12-13T12:00:54.425690Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-13T11:30:12.609473Z",
+      "last_successful_poll": "2026-12-13T12:00:54.674636Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-13T11:30:12.865741Z",
+      "last_successful_poll": "2026-12-13T12:00:55.194390Z",
       "warnings": []
     }
   ],
@@ -2465,9 +2465,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
