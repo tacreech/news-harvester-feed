@@ -1,11 +1,213 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T02:12:00.752404Z",
+  "generated_at": "2026-12-13T16:42:00.743492Z",
   "reporting_window": {
-    "start": "2026-12-06T02:12:00.752404Z",
-    "end": "2026-12-13T02:12:00.752404Z"
+    "start": "2026-12-06T16:42:00.743492Z",
+    "end": "2026-12-13T16:42:00.743492Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "lAIZ8ACN8fc",
+      "title": "'HE'S FREAKING OUT' — Trump Privately SEETHES as his Pet Projects are HALTED, Nothing Left!!",
+      "url": "https://www.youtube.com/watch?v=lAIZ8ACN8fc",
+      "published_at": "2026-12-13T14:33:36.000000Z",
+      "summary": "Aaron Parnas presents the view that Donald Trump is angry over a federal court order affecting the East Potomac Park golf-course redevelopment. The episode says Judge Anna Reyes granted a preliminary injunction, finding that plaintiffs showed a substantial likelihood of success on NEPA and APA claims, and ordered the course and much of the surrounding park to remain open under historical seasonal practices, subject to limited safety-related closures. Parnas contrasts the indefinite injunction with Trump’s earlier description of a temporary 15-day block and notes that an appeal remains possible. The discussion then questions the reported use of a TikTok child-privacy settlement for projects associated with Trump, including the golf-course renovation and a White House ballroom. A Republican guest argues that using settlement proceeds for Washington improvements is preferable to using taxpayer funds, while Parnas responds that settlement money is itself public money. The transcript provides commentary and quoted remarks but does not independently establish the court record, funding arrangements, or Trump’s private reaction.",
+      "topics": [
+        "East Potomac Park injunction",
+        "Trump redevelopment plans",
+        "TikTok settlement funding",
+        "NEPA and APA litigation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Judge Anna Reyes issued a preliminary injunction that indefinitely blocks further construction and requires East Potomac golf course to remain open under historical seasonal practices, with limited exceptions.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            11,
+            27,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            59,
+            60,
+            61,
+            64,
+            67,
+            74,
+            76,
+            81,
+            84,
+            95,
+            97,
+            98
+          ]
+        },
+        {
+          "claim": "Funding for Trump-associated projects is being drawn from a TikTok child-privacy settlement reported as approximately $300 million.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            147,
+            153,
+            157,
+            159,
+            160,
+            161,
+            162,
+            163,
+            167,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175
+          ]
+        },
+        {
+          "claim": "Trump is privately seething over the court decision.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            22,
+            23,
+            107,
+            108
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode frames the court ruling as an indefinite preliminary injunction rather than a short temporary restraining order.",
+          "evidence_segment_indices": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            53,
+            54,
+            55,
+            56,
+            57,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "start_seconds": 103.519,
+          "end_seconds": 300.194
+        },
+        {
+          "point": "The quoted order requires continued public access, historic maintenance, and operation by January 15, 2027, subject to specified exceptions.",
+          "evidence_segment_indices": [
+            59,
+            60,
+            61,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            81,
+            84,
+            85,
+            86,
+            87,
+            88,
+            95,
+            96,
+            97,
+            98,
+            101
+          ],
+          "start_seconds": 130.292,
+          "end_seconds": 218.332
+        },
+        {
+          "point": "Trump’s quoted remarks characterize the course as dangerous and say he believes the decision can be appealed.",
+          "evidence_segment_indices": [
+            109,
+            110,
+            111,
+            119,
+            121,
+            122,
+            124,
+            125,
+            126,
+            127,
+            129,
+            132,
+            133,
+            134,
+            135
+          ],
+          "start_seconds": 227.052,
+          "end_seconds": 287.954
+        },
+        {
+          "point": "A Republican guest supports using settlement funds for projects, while Parnas argues those funds should be treated as taxpayer money.",
+          "evidence_segment_indices": [
+            178,
+            179,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            190,
+            195,
+            197,
+            198,
+            199,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236
+          ],
+          "start_seconds": 365.815,
+          "end_seconds": 488.055
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "095b6ed50aeb591492cbac0f568fa5801e49337608808c4b2b908a290b9735e2",
+      "transcript_captured_at": "2026-12-13T16:33:12.136773Z",
+      "summary_generated_at": "2026-12-13T16:38:24.763559Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is source-only commentary and does not include the full court opinion or underlying filings.",
+        "The transcript contains overlapping and imperfect captions, including garbled transitions and incomplete phrases.",
+        "The reported funding pathway and settlement amount are attributed to the episode and are not independently verified here.",
+        "Claims about Trump’s private emotional state are presented as the creator’s interpretation rather than documented evidence.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5100,187 +5302,6 @@
         "Most allegations and statistics are presented by event participants; the source provides no independent corroboration or opposing responses.",
         "Some speaker identities, references, and policy descriptions are ambiguous because of transcription quality.",
         "Coverage is limited to this event and does not establish the broader factual context of the claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "Tf0NqPkfOcs",
-      "title": "BREAKING: Netanyahu CRASHES OUT & Floats INSURRECTION",
-      "url": "https://www.youtube.com/watch?v=Tf0NqPkfOcs",
-      "published_at": "2026-12-10T16:44:00.000000Z",
-      "summary": "Kyle Kulinski argues that Benjamin Netanyahu, Itamar Ben-Gvir, and Likud appear to be resisting an impending transfer of power in Israel. He says Netanyahu claimed to be in a secret location, urged people to fill the streets, and called for IDF reservists to help prevent the transfer. Kulinski also reports that Ben-Gvir and Netanyahu attacked Gadi Eisenkot as aligned with Hamas, while characterizing Eisenkot as responsible for the Dahiya doctrine and disproportionate-force policies. He frames the episode as Israel’s version of a January 6-style crisis and compares Netanyahu’s conduct with Jair Bolsonaro’s political trajectory. Kulinski nevertheless allows that government institutions may complete the transfer, possibly under hostile circumstances. The commentary then broadens into criticism of Israel’s conduct and skepticism that a new leader would represent a meaningful policy change. The source is a short, highly opinionated monologue and does not independently establish the reported actions, political circumstances, or historical allegations.",
-      "topics": [
-        "Israel political crisis",
-        "Netanyahu and Ben-Gvir",
-        "Transfer of power",
-        "Dahiya doctrine",
-        "Political comparisons"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Netanyahu released videos claiming he was in a secret location, urged people to flood the streets, and called for action to prevent a transfer of power.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "claim": "Ben-Gvir and Netanyahu accused Gadi Eisenkot of supporting Hamas or threatening Israel.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26
-          ]
-        },
-        {
-          "claim": "Gadi Eisenkot authored or was responsible for the Dahiya doctrine as described by Kulinski.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39
-          ]
-        },
-        {
-          "claim": "Brazil imprisoned Bolsonaro for conduct related to a comparable January 6-style event.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents the situation as an attempted obstruction of an Israeli transfer of power.",
-          "evidence_segment_indices": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            14,
-            17,
-            18,
-            19
-          ],
-          "start_seconds": 18.559,
-          "end_seconds": 62.84
-        },
-        {
-          "point": "He portrays Netanyahu and Ben-Gvir’s rhetoric as escalating the political confrontation.",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26
-          ],
-          "start_seconds": 43.119,
-          "end_seconds": 77.0
-        },
-        {
-          "point": "He compares Netanyahu’s conduct with Bolsonaro and describes both as politically “Trumpified.”",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            52,
-            53
-          ],
-          "start_seconds": 109.639,
-          "end_seconds": 137.052
-        },
-        {
-          "point": "He acknowledges that government institutions may still carry out the transfer of power.",
-          "evidence_segment_indices": [
-            55,
-            56,
-            57,
-            58,
-            59,
-            60
-          ],
-          "start_seconds": 137.052,
-          "end_seconds": 150.072
-        },
-        {
-          "point": "He argues that a change in leadership may not produce a substantial policy shift.",
-          "evidence_segment_indices": [
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100
-          ],
-          "start_seconds": 206.572,
-          "end_seconds": 232.732
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "ac3afdf53cb618bdc7d954efb33dc93d201d132acbe568f3d1ecaabbe9040a4e",
-      "transcript_captured_at": "2026-12-10T18:33:13.012130Z",
-      "summary_generated_at": "2026-12-10T18:38:24.179426Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single short commentary segment rather than primary reporting or corroborated documentation.",
-        "Several statements are opinions, rhetorical labels, or allegations attributed to Kulinski and require independent verification.",
-        "The transcript contains redacted profanity and informal phrasing that may obscure exact meaning.",
-        "The timing and identity of the referenced transfer of power are not fully specified in the excerpt.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
