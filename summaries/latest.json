@@ -1,11 +1,215 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T16:42:00.743492Z",
+  "generated_at": "2026-12-13T18:42:00.742921Z",
   "reporting_window": {
-    "start": "2026-12-06T16:42:00.743492Z",
-    "end": "2026-12-13T16:42:00.743492Z"
+    "start": "2026-12-06T18:42:00.742921Z",
+    "end": "2026-12-13T18:42:00.742921Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "4_ryfgPEevU",
+      "title": "'ALL ALONE' -- Trump is ISOLATED as Allies REJECT America Ahead of MAJOR Summit",
+      "url": "https://www.youtube.com/watch?v=4_ryfgPEevU",
+      "published_at": "2026-12-13T17:32:12.000000Z",
+      "summary": "The creator argues that a federal judge’s preliminary injunction has indefinitely halted planned redevelopment of East Potomac Park’s golf course. The video says the court found plaintiffs likely to succeed on claims under NEPA and the APA, and required the course and surrounding park areas to remain open under historic seasonal practices, subject to limited safety-related closures. The creator contrasts this ruling with Donald Trump’s earlier description of the restriction as temporary and his claim that the course is dangerous and needs improvement. The episode also alleges that a TikTok child-privacy settlement fund is being used for administration-backed Washington projects, including golf-course renovations and other construction. A Republican lawmaker defends using settlement proceeds for beautification and security projects, while the creator contends that settlement money is effectively taxpayer money and should face scrutiny. The material presents these funding claims and the creator’s predictions about congressional investigation without independently establishing them.",
+      "topics": [
+        "East Potomac Park golf-course injunction",
+        "NEPA and APA litigation",
+        "Washington project funding",
+        "TikTok settlement proceeds"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Judge Anna Reyes issued a preliminary injunction indefinitely blocking further golf-course construction and requiring continued public operation under historic seasonal practices.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            11,
+            12,
+            28,
+            32,
+            33,
+            34,
+            35,
+            36,
+            57,
+            59,
+            60,
+            67,
+            74,
+            76
+          ]
+        },
+        {
+          "claim": "A roughly $300 million TikTok child-privacy settlement fund is being used for administration-backed Washington projects, including the golf-course renovation.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175
+          ]
+        },
+        {
+          "claim": "The golf course is unusually dangerous, with people frequently being hit by golf balls.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            121,
+            122,
+            123,
+            124,
+            125,
+            132,
+            133,
+            134,
+            135,
+            136
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The video centers on an injunction affecting East Potomac Park’s golf course.",
+          "evidence_segment_indices": [
+            26,
+            27,
+            28,
+            29,
+            32,
+            33
+          ],
+          "start_seconds": 63.58,
+          "end_seconds": 81.66
+        },
+        {
+          "point": "The quoted order requires public access, seasonal maintenance, and limited safety-based closures.",
+          "evidence_segment_indices": [
+            59,
+            60,
+            61,
+            67,
+            68,
+            69,
+            74,
+            75,
+            76,
+            81,
+            84,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101
+          ],
+          "start_seconds": 130.292,
+          "end_seconds": 218.332
+        },
+        {
+          "point": "Trump is quoted criticizing judicial interference and describing the course as unsafe and in need of renovation.",
+          "evidence_segment_indices": [
+            109,
+            110,
+            111,
+            117,
+            118,
+            119,
+            121,
+            122,
+            125,
+            126,
+            127,
+            129,
+            132,
+            133,
+            134,
+            135
+          ],
+          "start_seconds": 227.052,
+          "end_seconds": 287.954
+        },
+        {
+          "point": "The creator and a Republican lawmaker disagree over whether settlement proceeds should fund these projects.",
+          "evidence_segment_indices": [
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            195,
+            196,
+            198,
+            199,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            234
+          ],
+          "start_seconds": 365.815,
+          "end_seconds": 484.455
+        },
+        {
+          "point": "The creator calls for scrutiny and suggests a future Congress may investigate the funding.",
+          "evidence_segment_indices": [
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156
+          ],
+          "start_seconds": 304.354,
+          "end_seconds": 327.274
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "bb3b203d71b3427ce272873a8198f16ca7593ba75703d6c283084c1435419569",
+      "transcript_captured_at": "2026-12-13T18:33:09.246432Z",
+      "summary_generated_at": "2026-12-13T18:38:25.249914Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not verify the court order, funding records, cited reporting, or interview context.",
+        "Some captions are fragmented or contain transcription errors, especially around quoted exchanges.",
+        "The transcript alternates between commentary and quoted speakers, so speaker attribution is occasionally inferred from context.",
+        "The source gives limited detail about the underlying lawsuits, settlement terms, and procedural status of any appeal.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5054,254 +5258,6 @@
         "Several captions contain profanity placeholders, false starts, overlapping speech, and transcription errors.",
         "The transcript references reports, videos, and archival clips without providing their underlying documents or full context.",
         "The opening previews several topics that receive little or no substantive treatment in the supplied segments.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "tNYkVbVhS9Y",
-      "title": "LIVE: A Dilley Christmas on Capitol Hill",
-      "url": "https://www.youtube.com/watch?v=tNYkVbVhS9Y",
-      "published_at": "2026-12-10T18:25:15.000000Z",
-      "summary": "The creator presents a Capitol Hill event focused on children and families held at the Dilley detention center in Texas. Organizers, children, immigration attorneys, and Democratic lawmakers describe visits, personal testimony, and symbolic empty Christmas gifts intended to highlight what they characterize as detention-related hardship. Speakers call for closing Dilley and ending child detention, while proposing investigations into private detention companies, congressional oversight, funding changes, and broader immigration legislation. Children and formerly detained young people describe alleged poor food and water, distress, separation from relatives, and fear; the transcript is difficult to follow in places and includes apparent captioning errors. Lawmakers and advocates also recount individual cases and argue that detention causes lasting trauma. Miles Taylor, identifying himself as a former Trump administration official, reflects on family-separation policy and urges public pressure. The episode is primarily advocacy and testimony from participants who oppose the current system; it does not include responses from detention operators, administration officials, or independent corroboration of the allegations and statistics presented.",
-      "topics": [
-        "Dilley detention center",
-        "Child detention and family separation",
-        "Congressional oversight",
-        "Private detention companies",
-        "Immigration policy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Speakers state that at least 62 people died in ICE detention, more than 8,700 children were detained by ICE, and more than 257,000 children were separated from families since the start of the Trump administration.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163
-          ]
-        },
-        {
-          "claim": "Speakers allege that BlackRock and Vanguard hold stakes in CoreCivic and that CoreCivic operates Dilley.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            79,
-            80,
-            81,
-            82,
-            83
-          ]
-        },
-        {
-          "claim": "Speakers allege that an ICE agent shot Jose Marcos Isaguire in the back and that he was recovering in a San Antonio hospital.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            84,
-            85,
-            86,
-            87,
-            88
-          ]
-        },
-        {
-          "claim": "Participants allege that Dilley families lack clean water and receive poor or unsafe food, and that medical care is delayed or denied.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            349,
-            350,
-            351,
-            352,
-            358,
-            359,
-            360,
-            361
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The event included children and formerly detained young people speaking directly to lawmakers about their experiences.",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            45,
-            46,
-            47,
-            52,
-            53,
-            54,
-            274,
-            275,
-            276,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324
-          ],
-          "start_seconds": 214.752,
-          "end_seconds": 1081.877
-        },
-        {
-          "point": "Speakers used empty Christmas gifts to symbolize children spending the holiday in detention and separation from family.",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            15,
-            16,
-            623,
-            624,
-            625,
-            626,
-            627,
-            628,
-            629,
-            630
-          ],
-          "start_seconds": 237.092,
-          "end_seconds": 1840.192
-        },
-        {
-          "point": "Lawmakers advocated closing Dilley, ending child detention, and investigating private detention companies.",
-          "evidence_segment_indices": [
-            40,
-            41,
-            42,
-            43,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            118,
-            119,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188
-          ],
-          "start_seconds": 310.814,
-          "end_seconds": 684.918
-        },
-        {
-          "point": "Advocates described legal and community efforts that helped secure releases, while emphasizing continuing trauma and unmet needs.",
-          "evidence_segment_indices": [
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            666,
-            667,
-            668,
-            686,
-            687,
-            688,
-            689,
-            690,
-            691,
-            692,
-            697,
-            698,
-            699,
-            700,
-            707,
-            708
-          ],
-          "start_seconds": 626.838,
-          "end_seconds": 2057.972
-        },
-        {
-          "point": "The event concluded with calls for public action, congressional accountability, and durable immigration legislation.",
-          "evidence_segment_indices": [
-            891,
-            892,
-            893,
-            894,
-            895,
-            896,
-            897,
-            898,
-            899,
-            900,
-            901,
-            902,
-            903,
-            904,
-            905,
-            906,
-            907,
-            908,
-            909,
-            910,
-            1088,
-            1089,
-            1090,
-            1091
-          ],
-          "start_seconds": 2522.798,
-          "end_seconds": 2949.644
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "defd82d2e02606d8736dfcba84f4feff54370c72645f5ad8c63dcc7d474a602f",
-      "transcript_captured_at": "2026-12-12T17:03:29.509552Z",
-      "summary_generated_at": "2026-12-12T17:08:53.869278Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains substantial caption defects, duplicated phrases, mistranscriptions, and inconsistent renderings of Dilley.",
-        "Most allegations and statistics are presented by event participants; the source provides no independent corroboration or opposing responses.",
-        "Some speaker identities, references, and policy descriptions are ambiguous because of transcription quality.",
-        "Coverage is limited to this event and does not establish the broader factual context of the claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
