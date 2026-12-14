@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T03:30:28.883247Z",
+  "generated_at": "2026-12-14T04:00:14.295669Z",
   "reporting_window": {
-    "start": "2026-12-07T03:30:28.883247Z",
-    "end": "2026-12-14T03:30:28.883247Z",
+    "start": "2026-12-07T04:00:14.295669Z",
+    "end": "2026-12-14T04:00:14.295669Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-14T03:30:25.305595Z",
+      "last_successful_poll": "2026-12-14T04:00:12.065573Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-14T03:30:26.630836Z",
+      "last_successful_poll": "2026-12-14T04:00:12.691411Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-14T03:30:27.014352Z",
+      "last_successful_poll": "2026-12-14T04:00:12.978511Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-14T03:30:28.250346Z",
+      "last_successful_poll": "2026-12-14T04:00:13.356046Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-14T03:30:28.586096Z",
+      "last_successful_poll": "2026-12-14T04:00:13.933155Z",
       "warnings": []
     }
   ],
@@ -87,16 +87,16 @@
       "first_seen": "2026-12-14T02:00:01.856220Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -1394,7 +1394,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -3385,28 +3385,6 @@
       "published_at": "2026-12-07T13:45:40.000000Z",
       "url": "https://www.youtube.com/watch?v=QoaeulVgckw",
       "first_seen": "2026-12-07T14:30:20.133472Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "1-JrrNWMLKc",
-      "title": "You need to see this.",
-      "published_at": "2026-12-07T03:42:44.000000Z",
-      "url": "https://www.youtube.com/watch?v=1-JrrNWMLKc",
-      "first_seen": "2026-12-07T04:30:20.221352Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
