@@ -1,11 +1,156 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:12:00.742799Z",
+  "generated_at": "2026-12-14T22:12:00.653119Z",
   "reporting_window": {
-    "start": "2026-12-07T20:12:00.742799Z",
-    "end": "2026-12-14T20:12:00.742799Z"
+    "start": "2026-12-07T22:12:00.653119Z",
+    "end": "2026-12-14T22:12:00.653119Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "ffO769J40g0",
+      "title": "N*ZI Tries To M*RDER MUSLIMS As ALL HELL BREAKS LOOSE!! | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=ffO769J40g0",
+      "published_at": "2026-12-14T20:15:11.000000Z",
+      "summary": "Kyle Kulinski presents an episode focused primarily on what he describes as a Nazi-motivated shooting at Milwaukee’s Islamic Dawah Center. He says the attacker arrived in tactical gear while livestreaming, was stopped quickly by an armed guard, and that the guard, David Alston, was killed. Kulinski also discusses reported manifesto content, alleged online extremist affiliations, and claims that police initially treated the attacker before assisting the wounded guard. He argues that the incident reflects a broader problem of far-right terrorism and anti-Muslim hostility, criticizing media coverage, Republican rhetoric, and alleged threats against mosques and Islamic schools. The episode also briefly previews commentary on Israel, a tax-the-rich debate, AOC and 2028, a congressman’s treatment of a reporter, and online personalities, but the supplied transcript centers almost entirely on the Milwaukee attack. These details are presented through commentary, quoted clips, and reported claims rather than independently verified evidence.",
+      "topics": [
+        "Milwaukee Islamic Center shooting",
+        "Far-right extremism",
+        "Islamophobia and political rhetoric",
+        "Media coverage",
+        "Online livestreaming"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The transcript reports that a tactical-gear attacker targeted Milwaukee’s Islamic Dawah Center, killed security guard David Alston, and was then stopped.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            72,
+            74,
+            83,
+            98,
+            124,
+            127,
+            209,
+            216
+          ]
+        },
+        {
+          "claim": "The transcript reports that the attacker livestreamed the incident, left a manifesto, and participated in neo-Nazi or accelerationist online groups.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            74,
+            75,
+            132,
+            139,
+            319,
+            339,
+            344
+          ]
+        },
+        {
+          "claim": "A community interview quoted in the episode alleges that police initially tended to the attacker before providing medical attention to the wounded guard.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            265,
+            281,
+            292,
+            296,
+            299,
+            303,
+            312,
+            315
+          ]
+        },
+        {
+          "claim": "The episode cites reports that more than 100 mosques and Islamic schools in 29 states received bomb threats.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            466,
+            467,
+            468,
+            469
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames the Milwaukee incident as an example of far-right terrorism and anti-Muslim violence.",
+          "evidence_segment_indices": [
+            101,
+            102,
+            103,
+            364,
+            365,
+            366
+          ],
+          "start_seconds": 215.012,
+          "end_seconds": 790.719
+        },
+        {
+          "point": "He emphasizes the reported role of David Alston, describing him as a volunteer security guard who stopped the attacker but died.",
+          "evidence_segment_indices": [
+            209,
+            210,
+            216,
+            218,
+            224,
+            225
+          ],
+          "start_seconds": 444.975,
+          "end_seconds": 480.255
+        },
+        {
+          "point": "He criticizes what he views as inadequate media and political attention compared with coverage of Islamist violence.",
+          "evidence_segment_indices": [
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374
+          ],
+          "start_seconds": 786.759,
+          "end_seconds": 806.159
+        },
+        {
+          "point": "The episode argues that anti-Muslim rhetoric and online extremist communities contribute to a hostile environment.",
+          "evidence_segment_indices": [
+            381,
+            384,
+            385,
+            386,
+            421,
+            423,
+            426,
+            427,
+            466,
+            467
+          ],
+          "start_seconds": 814.819,
+          "end_seconds": 991.462
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b267d2118f1916a08876b93efd52a019fa5c1ec6b0ed643f90f2abe729f345ea",
+      "transcript_captured_at": "2026-12-14T22:03:09.271834Z",
+      "summary_generated_at": "2026-12-14T22:08:23.124773Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The supplied material is a transcript of commentary and quoted clips, not an independent account or source dossier.",
+        "Names and details vary within the captions, including references to David Alston, Daoud, and David Austin.",
+        "Several assertions about police response, online affiliations, political statements, and media coverage are attributed to speakers or reports and require independent verification.",
+        "Automatic captions contain profanity redactions, repetitions, and occasional apparent transcription errors.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4935,217 +5080,6 @@
         "Several captions contain redactions, profanity placeholders, repetitions, and incomplete phrasing.",
         "The transcript does not provide documentary sources or enough context to verify the identities, events, casualty figures, legal status, or financial allegations discussed.",
         "Some statements are rhetorical interpretations rather than clearly testable factual claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "SM64wgh-mp4",
-      "title": "Elon’s Brain Falls Out Of His Ass In Tim Pool Interview | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=SM64wgh-mp4",
-      "published_at": "2026-12-11T00:20:31.000000Z",
-      "summary": "The creator critiques excerpts from Tim Pool’s interview with Elon Musk, focusing on ambitious timelines, economic forecasts, political views, and claims about government spending. Musk predicts that SpaceX could land Starship on Mars within five or six years, discusses possible crewed lunar landings, and suggests a form of “universal epic income” could arrive within several years. The creator contrasts these statements with Musk’s acknowledged history of missed timelines, citing examples involving robots, autonomous vehicles, the Roadster, and other projects. The episode also highlights Musk’s comments that monarchy may be underrated and his defense of the Department of Government Efficiency’s work, which he characterizes as saving substantial taxpayer money. The creator disputes that assessment and alleges that cuts harmed public services, food assistance, research, inspections, and international aid. The discussion additionally covers Musk’s claim that widespread starvation is not occurring in the United States. The source is primarily commentary and clipped interview audio; its allegations and factual references are not independently established here.",
-      "topics": [
-        "Musk’s Mars and Moon timelines",
-        "Universal epic income",
-        "Missed technology predictions",
-        "Democracy and monarchy",
-        "Government cuts and hunger"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Musk said SpaceX could land Starship on Mars within five or six years and discussed possible crewed lunar landings around 2028.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            26,
-            27,
-            30,
-            32,
-            33,
-            41,
-            44,
-            45,
-            48,
-            49
-          ]
-        },
-        {
-          "claim": "The creator says Musk previously gave inaccurate or unfulfilled timelines involving robots, robotaxis, autonomous driving, the Roadster, solar roofs, and Hyperloop.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            121,
-            122,
-            126,
-            127,
-            130,
-            132,
-            134,
-            135,
-            140,
-            141,
-            142,
-            143,
-            156
-          ]
-        },
-        {
-          "claim": "Musk said DOGE identified waste and could save taxpayers roughly $100 billion to $200 billion annually.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            480,
-            484,
-            488,
-            490,
-            493,
-            495,
-            496,
-            497
-          ]
-        },
-        {
-          "claim": "The creator alleges that government cuts affected food assistance, public research, inspections, public workers, veterans, and other services.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            505,
-            506,
-            511,
-            514,
-            518,
-            523,
-            525,
-            537,
-            540,
-            542,
-            546,
-            548,
-            559
-          ]
-        },
-        {
-          "claim": "Musk said people are not starving in the United States because there is an excess of calories, while the creator disputes that characterization.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            214,
-            217,
-            228,
-            230,
-            257,
-            261,
-            265,
-            268,
-            272,
-            276,
-            281
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Musk presents short- to medium-term forecasts for Mars, lunar missions, and universal income.",
-          "evidence_segment_indices": [
-            26,
-            32,
-            44,
-            49,
-            296,
-            321,
-            323,
-            342,
-            344,
-            353
-          ],
-          "start_seconds": 50.639,
-          "end_seconds": 622.858
-        },
-        {
-          "point": "The creator frames Musk’s forecasts as part of a pattern of delayed or undelivered promises.",
-          "evidence_segment_indices": [
-            10,
-            12,
-            16,
-            18,
-            121,
-            122,
-            126,
-            128,
-            156,
-            159,
-            161
-          ],
-          "start_seconds": 23.239,
-          "end_seconds": 299.454
-        },
-        {
-          "point": "Musk expresses openness to monarchy and skepticism about democracy; the creator argues concentrated power is historically dangerous.",
-          "evidence_segment_indices": [
-            395,
-            401,
-            404,
-            407,
-            408,
-            410,
-            429,
-            431,
-            441,
-            444,
-            449,
-            467,
-            468
-          ],
-          "start_seconds": 685.698,
-          "end_seconds": 824.139
-        },
-        {
-          "point": "Musk describes DOGE as successful, while the creator portrays its alleged effects as harmful to public programs and services.",
-          "evidence_segment_indices": [
-            480,
-            484,
-            488,
-            496,
-            498,
-            505,
-            518,
-            537,
-            548,
-            562
-          ],
-          "start_seconds": 839.859,
-          "end_seconds": 996.762
-        },
-        {
-          "point": "The episode relies on adversarial commentary, satire, and selected interview excerpts rather than a balanced transcript or supporting documentation.",
-          "evidence_segment_indices": [
-            0,
-            2,
-            24,
-            34,
-            46,
-            66,
-            100,
-            124,
-            300,
-            373,
-            584
-          ],
-          "start_seconds": 0.28,
-          "end_seconds": 1041.722
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "7119c660a4d689e246fd2696f61b40dcc3c3965448ca0ee4bcd75525d7bd1a8f",
-      "transcript_captured_at": "2026-12-11T02:03:19.676319Z",
-      "summary_generated_at": "2026-12-11T02:08:49.943730Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains profanity redactions, apparent caption errors, and overlapping or malformed phrases.",
-        "Speaker attribution is occasionally unclear where clipped interview audio and commentary overlap.",
-        "Dates, outcomes, casualty estimates, budget figures, and policy effects are presented as claims in the source and require independent verification.",
-        "The source covers selected excerpts and commentary, not the complete interview or underlying records.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
