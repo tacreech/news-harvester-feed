@@ -1,11 +1,233 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T16:12:00.687688Z",
+  "generated_at": "2026-12-14T16:42:00.745843Z",
   "reporting_window": {
-    "start": "2026-12-07T16:12:00.687688Z",
-    "end": "2026-12-14T16:12:00.687688Z"
+    "start": "2026-12-07T16:42:00.745843Z",
+    "end": "2026-12-14T16:42:00.745843Z"
   },
   "episodes": [
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "BGd4gchPR3c",
+      "title": "GOP's New Lolcow is Obsessed with Gay Recruitment and Everyone is Confused",
+      "url": "https://www.youtube.com/watch?v=BGd4gchPR3c",
+      "published_at": "2026-12-14T14:59:54.000000Z",
+      "summary": "The creator presents a satirical critique of Congressman-elect Anthony Constantino, focusing on his stated goal of persuading gay Americans to become Republicans and on his public remarks about transgender people. The episode describes Constantino as a rapper, entrepreneur, and incoming representative, while highlighting alleged missed congressional orientation, a dinner with Roger Stone, advocacy for a presidential pardon, and social-media exchanges about LGBTQ politics. The creator also reviews excerpts from Constantino’s victory event, portraying it as confrontational and confusing, with insults directed at opponents and media members, rap performances, and audience discomfort. Additional discussion covers Constantino’s campaign materials, AI-generated videos, policy positions, and business background. The creator argues that Constantino’s theatrical online persona may undermine otherwise conventional priorities such as broadband access, constituent services, gun rights, deregulation, and border security. The episode relies primarily on commentary, quoted or clipped material, and social-media reactions; several factual assertions and interpretations are not independently established in the supplied transcript.",
+      "topics": [
+        "Anthony Constantino",
+        "LGBTQ politics",
+        "Congressional campaign",
+        "Political satire",
+        "Republican platform"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Constantino is the congressman-elect for New York’s 21st congressional district.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "claim": "Constantino missed new-member orientation and chose a dinner with Roger Stone instead of selecting a congressional office.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "claim": "Constantino publicly advocated converting gay Americans to Republicans and made statements about removing the T from LGBT and detransitioning.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            2,
+            3,
+            6,
+            7,
+            90,
+            91,
+            92,
+            93,
+            94,
+            133,
+            134,
+            135
+          ]
+        },
+        {
+          "claim": "Constantino’s stated or described platform includes stock restrictions, support for fracking, data centers, the Iran war, gun rights, deregulation, border security, broadband, and constituent services.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            393,
+            394,
+            395,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410
+          ]
+        },
+        {
+          "claim": "Constantino founded Sticker Mule and is described as a successful businessman.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            441,
+            442,
+            443
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on Constantino’s campaign to attract gay voters to the Republican Party and his contrasting anti-trans remarks.",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            64,
+            65,
+            66,
+            90,
+            91,
+            92,
+            93,
+            133,
+            134,
+            135,
+            145,
+            146
+          ],
+          "start_seconds": 75.12,
+          "end_seconds": 299.514
+        },
+        {
+          "point": "The creator uses Constantino’s victory speech and musical performances as examples of an unusually theatrical political style.",
+          "evidence_segment_indices": [
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "start_seconds": 400.575,
+          "end_seconds": 440.515
+        },
+        {
+          "point": "The creator says Constantino’s platform combines conventional Republican positions with unusual proposals and presentation choices.",
+          "evidence_segment_indices": [
+            393,
+            394,
+            395,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            407,
+            408,
+            409,
+            412,
+            413,
+            414,
+            415,
+            416
+          ],
+          "start_seconds": 802.659,
+          "end_seconds": 853.319
+        },
+        {
+          "point": "The episode concludes that Constantino’s entertainment-focused persona could overshadow his stated policy priorities.",
+          "evidence_segment_indices": [
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            446,
+            447,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483
+          ],
+          "start_seconds": 884.501,
+          "end_seconds": 984.822
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "ccdc44c13cf2d5a5e86fa8104a53d50295f3766c7186dd69e9114c9463fcef83",
+      "transcript_captured_at": "2026-12-14T16:33:10.408693Z",
+      "summary_generated_at": "2026-12-14T16:38:27.670023Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains substantial automatic-caption defects, profanity redactions, overlapping segments, and unclear song lyrics.",
+        "The episode mixes direct excerpts with the creator’s satire, speculation, and interpretations; speaker attribution is not always explicit.",
+        "Claims about social-media messages, audience reactions, campaign materials, and third-party conduct are presented only through the creator’s account here.",
+        "The supplied material does not independently verify the election result, policy positions, business history, or referenced events.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4970,217 +5192,6 @@
         "Several captions contain profanity redactions, transcription errors, speaker-label ambiguity, and overlapping segments.",
         "References to current wars, military actions, casualties, nuclear negotiations, and political popularity require external verification.",
         "The transcript does not provide the full original context or recording of Fuentes’s remarks.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "45grTYMsZus",
-      "title": "Skeletal Gremlin Man Wants To Run For President (lol) | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=45grTYMsZus",
-      "published_at": "2026-12-10T23:25:17.000000Z",
-      "summary": "Kyle Kulinski criticizes Republican Senator Rick Scott after Scott says he is not ruling out a presidential campaign. The episode contrasts Scott’s self-description as someone who rose from modest circumstances with Kulinski’s portrayal of him as responsible for harmful health-policy outcomes and alleged Medicare and Medicaid fraud. Kulinski argues that Scott’s opposition to universal healthcare relies on claims about Canadians being unable to access doctors, and counters that the U.S. healthcare system leaves many people uninsured or unable to afford treatment. The commentary also attacks Scott’s proposed healthcare approach, portraying it as dependent on private insurance and insufficiently protective of patients. Much of the segment is delivered through sarcasm and personal insults about Scott’s appearance, speaking style, and political viability. The source includes excerpts of Scott discussing his career, possible presidential ambitions, and healthcare views, but provides no independent documentation for the numerous statistics, legal allegations, policy effects, or comparisons cited by either side.",
-      "topics": [
-        "Rick Scott’s possible presidential campaign",
-        "Healthcare policy debate",
-        "Medicare and Medicaid fraud allegations",
-        "U.S.-Canada healthcare comparison"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Kulinski alleges that Rick Scott was associated with a record-setting Medicare fraud case involving more than one billion dollars and that his hospital company received a historic fine.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            16,
-            17,
-            18,
-            19,
-            20,
-            21,
-            307,
-            308,
-            309,
-            310,
-            311
-          ]
-        },
-        {
-          "claim": "Kulinski claims legislation supported by Scott caused millions to lose health coverage or food assistance and contributed to hospital closures.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282
-          ]
-        },
-        {
-          "claim": "The episode cites claims that more than 100,000 Americans die annually because they lack healthcare and that Medicare for All would save lives and money.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148
-          ]
-        },
-        {
-          "claim": "The episode presents conflicting claims about Canadian healthcare, including a claim that 24,000 Canadians died while waiting for care and a counterclaim that Canada achieves better outcomes at lower cost.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244
-          ]
-        },
-        {
-          "claim": "Scott says he is not ruling out a presidential bid and describes a healthcare approach centered on affordability, consumer choice, and access to preferred doctors and hospitals.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            85,
-            86,
-            99,
-            100,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Scott’s remarks indicate openness to a presidential run while avoiding a firm commitment.",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53
-          ],
-          "start_seconds": 62.18,
-          "end_seconds": 102.58
-        },
-        {
-          "point": "Kulinski frames the segment around a clash between Scott’s healthcare criticism and support for broader public coverage.",
-          "evidence_segment_indices": [
-            122,
-            123,
-            124,
-            125,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            183,
-            184,
-            185
-          ],
-          "start_seconds": 242.894,
-          "end_seconds": 369.775
-        },
-        {
-          "point": "The commentary relies heavily on ridicule and personal attacks alongside policy criticism.",
-          "evidence_segment_indices": [
-            41,
-            42,
-            43,
-            44,
-            45,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            118,
-            119,
-            120,
-            121
-          ],
-          "start_seconds": 77.66,
-          "end_seconds": 245.054
-        },
-        {
-          "point": "The source ends with a direct call for viewers to like, subscribe, and watch another video.",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330,
-            331,
-            332
-          ],
-          "start_seconds": 653.318,
-          "end_seconds": 667.058
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b7ebae70af25a0941d47a11e11fe08e92eb8d2f63431bf8c8da2414f6612a3f2",
-      "transcript_captured_at": "2026-12-11T00:03:23.118502Z",
-      "summary_generated_at": "2026-12-11T00:09:09.020390Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is caption-derived and contains profanity placeholders, overlaps, repetitions, and apparent transcription defects.",
-        "Statistics, legal allegations, policy effects, and international comparisons are presented within the episode without supporting source documents.",
-        "Some speaker boundaries are ambiguous where commentary overlaps the embedded interview.",
-        "The overview reflects the supplied episode excerpt only and does not independently establish disputed claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
