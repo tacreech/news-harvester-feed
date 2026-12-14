@@ -1,11 +1,197 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T02:12:00.725138Z",
+  "generated_at": "2026-12-14T03:42:00.735339Z",
   "reporting_window": {
-    "start": "2026-12-07T02:12:00.725138Z",
-    "end": "2026-12-14T02:12:00.725138Z"
+    "start": "2026-12-07T03:42:00.735339Z",
+    "end": "2026-12-14T03:42:00.735339Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "61MCI6u9X8Y",
+      "title": "it's not looking good for Nvidia...",
+      "url": "https://www.youtube.com/watch?v=61MCI6u9X8Y",
+      "published_at": "2026-12-14T01:10:14.000000Z",
+      "summary": "Mutahar argues that soaring GPU prices, export controls, and remote access to high-end Nvidia hardware reveal a wider and still-unproven conflict around artificial-intelligence infrastructure. He describes a deleted GitHub report that he says linked an AI training cluster to hundreds of Nvidia B300 systems, while emphasizing that leaked logs alone do not establish illegal procurement. The episode connects alleged smuggling through third countries, cloud rentals, and proposed device-tracking measures to fears that advanced GPUs could support cyberattacks. Mutahar also questions what Nvidia may have known about hardware reaching Chinese organizations, while repeatedly framing possible misconduct as an allegation rather than a demonstrated fact. He broadens the discussion to Nvidia and AMD prioritizing data-center customers, making consumer gaming hardware increasingly expensive and potentially pushing users toward cloud gaming. The conclusion is cautiously speculative: stronger oversight might contain the situation, but the creator expects any major consequences to depend on ongoing investigations.",
+      "topics": [
+        "Nvidia GPU pricing",
+        "AI hardware export controls",
+        "Alleged GPU diversion",
+        "Cybersecurity and AI",
+        "Consumer gaming hardware"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A deleted GitHub report allegedly associated an AI training cluster with hundreds of Nvidia B300 systems.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            63,
+            66,
+            69,
+            72,
+            77,
+            79,
+            85
+          ]
+        },
+        {
+          "claim": "US and Canadian export controls restrict distribution of certain advanced GPUs to China, while newer rules address remote access through third-country data centers.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            130,
+            131,
+            132,
+            137,
+            138,
+            203,
+            226,
+            232,
+            237,
+            239,
+            240
+          ]
+        },
+        {
+          "claim": "The DOJ allegedly indicted or charged individuals over diversion of high-performance Nvidia servers and manipulation of shipment labels.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            375,
+            381,
+            384,
+            388,
+            393,
+            394,
+            395
+          ]
+        },
+        {
+          "claim": "Chinese organizations allegedly obtained access to advanced Nvidia GPUs through cloud providers, shell companies, or distributed orders.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            141,
+            148,
+            151,
+            152,
+            217,
+            221,
+            223,
+            243,
+            245,
+            248
+          ]
+        },
+        {
+          "claim": "Nvidia executives or the company may have knowingly enabled prohibited access to Nvidia hardware.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            264,
+            293,
+            296,
+            324,
+            326,
+            416,
+            580,
+            582
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator presents the episode as opinion and repeatedly distinguishes allegations from established facts.",
+          "evidence_segment_indices": [
+            6,
+            62,
+            72,
+            199,
+            273,
+            384,
+            580,
+            733
+          ],
+          "start_seconds": 14.559,
+          "end_seconds": 1641.52
+        },
+        {
+          "point": "He argues that AI infrastructure requires unusually expensive GPUs because of memory capacity, bandwidth, and training costs.",
+          "evidence_segment_indices": [
+            90,
+            96,
+            100,
+            108,
+            109,
+            115,
+            118,
+            460,
+            466,
+            468
+          ],
+          "start_seconds": 203.92,
+          "end_seconds": 1063.28
+        },
+        {
+          "point": "He links export enforcement and possible GPU diversion to broader concerns about AI-enabled cyberattacks.",
+          "evidence_segment_indices": [
+            172,
+            175,
+            180,
+            232,
+            421,
+            483,
+            487,
+            499,
+            507
+          ],
+          "start_seconds": 397.44,
+          "end_seconds": 1151.36
+        },
+        {
+          "point": "He says data-center demand is causing GPU companies to prioritize hyperscalers over gamers, worsening consumer affordability.",
+          "evidence_segment_indices": [
+            560,
+            566,
+            569,
+            572,
+            591,
+            598,
+            613,
+            617,
+            627
+          ],
+          "start_seconds": 1257.919,
+          "end_seconds": 1402.559
+        },
+        {
+          "point": "He speculates that cloud gaming could become more common if consumer hardware remains unaffordable.",
+          "evidence_segment_indices": [
+            618,
+            623,
+            631,
+            642,
+            646,
+            651
+          ],
+          "start_seconds": 1379.28,
+          "end_seconds": 1454.559
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "467a4f8b46ac828f134ea74cdd36d6c466c496731cc180c43abf548c3578f4c1",
+      "transcript_captured_at": "2026-12-14T03:33:22.655053Z",
+      "summary_generated_at": "2026-12-14T03:38:25.422827Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains numerous caption defects, redactions, malformed names, and unclear figures.",
+        "The source is a single creator’s commentary and does not independently establish the reported GitHub material, prices, legal rules, indictments, or corporate knowledge.",
+        "Several claims are explicitly speculative, including alleged Nvidia involvement, future regulation, and the scale of Chinese access.",
+        "The transcript does not provide independently checkable documents or complete context for the referenced investigations and policies.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4971,196 +5157,6 @@
         "Legal provisions, bill status, alleged donations, and cybersecurity incidents are presented through the creator’s commentary and are not independently documented in the source.",
         "Several technical and numerical assertions are ambiguous because proper nouns and terminology appear mistranscribed.",
         "The episode provides only the creator’s perspective and does not include responses from lawmakers, companies, researchers, or affected platforms.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "p7fgUjJDCfE",
-      "title": "🚨‘FALLING APART’ - Trump PANICS as He LOSES Power, Netanyahu OUSTED and Trump is NEXT",
-      "url": "https://www.youtube.com/watch?v=p7fgUjJDCfE",
-      "published_at": "2026-12-10T22:53:30.000000Z",
-      "summary": "Aaron Parnas argues that recent political setbacks show powerful leaders can quickly lose influence. He opens by claiming Benjamin Netanyahu was removed as Israel’s prime minister, then describes Gadi Eisenkot’s narrowly supported coalition, its dependence on Arab lawmakers, internal defections, and concessions on military-draft exemptions. Parnas presents Netanyahu’s criticism and prediction of the government’s collapse as evidence that the transition remains fragile. He then turns to Washington, alleging that Republicans lost control of Congress, legislation stalled, and a possible shutdown exposed divisions within the governing party. The episode also discusses a sharp market decline, persistent inflation, Federal Reserve rate decisions, and Donald Trump’s criticism of the Fed chair. Finally, Parnas reports alleged cyber breaches affecting an FBI portal, military networks, and an Air Force software platform, using these developments to argue that Trump’s administration is losing control. The source is commentary-driven and combines reported claims with the creator’s judgments about leadership and accountability.",
-      "topics": [
-        "Israeli government transition",
-        "U.S. congressional gridlock",
-        "Markets and inflation",
-        "Cybersecurity breaches"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Knesset approved a government led by Gadi Eisenkot by a vote of 58 to 50, ending Netanyahu’s latest term as prime minister.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            31
-          ]
-        },
-        {
-          "claim": "Republicans lost control of Congress and Democrats were expected to take control in January.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            84,
-            85,
-            86
-          ]
-        },
-        {
-          "claim": "A possible government shutdown was linked to failed funding legislation and disputes over defense, surveillance, and other provisions.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            90,
-            92,
-            99,
-            100,
-            108,
-            109,
-            110,
-            111,
-            113,
-            114
-          ]
-        },
-        {
-          "claim": "Cyber incidents allegedly exposed information through an FBI portal and affected U.S. cyber-command networks and an Air Force software platform.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            205,
-            206,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode frames Netanyahu’s reported removal as a challenge to the durability of entrenched leadership.",
-          "evidence_segment_indices": [
-            70,
-            76,
-            77,
-            78,
-            79
-          ],
-          "start_seconds": 146.592,
-          "end_seconds": 169.372
-        },
-        {
-          "point": "Eisenkot’s coalition is portrayed as unusually narrow and politically fragile.",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57
-          ],
-          "start_seconds": 89.839,
-          "end_seconds": 123.692
-        },
-        {
-          "point": "Parnas describes legislative failures and party defections as signs of weakening political control in Washington.",
-          "evidence_segment_indices": [
-            88,
-            89,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118
-          ],
-          "start_seconds": 181.892,
-          "end_seconds": 244.814
-        },
-        {
-          "point": "The creator connects market losses, inflation, and Trump’s dispute with the Federal Reserve to broader criticism of his economic leadership.",
-          "evidence_segment_indices": [
-            172,
-            174,
-            175,
-            176,
-            177,
-            178,
-            180,
-            181,
-            183,
-            184,
-            186,
-            187,
-            188,
-            189,
-            190,
-            192,
-            193,
-            194,
-            195,
-            196
-          ],
-          "start_seconds": 344.294,
-          "end_seconds": 397.695
-        },
-        {
-          "point": "The closing argument combines reported security incidents with Parnas’s broader claim that power is not permanent.",
-          "evidence_segment_indices": [
-            200,
-            202,
-            203,
-            204,
-            218,
-            228,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240
-          ],
-          "start_seconds": 401.895,
-          "end_seconds": 504.837
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3ba0d3e77d673d0fb3bb3a333411629015b99dfc2a3578125139099055b093f4",
-      "transcript_captured_at": "2026-12-10T23:33:12.958303Z",
-      "summary_generated_at": "2026-12-10T23:38:24.513330Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify its political, economic, or cybersecurity claims.",
-        "Several captions contain apparent transcription errors, awkward phrasing, or overlapping segments.",
-        "The source mixes reported events, quotations, predictions, commentary, and advocacy, so attribution is important.",
-        "The transcript includes a substantial sponsor segment that is omitted from the overview.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
