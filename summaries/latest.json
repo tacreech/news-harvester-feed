@@ -1,11 +1,188 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T16:42:00.745843Z",
+  "generated_at": "2026-12-14T20:12:00.742799Z",
   "reporting_window": {
-    "start": "2026-12-07T16:42:00.745843Z",
-    "end": "2026-12-14T16:42:00.745843Z"
+    "start": "2026-12-07T20:12:00.742799Z",
+    "end": "2026-12-14T20:12:00.742799Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "xYOe-Ll4E2g",
+      "title": "🚨Trump Suffers MASSIVE Setbacks in Fight Over Pet Projects as Agenda Derails!!",
+      "url": "https://www.youtube.com/watch?v=xYOe-Ll4E2g",
+      "published_at": "2026-12-14T18:13:12.000000Z",
+      "summary": "Aaron Parnas presents the view that Donald Trump’s proposed Washington projects face mounting legal and political obstacles. The episode discusses a planned arch near Arlington National Cemetery, a redevelopment of East Potomac Park’s public golf course, and a White House ballroom. Parnas says courts have blocked or limited the arch and golf-course plans, while ballroom construction continues but could face a future lawsuit. The video attributes supporters’ defense of the projects to Representative Marlin Stutzman and Trump, who argue that the developments would improve Washington, provide security or military benefits, and use private or settlement-related funds rather than ordinary taxpayer money. It also describes Democratic plans to challenge the ballroom after gaining control of the House. The central issue, as framed by the episode, is whether the executive branch may build on federal land and spend funds without specific congressional authorization. The account relies on presented statements, reported court actions, and partially transcribed interviews; it does not independently establish the legal or financial claims.",
+      "topics": [
+        "Trump administration projects",
+        "Federal court injunctions",
+        "White House ballroom",
+        "Arlington arch",
+        "Public golf course"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Federal judges issued injunctions blocking the proposed Arlington arch.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            8,
+            9,
+            95,
+            96,
+            97,
+            98,
+            116,
+            117
+          ]
+        },
+        {
+          "claim": "A judge indefinitely blocked the East Potomac Park golf-course redevelopment and ordered the course kept open or restored.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            118,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ]
+        },
+        {
+          "claim": "Ballroom construction is continuing after a Supreme Court ruling concerning plaintiffs’ standing.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            164,
+            165,
+            173,
+            174,
+            176,
+            177,
+            178,
+            179
+          ]
+        },
+        {
+          "claim": "TikTok settlement funds may be used for the arch, while Trump says the ballroom is privately funded.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            19,
+            20,
+            21,
+            22,
+            225,
+            226,
+            231,
+            232,
+            234,
+            235,
+            236
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode frames three projects as facing different levels of resistance: blocked arch, halted golf-course plan, and continuing ballroom construction.",
+          "evidence_segment_indices": [
+            84,
+            94,
+            117,
+            128,
+            164,
+            165,
+            203,
+            204
+          ],
+          "start_seconds": 161.692,
+          "end_seconds": 395.415
+        },
+        {
+          "point": "The arch proposal is described as a 250-foot structure near Arlington intended to mark the nation’s anniversary and serve military-related purposes.",
+          "evidence_segment_indices": [
+            85,
+            86,
+            87,
+            88,
+            89
+          ],
+          "start_seconds": 164.252,
+          "end_seconds": 177.852
+        },
+        {
+          "point": "The golf-course dispute includes allegations that officials cleared trees soon after notifying the court.",
+          "evidence_segment_indices": [
+            134,
+            136,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145
+          ],
+          "start_seconds": 263.294,
+          "end_seconds": 288.454
+        },
+        {
+          "point": "Supporters defend the projects as beneficial improvements and dispute the characterization of them as personal or unauthorized projects.",
+          "evidence_segment_indices": [
+            39,
+            44,
+            47,
+            48,
+            51,
+            52,
+            53,
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "start_seconds": 79.839,
+          "end_seconds": 158.412
+        },
+        {
+          "point": "The episode identifies congressional authorization and control over public funds as the broader unresolved question.",
+          "evidence_segment_indices": [
+            170,
+            171,
+            172,
+            182,
+            183,
+            184,
+            260,
+            261,
+            262,
+            263,
+            264
+          ],
+          "start_seconds": 328.414,
+          "end_seconds": 504.017
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "addb4015150149171df3442f88d7892fc034549906ca7fb8c74a630368c91f17",
+      "transcript_captured_at": "2026-12-14T20:03:13.569495Z",
+      "summary_generated_at": "2026-12-14T20:08:26.658162Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a creator-presented episode containing commentary, interviews, quoted statements, and reported court actions rather than primary documents.",
+        "Some captions contain transcription defects, speaker labels are inconsistent, and several statements are incomplete or ambiguous.",
+        "The episode’s legal and financial descriptions are source-only and require independent verification.",
+        "Future political and legal outcomes are presented as possibilities, not established results.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
@@ -4969,229 +5146,6 @@
         "Speaker attribution is occasionally unclear where clipped interview audio and commentary overlap.",
         "Dates, outcomes, casualty estimates, budget figures, and policy effects are presented as claims in the source and require independent verification.",
         "The source covers selected excerpts and commentary, not the complete interview or underlying records.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "PLIroV0WSdg",
-      "title": "Nick Fuentes Calls For Tucker’s Arrest | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=PLIroV0WSdg",
-      "published_at": "2026-12-10T23:50:11.000000Z",
-      "summary": "Kyle Kulinski argues that Nick Fuentes’s reported call to arrest Tucker Carlson and other commentators for speaking with representatives of governments involved in the war is an excessive position. Kulinski presents the disagreement as a conflict between national allegiance and the value of hearing opposing perspectives, saying interviews with Iranian officials can inform public opinion and potentially increase opposition to the war. He rejects describing the conflict as merely a “strategic mistake,” instead characterizing the war as illegal and immoral, while asserting that responsibility lies with Donald Trump and Benjamin Netanyahu. Kulinski also portrays Fuentes as inconsistently anti-war, alleging that he supports intervention closer to the United States. The discussion includes comparisons with interviews involving the Taliban and references to other online personalities whom Fuentes allegedly believes should be punished. Near the conclusion, Kulinski disputes the idea that Tucker retains broad support among Republican voters and says Fuentes’s proposed punishment for interviewing Iran’s foreign minister is unjustified. The transcript is commentary and contains unverified geopolitical claims and provocative language.",
-      "topics": [
-        "Nick Fuentes’s arrest proposal",
-        "Tucker Carlson’s Iran interview",
-        "War and intervention debate",
-        "Free speech and journalism",
-        "Political consistency"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Nick Fuentes called for Tucker Carlson and other commentators to be arrested or prosecuted for alleged collaboration with an enemy, including through interviews with Iranian officials.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            290,
-            291,
-            292,
-            293,
-            294,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367
-          ]
-        },
-        {
-          "claim": "The conflict began through an allegedly illegal attack by the United States and its allies, after Iran accepted strict nuclear-program restrictions.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            44,
-            45,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150
-          ]
-        },
-        {
-          "claim": "Fuentes allegedly supported a U.S. military operation in Venezuela involving bombing, deaths, abducting Nicolás Maduro, and taking Venezuelan resources.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216
-          ]
-        },
-        {
-          "claim": "The Republican base broadly dislikes Tucker Carlson and would place him near the bottom of a potential Republican presidential nomination field.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            356,
-            357
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski says hearing an Iranian government perspective does not require accepting its claims as true.",
-          "evidence_segment_indices": [
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84
-          ],
-          "start_seconds": 138.559,
-          "end_seconds": 168.479
-        },
-        {
-          "point": "He argues that interviewing officials from an adversary can undermine support for war and serve the public.",
-          "evidence_segment_indices": [
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130
-          ],
-          "start_seconds": 224.639,
-          "end_seconds": 259.678
-        },
-        {
-          "point": "Kulinski contrasts Fuentes’s anti-war rhetoric with what he describes as support for other interventionist actions.",
-          "evidence_segment_indices": [
-            197,
-            198,
-            199,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221
-          ],
-          "start_seconds": 383.759,
-          "end_seconds": 435.599
-        },
-        {
-          "point": "The episode ends with Kulinski calling Fuentes’s proposed punishment for Tucker a reach.",
-          "evidence_segment_indices": [
-            362,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368
-          ],
-          "start_seconds": 680.959,
-          "end_seconds": 695.919
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "6080e5eab9948d97258ff9605b0b2cdb9cb7db1465986e5f40168d9c6b62dc0b",
-      "transcript_captured_at": "2026-12-11T02:03:13.078129Z",
-      "summary_generated_at": "2026-12-11T02:08:28.089716Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The material is a commentary transcript containing competing assertions, not independently verified reporting.",
-        "Several captions contain profanity redactions, transcription errors, speaker-label ambiguity, and overlapping segments.",
-        "References to current wars, military actions, casualties, nuclear negotiations, and political popularity require external verification.",
-        "The transcript does not provide the full original context or recording of Fuentes’s remarks.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
