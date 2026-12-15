@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T17:31:06.806623Z",
+  "generated_at": "2026-12-15T18:00:12.405460Z",
   "reporting_window": {
-    "start": "2026-12-08T17:31:06.806623Z",
-    "end": "2026-12-15T17:31:06.806623Z",
+    "start": "2026-12-08T18:00:12.405460Z",
+    "end": "2026-12-15T18:00:12.405460Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T17:31:01.566898Z",
+      "last_successful_poll": "2026-12-15T18:00:09.968652Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T17:31:02.750364Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-15T18:00:10.309106Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T17:31:03.862684Z",
+      "last_successful_poll": "2026-12-15T18:00:10.705424Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T17:31:05.133197Z",
+      "last_successful_poll": "2026-12-15T18:00:11.365410Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T17:31:06.359764Z",
+      "last_successful_poll": "2026-12-15T18:00:12.015547Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "C9w3cQrd7rI",
+      "title": "🚨Congress Announces MAJOR Epstein Investigation to Target Trump and More—White House on NOTICE",
+      "published_at": "2026-12-15T17:45:15.000000Z",
+      "url": "https://www.youtube.com/watch?v=C9w3cQrd7rI",
+      "first_seen": "2026-12-15T18:00:10.309106Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "lkkJmUt91EM",
+      "title": "Donald Trump’s BBC lawsuit continues to backfire.",
+      "published_at": "2026-12-15T17:40:37.000000Z",
+      "url": "https://www.youtube.com/watch?v=lkkJmUt91EM",
+      "first_seen": "2026-12-15T18:00:10.309106Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
