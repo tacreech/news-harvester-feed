@@ -1,11 +1,222 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T02:42:00.275019Z",
+  "generated_at": "2026-12-15T16:12:00.350602Z",
   "reporting_window": {
-    "start": "2026-12-08T02:42:00.275019Z",
-    "end": "2026-12-15T02:42:00.275019Z"
+    "start": "2026-12-08T16:12:00.350602Z",
+    "end": "2026-12-15T16:12:00.350602Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "7P4Slqcuud4",
+      "title": "'REMOVE HIM' — Trump ATTACKS America’s Allies as Russia Celebrates, Congress is FURIOUS!!",
+      "url": "https://www.youtube.com/watch?v=7P4Slqcuud4",
+      "published_at": "2026-12-15T15:20:51.000000Z",
+      "summary": "Creator Aaron Parnas argues that a G20 dinner at Mar-a-Lago highlighted tensions over Donald Trump’s treatment of foreign leaders and approach to Russia. Parnas says Trump urged respect for Vladimir Putin while other leaders confronted him over Ukraine, and emphasizes Russian images of Sergey Lavrov speaking with senior American officials as evidence of Moscow’s favorable presentation of the summit. He also describes a proposed Brazil-Canada-Mexico grouping as a possible counterweight to U.S. influence, while noting that its details were not yet available. The episode then shifts to Parnas’s interview with David Miliband, who attributes rising conflict and displacement to cheaper warfare technology, weaker international institutions, and changing leadership by major powers. Miliband discusses the risks of prolonged conflict in Iran, Ukraine, Sudan, and elsewhere, arguing that humanitarian aid can reduce suffering but political action is needed to stop wars. He concludes that individuals can respond through manageable, concrete forms of support.",
+      "topics": [
+        "U.S.-Russia relations",
+        "G20 diplomacy",
+        "Americas regional alignment",
+        "Prolonged conflicts",
+        "Humanitarian response"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The G20 dinner occurred at Mar-a-Lago and leaders confronted Vladimir Putin over Russia’s war in Ukraine.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            34,
+            35,
+            62,
+            63,
+            64,
+            65,
+            66
+          ]
+        },
+        {
+          "claim": "Brazil, Canada, and Mexico were forming a trilateral group focused on trade and organized crime as a counterweight to Trump’s influence.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            127,
+            128,
+            129,
+            130,
+            134,
+            135
+          ]
+        },
+        {
+          "claim": "The International Rescue Committee report counted 65 armed conflicts in 35 countries and more than 120 million refugees or displaced people.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            160,
+            161,
+            162,
+            183,
+            184
+          ]
+        },
+        {
+          "claim": "European countries provide 99% of financial and military support for Ukraine, according to Miliband.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            396,
+            397,
+            406,
+            407,
+            408
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas presents Trump’s comments about unnamed leaders and his call for respect toward Putin as signs of diplomatic tension.",
+          "evidence_segment_indices": [
+            37,
+            38,
+            41,
+            42,
+            43,
+            51,
+            52,
+            53,
+            62,
+            63
+          ],
+          "start_seconds": 86.44,
+          "end_seconds": 145.572
+        },
+        {
+          "point": "Russian state media published images of Lavrov with Rubio, Musk, Witkoff, and Vance, which Parnas says Moscow can use to portray reduced isolation.",
+          "evidence_segment_indices": [
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            97,
+            100,
+            101,
+            102
+          ],
+          "start_seconds": 154.292,
+          "end_seconds": 227.892
+        },
+        {
+          "point": "Miliband describes forever wars as conflicts without a clear path to peace that become more complex and spread beyond their starting locations.",
+          "evidence_segment_indices": [
+            203,
+            204,
+            205,
+            207,
+            208,
+            209,
+            210,
+            211,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228
+          ],
+          "start_seconds": 442.035,
+          "end_seconds": 512.377
+        },
+        {
+          "point": "On Sudan, Miliband links humanitarian suffering to insufficient funding and argues that aid alone cannot end the fighting.",
+          "evidence_segment_indices": [
+            508,
+            509,
+            510,
+            511,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            553,
+            554,
+            555,
+            556,
+            557,
+            558
+          ],
+          "start_seconds": 1114.303,
+          "end_seconds": 1226.205
+        },
+        {
+          "point": "The interview closes with Miliband urging audiences to address global crises through specific, practical actions rather than feeling overwhelmed.",
+          "evidence_segment_indices": [
+            626,
+            627,
+            628,
+            629,
+            630,
+            631,
+            632,
+            639,
+            640,
+            641,
+            642,
+            643,
+            644,
+            645,
+            653,
+            654,
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661
+          ],
+          "start_seconds": 1361.646,
+          "end_seconds": 1448.066
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "76c5402a6c96c7dc5b9b80aeac386bc342dacb2fadd88f15f58159deaeb54f14",
+      "transcript_captured_at": "2026-12-15T16:03:10.506306Z",
+      "summary_generated_at": "2026-12-15T16:08:26.655930Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript; cited statistics, events, and institutional claims are not independently verified.",
+        "The transcript contains overlapping captions, false starts, truncated phrases, and apparent transcription defects.",
+        "The proposed trilateral group is described as expected to be announced, with full details not yet released in the source.",
+        "The interview segment contains many attributed judgments and reported claims whose supporting documents are not included.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4850,219 +5061,6 @@
         "Several major cyberattack claims are attributed to officials, investigators, or unnamed sources rather than established independently in the episode.",
         "Automatic captions contain overlap, interruptions, and wording defects that may obscure some details.",
         "The copyright-office account includes a self-correction about the timing of a prior librarian dismissal, so chronology should be checked.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "xljWBA_WaPE",
-      "title": "Trump is SPIRALING After Obama and Talarico Provide a NEW Vision for America",
-      "url": "https://www.youtube.com/watch?v=xljWBA_WaPE",
-      "published_at": "2026-12-12T00:51:01.000000Z",
-      "summary": "The creator frames Obama and James Tallarico as presenting a hopeful alternative to the current direction of the United States, which he says contrasts sharply with President Trump’s approach. The episode highlights Obama’s discussion of demographic change in the Senate and his argument that expanding representation can make trust and bridge-building more difficult while remaining essential to democracy. Obama’s broader message, as presented here, is that declining social cohesion threatens political fairness, economic inclusion, climate action, and democratic stability, whose underlying ingredient he identifies as trust. Tallarico argues that public frustration can justify dismantling outdated systems, citing housing and healthcare barriers, while also emphasizing religious freedom, pluralism, relationships, and moral language. He describes democracy as a relational and spiritual practice rather than only a system of laws or elections. The episode also presents Tallarico’s account of collaborating with a self-described MAGA Republican sheriff on a border-security and immigration plan. The recording is a commentary video built around selected clips, so its framing and claims are source-dependent.",
-      "topics": [
-        "Democratic trust",
-        "Social cohesion",
-        "Pluralism and faith",
-        "Bipartisan policy",
-        "Immigration reform"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Obama was the only African American senator in 2005 and there were two Latino senators at that time.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            39,
-            40,
-            41,
-            42,
-            43,
-            44
-          ]
-        },
-        {
-          "claim": "Tallarico developed and publicly presented a bipartisan border-security and immigration plan with Sheriff Thaddeus Cleveland, who endorsed it.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            252,
-            253,
-            254,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator says Obama and Tallarico offer a vision centered on hope, social cohesion, and trust.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            21
-          ],
-          "start_seconds": 0.159,
-          "end_seconds": 43.779
-        },
-        {
-          "point": "Obama links declining social cohesion to difficulties pursuing fairness, inclusion, climate action, and cooperation across differences.",
-          "evidence_segment_indices": [
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91
-          ],
-          "start_seconds": 158.932,
-          "end_seconds": 222.592
-        },
-        {
-          "point": "Tallarico advocates reforming broken systems while preserving pluralism and separating church from state.",
-          "evidence_segment_indices": [
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162
-          ],
-          "start_seconds": 362.894,
-          "end_seconds": 425.895
-        },
-        {
-          "point": "Tallarico presents relationships, trust, service, and nonviolence as central to democratic life.",
-          "evidence_segment_indices": [
-            184,
-            185,
-            186,
-            187,
-            189,
-            190,
-            191,
-            192,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            209,
-            210,
-            212,
-            213,
-            214,
-            215,
-            216,
-            219,
-            220,
-            221
-          ],
-          "start_seconds": 477.575,
-          "end_seconds": 560.337
-        },
-        {
-          "point": "The creator closes by endorsing the featured leaders and asking viewers to support the channel.",
-          "evidence_segment_indices": [
-            305,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311,
-            312,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318
-          ],
-          "start_seconds": 741.719,
-          "end_seconds": 772.359
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "dbda4586b1c8d946675caefd045c872252dcf7b44063e04cf8386e74763b41b3",
-      "transcript_captured_at": "2026-12-12T02:33:22.322608Z",
-      "summary_generated_at": "2026-12-12T02:38:48.022978Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and the creator’s selected framing of event clips.",
-        "Several captions contain apparent transcription errors, including names and phrasing.",
-        "The source does not independently document the event, quoted historical details, or the reported policy endorsement.",
-        "Some speaker attributions are ambiguous because the transcript uses overlapping and incomplete captions.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
