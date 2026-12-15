@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T20:30:11.177393Z",
+  "generated_at": "2026-12-15T21:08:03.613239Z",
   "reporting_window": {
-    "start": "2026-12-08T20:30:11.177393Z",
-    "end": "2026-12-15T20:30:11.177393Z",
+    "start": "2026-12-08T21:08:03.613239Z",
+    "end": "2026-12-15T21:08:03.613239Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -12,8 +12,8 @@
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
+      "health": "feed_unavailable",
+      "discovery_status": "feed_unavailable",
       "last_successful_poll": "2026-12-15T20:30:08.523446Z",
       "warnings": []
     },
@@ -21,8 +21,8 @@
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
+      "health": "feed_unavailable",
+      "discovery_status": "feed_unavailable",
       "last_successful_poll": "2026-12-15T20:30:09.004075Z",
       "warnings": []
     },
@@ -30,8 +30,8 @@
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
+      "health": "feed_unavailable",
+      "discovery_status": "feed_unavailable",
       "last_successful_poll": "2026-12-15T20:30:09.413654Z",
       "warnings": []
     },
@@ -39,8 +39,8 @@
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
+      "health": "feed_unavailable",
+      "discovery_status": "feed_unavailable",
       "last_successful_poll": "2026-12-15T20:30:10.082458Z",
       "warnings": []
     },
@@ -48,8 +48,8 @@
       "creator": "House of El – AI",
       "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
+      "health": "feed_unavailable",
+      "discovery_status": "feed_unavailable",
       "last_successful_poll": "2026-12-15T20:30:10.807764Z",
       "warnings": []
     }
@@ -3419,50 +3419,6 @@
         "transcript_completed": true,
         "previously_published": true,
         "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "O7sTRAX-6Kw",
-      "title": "Nick Fuentes F*cked Around & Found Out | The Kyle Kulinski Show",
-      "published_at": "2026-12-08T21:00:08.000000Z",
-      "url": "https://www.youtube.com/watch?v=O7sTRAX-6Kw",
-      "first_seen": "2026-12-08T21:30:20.029394Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "jtt5WtZkHVU",
-      "title": "Lawmakers set to remove Section 219, which would deepen ties between U.S. and Israeli defense firms.",
-      "published_at": "2026-12-08T20:36:45.000000Z",
-      "url": "https://www.youtube.com/watch?v=jtt5WtZkHVU",
-      "first_seen": "2026-12-08T21:00:20.108083Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
       }
     }
   ]
