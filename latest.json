@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T00:30:15.120671Z",
+  "generated_at": "2026-12-15T01:00:15.015717Z",
   "reporting_window": {
-    "start": "2026-12-08T00:30:15.120671Z",
-    "end": "2026-12-15T00:30:15.120671Z",
+    "start": "2026-12-08T01:00:15.015717Z",
+    "end": "2026-12-15T01:00:15.015717Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-15T00:30:12.424702Z",
+      "last_successful_poll": "2026-12-15T01:00:12.250469Z",
       "warnings": []
     },
     {
@@ -23,16 +23,16 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-15T00:30:13.062179Z",
+      "last_successful_poll": "2026-12-15T01:00:12.994901Z",
       "warnings": []
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-15T00:30:13.677597Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-15T01:00:13.492662Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T00:30:14.390190Z",
+      "last_successful_poll": "2026-12-15T01:00:13.948085Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-15T00:30:14.790210Z",
+      "last_successful_poll": "2026-12-15T01:00:14.668523Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "_W05X-fXidY",
+      "title": "A student journalist for The Eagle uncovered this horrific story at American University.",
+      "published_at": "2026-12-15T00:39:27.000000Z",
+      "url": "https://www.youtube.com/watch?v=_W05X-fXidY",
+      "first_seen": "2026-12-15T01:00:12.994901Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "2H4HFOkmtzw",
+      "title": "Bill Maher BEGS For Trump’s Forgiveness & LOSES HIS SH*T!! | The Kyle Kulinski Show",
+      "published_at": "2026-12-15T00:30:20.000000Z",
+      "url": "https://www.youtube.com/watch?v=2H4HFOkmtzw",
+      "first_seen": "2026-12-15T01:00:12.250469Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -131,16 +175,16 @@
       "first_seen": "2026-12-15T00:00:12.151995Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -175,16 +219,16 @@
       "first_seen": "2026-12-14T23:00:12.399038Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -1592,7 +1636,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -1614,7 +1658,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -3441,50 +3485,6 @@
         "transcript_completed": false,
         "previously_published": false,
         "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "hvBdsTam_nE",
-      "title": "Democrats’ Make-A-Wish Leader Can Finally Rest After Destroying the Country",
-      "published_at": "2026-12-08T00:40:46.000000Z",
-      "url": "https://www.youtube.com/watch?v=hvBdsTam_nE",
-      "first_seen": "2026-12-08T01:00:08.001934Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "DqXiaH0p1-Y",
-      "title": "HE WANTS TO RELEASE A SNUFF FILM | The Kyle Kulinski Show",
-      "published_at": "2026-12-08T00:30:23.000000Z",
-      "url": "https://www.youtube.com/watch?v=DqXiaH0p1-Y",
-      "first_seen": "2026-12-08T01:00:07.226474Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
       }
     }
   ]
