@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:00:23.348642Z",
+  "generated_at": "2026-12-16T17:30:36.156091Z",
   "reporting_window": {
-    "start": "2026-12-09T17:00:23.348642Z",
-    "end": "2026-12-16T17:00:23.348642Z",
+    "start": "2026-12-09T17:30:36.156091Z",
+    "end": "2026-12-16T17:30:36.156091Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-16T17:00:19.481470Z",
+      "last_successful_poll": "2026-12-16T17:30:32.690883Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-16T17:00:20.722708Z",
+      "last_successful_poll": "2026-12-16T17:30:33.841891Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-16T17:00:21.239015Z",
+      "last_successful_poll": "2026-12-16T17:30:34.052673Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-16T17:00:21.653211Z",
+      "last_successful_poll": "2026-12-16T17:30:34.470516Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-16T17:00:22.949139Z",
+      "last_successful_poll": "2026-12-16T17:30:35.738190Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "S4NaP9mS7pc",
+      "title": "Breaking: Major cyberattack hits DOJ.",
+      "published_at": "2026-12-16T17:22:57.000000Z",
+      "url": "https://www.youtube.com/watch?v=S4NaP9mS7pc",
+      "first_seen": "2026-12-16T17:30:33.841891Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "aEyjjD4qrEM",
+      "title": "Sam Altman, the leader of OpenAI, has proposed a new form of universal basic income",
+      "published_at": "2026-12-16T17:21:58.000000Z",
+      "url": "https://www.youtube.com/watch?v=aEyjjD4qrEM",
+      "first_seen": "2026-12-16T17:30:33.841891Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -111,9 +155,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -131,14 +175,14 @@
       "first_seen": "2026-12-16T15:30:20.015824Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "pending",
         "summary_failure": null,
-        "transcript_completed": false,
+        "transcript_completed": true,
         "previously_published": false,
         "summary_export": "not_exported"
       }
