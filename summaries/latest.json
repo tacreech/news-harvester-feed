@@ -1,11 +1,182 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:57:32.075146Z",
+  "generated_at": "2026-12-16T20:12:01.182194Z",
   "reporting_window": {
-    "start": "2026-12-09T17:57:32.075146Z",
-    "end": "2026-12-16T17:57:32.075146Z"
+    "start": "2026-12-09T20:12:01.182194Z",
+    "end": "2026-12-16T20:12:01.182194Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "eNTQrEqR-0w",
+      "title": "‘FIVE ALARM FIRE’ — AI Cyber Attacks OVERWHELM Government, Canada Urges to PREPARE—Trump ABSENT!",
+      "url": "https://www.youtube.com/watch?v=eNTQrEqR-0w",
+      "published_at": "2026-12-16T18:19:03.000000Z",
+      "summary": "Aaron Parnas presents AI-related cybersecurity as an urgent threat, opening with his characterization of a “five alarm fire.” He says the Justice Department was targeted through a Microsoft software vulnerability and links that report to broader alleged attacks on government systems. The episode also discusses Canadian preparedness messaging: a government speaker describes possible short-term critical-infrastructure disruptions and urges vigilance and resilience, while acknowledging gaps in safety measures, transparency, and reporting. Parnas then reviews House Democrats’ proposed AI Bill of Rights, including safety controls, privacy, worker and child protections, human oversight, and community input on data centers. In an interview, Congresswoman Sarah McBride argues that AI requires urgent regulation, liability standards, and safeguards against unchecked development, while describing planned Democratic priorities such as childcare support and incremental progress toward Medicare for All. The discussion includes strong predictions and allegations about AI’s risks, political influence, and corporate incentives; the transcript itself does not independently establish those claims.",
+      "topics": [
+        "AI cybersecurity",
+        "Critical infrastructure preparedness",
+        "AI regulation",
+        "Democratic policy priorities"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Justice Department and more than 80 federal agencies were targeted in AI-related cyberattacks, including an attack exploiting a Microsoft vulnerability.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            4,
+            6,
+            8,
+            38,
+            40,
+            41,
+            42,
+            47,
+            51,
+            54,
+            276,
+            279
+          ]
+        },
+        {
+          "claim": "The reported Justice Department incident involved access to an emergency communications system containing law-enforcement phone numbers and text communications.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "claim": "Canada warned residents to prepare for possible short-term disruptions to critical infrastructure associated with cyberattacks.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            56,
+            57,
+            60,
+            67,
+            71,
+            74,
+            78,
+            83,
+            284
+          ]
+        },
+        {
+          "claim": "AI has increased the frequency and potential severity of cyberattacks.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            110,
+            112,
+            113,
+            114,
+            115
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames reported government cyber incidents as an escalating AI-security emergency.",
+          "evidence_segment_indices": [
+            0,
+            4,
+            9,
+            10,
+            13,
+            14
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 35.0
+        },
+        {
+          "point": "A Canadian government speaker emphasizes preparedness, resilience, and improved coordination and reporting across critical infrastructure.",
+          "evidence_segment_indices": [
+            64,
+            73,
+            74,
+            78,
+            89,
+            93,
+            96,
+            98
+          ],
+          "start_seconds": 130.252,
+          "end_seconds": 223.672
+        },
+        {
+          "point": "The proposed AI Bill of Rights covers safety, civil rights, privacy, children, jobs, education, healthcare, and data-center impacts.",
+          "evidence_segment_indices": [
+            136,
+            139,
+            140,
+            142,
+            144,
+            146,
+            147,
+            148,
+            149,
+            155,
+            161
+          ],
+          "start_seconds": 294.194,
+          "end_seconds": 350.014
+        },
+        {
+          "point": "McBride advocates urgent AI regulation, liability rules, human involvement, and limits on recursive self-improvement.",
+          "evidence_segment_indices": [
+            289,
+            291,
+            323,
+            328,
+            330,
+            334,
+            337,
+            339,
+            344,
+            349
+          ],
+          "start_seconds": 616.418,
+          "end_seconds": 760.679
+        },
+        {
+          "point": "The interview also presents Democratic proposals on childcare affordability and a first step toward Medicare for All.",
+          "evidence_segment_indices": [
+            227,
+            229,
+            245,
+            246,
+            475,
+            478,
+            497,
+            503,
+            508,
+            565,
+            567
+          ],
+          "start_seconds": 474.755,
+          "end_seconds": 1251.225
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "a8ce0d3e420e840bb8eb95a503c47f404414b2d662fe2b3e27c62a5e370fcd8f",
+      "transcript_captured_at": "2026-12-16T20:03:09.265601Z",
+      "summary_generated_at": "2026-12-16T20:08:25.515463Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not verify the reported incidents, policy status, or quoted statements.",
+        "Several captions contain transcription defects, interruptions, and unclear terms, including references to specific Canadian safety frameworks.",
+        "The transcript mixes reported events, interview opinions, predictions, political allegations, promotional material, and commentary; boundaries are not always explicit.",
+        "The source provides no supporting documents or detailed incident methodology, so the scale and attribution of alleged attacks remain uncertain.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4789,268 +4960,6 @@
         "Some names, titles, locations, dates, and numerical casualty figures may be mistranscribed or reflect speakers’ unverified statements.",
         "The overview covers only the supplied video transcript and does not independently establish the creator’s broader geopolitical conclusions.",
         "An extended product advertisement interrupts the political discussion and is excluded from the substantive overview.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "vpHBl4Leq3U",
-      "title": "Israel IN FULL COLLAPSE As Civil War ERUPTS!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=vpHBl4Leq3U",
-      "published_at": "2026-12-14T21:50:09.000000Z",
-      "summary": "Kyle Kulinski argues that Israel’s new government represents continuity rather than a meaningful break with Netanyahu, particularly regarding Gaza, the West Bank, and regional warfare. He cites reports alleging Palestinian deaths during the new prime minister’s first days and describes violent protests, property damage, anti-Arab chants, and threats by Netanyahu and Ben Gvir against the incoming administration. Kulinski questions whether Netanyahu’s supporters are attempting to reverse the election, foment civil conflict, or retain power. He also contrasts Yair Lapid’s stated opposition to starvation and extremist rhetoric with claims about Defense Minister Avigdor Lieberman’s previous support for restricting aid and describing Gaza’s population as lacking innocents. The episode further discusses a planned meeting between the new prime minister and Trump, and a website purportedly documenting Palestinian casualties. Kulinski concludes that changing leaders may alter public relations without changing underlying policies, and calls for continued pressure, sanctions, and accountability. The supplied transcript contains no independently verifiable corroboration for these reports.",
-      "topics": [
-        "Israeli government transition",
-        "Protests and internal unrest",
-        "Gaza casualties and humanitarian conditions",
-        "Coalition politics",
-        "U.S.-Israel relations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Reports cited in the episode allege that Israeli strikes killed Palestinians, including a child, during the new prime minister’s first full day, with later casualty totals of 15 or 16 Palestinians and at least 24 wounded.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            25,
-            26,
-            27,
-            28,
-            141,
-            142,
-            143,
-            144,
-            145,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272
-          ]
-        },
-        {
-          "claim": "The episode attributes violent protests in Tel Aviv to Netanyahu and Ben Gvir supporters, including attacks on vehicles and people perceived as Palestinian, fires, property damage, and anti-Arab threats.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            151,
-            152,
-            153,
-            158,
-            159,
-            160,
-            161,
-            162
-          ]
-        },
-        {
-          "claim": "The episode says Netanyahu threatened to continue the struggle and that Ben Gvir called for civil war or paralysis amid demonstrations.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            195,
-            196,
-            197,
-            198,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213
-          ]
-        },
-        {
-          "claim": "The episode attributes to Avigdor Lieberman opposition to allowing aid into Gaza, support for blocking aid trucks, and a statement that there are no innocents in Gaza.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391
-          ]
-        },
-        {
-          "claim": "The episode says the new prime minister is expected to travel to Mar-a-Lago to meet Trump and that a website documents Palestinian deaths and injuries since the leadership change.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            264,
-            265,
-            266,
-            267,
-            268,
-            272,
-            273,
-            274,
-            275,
-            276
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents the leadership change as continuity in military and territorial policy, rather than a substantive shift.",
-          "evidence_segment_indices": [
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            21,
-            22,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115
-          ],
-          "start_seconds": 25.399,
-          "end_seconds": 308.474
-        },
-        {
-          "point": "The episode centers on alleged post-election unrest, including riots, police water-cannon use, and threats against the incoming government.",
-          "evidence_segment_indices": [
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            195,
-            196,
-            197,
-            198
-          ],
-          "start_seconds": 157.112,
-          "end_seconds": 482.875
-        },
-        {
-          "point": "Kulinski contrasts Lapid’s humanitarian language with allegations concerning Lieberman’s approach to aid and civilian suffering in Gaza.",
-          "evidence_segment_indices": [
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            384,
-            385,
-            386
-          ],
-          "start_seconds": 745.899,
-          "end_seconds": 828.419
-        },
-        {
-          "point": "The conclusion calls for sanctions, boycotts, embargoes, and prosecutions rather than a return to normal relations after Netanyahu’s departure.",
-          "evidence_segment_indices": [
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            296
-          ],
-          "start_seconds": 637.378,
-          "end_seconds": 665.958
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "2de9a6c205952bb7a21a5d7d7c2de3bdd0616d9549e6059ef14fed9103149591",
-      "transcript_captured_at": "2026-12-14T22:33:15.369121Z",
-      "summary_generated_at": "2026-12-14T22:38:50.658452Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a single commentary source and does not independently establish the reported events, casualty figures, quotations, or political developments.",
-        "Several claims are presented through second-hand references to news outlets, social-media posts, community notes, or an alleged tracking website whose underlying evidence is not included.",
-        "Some captions are garbled or incomplete, including names, quotations, and descriptions of political roles.",
-        "The source uses highly charged characterizations and broad conclusions that should be treated as the creator’s opinions rather than verified findings.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
