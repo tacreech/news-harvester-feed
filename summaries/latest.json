@@ -1,11 +1,767 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:54:58.390792Z",
+  "generated_at": "2026-12-16T17:57:32.075146Z",
   "reporting_window": {
-    "start": "2026-12-09T17:54:58.390792Z",
-    "end": "2026-12-16T17:54:58.390792Z"
+    "start": "2026-12-09T17:57:32.075146Z",
+    "end": "2026-12-16T17:57:32.075146Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Nn0inpf2Qgc",
+      "title": "'MASS EXODUS BEGINS' -- Troops LEAVE Military Over Iran War as REALITY Sets in for Trump",
+      "url": "https://www.youtube.com/watch?v=Nn0inpf2Qgc",
+      "published_at": "2026-12-16T15:00:53.000000Z",
+      "summary": "Aaron Parnas says the episode centers on mounting opposition to the Iran war, beginning with his report that Air Force Second Lieutenant Alejandro Munoz became the first known U.S. service member discharged as a conscientious objector over the conflict. Parnas attributes Munoz’s decision to an alleged U.S. strike on an Iranian elementary school and describes organizations reporting more than 250 formal conscientious-objector applications, while noting that approval requires opposition to war generally. He also reports renewed Iranian threats against U.S. naval forces and says the war has outlasted Donald Trump’s earlier prediction. Other segments examine Trump’s pending action on an Epstein-files transparency bill, including possible veto procedures; a lawsuit by four state attorneys general seeking limits and safety requirements for frontier AI development; and warnings about potential AI-enabled cyberattacks. The episode concludes with brief claims about Nvidia CEO Jensen Huang, the company’s struggling stock, and upcoming congressional questioning of Commerce Secretary Howard Lutnick.",
+      "topics": [
+        "Iran war and conscientious objection",
+        "Epstein-files transparency bill",
+        "State AI regulation lawsuit",
+        "AI cyberattack warnings",
+        "Nvidia and congressional oversight"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Parnas reports that Alejandro Munoz was the first known U.S. service member discharged as a conscientious objector over the Iran war.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "claim": "Parnas reports that an alleged U.S. strike on an Iranian elementary school killed about 120 children and that a U.N. mission found grounds to believe U.S. forces committed a war crime.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "claim": "Parnas says two organizations know of more than 250 formal conscientious-objector applications and hundreds of additional inquiries.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "claim": "Parnas reports that four state attorneys general sued major AI companies seeking to halt new-model training until safety conditions are demonstrated.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Munoz says his view of service changed after the reported school strike and plans to attend law school.",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            46,
+            52,
+            53,
+            54,
+            55
+          ],
+          "start_seconds": 70.86,
+          "end_seconds": 115.58
+        },
+        {
+          "point": "The episode describes conscientious-objector approval as a lengthy process requiring opposition to war generally, not only one conflict.",
+          "evidence_segment_indices": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74
+          ],
+          "start_seconds": 134.492,
+          "end_seconds": 155.452
+        },
+        {
+          "point": "Parnas explains that the Epstein-files bill could become law without a veto, though adjournment could create a pocket-veto issue.",
+          "evidence_segment_indices": [
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            143,
+            144,
+            145,
+            146
+          ],
+          "start_seconds": 211.932,
+          "end_seconds": 304.734
+        },
+        {
+          "point": "The AI segment includes reported requests for safety monitors and incident disclosures, plus warnings about possible AI-driven cyberattacks.",
+          "evidence_segment_indices": [
+            171,
+            172,
+            173,
+            174,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189
+          ],
+          "start_seconds": 348.494,
+          "end_seconds": 451.015
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "f1ecaa9d3b393e2749358f011baefa2eaf4087a22274ceae15c20fa75754ae4d",
+      "transcript_captured_at": "2026-12-16T17:33:10.221775Z",
+      "summary_generated_at": "2026-12-16T17:57:31.824500Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently verify its reports.",
+        "Several captions contain apparent transcription defects, including repeated words and abrupt segment gaps.",
+        "The source presents allegations, predictions, and attributed statements without consistently providing opposing responses or supporting documents.",
+        "The transcript’s brief closing claims about Nvidia and other upcoming events receive limited detail.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "xx2g8bRZ9OI",
+      "title": "Why Democrats Like Jon Ossoff Are NOT Going to Save Us",
+      "url": "https://www.youtube.com/watch?v=xx2g8bRZ9OI",
+      "published_at": "2026-12-16T14:59:47.000000Z",
+      "summary": "The creator argues that Democratic voters should not treat John Ossoff’s charisma or apparent popularity as evidence that he would advance a sufficiently progressive agenda. The episode opens by highlighting Ossoff’s stated opposition to Medicare for All, the Green New Deal, expanding the Supreme Court, abolishing ICE, and defunding police, while noting his support for DC and Puerto Rican statehood. It then presents additional alleged voting and sponsorship records involving surveillance, ICE funding, Israel-related measures, Medicaid, a crypto bill, and missed votes. The creator connects these positions to a broader criticism of incrementalist or neoliberal Democratic politics, arguing that disappointing administrations could intensify economic frustration and strengthen future right-wing or fascist movements. The episode urges viewers to evaluate candidates’ records rather than personality, endorsements, or qualified progressive language. It advocates policies including Medicare for All, abolishing ICE, weapons restrictions on Israel, and a more expansive economic agenda, while acknowledging that no candidate is perfect.",
+      "topics": [
+        "John Ossoff’s policy positions",
+        "Democratic primary candidate vetting",
+        "Neoliberalism and fascism",
+        "Progressive policy priorities"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode alleges that Ossoff supported warrantless surveillance in 2024 and voted for measures involving ICE, Israel-related funding, Medicaid restrictions, and cryptocurrency.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            61,
+            62,
+            63,
+            64,
+            66,
+            67,
+            74,
+            75
+          ]
+        },
+        {
+          "claim": "The episode alleges that Ossoff missed multiple votes and underperformed Hillary Clinton in an earlier congressional campaign.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            76,
+            77,
+            78,
+            79,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            95,
+            96,
+            97
+          ]
+        },
+        {
+          "claim": "The episode predicts that another disappointing Democratic administration could increase support for a future right-wing or fascist candidate.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames Ossoff’s stated positions on major progressive issues as disqualifying for a 2028 Democratic nomination.",
+          "evidence_segment_indices": [
+            15,
+            16,
+            17,
+            18,
+            40,
+            41,
+            42,
+            43
+          ],
+          "start_seconds": 21.98,
+          "end_seconds": 78.3
+        },
+        {
+          "point": "The episode’s central argument is that voters should inspect records and policy details rather than rely on charisma, popularity, or progressive-sounding language.",
+          "evidence_segment_indices": [
+            118,
+            119,
+            120,
+            177,
+            178,
+            179,
+            180,
+            181,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            219,
+            220,
+            221,
+            225
+          ],
+          "start_seconds": 272.494,
+          "end_seconds": 479.495
+        },
+        {
+          "point": "The creator calls for a bold agenda centered on healthcare expansion, immigration changes, restrictions on weapons transfers, and measures addressing material hardship.",
+          "evidence_segment_indices": [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168
+          ],
+          "start_seconds": 347.094,
+          "end_seconds": 374.815
+        },
+        {
+          "point": "The episode encourages Democratic primary voters, particularly young people, to participate and vet every candidate carefully.",
+          "evidence_segment_indices": [
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324
+          ],
+          "start_seconds": 524.257,
+          "end_seconds": 671.698
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "cc08ddb28bd2399483c3eec648f26d126a655f65ce787059edf98707bbfe36b6",
+      "transcript_captured_at": "2026-12-16T17:03:10.609071Z",
+      "summary_generated_at": "2026-12-16T17:55:30.440386Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "This overview reflects the creator’s commentary and embedded claims; the cited voting, legislative, polling, and historical assertions are not independently verified here.",
+        "The transcript contains overlapping captions, profanity redactions, and occasional transcription defects.",
+        "The source provides limited context for the dates, names, legislation, and comparisons referenced in the episode.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "j0wsyWDlK9k",
+      "title": "Trump’s Night Gets WORSE as Summit FLOPS and Journalists Cause Him to Have COMPLETE MELTDOWN",
+      "url": "https://www.youtube.com/watch?v=j0wsyWDlK9k",
+      "published_at": "2026-12-16T01:49:58.000000Z",
+      "summary": "Aaron Parnas presents the evening as a setback for Donald Trump, arguing that a G20 summit was unsuccessful and that Trump reacted angrily to reporters’ questions. The episode centers on an exchange with CNN’s Kaitlan Collins, who asks about corruption, Trump-linked properties used for summit events, and potential financial benefits. Trump rejects allegations of personal corruption, defends his record, and redirects attention toward alleged theft and corruption in several states and public programs. He also claims that recovering misused funds could eliminate the federal deficit, while discussing Iran, affordability, and the press. Parnas interprets Trump’s repeated attacks on Collins as an effort to avoid uncomfortable subjects and argues that the summit produced little for the United States. He further claims that Brazil, Canada, and Mexico formed a separate initiative he characterizes as anti-American. The episode is commentary built around a partial transcript and does not independently establish the financial, political, or diplomatic claims it discusses.",
+      "topics": [
+        "Trump press conference",
+        "G20 summit",
+        "Corruption allegations",
+        "Media criticism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The G20 summit was unsuccessful and produced little for the United States.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            1,
+            191,
+            192,
+            212,
+            213,
+            214
+          ]
+        },
+        {
+          "claim": "Trump-linked summit venues created personal financial benefits or enrichment.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            202,
+            203,
+            204
+          ]
+        },
+        {
+          "claim": "Large-scale corruption or theft occurred in named states and public programs at the amounts described.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            81,
+            82,
+            113,
+            114,
+            115,
+            118,
+            121,
+            122,
+            182
+          ]
+        },
+        {
+          "claim": "Brazil, Canada, and Mexico formed an anti-United States initiative during the summit.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            215,
+            216,
+            217,
+            218,
+            219
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames Trump’s evening and summit as politically damaging.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "start_seconds": 0.079,
+          "end_seconds": 21.44
+        },
+        {
+          "point": "Collins questions Trump about corruption and summit-related financial interests.",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            45,
+            50,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67
+          ],
+          "start_seconds": 54.259,
+          "end_seconds": 135.112
+        },
+        {
+          "point": "Trump denies personal corruption and attacks Collins and CNN while emphasizing alleged corruption elsewhere.",
+          "evidence_segment_indices": [
+            43,
+            44,
+            49,
+            54,
+            55,
+            56,
+            70,
+            71,
+            72,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90
+          ],
+          "start_seconds": 85.549,
+          "end_seconds": 190.612
+        },
+        {
+          "point": "The discussion expands to Iran, affordability, Medicare, Medicaid, and the federal deficit.",
+          "evidence_segment_indices": [
+            96,
+            97,
+            102,
+            103,
+            104,
+            105,
+            108,
+            109,
+            110,
+            111,
+            134,
+            135,
+            136,
+            140,
+            141,
+            142,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187
+          ],
+          "start_seconds": 198.332,
+          "end_seconds": 404.655
+        },
+        {
+          "point": "Parnas concludes that the summit lacked results and that allied countries pursued a separate initiative.",
+          "evidence_segment_indices": [
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220
+          ],
+          "start_seconds": 449.375,
+          "end_seconds": 476.655
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "0cef6487adc226a0a0b1ff16c8f29d3764778b90be5899cc4facbf48b5942068",
+      "transcript_captured_at": "2026-12-16T03:33:10.986189Z",
+      "summary_generated_at": "2026-12-16T17:57:10.415509Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a creator’s commentary and transcript excerpt, not an independent account.",
+        "Automatic captions contain interruptions, repetitions, truncations, and ambiguous wording.",
+        "Financial figures, corruption allegations, summit outcomes, and diplomatic interpretations require independent verification.",
+        "The excerpt provides limited context for the summit, the cited investigations, and the participants’ broader statements.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "-hQ6VSs7Cns",
+      "title": "‘PATHETIC’: CNN Data Guru MOCKS TRUMP For Not Understanding Numbers | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=-hQ6VSs7Cns",
+      "published_at": "2026-12-16T01:35:37.000000Z",
+      "summary": "Kyle Kulinski argues that Democrats’ reported 260–175 House advantage and 45-seat gain represent a larger midterm reversal than the 2010 Tea Party wave. He contrasts the cited 85-seat Democratic lead and 14.1-point margin with Republicans’ 49-seat lead and roughly six-point margin in 2010, presenting the comparison as evidence of a major rebuke to MAGA. The episode also features Harry Enten criticizing Trump’s celebration of two Republican runoff victories in Louisiana, while discussing reported Democratic overperformance relative to the 2024 baseline in both districts. Kulinski and Enten interpret those results, along with a reported decline in Trump’s approval rating from 22 to 24 points underwater, as signs of continued Republican weakness. Kulinski further speculates that 2028 could produce another large Democratic victory and calls the movement’s alleged failure historically significant. The material consists of commentary and embedded quotations; the underlying election, polling, historical, and comparative claims are not independently verified here.",
+      "topics": [
+        "Midterm election results",
+        "House seat balance",
+        "Louisiana runoff elections",
+        "Trump approval ratings",
+        "MAGA political outlook"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The final House results were 260 Democratic seats and 175 Republican seats, with Democrats gaining 45 seats and Republicans losing 45.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "claim": "Democrats won the cited race by 14.1 percentage points, compared with roughly six points for Republicans in 2010.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "claim": "Democrats outperformed the 2024 baseline by 18 points in Louisiana’s 5th district and 17 points in the 6th.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "claim": "Trump’s approval rating was reported as 24 points underwater after previously being 22 points underwater, matching the cited historical comparisons.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            125,
+            126,
+            127,
+            128,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames the reported House outcome as a Democratic landslide and a major setback for MAGA.",
+          "evidence_segment_indices": [
+            10,
+            11,
+            12,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "start_seconds": 26.799,
+          "end_seconds": 101.86
+        },
+        {
+          "point": "Harry Enten criticizes Trump’s description of two Louisiana Republican victories as landslides.",
+          "evidence_segment_indices": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            72,
+            73,
+            74
+          ],
+          "start_seconds": 119.692,
+          "end_seconds": 178.012
+        },
+        {
+          "point": "The discussion links Louisiana Democratic overperformance to the broader political environment after the midterms.",
+          "evidence_segment_indices": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "start_seconds": 157.732,
+          "end_seconds": 195.252
+        },
+        {
+          "point": "Kulinski predicts that 2028 may become another overwhelming Democratic victory, while acknowledging this as his assessment.",
+          "evidence_segment_indices": [
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159
+          ],
+          "start_seconds": 339.534,
+          "end_seconds": 360.414
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "50bbab1e0480259df7568939b63694f0b6daa22ef9a8f738ee62700a7f2cc0ee",
+      "transcript_captured_at": "2026-12-16T03:04:27.720650Z",
+      "summary_generated_at": "2026-12-16T17:56:38.697930Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied transcript and does not verify election, polling, or historical comparisons.",
+        "Several captions contain redacted profanity and minor transcription defects.",
+        "Some references to races, baselines, and margins lack enough surrounding detail to identify the precise datasets or election dates.",
+        "Predictions and historical judgments are attributed to Kulinski rather than presented as established facts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -227,6 +983,202 @@
         "Automatic captions contain apparent transcription errors and malformed names or terms, including several AI tools and technical references.",
         "Some statements are explicitly framed as the creator’s impressions, theories, or conditional examples rather than established facts.",
         "The transcript does not provide independent footage, documentation, or detailed testing results for the described demonstrations.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "2XAftkXaLBQ",
+      "title": "DOOMED Democrat Is Running For President | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=2XAftkXaLBQ",
+      "published_at": "2026-12-16T01:10:36.000000Z",
+      "summary": "Kyle Kulinski argues that the emerging 2028 Democratic presidential field lacks a compelling left-wing contender. He focuses on reports that Kentucky Governor Andy Beshear may be preparing a campaign, while criticizing Beshear’s perceived record on Israel, his handling of Mitch McConnell, and what Kulinski describes as an uninspiring public persona. Kulinski also discusses reports that Illinois Governor JB Pritzker is building political infrastructure and may launch a campaign, but objects to Pritzker’s wealth, centrist positioning, and opposition to Medicare for All. The episode’s central appeal is for Abdul to run, especially after AOC’s decision to pursue a Senate campaign and John Stewart’s stated reluctance. Kulinski cites polling and social-media visibility as evidence that Abdul could quickly attract support, though the transcript does not identify the polls or provide methodology. Overall, the episode presents Kulinski’s strongly expressed preference for a left-wing nominee and his fear that establishment-oriented candidates will dominate the field. The discussion relies heavily on commentary, reported claims, and unattributed excerpts rather than independently established evidence.",
+      "topics": [
+        "2028 Democratic primary",
+        "Andy Beshear",
+        "JB Pritzker",
+        "Progressive candidates"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Andy Beshear has begun hiring staff for an expected 2028 presidential campaign.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "claim": "JB Pritzker has built a network of more than 325 content creators, produced over 2,000 pieces of content, and generated 127 million cumulative views, according to his team.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            216,
+            217,
+            218,
+            219,
+            220,
+            221
+          ]
+        },
+        {
+          "claim": "JB Pritzker is expected to launch a presidential campaign in the new year and is attracting progressive interest.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230
+          ]
+        },
+        {
+          "claim": "A cited poll placed Abdul at 7%, AOC at 11%, and described Abdul as leading or highly competitive among potential candidates.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski fears the 2028 field will be dominated by corporate or establishment Democrats rather than a left-wing candidate.",
+          "evidence_segment_indices": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            180,
+            181,
+            194,
+            195,
+            196,
+            197,
+            198
+          ],
+          "start_seconds": 30.719,
+          "end_seconds": 427.599
+        },
+        {
+          "point": "He criticizes Beshear over Israel, Gaza, McConnell, and a perceived lack of political forcefulness.",
+          "evidence_segment_indices": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ],
+          "start_seconds": 176.08,
+          "end_seconds": 222.959
+        },
+        {
+          "point": "He rejects Pritzker as a progressive option because of his billionaire status, centrist identity, and stated opposition to Medicare for All.",
+          "evidence_segment_indices": [
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251
+          ],
+          "start_seconds": 491.199,
+          "end_seconds": 525.119
+        },
+        {
+          "point": "Kulinski repeatedly urges Abdul to run, citing the perceived opening created by AOC’s Senate campaign and John Stewart’s reluctance.",
+          "evidence_segment_indices": [
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307
+          ],
+          "start_seconds": 395.039,
+          "end_seconds": 636.559
+        },
+        {
+          "point": "The episode closes by arguing that potential candidates are beginning to organize and that progressives should take the contest seriously.",
+          "evidence_segment_indices": [
+            365,
+            366,
+            367,
+            368,
+            369
+          ],
+          "start_seconds": 736.559,
+          "end_seconds": 745.599
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "1396c53f0df2f63a0616155f0ab460bce3952b3a2d87327feda3169348207066",
+      "transcript_captured_at": "2026-12-16T03:03:28.369278Z",
+      "summary_generated_at": "2026-12-16T17:55:54.091391Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains automatic-caption defects, redactions, name ambiguities, and apparent transcription errors.",
+        "Several factual assertions are presented through quoted or paraphrased reports whose original sources are not supplied.",
+        "Poll figures and social-media comparisons are mentioned without pollster, date, sample, methodology, or supporting data.",
+        "The overview reflects the episode’s commentary and does not independently establish the allegations or predictions discussed.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -795,6 +1747,236 @@
         "Automatic captions contain omissions and profanity placeholders, which may obscure exact wording.",
         "Several claims about votes, donations, policy reversals, and public opinion are asserted without supporting documentation in the source.",
         "The excerpt ends with a promotional call to like, subscribe, and watch another video.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "PTAKNJhnDgQ",
+      "title": "‘ABSOLUTE DISASTER’ - Trump ISOLATES Himself During DISASTER Summit as Allies Form NEW Alliances",
+      "url": "https://www.youtube.com/watch?v=PTAKNJhnDgQ",
+      "published_at": "2026-12-15T23:03:32.000000Z",
+      "summary": "Creator Aaron Parnas portrays the G20 summit in Miami as chaotic and argues that the United States was increasingly isolated while Brazil, Mexico, and Canada coordinated more closely. He highlights remarks from Jared Kushner and Steve Witkoff, who declined to characterize Russia’s actions in Ukraine while presenting themselves as mediators seeking prisoner releases and negotiations. Parnas also contrasts criticism of the summit by a UK official with a new trilateral initiative focused on trade, organized crime, and cooperation. Brazilian President Luiz Inácio Lula da Silva criticized Trump’s tariffs and said they encouraged Brazil to seek alternative partners, while Canadian Prime Minister Mark Carney emphasized cooperation on trade, climate, minerals, food security, and human rights. The episode also presents energy-policy remarks, Lula’s criticism that the summit ignored climate change, and Trump’s claims about Greenland and alleged trade losses involving Canada and Mexico. The overview reflects the creator’s framing and quoted remarks; several claims require independent verification.",
+      "topics": [
+        "G20 summit diplomacy",
+        "U.S. alliances and trade",
+        "Russia-Ukraine mediation",
+        "Energy and climate policy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The G20 summit was derailed, chaotic, and left the United States isolated while its allies moved closer together.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            0,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ]
+        },
+        {
+          "claim": "Brazil, Mexico, and Canada created a new trilateral initiative within the G20 focused on organized crime and broader cooperation.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            188,
+            189,
+            190
+          ]
+        },
+        {
+          "claim": "Brazil recorded a $415 billion trade surplus over 15 years and expanded trade by 10.5% with 50 countries or partners.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184
+          ]
+        },
+        {
+          "claim": "Trump stated that the United States had obtained Greenland permanently and that it loses $90 billion annually on Canada.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            447,
+            448,
+            449,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            506,
+            507
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the summit as a diplomatic setback for Trump and the United States.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            6,
+            7,
+            8,
+            9,
+            14,
+            15,
+            16
+          ],
+          "start_seconds": 0.079,
+          "end_seconds": 38.799
+        },
+        {
+          "point": "Kushner and Witkoff describe a mediator role and avoid directly endorsing a characterization of Russia’s invasion of Ukraine.",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            34,
+            39,
+            41,
+            45,
+            47,
+            52,
+            53,
+            55,
+            56,
+            63,
+            64,
+            65,
+            66,
+            67
+          ],
+          "start_seconds": 60.799,
+          "end_seconds": 139.932
+        },
+        {
+          "point": "Lula criticizes Trump’s tariffs and presents closer Brazil-Mexico-Canada coordination as a search for new partners.",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            149,
+            154,
+            157,
+            168,
+            171,
+            173,
+            185,
+            188,
+            189,
+            190
+          ],
+          "start_seconds": 268.534,
+          "end_seconds": 388.975
+        },
+        {
+          "point": "Carney emphasizes cooperation across trade, climate, critical minerals, food security, and human rights.",
+          "evidence_segment_indices": [
+            217,
+            218,
+            219,
+            222,
+            226,
+            227,
+            228,
+            229,
+            231,
+            233,
+            235,
+            237,
+            239,
+            241,
+            243,
+            247,
+            248,
+            251,
+            253,
+            254,
+            255
+          ],
+          "start_seconds": 432.195,
+          "end_seconds": 511.957
+        },
+        {
+          "point": "The episode includes competing energy and climate perspectives, including a criticism that the summit ignored climate change.",
+          "evidence_segment_indices": [
+            282,
+            283,
+            288,
+            290,
+            294,
+            297,
+            300,
+            310,
+            315,
+            317,
+            320,
+            324,
+            328,
+            338,
+            341,
+            343,
+            356,
+            357,
+            360,
+            364,
+            370,
+            371,
+            408,
+            410
+          ],
+          "start_seconds": 560.137,
+          "end_seconds": 843.679
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3a1286ee3c3264e0e6f9a3fad38ce0c275cbf00a0bfdc0096403b1c8c993c97a",
+      "transcript_captured_at": "2026-12-16T03:04:03.501875Z",
+      "summary_generated_at": "2026-12-16T17:56:17.728134Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping captions, false starts, untranslated passages, and occasional apparent speaker-attribution errors.",
+        "This overview relies only on the supplied episode transcript and does not independently verify the speakers’ claims, statistics, or descriptions of events.",
+        "The source sometimes presents commentary as interpretation, so conclusions about diplomatic success, isolation, or causation remain the creator’s framing.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -3869,1196 +5051,6 @@
         "Several claims are presented through second-hand references to news outlets, social-media posts, community notes, or an alleged tracking website whose underlying evidence is not included.",
         "Some captions are garbled or incomplete, including names, quotations, and descriptions of political roles.",
         "The source uses highly charged characterizations and broad conclusions that should be treated as the creator’s opinions rather than verified findings.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "go_miQzACTQ",
-      "title": "Alex Jones PANICS As Guest SUPPORTS N*ZI MASS SHOOTER!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=go_miQzACTQ",
-      "published_at": "2026-12-14T20:45:12.000000Z",
-      "summary": "The creator argues that far-right activist Jake Lang publicly defended a suspect identified in the episode as responsible for an anti-Muslim mosque attack, describing him as a patriot and warning against Muslim immigration. The episode presents excerpts from Lang’s statements and an interview with Alex Jones, portraying Lang as endorsing the attacker and resisting direct questions about mass violence. The creator also discusses footage he says shows Lang’s truck striking a police officer during a confrontation in Milwaukee. A major theme is the creator’s criticism of media and political reactions: he argues that coverage emphasizes personal background when perpetrators are white while foregrounding ideology when perpetrators are Muslim. The episode additionally rejects a television commentator’s suggestion that a video game contributed to the attack and criticizes Laura Loomer’s alleged response to the incident. Much of the commentary uses highly inflammatory language and makes serious allegations about individuals, political movements, financing, and government connections that are presented only through the episode’s narration or excerpts.",
-      "topics": [
-        "Far-right rhetoric and extremism",
-        "Milwaukee mosque attack",
-        "Media framing of violence",
-        "Political commentary and allegations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode identifies Jake Lang as defending the suspected mosque attacker and calling him a patriot who died defending the nation.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            10,
-            12,
-            14,
-            15,
-            16,
-            21,
-            302,
-            303
-          ]
-        },
-        {
-          "claim": "The episode says Lang’s truck struck a police officer during a Milwaukee confrontation.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            116,
-            117,
-            119,
-            120,
-            121,
-            122,
-            124,
-            125,
-            126,
-            127
-          ]
-        },
-        {
-          "claim": "The episode reports that Laura Loomer supported or appeared sympathetic to the attack and previously lost a lawsuit involving CAIR with a $125,000 judgment.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            490,
-            492,
-            498,
-            500,
-            516,
-            517,
-            519,
-            528,
-            536,
-            543,
-            544,
-            545,
-            549,
-            550
-          ]
-        },
-        {
-          "claim": "The episode alleges speculation that Lang is financed by or connected to a foreign government or Israeli intelligence.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            128,
-            129,
-            130,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            154,
-            156,
-            165,
-            166,
-            167
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator contrasts Lang’s rhetoric with Alex Jones’s attempts to question whether mass murder is justified.",
-          "evidence_segment_indices": [
-            141,
-            145,
-            146,
-            148,
-            149,
-            150,
-            151,
-            154,
-            252,
-            253,
-            256,
-            257,
-            279,
-            281,
-            282,
-            293,
-            302,
-            303
-          ],
-          "start_seconds": 328.574,
-          "end_seconds": 621.978
-        },
-        {
-          "point": "The episode argues that media descriptions of white perpetrators can minimize ideology and obscure victims or rescuers.",
-          "evidence_segment_indices": [
-            355,
-            356,
-            357,
-            366,
-            367,
-            368,
-            376,
-            382,
-            389,
-            390,
-            394,
-            397,
-            402,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            422
-          ],
-          "start_seconds": 731.498,
-          "end_seconds": 878.301
-        },
-        {
-          "point": "The creator rejects claims linking the attack to the video game GTA VI and cites an asserted lack of correlation between games and real-world violence.",
-          "evidence_segment_indices": [
-            324,
-            325,
-            334,
-            339,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346
-          ],
-          "start_seconds": 662.298,
-          "end_seconds": 718.338
-        },
-        {
-          "point": "The episode closes by criticizing political tolerance of anti-Muslim rhetoric and alleged silence about white-nationalist violence.",
-          "evidence_segment_indices": [
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            500,
-            501,
-            516,
-            517,
-            519,
-            520,
-            521,
-            522,
-            572,
-            573,
-            574,
-            575,
-            576,
-            577
-          ],
-          "start_seconds": 1008.662,
-          "end_seconds": 1191.183
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "13e66f66d4f8b1f81705d0ea2c3e14540b91468e1053baae4a54e49934102e56",
-      "transcript_captured_at": "2026-12-14T22:33:09.804109Z",
-      "summary_generated_at": "2026-12-14T22:38:25.623411Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is an automatically transcribed commentary episode with profanity redactions, overlapping segments, and occasional transcription defects.",
-        "The transcript does not independently establish the identities, motives, legal outcomes, media reports, or event details discussed by the creator.",
-        "Some quoted remarks are excerpted from video or interviews whose surrounding context is unavailable here.",
-        "Allegations about foreign financing, intelligence connections, political responsibility, and medical or legal consequences remain source-only claims requiring independent verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ffO769J40g0",
-      "title": "N*ZI Tries To M*RDER MUSLIMS As ALL HELL BREAKS LOOSE!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ffO769J40g0",
-      "published_at": "2026-12-14T20:15:11.000000Z",
-      "summary": "Kyle Kulinski presents an episode focused primarily on what he describes as a Nazi-motivated shooting at Milwaukee’s Islamic Dawah Center. He says the attacker arrived in tactical gear while livestreaming, was stopped quickly by an armed guard, and that the guard, David Alston, was killed. Kulinski also discusses reported manifesto content, alleged online extremist affiliations, and claims that police initially treated the attacker before assisting the wounded guard. He argues that the incident reflects a broader problem of far-right terrorism and anti-Muslim hostility, criticizing media coverage, Republican rhetoric, and alleged threats against mosques and Islamic schools. The episode also briefly previews commentary on Israel, a tax-the-rich debate, AOC and 2028, a congressman’s treatment of a reporter, and online personalities, but the supplied transcript centers almost entirely on the Milwaukee attack. These details are presented through commentary, quoted clips, and reported claims rather than independently verified evidence.",
-      "topics": [
-        "Milwaukee Islamic Center shooting",
-        "Far-right extremism",
-        "Islamophobia and political rhetoric",
-        "Media coverage",
-        "Online livestreaming"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The transcript reports that a tactical-gear attacker targeted Milwaukee’s Islamic Dawah Center, killed security guard David Alston, and was then stopped.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            72,
-            74,
-            83,
-            98,
-            124,
-            127,
-            209,
-            216
-          ]
-        },
-        {
-          "claim": "The transcript reports that the attacker livestreamed the incident, left a manifesto, and participated in neo-Nazi or accelerationist online groups.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            74,
-            75,
-            132,
-            139,
-            319,
-            339,
-            344
-          ]
-        },
-        {
-          "claim": "A community interview quoted in the episode alleges that police initially tended to the attacker before providing medical attention to the wounded guard.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            265,
-            281,
-            292,
-            296,
-            299,
-            303,
-            312,
-            315
-          ]
-        },
-        {
-          "claim": "The episode cites reports that more than 100 mosques and Islamic schools in 29 states received bomb threats.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            466,
-            467,
-            468,
-            469
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames the Milwaukee incident as an example of far-right terrorism and anti-Muslim violence.",
-          "evidence_segment_indices": [
-            101,
-            102,
-            103,
-            364,
-            365,
-            366
-          ],
-          "start_seconds": 215.012,
-          "end_seconds": 790.719
-        },
-        {
-          "point": "He emphasizes the reported role of David Alston, describing him as a volunteer security guard who stopped the attacker but died.",
-          "evidence_segment_indices": [
-            209,
-            210,
-            216,
-            218,
-            224,
-            225
-          ],
-          "start_seconds": 444.975,
-          "end_seconds": 480.255
-        },
-        {
-          "point": "He criticizes what he views as inadequate media and political attention compared with coverage of Islamist violence.",
-          "evidence_segment_indices": [
-            367,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373,
-            374
-          ],
-          "start_seconds": 786.759,
-          "end_seconds": 806.159
-        },
-        {
-          "point": "The episode argues that anti-Muslim rhetoric and online extremist communities contribute to a hostile environment.",
-          "evidence_segment_indices": [
-            381,
-            384,
-            385,
-            386,
-            421,
-            423,
-            426,
-            427,
-            466,
-            467
-          ],
-          "start_seconds": 814.819,
-          "end_seconds": 991.462
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b267d2118f1916a08876b93efd52a019fa5c1ec6b0ed643f90f2abe729f345ea",
-      "transcript_captured_at": "2026-12-14T22:03:09.271834Z",
-      "summary_generated_at": "2026-12-14T22:08:23.124773Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The supplied material is a transcript of commentary and quoted clips, not an independent account or source dossier.",
-        "Names and details vary within the captions, including references to David Alston, Daoud, and David Austin.",
-        "Several assertions about police response, online affiliations, political statements, and media coverage are attributed to speakers or reports and require independent verification.",
-        "Automatic captions contain profanity redactions, repetitions, and occasional apparent transcription errors.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "xYOe-Ll4E2g",
-      "title": "🚨Trump Suffers MASSIVE Setbacks in Fight Over Pet Projects as Agenda Derails!!",
-      "url": "https://www.youtube.com/watch?v=xYOe-Ll4E2g",
-      "published_at": "2026-12-14T18:13:12.000000Z",
-      "summary": "Aaron Parnas presents the view that Donald Trump’s proposed Washington projects face mounting legal and political obstacles. The episode discusses a planned arch near Arlington National Cemetery, a redevelopment of East Potomac Park’s public golf course, and a White House ballroom. Parnas says courts have blocked or limited the arch and golf-course plans, while ballroom construction continues but could face a future lawsuit. The video attributes supporters’ defense of the projects to Representative Marlin Stutzman and Trump, who argue that the developments would improve Washington, provide security or military benefits, and use private or settlement-related funds rather than ordinary taxpayer money. It also describes Democratic plans to challenge the ballroom after gaining control of the House. The central issue, as framed by the episode, is whether the executive branch may build on federal land and spend funds without specific congressional authorization. The account relies on presented statements, reported court actions, and partially transcribed interviews; it does not independently establish the legal or financial claims.",
-      "topics": [
-        "Trump administration projects",
-        "Federal court injunctions",
-        "White House ballroom",
-        "Arlington arch",
-        "Public golf course"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Federal judges issued injunctions blocking the proposed Arlington arch.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            8,
-            9,
-            95,
-            96,
-            97,
-            98,
-            116,
-            117
-          ]
-        },
-        {
-          "claim": "A judge indefinitely blocked the East Potomac Park golf-course redevelopment and ordered the course kept open or restored.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            118,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133
-          ]
-        },
-        {
-          "claim": "Ballroom construction is continuing after a Supreme Court ruling concerning plaintiffs’ standing.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            164,
-            165,
-            173,
-            174,
-            176,
-            177,
-            178,
-            179
-          ]
-        },
-        {
-          "claim": "TikTok settlement funds may be used for the arch, while Trump says the ballroom is privately funded.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            19,
-            20,
-            21,
-            22,
-            225,
-            226,
-            231,
-            232,
-            234,
-            235,
-            236
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode frames three projects as facing different levels of resistance: blocked arch, halted golf-course plan, and continuing ballroom construction.",
-          "evidence_segment_indices": [
-            84,
-            94,
-            117,
-            128,
-            164,
-            165,
-            203,
-            204
-          ],
-          "start_seconds": 161.692,
-          "end_seconds": 395.415
-        },
-        {
-          "point": "The arch proposal is described as a 250-foot structure near Arlington intended to mark the nation’s anniversary and serve military-related purposes.",
-          "evidence_segment_indices": [
-            85,
-            86,
-            87,
-            88,
-            89
-          ],
-          "start_seconds": 164.252,
-          "end_seconds": 177.852
-        },
-        {
-          "point": "The golf-course dispute includes allegations that officials cleared trees soon after notifying the court.",
-          "evidence_segment_indices": [
-            134,
-            136,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145
-          ],
-          "start_seconds": 263.294,
-          "end_seconds": 288.454
-        },
-        {
-          "point": "Supporters defend the projects as beneficial improvements and dispute the characterization of them as personal or unauthorized projects.",
-          "evidence_segment_indices": [
-            39,
-            44,
-            47,
-            48,
-            51,
-            52,
-            53,
-            76,
-            77,
-            78,
-            79,
-            80
-          ],
-          "start_seconds": 79.839,
-          "end_seconds": 158.412
-        },
-        {
-          "point": "The episode identifies congressional authorization and control over public funds as the broader unresolved question.",
-          "evidence_segment_indices": [
-            170,
-            171,
-            172,
-            182,
-            183,
-            184,
-            260,
-            261,
-            262,
-            263,
-            264
-          ],
-          "start_seconds": 328.414,
-          "end_seconds": 504.017
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "addb4015150149171df3442f88d7892fc034549906ca7fb8c74a630368c91f17",
-      "transcript_captured_at": "2026-12-14T20:03:13.569495Z",
-      "summary_generated_at": "2026-12-14T20:08:26.658162Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a creator-presented episode containing commentary, interviews, quoted statements, and reported court actions rather than primary documents.",
-        "Some captions contain transcription defects, speaker labels are inconsistent, and several statements are incomplete or ambiguous.",
-        "The episode’s legal and financial descriptions are source-only and require independent verification.",
-        "Future political and legal outcomes are presented as possibilities, not established results.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "BGd4gchPR3c",
-      "title": "GOP's New Lolcow is Obsessed with Gay Recruitment and Everyone is Confused",
-      "url": "https://www.youtube.com/watch?v=BGd4gchPR3c",
-      "published_at": "2026-12-14T14:59:54.000000Z",
-      "summary": "The creator presents a satirical critique of Congressman-elect Anthony Constantino, focusing on his stated goal of persuading gay Americans to become Republicans and on his public remarks about transgender people. The episode describes Constantino as a rapper, entrepreneur, and incoming representative, while highlighting alleged missed congressional orientation, a dinner with Roger Stone, advocacy for a presidential pardon, and social-media exchanges about LGBTQ politics. The creator also reviews excerpts from Constantino’s victory event, portraying it as confrontational and confusing, with insults directed at opponents and media members, rap performances, and audience discomfort. Additional discussion covers Constantino’s campaign materials, AI-generated videos, policy positions, and business background. The creator argues that Constantino’s theatrical online persona may undermine otherwise conventional priorities such as broadband access, constituent services, gun rights, deregulation, and border security. The episode relies primarily on commentary, quoted or clipped material, and social-media reactions; several factual assertions and interpretations are not independently established in the supplied transcript.",
-      "topics": [
-        "Anthony Constantino",
-        "LGBTQ politics",
-        "Congressional campaign",
-        "Political satire",
-        "Republican platform"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Constantino is the congressman-elect for New York’s 21st congressional district.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            15
-          ]
-        },
-        {
-          "claim": "Constantino missed new-member orientation and chose a dinner with Roger Stone instead of selecting a congressional office.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            17,
-            18,
-            19,
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28
-          ]
-        },
-        {
-          "claim": "Constantino publicly advocated converting gay Americans to Republicans and made statements about removing the T from LGBT and detransitioning.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            2,
-            3,
-            6,
-            7,
-            90,
-            91,
-            92,
-            93,
-            94,
-            133,
-            134,
-            135
-          ]
-        },
-        {
-          "claim": "Constantino’s stated or described platform includes stock restrictions, support for fracking, data centers, the Iran war, gun rights, deregulation, border security, broadband, and constituent services.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            377,
-            378,
-            379,
-            380,
-            381,
-            382,
-            383,
-            393,
-            394,
-            395,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410
-          ]
-        },
-        {
-          "claim": "Constantino founded Sticker Mule and is described as a successful businessman.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            441,
-            442,
-            443
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on Constantino’s campaign to attract gay voters to the Republican Party and his contrasting anti-trans remarks.",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            64,
-            65,
-            66,
-            90,
-            91,
-            92,
-            93,
-            133,
-            134,
-            135,
-            145,
-            146
-          ],
-          "start_seconds": 75.12,
-          "end_seconds": 299.514
-        },
-        {
-          "point": "The creator uses Constantino’s victory speech and musical performances as examples of an unusually theatrical political style.",
-          "evidence_segment_indices": [
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216
-          ],
-          "start_seconds": 400.575,
-          "end_seconds": 440.515
-        },
-        {
-          "point": "The creator says Constantino’s platform combines conventional Republican positions with unusual proposals and presentation choices.",
-          "evidence_segment_indices": [
-            393,
-            394,
-            395,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            407,
-            408,
-            409,
-            412,
-            413,
-            414,
-            415,
-            416
-          ],
-          "start_seconds": 802.659,
-          "end_seconds": 853.319
-        },
-        {
-          "point": "The episode concludes that Constantino’s entertainment-focused persona could overshadow his stated policy priorities.",
-          "evidence_segment_indices": [
-            433,
-            434,
-            435,
-            436,
-            437,
-            438,
-            439,
-            440,
-            441,
-            442,
-            443,
-            444,
-            445,
-            446,
-            447,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483
-          ],
-          "start_seconds": 884.501,
-          "end_seconds": 984.822
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "ccdc44c13cf2d5a5e86fa8104a53d50295f3766c7186dd69e9114c9463fcef83",
-      "transcript_captured_at": "2026-12-14T16:33:10.408693Z",
-      "summary_generated_at": "2026-12-14T16:38:27.670023Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains substantial automatic-caption defects, profanity redactions, overlapping segments, and unclear song lyrics.",
-        "The episode mixes direct excerpts with the creator’s satire, speculation, and interpretations; speaker attribution is not always explicit.",
-        "Claims about social-media messages, audience reactions, campaign materials, and third-party conduct are presented only through the creator’s account here.",
-        "The supplied material does not independently verify the election result, policy positions, business history, or referenced events.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "D54cKJifHIU",
-      "title": "'WAR CRIMINALS' -- United States Launches MAJOR BOMBING Campaign as Trump URGES Respect for Putin!!",
-      "url": "https://www.youtube.com/watch?v=D54cKJifHIU",
-      "published_at": "2026-12-14T14:45:40.000000Z",
-      "summary": "Creator Aaron Parnas presents the week as a consequential test of U.S. foreign-policy conduct, contrasting President Donald Trump’s reported call for respect toward Vladimir Putin with allegations about U.S. strikes in Latin America. The episode says the administration described a strike site in Ecuador as a narco-terrorist training camp, while reporting cited by Parnas identified it as a dairy farm. It also discusses boat strikes, alleged mistreatment of fishermen, lawsuits, and criticism from a UN rapporteur, while emphasizing that these accounts require independent verification. Parnas reviews the G20 meeting in Miami, including Putin’s planned video appearance and Ukraine’s non-invitation, then discusses Trump’s opposition to congressional limits on offensive operations against Iran. An interview with Senator Mark Kelly covers his legal dispute with Pete Hegseth, concerns about military conditions and the Iran conflict, U.S. alliances, economic pressures, and his possible 2028 presidential run. The overview reflects the episode’s claims and participants’ opinions, not independently established facts.",
-      "topics": [
-        "U.S. foreign policy and Russia",
-        "Latin America military strikes",
-        "G20 diplomacy",
-        "Iran conflict and congressional oversight",
-        "Mark Kelly and 2028"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The administration carried out at least 72 boat strikes in the Caribbean and Pacific since September 2025, killing at least 244 people.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            89,
-            90,
-            91,
-            92,
-            93
-          ]
-        },
-        {
-          "claim": "A site described as a narco-terrorist training camp in Ecuador was actually a dairy farm.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111
-          ]
-        },
-        {
-          "claim": "U.S. personnel detained and mistreated fishermen, and drones struck boats after an Ecuadorian navy search found nothing.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133
-          ]
-        },
-        {
-          "claim": "A UN special rapporteur said there were reasonable grounds to believe the campaign could amount to crimes against humanity.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140
-          ]
-        },
-        {
-          "claim": "Marco Rubio may leave the State Department by April, according to preparations described in the episode.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            163,
-            164,
-            165,
-            166,
-            167
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas contrasts Trump’s reported request for respect toward Putin with criticism of U.S. actions in Latin America.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176
-          ],
-          "start_seconds": 0.379,
-          "end_seconds": 358.834
-        },
-        {
-          "point": "The episode describes the G20 in Miami, Putin’s planned video address, and controversy over Ukraine’s exclusion.",
-          "evidence_segment_indices": [
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            59,
-            60,
-            61,
-            62,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79
-          ],
-          "start_seconds": 89.68,
-          "end_seconds": 164.052
-        },
-        {
-          "point": "The interview with Mark Kelly focuses on his dispute with Pete Hegseth and constitutional rights for service members and veterans.",
-          "evidence_segment_indices": [
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208
-          ],
-          "start_seconds": 373.455,
-          "end_seconds": 434.015
-        },
-        {
-          "point": "Kelly argues that offensive operations against Iran should end while defensive capabilities remain, and says prolonged conflict burdens Americans.",
-          "evidence_segment_indices": [
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264
-          ],
-          "start_seconds": 507.497,
-          "end_seconds": 568.277
-        },
-        {
-          "point": "Kelly says he is considering a 2028 presidential run and links his interest to affordability and economic opportunity.",
-          "evidence_segment_indices": [
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507
-          ],
-          "start_seconds": 1068.782,
-          "end_seconds": 1129.003
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "da3da45ae26b2af68a01ebab8df6d580442109a26dc5a2a6093d0cb416a4e17e",
-      "transcript_captured_at": "2026-12-14T16:03:11.886563Z",
-      "summary_generated_at": "2026-12-14T16:08:28.788781Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is an episode transcript and provides no independently verifiable supporting documents.",
-        "Captions contain apparent transcription errors, including names and grammatical fragments.",
-        "Several numerical, legal, military, and attributional claims are presented by the creator or interview participants and require independent verification.",
-        "The transcript does not establish the full context, outcomes, or status of the reported strikes, lawsuits, investigations, or policy actions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "61MCI6u9X8Y",
-      "title": "it's not looking good for Nvidia...",
-      "url": "https://www.youtube.com/watch?v=61MCI6u9X8Y",
-      "published_at": "2026-12-14T01:10:14.000000Z",
-      "summary": "Mutahar argues that soaring GPU prices, export controls, and remote access to high-end Nvidia hardware reveal a wider and still-unproven conflict around artificial-intelligence infrastructure. He describes a deleted GitHub report that he says linked an AI training cluster to hundreds of Nvidia B300 systems, while emphasizing that leaked logs alone do not establish illegal procurement. The episode connects alleged smuggling through third countries, cloud rentals, and proposed device-tracking measures to fears that advanced GPUs could support cyberattacks. Mutahar also questions what Nvidia may have known about hardware reaching Chinese organizations, while repeatedly framing possible misconduct as an allegation rather than a demonstrated fact. He broadens the discussion to Nvidia and AMD prioritizing data-center customers, making consumer gaming hardware increasingly expensive and potentially pushing users toward cloud gaming. The conclusion is cautiously speculative: stronger oversight might contain the situation, but the creator expects any major consequences to depend on ongoing investigations.",
-      "topics": [
-        "Nvidia GPU pricing",
-        "AI hardware export controls",
-        "Alleged GPU diversion",
-        "Cybersecurity and AI",
-        "Consumer gaming hardware"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A deleted GitHub report allegedly associated an AI training cluster with hundreds of Nvidia B300 systems.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            63,
-            66,
-            69,
-            72,
-            77,
-            79,
-            85
-          ]
-        },
-        {
-          "claim": "US and Canadian export controls restrict distribution of certain advanced GPUs to China, while newer rules address remote access through third-country data centers.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            130,
-            131,
-            132,
-            137,
-            138,
-            203,
-            226,
-            232,
-            237,
-            239,
-            240
-          ]
-        },
-        {
-          "claim": "The DOJ allegedly indicted or charged individuals over diversion of high-performance Nvidia servers and manipulation of shipment labels.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            375,
-            381,
-            384,
-            388,
-            393,
-            394,
-            395
-          ]
-        },
-        {
-          "claim": "Chinese organizations allegedly obtained access to advanced Nvidia GPUs through cloud providers, shell companies, or distributed orders.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            141,
-            148,
-            151,
-            152,
-            217,
-            221,
-            223,
-            243,
-            245,
-            248
-          ]
-        },
-        {
-          "claim": "Nvidia executives or the company may have knowingly enabled prohibited access to Nvidia hardware.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            264,
-            293,
-            296,
-            324,
-            326,
-            416,
-            580,
-            582
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator presents the episode as opinion and repeatedly distinguishes allegations from established facts.",
-          "evidence_segment_indices": [
-            6,
-            62,
-            72,
-            199,
-            273,
-            384,
-            580,
-            733
-          ],
-          "start_seconds": 14.559,
-          "end_seconds": 1641.52
-        },
-        {
-          "point": "He argues that AI infrastructure requires unusually expensive GPUs because of memory capacity, bandwidth, and training costs.",
-          "evidence_segment_indices": [
-            90,
-            96,
-            100,
-            108,
-            109,
-            115,
-            118,
-            460,
-            466,
-            468
-          ],
-          "start_seconds": 203.92,
-          "end_seconds": 1063.28
-        },
-        {
-          "point": "He links export enforcement and possible GPU diversion to broader concerns about AI-enabled cyberattacks.",
-          "evidence_segment_indices": [
-            172,
-            175,
-            180,
-            232,
-            421,
-            483,
-            487,
-            499,
-            507
-          ],
-          "start_seconds": 397.44,
-          "end_seconds": 1151.36
-        },
-        {
-          "point": "He says data-center demand is causing GPU companies to prioritize hyperscalers over gamers, worsening consumer affordability.",
-          "evidence_segment_indices": [
-            560,
-            566,
-            569,
-            572,
-            591,
-            598,
-            613,
-            617,
-            627
-          ],
-          "start_seconds": 1257.919,
-          "end_seconds": 1402.559
-        },
-        {
-          "point": "He speculates that cloud gaming could become more common if consumer hardware remains unaffordable.",
-          "evidence_segment_indices": [
-            618,
-            623,
-            631,
-            642,
-            646,
-            651
-          ],
-          "start_seconds": 1379.28,
-          "end_seconds": 1454.559
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "467a4f8b46ac828f134ea74cdd36d6c466c496731cc180c43abf548c3578f4c1",
-      "transcript_captured_at": "2026-12-14T03:33:22.655053Z",
-      "summary_generated_at": "2026-12-14T03:38:25.422827Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains numerous caption defects, redactions, malformed names, and unclear figures.",
-        "The source is a single creator’s commentary and does not independently establish the reported GitHub material, prices, legal rules, indictments, or corporate knowledge.",
-        "Several claims are explicitly speculative, including alleged Nvidia involvement, future regulation, and the scale of Chinese access.",
-        "The transcript does not provide independently checkable documents or complete context for the referenced investigations and policies.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
