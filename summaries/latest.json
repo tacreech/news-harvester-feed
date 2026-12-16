@@ -1,11 +1,237 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:12:01.111795Z",
+  "generated_at": "2026-12-16T02:42:01.150912Z",
   "reporting_window": {
-    "start": "2026-12-09T02:12:01.111795Z",
-    "end": "2026-12-16T02:12:01.111795Z"
+    "start": "2026-12-09T02:42:01.150912Z",
+    "end": "2026-12-16T02:42:01.150912Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "C_Hkn43Ehy4",
+      "title": "xqc just exposed the big AI companies...",
+      "url": "https://www.youtube.com/watch?v=C_Hkn43Ehy4",
+      "published_at": "2026-12-16T01:15:40.000000Z",
+      "summary": "The creator argues that XQC’s experiments with AI agents, voice prompts, and game engines demonstrate how accessible agentic development has become, while emphasizing that the resulting games remain unfinished prototypes rather than a replacement for professional software development. He describes models coordinating with tools such as Blender and Unreal Engine, automating tasks, and translating informal instructions into working game features. The creator’s broader interpretation is that AI is most effective when guided by people who understand the underlying frameworks and goals. He also raises concerns about cloud services capturing screens, retaining private data, and concentrating control among a few companies. As an alternative, he presents locally hosted models and agents as slower but more private and user-controlled, while acknowledging that setup requires capable hardware and technical effort. The episode therefore combines commentary on XQC’s public experiment with a practical, opinionated case for local AI and skepticism toward marketing claims surrounding commercial AI systems.",
+      "topics": [
+        "XQC’s AI-assisted game development",
+        "Agentic coding and game engines",
+        "Local AI and privacy",
+        "AI industry concentration"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator says AI companies supplied XQC with millions of tokens and engaged with his livestream.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            44,
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "claim": "The creator alleges that more than 60 U.S. agencies were cyber-attacked and that AI-enabled harnesses were implicated.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198
+          ]
+        },
+        {
+          "claim": "The creator says Microsoft ported Xbox PC applications to Rust, reducing startup time to under two seconds.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ]
+        },
+        {
+          "claim": "The creator says Linus Torvalds used AI-assisted coding on the Linux kernel and that others improved the resulting code.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "XQC is portrayed as using voice instructions and multiple AI tools to build Roblox and Unreal Engine prototypes without conventional programming workflows.",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "start_seconds": 17.52,
+          "end_seconds": 69.2
+        },
+        {
+          "point": "A motion-captured dodge-roll example is described as being transferred into a game after AI agents were asked to overhaul movement mechanics.",
+          "evidence_segment_indices": [
+            69,
+            70,
+            71,
+            72,
+            73,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            94,
+            95,
+            96
+          ],
+          "start_seconds": 154.72,
+          "end_seconds": 218.4
+        },
+        {
+          "point": "The creator argues that expertise remains important because skilled developers can direct AI toward better architecture, implementation, and iteration.",
+          "evidence_segment_indices": [
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297
+          ],
+          "start_seconds": 567.92,
+          "end_seconds": 671.279
+        },
+        {
+          "point": "The creator recommends local models and agents as a privacy-oriented alternative to cloud systems, while noting lower quality, slower performance, and hardware requirements.",
+          "evidence_segment_indices": [
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425,
+            426,
+            432,
+            433,
+            434,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445,
+            598
+          ],
+          "start_seconds": 923.6,
+          "end_seconds": 1323.919
+        },
+        {
+          "point": "The episode presents XQC’s experiment as evidence of stronger AI capabilities but not as proof that game or software developers will be replaced.",
+          "evidence_segment_indices": [
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665
+          ],
+          "start_seconds": 557.519,
+          "end_seconds": 1464.32
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3e8cf2a3ec0379577651ba6d6223478e0e224032eb6fce82adab22671f425101",
+      "transcript_captured_at": "2026-12-16T02:33:10.240503Z",
+      "summary_generated_at": "2026-12-16T02:38:27.358274Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied transcript and does not verify demonstrations, product names, technical implementations, or external events.",
+        "Automatic captions contain apparent transcription errors and malformed names or terms, including several AI tools and technical references.",
+        "Some statements are explicitly framed as the creator’s impressions, theories, or conditional examples rather than established facts.",
+        "The transcript does not provide independent footage, documentation, or detailed testing results for the described demonstrations.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4848,169 +5074,6 @@
         "Several captions contain transcription defects, including incomplete phrases, duplicated words, and unclear names or wording.",
         "The source attributes allegations and interpretations to the creator or cited parties; it does not independently establish them.",
         "The transcript’s claims about withheld files, legislation, privacy violations, and legal liability require independent verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "nmgY3SJE8SU",
-      "title": "'AMERICA STANDS ALONE' -- Trump SHOCKS Country by ISOLATING Allies Ahead of MAJOR Summit",
-      "url": "https://www.youtube.com/watch?v=nmgY3SJE8SU",
-      "published_at": "2026-12-13T22:00:10.000000Z",
-      "summary": "Aaron Parnas argues that the United States is becoming diplomatically isolated as President Donald Trump emphasizes engagement with Russia and pressures Ukraine toward negotiations. He highlights Trump’s comments that Vladimir Putin would participate in the G20 remotely while Russian Foreign Minister Sergey Lavrov attended, whereas Ukrainian President Volodymyr Zelenskyy was excluded because Ukraine is not a G20 member. Parnas also discusses claims that several leaders declined invitations to stay at Trump’s Florida golf club, interpreting those decisions as criticism of U.S. policy rather than a personal slight. Trump, as quoted, says Russia and Ukraine are suffering heavy losses and that Zelenskyy must make a deal, while stressing Russia’s size and U.S. arms sales to Europe. Parnas contrasts this with reports of Ukrainian attacks and references Ukrainian and Norwegian support for Ukraine’s participation. The episode closes by connecting these developments to a broader argument that the era of globalism is ending, while acknowledging uncertainty about America’s future role.",
-      "topics": [
-        "U.S. foreign policy",
-        "Russia-Ukraine war",
-        "G20 summit",
-        "Diplomatic relations",
-        "Globalism debate"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Several invited world leaders declined to stay at Trump National Doral during the G20 summit, including Emmanuel Macron and Andy Burnham.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            37,
-            38,
-            39
-          ]
-        },
-        {
-          "claim": "Trump said Putin would participate in the G20 by Zoom while Lavrov attended in person, and said Zelenskyy was not a G20 member.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            62,
-            69,
-            70,
-            71,
-            72,
-            73,
-            87,
-            90,
-            91,
-            92
-          ]
-        },
-        {
-          "claim": "Trump stated that Russia and Ukraine were losing 25,000 people per month and that Russia had received substantially less U.S. support than Ukraine under Biden.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            104,
-            107,
-            108,
-            109,
-            110,
-            111,
-            114,
-            127,
-            128
-          ]
-        },
-        {
-          "claim": "Zelenskyy and Norway’s prime minister supported Ukraine’s involvement in the G20 and coordinated ahead of the summit.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            153,
-            154,
-            155,
-            156,
-            157,
-            158
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the episode around alleged U.S. isolation and a shift toward Russia on Ukraine policy.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            18,
-            19,
-            20,
-            21
-          ],
-          "start_seconds": 0.219,
-          "end_seconds": 50.979
-        },
-        {
-          "point": "Trump’s quoted remarks prioritize a negotiated settlement and place responsibility primarily on Zelenskyy and Putin.",
-          "evidence_segment_indices": [
-            107,
-            108,
-            112,
-            114,
-            115,
-            116,
-            117,
-            118,
-            132,
-            133,
-            134,
-            135
-          ],
-          "start_seconds": 241.352,
-          "end_seconds": 311.874
-        },
-        {
-          "point": "The episode says some leaders rejected invitations to stay at Trump’s golf club and interprets this as political criticism.",
-          "evidence_segment_indices": [
-            34,
-            35,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52
-          ],
-          "start_seconds": 75.099,
-          "end_seconds": 117.199
-        },
-        {
-          "point": "Parnas links the foreign-policy dispute to a wider claim that globalism is ending and economic nationalism is gaining influence.",
-          "evidence_segment_indices": [
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            185,
-            186,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194
-          ],
-          "start_seconds": 375.195,
-          "end_seconds": 464.095
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "0af45a31dae85e6e0c73472557b5e4eeb250bf4555b4557207317b3e488c959e",
-      "transcript_captured_at": "2026-12-14T00:03:13.014029Z",
-      "summary_generated_at": "2026-12-14T00:08:24.516956Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies solely on the supplied transcript and does not independently confirm its political, diplomatic, casualty, or summit-related claims.",
-        "The transcript contains overlapping captions, partial phrases, and apparent recognition errors, including names and wording that may require checking against the original audio.",
-        "The episode’s descriptions of leaders’ motives and U.S. isolation are the creator’s interpretations, not independently established findings.",
-        "Several quoted statements are presented without surrounding context or corroborating documentation.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
