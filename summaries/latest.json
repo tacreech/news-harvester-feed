@@ -1,11 +1,206 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:12:01.176097Z",
+  "generated_at": "2026-12-17T01:42:01.152374Z",
   "reporting_window": {
-    "start": "2026-12-10T00:12:01.176097Z",
-    "end": "2026-12-17T00:12:01.176097Z"
+    "start": "2026-12-10T01:42:01.152374Z",
+    "end": "2026-12-17T01:42:01.152374Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "XpKi38xOYHM",
+      "title": "‘TERRIFIED’ — Trump ALL ALONE as WORST NIGHTMARE Coming True | Kamala Harris SPEAKS!!",
+      "url": "https://www.youtube.com/watch?v=XpKi38xOYHM",
+      "published_at": "2026-12-17T00:01:56.000000Z",
+      "summary": "Aaron Parnas presents a news commentary episode that, in his framing, links the G20 summit, U.S.-Russia policy, reported cyber incidents, Pentagon changes, and pending legislation to concerns about American leadership. He describes alleged tensions among the United States, Canada, Mexico, and Brazil, and questions the administration’s handling of Russia and Ukraine. The episode then features Parnas’s interview with former Vice President Kamala Harris, who argues that the United States remains internationally influential despite Trump, criticizes his approach to alliances and Ukraine, and says Democrats should focus on affordability, accountability, and ending the Iran war. Harris proposes raising the federal minimum wage to $25, restoring Medicaid funding, expanding home healthcare through Medicare, and pursuing universal coverage. She says she is considering a 2028 presidential run but has made no decision. She also advocates eliminating the Senate filibuster and using legislative votes to hold Republicans accountable. The transcript supports a summary of the episode’s claims and opinions, but does not independently establish its reported events.",
+      "topics": [
+        "G20 and U.S. alliances",
+        "Russia and Ukraine",
+        "Cybersecurity and Pentagon policy",
+        "Harris’s policy and 2028 outlook"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode alleges that Canada, Mexico, and Brazil announced a partnership to reduce dependence on the United States, while Brazil declined to sign the summit statement.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "claim": "The episode reports AI-enabled cyberattacks affecting federal, state, local, and court systems, including backdoors on 81 government servers.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111
+          ]
+        },
+        {
+          "claim": "The episode reports that an Atlantic investigation described fear at the Pentagon and changes in the number and composition of senior military leaders under Pete Hegseth.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas characterizes the G20 as evidence of weakening U.S. influence and highlights alleged friction with neighboring countries.",
+          "evidence_segment_indices": [
+            22,
+            45,
+            46,
+            47,
+            48,
+            49,
+            52,
+            53,
+            54,
+            55
+          ],
+          "start_seconds": 43.68,
+          "end_seconds": 116.94
+        },
+        {
+          "point": "The episode questions the administration’s Russia policy, while Harris states that Russia invaded Ukraine and violated international norms.",
+          "evidence_segment_indices": [
+            56,
+            57,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            214,
+            215,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223
+          ],
+          "start_seconds": 114.98,
+          "end_seconds": 485.755
+        },
+        {
+          "point": "Harris emphasizes affordability and recommends a $25 federal minimum wage, restored Medicaid funding, and Medicare coverage for home healthcare.",
+          "evidence_segment_indices": [
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            270,
+            278,
+            279,
+            280,
+            286,
+            287,
+            288,
+            289,
+            290,
+            325,
+            326,
+            327,
+            328,
+            339,
+            340
+          ],
+          "start_seconds": 544.897,
+          "end_seconds": 755.699
+        },
+        {
+          "point": "Harris says she is considering a 2028 presidential campaign but has not decided, and supports ending the filibuster.",
+          "evidence_segment_indices": [
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            391,
+            392,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423
+          ],
+          "start_seconds": 842.599,
+          "end_seconds": 942.721
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "91066bcf2c0e2c4c6b0d723eddbd6895d71580a0b72fde753d268d7b5ce7738f",
+      "transcript_captured_at": "2026-12-17T01:33:09.758225Z",
+      "summary_generated_at": "2026-12-17T01:38:29.913366Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is commentary and interview material, so reported events and numerical claims are source assertions requiring independent verification.",
+        "Several captions contain apparent recognition errors, including names and fragmented or overlapping speech.",
+        "The episode’s opening news segment is selectively summarized and does not provide underlying documents or source details for its allegations.",
+        "Harris’s statements are opinions, proposals, or political judgments and should not be treated as independently established outcomes.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4764,256 +4959,6 @@
         "Some captions are censored, fragmented, or speaker-attributed ambiguously, especially in the podcast excerpt.",
         "The transcript provides limited context for the underlying interviews, dinners, and political history.",
         "Claims about motivations, popularity, mental state, and future behavior are presented as Kulinski’s opinions or predictions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "6Qb5PfhlhBs",
-      "title": "GTA 6 PC Is Now BETTER Than The Consoles...",
-      "url": "https://www.youtube.com/watch?v=6Qb5PfhlhBs",
-      "published_at": "2026-12-15T00:18:43.000000Z",
-      "summary": "The creator argues that unofficial PC projects for GTA 6 have advanced rapidly, allegedly reaching playable or even completed states through leaked console files, translation layers, community modifications, and extensive AI-assisted coding. He contrasts reported PC features—higher frame rates, ultrawide support, upscaling, ray reconstruction, and controller functionality—with the console versions, while emphasizing that these projects are unauthorized and that he is not providing piracy instructions. The episode frames the development as evidence of changing emulation and reverse-engineering capabilities, and as a criticism of Take-Two’s decision not to offer a PC release alongside the console launch. The creator also discusses preservation, consumer ownership, and his view that community work can maintain or improve games after official support declines. He cautions that malware is being distributed under the guise of GTA 6 PC ports. Much of the discussion relies on online reports and personal interpretation rather than independently demonstrated evidence.",
-      "topics": [
-        "GTA 6 PC projects",
-        "Emulation and translation layers",
-        "AI-assisted coding",
-        "Game preservation",
-        "Digital ownership"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The creator reports that unofficial GTA 6 PC builds had reached roughly 94% playability, with some users claiming to have completed the game.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            110,
-            111,
-            112,
-            113
-          ]
-        },
-        {
-          "claim": "The creator reports that community translation layers enabled features and performance beyond the console versions, including higher frame rates, ultrawide support, ray reconstruction, and controller features.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            230,
-            231,
-            232,
-            233
-          ]
-        },
-        {
-          "claim": "The creator says AI-assisted workflows were responsible for substantial portions of the reverse-engineering and porting work, including rapid debugging and large code contributions.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            368,
-            369,
-            370,
-            371,
-            372
-          ]
-        },
-        {
-          "claim": "The creator warns that purported GTA 6 PC ports are being used to distribute malware and steal users’ data.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            653,
-            654,
-            655,
-            656,
-            657,
-            658,
-            659,
-            660,
-            661,
-            662,
-            663,
-            664,
-            665
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on alleged unauthorized GTA 6 leaks and fast-moving PC porting efforts.",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            41,
-            42,
-            43,
-            44
-          ],
-          "start_seconds": 42.879,
-          "end_seconds": 106.479
-        },
-        {
-          "point": "The creator presents the projects as a critique of platform exclusivity and Take-Two’s delayed PC availability.",
-          "evidence_segment_indices": [
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            535,
-            536,
-            537,
-            538,
-            539
-          ],
-          "start_seconds": 298.8,
-          "end_seconds": 1172.96
-        },
-        {
-          "point": "AI tools are portrayed as accelerating reverse engineering, debugging, and translation-layer development.",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330,
-            337,
-            338,
-            339,
-            368,
-            369,
-            370,
-            371,
-            372,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            393,
-            394,
-            395
-          ],
-          "start_seconds": 705.44,
-          "end_seconds": 848.24
-        },
-        {
-          "point": "The creator argues that emulation and community fixes can support long-term game preservation.",
-          "evidence_segment_indices": [
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253,
-            274,
-            275,
-            276,
-            283,
-            284,
-            285,
-            286,
-            287,
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            574,
-            575,
-            576
-          ],
-          "start_seconds": 538.88,
-          "end_seconds": 1255.12
-        },
-        {
-          "point": "The creator says viewers should be wary of scams and malware connected to alleged PC ports.",
-          "evidence_segment_indices": [
-            653,
-            654,
-            655,
-            656,
-            657,
-            658,
-            659,
-            660,
-            661,
-            662,
-            663,
-            664,
-            665
-          ],
-          "start_seconds": 1425.44,
-          "end_seconds": 1453.76
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "f34dd403e7dd874457f6c65992929efe92eb17699338ca7bdeaf3089f7e944e5",
-      "transcript_captured_at": "2026-12-15T01:33:09.415568Z",
-      "summary_generated_at": "2026-12-15T01:38:26.797044Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single creator commentary video and does not independently substantiate the reported builds, performance figures, completion claims, or attribution of development work.",
-        "Several names, dates, technical terms, and repository references appear transcription-defective or ambiguous.",
-        "The episode discusses unauthorized copies and alleged leaks without providing verifiable provenance for the files.",
-        "Legal interpretations and claims about corporate conduct are presented as opinion or allegation rather than established findings.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
