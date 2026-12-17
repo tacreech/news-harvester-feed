@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:00:17.939338Z",
+  "generated_at": "2026-12-17T18:30:25.164434Z",
   "reporting_window": {
-    "start": "2026-12-10T18:00:17.939338Z",
-    "end": "2026-12-17T18:00:17.939338Z",
+    "start": "2026-12-10T18:30:25.164434Z",
+    "end": "2026-12-17T18:30:25.164434Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T18:00:15.427255Z",
+      "last_successful_poll": "2026-12-17T18:30:20.033872Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T18:00:16.041302Z",
+      "last_successful_poll": "2026-12-17T18:30:21.298695Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T18:00:16.329967Z",
+      "last_successful_poll": "2026-12-17T18:30:22.424768Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T18:00:16.860739Z",
+      "last_successful_poll": "2026-12-17T18:30:23.578380Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T18:00:17.539949Z",
+      "last_successful_poll": "2026-12-17T18:30:24.751271Z",
       "warnings": []
     }
   ],
@@ -111,9 +111,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -3573,28 +3573,6 @@
         "transcript_completed": false,
         "previously_published": false,
         "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "tNYkVbVhS9Y",
-      "title": "LIVE: A Dilley Christmas on Capitol Hill",
-      "published_at": "2026-12-10T18:25:15.000000Z",
-      "url": "https://www.youtube.com/watch?v=tNYkVbVhS9Y",
-      "first_seen": "2026-12-09T00:00:56.562610Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
       }
     }
   ]
