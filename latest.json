@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:00:37.001396Z",
+  "generated_at": "2026-12-17T01:30:30.772800Z",
   "reporting_window": {
-    "start": "2026-12-10T01:00:37.001396Z",
-    "end": "2026-12-17T01:00:37.001396Z",
+    "start": "2026-12-10T01:30:30.772800Z",
+    "end": "2026-12-17T01:30:30.772800Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-17T01:00:31.796213Z",
+      "last_successful_poll": "2026-12-17T01:30:25.511748Z",
       "warnings": []
     },
     {
@@ -23,16 +23,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T01:00:33.042742Z",
+      "last_successful_poll": "2026-12-17T01:30:26.639195Z",
       "warnings": []
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-17T01:00:34.166047Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-17T01:30:27.864084Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T01:00:35.329335Z",
+      "last_successful_poll": "2026-12-17T01:30:29.029095Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-17T01:00:36.579536Z",
+      "last_successful_poll": "2026-12-17T01:30:30.392489Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "N1ruudaj4kU",
+      "title": "Cocaine Trade SKYROCKETS After Trump Pardons Drug Kingpin | The Kyle Kulinski Show",
+      "published_at": "2026-12-17T01:00:21.000000Z",
+      "url": "https://www.youtube.com/watch?v=N1ruudaj4kU",
+      "first_seen": "2026-12-17T01:30:25.511748Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -65,11 +87,11 @@
       "first_seen": "2026-12-17T01:00:34.166047Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "permanent_failure",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -2399,9 +2421,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -3507,28 +3529,6 @@
         "transcript_completed": false,
         "previously_published": false,
         "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "XjF7wTUHf7g",
-      "title": "Zohran GOES TO WAR With Elon As GLOVES COME OFF!! | The Kyle Kulinski Show",
-      "published_at": "2026-12-10T01:15:39.000000Z",
-      "url": "https://www.youtube.com/watch?v=XjF7wTUHf7g",
-      "first_seen": "2026-12-10T02:00:19.940287Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
       }
     }
   ]
