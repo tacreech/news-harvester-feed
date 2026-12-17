@@ -1,11 +1,438 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:42:01.205036Z",
+  "generated_at": "2026-12-17T22:12:01.140744Z",
   "reporting_window": {
-    "start": "2026-12-10T19:42:01.205036Z",
-    "end": "2026-12-17T19:42:01.205036Z"
+    "start": "2026-12-10T22:12:01.140744Z",
+    "end": "2026-12-17T22:12:01.140744Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "nKcE7y5E-zo",
+      "title": "Diet-MAGA Dems DIABOLICAL Plan To RATF*CK The Primaries | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=nKcE7y5E-zo",
+      "published_at": "2026-12-17T20:45:35.000000Z",
+      "summary": "Kyle Kulinski argues that a centrist Democratic group’s reported $11 million pro-data-center advertising campaign in several early-primary states is an effort to reshape Democratic voters’ views before 2028. He rejects the framing of a genuine internal “data center war,” asserting that opposition is broad among Democratic voters and that the campaign reflects corporate influence rather than a substantive ideological divide. Kulinski highlights alleged costs and effects of data centers, including higher energy bills, water consumption, pollution, noise, and potential job displacement from AI. He characterizes the sponsoring group and similar organizations as aligned with right-wing interests, despite their Democratic branding. The episode broadens this criticism into an argument that corporate-funded groups are weakening progressive priorities and could push voters toward Republicans. Kulinski concludes by advocating progressive economic and social policies and urging viewers to oppose outside influence in Democratic politics.",
+      "topics": [
+        "Data-center politics",
+        "2028 Democratic primary",
+        "Corporate political spending",
+        "Progressive Democratic priorities"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A centrist Democratic group is spending $11 million on pro-data-center advertising in Virginia, New Mexico, Michigan, South Carolina, Nevada, and New Hampshire.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "claim": "The campaign is affiliated with New Democrat and the Progressive Policy Institute.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            64,
+            65,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        {
+          "claim": "Data centers increase energy costs, consume substantial fresh water, and create pollution and noise.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "claim": "Opposition to data centers was a major reason Democrats performed well in the midterms.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames the advertising campaign as an attempt to influence Democratic primary politics before 2028.",
+          "evidence_segment_indices": [
+            4,
+            5,
+            6,
+            7,
+            121,
+            122,
+            123,
+            124
+          ],
+          "start_seconds": 6.92,
+          "end_seconds": 277.654
+        },
+        {
+          "point": "He disputes the idea that Democrats are evenly divided over data centers, describing the conflict as manufactured.",
+          "evidence_segment_indices": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "start_seconds": 44.919,
+          "end_seconds": 81.68
+        },
+        {
+          "point": "He presents data-center opposition as connected to concerns about household costs, water use, pollution, and AI-related job loss.",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177
+          ],
+          "start_seconds": 119.4,
+          "end_seconds": 380.895
+        },
+        {
+          "point": "He argues that corporate-funded political messaging undermines progressive priorities and may drive voters toward Republicans.",
+          "evidence_segment_indices": [
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204
+          ],
+          "start_seconds": 234.372,
+          "end_seconds": 425.415
+        },
+        {
+          "point": "Kulinski concludes with a call for progressive policies including expanded social programs, labor protections, and reduced corporate influence.",
+          "evidence_segment_indices": [
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            190,
+            191,
+            192
+          ],
+          "start_seconds": 345.814,
+          "end_seconds": 408.135
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "15c90daf1abd5a47df64fc648e942def3a95bdc5f958851762a92b03cd471f0e",
+      "transcript_captured_at": "2026-12-17T22:03:17.946559Z",
+      "summary_generated_at": "2026-12-17T22:08:48.949633Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview reflects one commentator’s presentation and does not independently verify the cited campaign, polling, spending, or policy-effect claims.",
+        "Caption redactions and transcription errors obscure some wording, names, and phrases.",
+        "The source provides limited supporting detail for references to polls, midterm outcomes, and other news coverage.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "-xvyb8uTunA",
+      "title": "Trump PANICS As Stock Market TUMBLES!! | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=-xvyb8uTunA",
+      "published_at": "2026-12-17T20:15:07.000000Z",
+      "summary": "Kyle Kulinski argues that a broad market decline may signal an AI-driven bubble bursting, while acknowledging that the ultimate outcome remains uncertain. He highlights claims that the Nasdaq has erased its 2026 gains, the S&P 500’s losses have intensified, major banks have entered bear-market territory, and Nvidia has suffered a historically large decline. Kulinski connects these reported market movements to household debt, unaffordable housing, weaker worker compensation, and what he describes as an overfinancialized economy. He criticizes Donald Trump’s stated effort to prevent a crash by bringing back Nvidia CEO Jensen Huang, alleging that the intervention produced only a temporary boost and that Trump’s policies resemble those associated with Herbert Hoover. The episode also includes Trump discussing Lehman Brothers and Hoover, alongside Kulinski’s broader argument that wealth inequality has weakened consumer demand. The supplied excerpt ends before the other segments announced in the introduction are presented, so the overview is limited mainly to the market and economic discussion.",
+      "topics": [
+        "Stock-market decline",
+        "AI bubble concerns",
+        "Nvidia and banking losses",
+        "Housing affordability and debt",
+        "Wealth inequality"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Nasdaq erased all of its 2026 gains and turned negative for the year.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            62,
+            63,
+            64
+          ]
+        },
+        {
+          "claim": "The S&P 500 was down 6.14% in December and had nearly surrendered its 2026 rally.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93
+          ]
+        },
+        {
+          "claim": "All ten largest U.S. banks were in a bear market, while the KBW Nasdaq Bank Index had fallen 24% from its peak.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "claim": "Nvidia fell 51% from its October 6 record high, erasing $3 trillion in market capitalization in 49 trading days.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        },
+        {
+          "claim": "Redfin data showed home sellers outnumbering buyers by 72.6%, a reported gap of 651,000.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski presents the market decline as a possible AI-bubble collapse but says it is too early to declare a definitive crash.",
+          "evidence_segment_indices": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            361,
+            362,
+            363,
+            364
+          ],
+          "start_seconds": 131.352,
+          "end_seconds": 788.179
+        },
+        {
+          "point": "He links financial stress to household leverage, credit-card and student-loan debt, and installment financing for necessities.",
+          "evidence_segment_indices": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "start_seconds": 215.072,
+          "end_seconds": 253.574
+        },
+        {
+          "point": "He argues that housing-market weakness and declining worker income reflect deeper affordability and distribution problems.",
+          "evidence_segment_indices": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286
+          ],
+          "start_seconds": 433.775,
+          "end_seconds": 627.938
+        },
+        {
+          "point": "Kulinski interprets Trump’s comments about Lehman Brothers and Herbert Hoover as evidence of political concern about a crash, then criticizes Trump’s policies.",
+          "evidence_segment_indices": [
+            293,
+            294,
+            295,
+            296,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318
+          ],
+          "start_seconds": 637.178,
+          "end_seconds": 693.998
+        },
+        {
+          "point": "The excerpt’s opening announces additional discussions involving JD Vance, a prospective Republican presidential candidate, and a former soldier, but those discussions are not included here.",
+          "evidence_segment_indices": [
+            10,
+            11,
+            13,
+            14,
+            16,
+            17,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "start_seconds": 21.299,
+          "end_seconds": 71.879
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "efa26a3ce170e0893a60886691de8c17582da18f09e0290fe8c6f8bbd6dfb9da",
+      "transcript_captured_at": "2026-12-17T22:03:12.325928Z",
+      "summary_generated_at": "2026-12-17T22:08:29.218897Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript excerpt; no external verification of market, housing, historical, or survey figures is provided.",
+        "Several numerical and historical claims are presented by Kulinski or quoted material without source details in the excerpt.",
+        "Some captions contain profanity placeholders, repetitions, and possible transcription defects, including the phrase about a September–December losing streak.",
+        "The excerpt may omit context surrounding quoted statements and announced segments.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4602,389 +5029,6 @@
         "Automatic captions contain profanity redactions, repetitions, false starts, and likely transcription errors.",
         "Several statements are interpretations or allegations by Kulinski or Greene rather than independently established facts.",
         "The transcript does not provide the original interview video, cited posts, documents, or corroborating sources.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "w_yRg7aQw_c",
-      "title": "Dem Leaders Have Absolutely Lost Their Minds | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=w_yRg7aQw_c",
-      "published_at": "2026-12-15T23:30:28.000000Z",
-      "summary": "Kyle Kulinski argues that Democratic leadership has failed to represent the party’s left-wing base, focusing on a CNN exchange with DSCC chair Kirsten Gillibrand about Pennsylvania senator John Fetterman. Gillibrand says the committee’s role is to support the Democratic nominee and describes Fetterman as committed to Pennsylvania and working people, while leaving his decision to run to him. Kulinski interprets that position as an unconditional endorsement despite what he characterizes as Fetterman’s cooperation with Republicans and opposition to progressive priorities. He broadens the criticism to Chuck Schumer and Hakeem Jeffries, alleging that Democratic leaders dilute or obstruct policies such as universal health care, free college, higher wages, and reduced military support for Israel. Kulinski contrasts this approach with Franklin Roosevelt’s New Deal-era emphasis on materially improving voters’ lives, arguing that Democrats risk a future Republican resurgence unless they deliver substantive policy changes. The episode presents these judgments as commentary; the transcript alone does not establish the factual accuracy of the political and voting claims.",
-      "topics": [
-        "Democratic leadership",
-        "John Fetterman",
-        "DSCC strategy",
-        "Progressive policy",
-        "Party realignment"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Gillibrand said the DSCC would support Fetterman if he became the Democratic nominee, while declining to say whether he should run.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            58,
-            62,
-            68,
-            69,
-            82,
-            88,
-            89,
-            92,
-            96
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that Fetterman has repeatedly cooperated with Republicans and opposed or reversed positions on several progressive issues.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            106,
-            112,
-            122,
-            131,
-            137,
-            155,
-            161
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that Schumer and Jeffries have financial or political ties that make them unreliable advocates for the left-wing agenda.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            3,
-            11,
-            13,
-            14,
-            15,
-            16,
-            18,
-            47,
-            48
-          ]
-        },
-        {
-          "claim": "Kulinski argues that Democrats’ long-term electoral strength depends on materially delivering popular economic and social programs.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            201,
-            207,
-            208,
-            209,
-            212,
-            223,
-            231,
-            234,
-            237
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on Gillibrand’s response to questions about Fetterman’s potential primary and DSCC support.",
-          "evidence_segment_indices": [
-            51,
-            58,
-            62,
-            68,
-            69,
-            82,
-            88,
-            92
-          ],
-          "start_seconds": 118.72,
-          "end_seconds": 193.292
-        },
-        {
-          "point": "Kulinski views support for Fetterman as evidence that Democratic leaders tolerate politicians who conflict with the party’s progressive base.",
-          "evidence_segment_indices": [
-            96,
-            98,
-            103,
-            106,
-            165,
-            193,
-            198
-          ],
-          "start_seconds": 196.192,
-          "end_seconds": 417.255
-        },
-        {
-          "point": "He presents health care, college affordability, wages, campaign-finance reform, and ending wars as examples of the agenda he says voters support.",
-          "evidence_segment_indices": [
-            32,
-            34,
-            36,
-            37,
-            38,
-            39,
-            40,
-            42
-          ],
-          "start_seconds": 77.779,
-          "end_seconds": 105.36
-        },
-        {
-          "point": "He contrasts incrementalism with an FDR-inspired model of government-led material gains.",
-          "evidence_segment_indices": [
-            201,
-            207,
-            209,
-            212,
-            217,
-            223,
-            231,
-            234
-          ],
-          "start_seconds": 418.015,
-          "end_seconds": 489.657
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "9b99fddb3e83245f2339f2c439a7610c1f15517e150687da9417c54c41cf540e",
-      "transcript_captured_at": "2026-12-16T01:34:29.102506Z",
-      "summary_generated_at": "2026-12-16T01:41:24.861268Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a single commentary episode and does not independently verify the speaker’s allegations or historical comparisons.",
-        "Automatic captions contain omissions and profanity placeholders, which may obscure exact wording.",
-        "Several claims about votes, donations, policy reversals, and public opinion are asserted without supporting documentation in the source.",
-        "The excerpt ends with a promotional call to like, subscribe, and watch another video.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "PTAKNJhnDgQ",
-      "title": "‘ABSOLUTE DISASTER’ - Trump ISOLATES Himself During DISASTER Summit as Allies Form NEW Alliances",
-      "url": "https://www.youtube.com/watch?v=PTAKNJhnDgQ",
-      "published_at": "2026-12-15T23:03:32.000000Z",
-      "summary": "Creator Aaron Parnas portrays the G20 summit in Miami as chaotic and argues that the United States was increasingly isolated while Brazil, Mexico, and Canada coordinated more closely. He highlights remarks from Jared Kushner and Steve Witkoff, who declined to characterize Russia’s actions in Ukraine while presenting themselves as mediators seeking prisoner releases and negotiations. Parnas also contrasts criticism of the summit by a UK official with a new trilateral initiative focused on trade, organized crime, and cooperation. Brazilian President Luiz Inácio Lula da Silva criticized Trump’s tariffs and said they encouraged Brazil to seek alternative partners, while Canadian Prime Minister Mark Carney emphasized cooperation on trade, climate, minerals, food security, and human rights. The episode also presents energy-policy remarks, Lula’s criticism that the summit ignored climate change, and Trump’s claims about Greenland and alleged trade losses involving Canada and Mexico. The overview reflects the creator’s framing and quoted remarks; several claims require independent verification.",
-      "topics": [
-        "G20 summit diplomacy",
-        "U.S. alliances and trade",
-        "Russia-Ukraine mediation",
-        "Energy and climate policy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The G20 summit was derailed, chaotic, and left the United States isolated while its allies moved closer together.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            0,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            15,
-            16
-          ]
-        },
-        {
-          "claim": "Brazil, Mexico, and Canada created a new trilateral initiative within the G20 focused on organized crime and broader cooperation.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            188,
-            189,
-            190
-          ]
-        },
-        {
-          "claim": "Brazil recorded a $415 billion trade surplus over 15 years and expanded trade by 10.5% with 50 countries or partners.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184
-          ]
-        },
-        {
-          "claim": "Trump stated that the United States had obtained Greenland permanently and that it loses $90 billion annually on Canada.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            447,
-            448,
-            449,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            506,
-            507
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the summit as a diplomatic setback for Trump and the United States.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            6,
-            7,
-            8,
-            9,
-            14,
-            15,
-            16
-          ],
-          "start_seconds": 0.079,
-          "end_seconds": 38.799
-        },
-        {
-          "point": "Kushner and Witkoff describe a mediator role and avoid directly endorsing a characterization of Russia’s invasion of Ukraine.",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            34,
-            39,
-            41,
-            45,
-            47,
-            52,
-            53,
-            55,
-            56,
-            63,
-            64,
-            65,
-            66,
-            67
-          ],
-          "start_seconds": 60.799,
-          "end_seconds": 139.932
-        },
-        {
-          "point": "Lula criticizes Trump’s tariffs and presents closer Brazil-Mexico-Canada coordination as a search for new partners.",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            149,
-            154,
-            157,
-            168,
-            171,
-            173,
-            185,
-            188,
-            189,
-            190
-          ],
-          "start_seconds": 268.534,
-          "end_seconds": 388.975
-        },
-        {
-          "point": "Carney emphasizes cooperation across trade, climate, critical minerals, food security, and human rights.",
-          "evidence_segment_indices": [
-            217,
-            218,
-            219,
-            222,
-            226,
-            227,
-            228,
-            229,
-            231,
-            233,
-            235,
-            237,
-            239,
-            241,
-            243,
-            247,
-            248,
-            251,
-            253,
-            254,
-            255
-          ],
-          "start_seconds": 432.195,
-          "end_seconds": 511.957
-        },
-        {
-          "point": "The episode includes competing energy and climate perspectives, including a criticism that the summit ignored climate change.",
-          "evidence_segment_indices": [
-            282,
-            283,
-            288,
-            290,
-            294,
-            297,
-            300,
-            310,
-            315,
-            317,
-            320,
-            324,
-            328,
-            338,
-            341,
-            343,
-            356,
-            357,
-            360,
-            364,
-            370,
-            371,
-            408,
-            410
-          ],
-          "start_seconds": 560.137,
-          "end_seconds": 843.679
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3a1286ee3c3264e0e6f9a3fad38ce0c275cbf00a0bfdc0096403b1c8c993c97a",
-      "transcript_captured_at": "2026-12-16T03:04:03.501875Z",
-      "summary_generated_at": "2026-12-16T17:56:17.728134Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping captions, false starts, untranslated passages, and occasional apparent speaker-attribution errors.",
-        "This overview relies only on the supplied episode transcript and does not independently verify the speakers’ claims, statistics, or descriptions of events.",
-        "The source sometimes presents commentary as interpretation, so conclusions about diplomatic success, isolation, or causation remain the creator’s framing.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
