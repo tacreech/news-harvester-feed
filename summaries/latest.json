@@ -1,11 +1,207 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:12:01.145967Z",
+  "generated_at": "2026-12-17T16:12:01.140850Z",
   "reporting_window": {
-    "start": "2026-12-10T14:12:01.145967Z",
-    "end": "2026-12-17T14:12:01.145967Z"
+    "start": "2026-12-10T16:12:01.140850Z",
+    "end": "2026-12-17T16:12:01.140850Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "mXASCXhQnwQ",
+      "title": "BREAKING: House OVERRIDES Trump's Epstein Veto, Republicans BREAK Sending White House INTO A SPIRAL!",
+      "url": "https://www.youtube.com/watch?v=mXASCXhQnwQ",
+      "published_at": "2026-12-17T15:38:33.000000Z",
+      "summary": "Aaron Parnas presents the House’s reported override of President Trump’s veto of the Epstein Files Transparency Act 2.0 as a major bipartisan confrontation and a potential step toward accountability. He says the measure would proceed to the Senate and describes provisions that he and interviewees say would expand access to records, empower state prosecutors and survivors to seek files, require explanations for redactions, and create penalties for concealing or falsifying records. Parnas interviews survivor Marina Lacerta, who says she is willing to testify and describes her experiences and continuing campaign for transparency. Lauren Hirsch, identified as a former prosecutor and anti-exploitation advocate, argues that the first transparency law did not produce full disclosure and speculates that the veto reflects an effort to conceal wrongdoing. The episode also includes criticism from House Democrat Jamie Raskin, who alleges a cover-up and withheld files. These claims, the reported legislative actions, vote counts, and legal effects are presented through the episode’s commentary and require independent verification.",
+      "topics": [
+        "Epstein files transparency legislation",
+        "Presidential veto override",
+        "Survivor testimony and advocacy",
+        "Congressional accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The House overrode President Trump’s veto of the Epstein Files Transparency Act 2.0, with the Senate process still pending or expected to follow.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            70,
+            71,
+            72
+          ]
+        },
+        {
+          "claim": "The proposed law would grant state prosecutors, survivors, and members of Congress expanded access to records and impose specific disclosure, redaction, and enforcement requirements.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            91,
+            92,
+            93,
+            94,
+            95,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            109,
+            110,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            122,
+            123
+          ]
+        },
+        {
+          "claim": "The episode’s speakers allege that the administration or Justice Department is concealing records or protecting perpetrators.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            358,
+            359,
+            360,
+            361,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            520,
+            521,
+            522
+          ]
+        },
+        {
+          "claim": "The episode reports House and Senate vote totals, including 419–4 in the House and a unanimous Senate vote.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            421,
+            422,
+            423,
+            424,
+            425
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the reported House action as unusually bipartisan and consequential.",
+          "evidence_segment_indices": [
+            4,
+            6,
+            7,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "start_seconds": 11.22,
+          "end_seconds": 81.4
+        },
+        {
+          "point": "Lacerta says she is willing to testify and advocates broader transparency and accountability.",
+          "evidence_segment_indices": [
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            210,
+            211,
+            221,
+            222,
+            223
+          ],
+          "start_seconds": 355.914,
+          "end_seconds": 499.217
+        },
+        {
+          "point": "Hirsch says the second bill is intended to compel disclosure that the first law did not achieve.",
+          "evidence_segment_indices": [
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420
+          ],
+          "start_seconds": 903.421,
+          "end_seconds": 953.361
+        },
+        {
+          "point": "The episode includes Raskin’s allegation that DOJ withholding constitutes a cover-up.",
+          "evidence_segment_indices": [
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515
+          ],
+          "start_seconds": 1146.983,
+          "end_seconds": 1196.423
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "c55122c24bd25159464a93ff54198ffc4cd643be261d04a07f8aeb550e8521e7",
+      "transcript_captured_at": "2026-12-17T16:03:10.333531Z",
+      "summary_generated_at": "2026-12-17T16:08:26.281758Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is an edited transcript with overlapping captions, false starts, and apparent name inconsistencies.",
+        "The episode presents allegations, interpretations, and predictions from its host and guests rather than independently verified findings.",
+        "The transcript does not provide documentary evidence for the reported legislative actions, vote totals, bill text, or legal consequences.",
+        "Some references to file counts and prior legislation are imprecise or inconsistent within the discussion.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4762,178 +4958,6 @@
         "Several allegations rely on unnamed reporting or Kulinski’s interpretation rather than quoted primary evidence.",
         "Caption defects include redactions, overlapping segments, incomplete sentences, and occasional apparent transcription errors.",
         "The excerpt does not provide enough context to assess the authenticity, timing, or full meaning of the quoted broadcasts and interviews.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "rBH8H4_Pu6g",
-      "title": "WE LIVE IN GIGA-HELL | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=rBH8H4_Pu6g",
-      "published_at": "2026-12-15T22:05:08.000000Z",
-      "summary": "Kyle Kulinski presents an intensely critical roundup of what he describes as political corruption, abusive state power, and worsening social and economic insecurity. He argues that hosting the G20 at Donald Trump’s Doral resort creates a self-dealing conflict and criticizes a gold Trump statue displayed there. Kulinski also alleges that Trump’s public sleepiness reflects serious cognitive decline, while acknowledging no independent medical evidence in the episode. He discusses reported reductions to a Pentagon sexual-violence prevention program, deaths and alleged abuses in Salvadoran prisons, and the detention of immigrants and some U.S. citizens. The episode broadens into criticism of AI’s possible effects on employment, human agency, and the American dream, citing claims about graduate underemployment and declining housing affordability. Kulinski closes by disputing Mediaite’s ranking of influential news figures and arguing that independent media are undervalued. The material is a single commentator’s interpretation, includes emotionally charged language, and provides no source documentation beyond references to media reports and displayed clips.",
-      "topics": [
-        "Political corruption",
-        "Immigration detention",
-        "Government accountability",
-        "Artificial intelligence and work",
-        "Independent media"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The G20 was hosted at Trump’s Doral resort in a way that generated substantial personal financial benefit for Trump.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            42,
-            46,
-            48,
-            50,
-            58,
-            62,
-            64,
-            66
-          ]
-        },
-        {
-          "claim": "Trump’s apparent sleepiness and other behaviors indicate Alzheimer’s disease or another serious cognitive disorder.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            110,
-            115,
-            123,
-            144,
-            150,
-            153,
-            173,
-            183,
-            193,
-            224,
-            233
-          ]
-        },
-        {
-          "claim": "Pentagon staffing and research for military sexual-violence prevention were substantially reduced under Pete Hegseth.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286
-          ]
-        },
-        {
-          "claim": "Immigration detention policies have separated hundreds of thousands of children from parents, including many U.S. citizens.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            656,
-            657,
-            658,
-            659,
-            660,
-            661,
-            670,
-            671,
-            672
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames the episode as a catalogue of what he sees as institutional corruption and abuse.",
-          "evidence_segment_indices": [
-            2,
-            7,
-            9,
-            75,
-            76
-          ],
-          "start_seconds": 2.66,
-          "end_seconds": 180.912
-        },
-        {
-          "point": "He criticizes Trump-related conflicts of interest involving the G20 venue, a Vietnam trade deal, and private-prison spending.",
-          "evidence_segment_indices": [
-            62,
-            66,
-            251,
-            260,
-            267,
-            269,
-            631,
-            637,
-            646,
-            648
-          ],
-          "start_seconds": 143.252,
-          "end_seconds": 1328.645
-        },
-        {
-          "point": "He highlights alleged mistreatment in immigration detention and a forceful Oklahoma traffic-stop arrest of an older woman.",
-          "evidence_segment_indices": [
-            331,
-            336,
-            345,
-            352,
-            356,
-            387,
-            416,
-            445,
-            487
-          ],
-          "start_seconds": 736.859,
-          "end_seconds": 1013.962
-        },
-        {
-          "point": "He argues that AI, cyberattacks, underemployment, and housing costs undermine confidence in the American future.",
-          "evidence_segment_indices": [
-            739,
-            742,
-            794,
-            805,
-            866,
-            893,
-            927,
-            930,
-            831,
-            835
-          ],
-          "start_seconds": 1527.707,
-          "end_seconds": 1883.611
-        },
-        {
-          "point": "He disputes Mediaite’s assessment of influential news figures and defends independent media’s reach.",
-          "evidence_segment_indices": [
-            1015,
-            1029,
-            1036,
-            1047,
-            1064,
-            1070,
-            1093,
-            1097
-          ],
-          "start_seconds": 2045.493,
-          "end_seconds": 2219.916
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "78c620a95c1c950150dec09b65cf5a501e3f882e750a20c6a3957187ab67c550",
-      "transcript_captured_at": "2026-12-16T01:33:21.876526Z",
-      "summary_generated_at": "2026-12-16T01:39:14.731484Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic caption stream with overlaps, profanity redactions, and apparent recognition errors.",
-        "Many factual assertions are presented through Kulinski’s commentary or quoted media reports rather than independently documented evidence.",
-        "Medical, legal, corruption, casualty, and statistical claims require independent verification.",
-        "The overview covers only this episode’s transcript and does not assess the accompanying video clips or referenced articles.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
