@@ -1,11 +1,190 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T22:12:01.140744Z",
+  "generated_at": "2026-12-17T23:42:01.158595Z",
   "reporting_window": {
-    "start": "2026-12-10T22:12:01.140744Z",
-    "end": "2026-12-17T22:12:01.140744Z"
+    "start": "2026-12-10T23:42:01.158595Z",
+    "end": "2026-12-17T23:42:01.158595Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "-CNdJsm1OPg",
+      "title": "‘HE’S F*CKED’ — Trump Admin in FREE FALL Over Epstein as Congress Launches Major INVESTIGATION!!",
+      "url": "https://www.youtube.com/watch?v=-CNdJsm1OPg",
+      "published_at": "2026-12-17T22:00:08.000000Z",
+      "summary": "Aaron Parnas presents the day as a major political setback for Donald Trump, reporting that Congress overrode his veto of the Epstein Files Transparency Act by wide margins in both chambers. The episode says Robert Garcia sought Justice Department records involving Jeffrey Epstein, associates, and Trump, while survivors and other plaintiffs filed lawsuits seeking access to withheld material and damages. It also notes that Attorney General Todd Blanche intends to challenge parts of the law, although the transcript says the statute does not require immediate release. A second storyline concerns Commerce Secretary Howard Lutnick’s Senate testimony about Nvidia chips reaching China. Parnas reports that Lutnick blamed multiple officials and predicted an indictment, while Blanche said he had not authorized discussion of potential charges; lawmakers reportedly criticized the disclosure and some called for Lutnick’s resignation. The episode further discusses an ethics referral involving Representative Andy Ogles. Interviews with Senator Ruben Gallego and journalist Pablo Manriquez frame the votes as evidence of Republican disillusionment and weakening support for Trump. These interpretations and allegations come from the episode’s participants and are not independently established here.",
+      "topics": [
+        "Epstein files legislation",
+        "Congressional oversight",
+        "Nvidia export controls",
+        "Trump administration politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Congress overrode Trump’s veto of the Epstein Files Transparency Act by votes of 415–5 in the House and 98–1 in the Senate.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "claim": "Lawsuits by Epstein survivors allege that victim identities were improperly exposed and seek damages from the Justice Department and Todd Blanche.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            128,
+            129,
+            130,
+            136,
+            139,
+            143,
+            144,
+            145
+          ]
+        },
+        {
+          "claim": "Howard Lutnick said an Nvidia-related executive would soon be indicted, while Todd Blanche said he had not authorized discussion of potential charges.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            210,
+            211,
+            214,
+            216,
+            218,
+            219,
+            220
+          ]
+        },
+        {
+          "claim": "The House Ethics Committee referred Andy Ogles to the Justice Department over alleged campaign-finance misreporting.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            231,
+            234,
+            235,
+            237,
+            241,
+            242,
+            244,
+            252,
+            253
+          ]
+        },
+        {
+          "claim": "Interviewees characterized the congressional votes as evidence that Trump is losing support or influence within his party.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            688,
+            690,
+            691,
+            692,
+            693,
+            702,
+            703,
+            709,
+            713
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode reports a broad congressional override of Trump’s veto and describes follow-on demands for Epstein-related records.",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "start_seconds": 16.479,
+          "end_seconds": 89.459
+        },
+        {
+          "point": "The reported transparency law gives Congress and other parties mechanisms to demand records, but does not require immediate publication.",
+          "evidence_segment_indices": [
+            55,
+            56,
+            57,
+            58,
+            70,
+            71,
+            72,
+            73
+          ],
+          "start_seconds": 107.4,
+          "end_seconds": 147.532
+        },
+        {
+          "point": "Blanche is described as planning a legal challenge, making the law’s implementation uncertain.",
+          "evidence_segment_indices": [
+            78,
+            79,
+            80,
+            299,
+            300,
+            301,
+            302
+          ],
+          "start_seconds": 152.812,
+          "end_seconds": 606.977
+        },
+        {
+          "point": "The Nvidia segment centers on disputed responsibility for chip diversions and Lutnick’s disclosure of possible charges.",
+          "evidence_segment_indices": [
+            153,
+            154,
+            155,
+            156,
+            161,
+            162,
+            164,
+            210,
+            211,
+            218,
+            223,
+            224
+          ],
+          "start_seconds": 297.034,
+          "end_seconds": 451.675
+        },
+        {
+          "point": "Interviews interpret the day’s events as reflecting low Republican morale and reduced alignment with Trump.",
+          "evidence_segment_indices": [
+            556,
+            557,
+            581,
+            586,
+            587,
+            648,
+            649,
+            690,
+            702
+          ],
+          "start_seconds": 1081.282,
+          "end_seconds": 1381.326
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b566df8c3d35022f3c84f6109eadf1d6710beea4fb9068f7ba735ea213b358c6",
+      "transcript_captured_at": "2026-12-17T23:33:09.659725Z",
+      "summary_generated_at": "2026-12-17T23:38:29.775454Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping captions, speaker-label ambiguity, and apparent transcription errors.",
+        "Most legal, electoral, and misconduct assertions are presented through the creator or interviewees rather than independently documented evidence.",
+        "The source is a single commentary episode and does not establish whether reported allegations, lawsuits, votes, or predicted prosecutions were ultimately confirmed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4824,211 +5003,6 @@
         "Several captions are incomplete, overlapping, or uncertain, including names and wording around Israeli leaders.",
         "The source does not independently establish the casualty figures, polling figures, political events, or other factual assertions discussed.",
         "Some statements are rhetorical insults or analogies rather than verifiable descriptions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ivHWT7Z4wKg",
-      "title": "MTG’s Threatens To WALK OFF Interview As It Goes SIDEWAYS FAST!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ivHWT7Z4wKg",
-      "published_at": "2026-12-16T00:00:13.000000Z",
-      "summary": "Kyle Kulinski argues that Marjorie Taylor Greene’s appearance on a British radio program exposed divisions between her and Donald Trump. He presents Greene as acknowledging that Trump failed, lied about foreign wars and grocery costs, and opposed releasing Epstein-related files because people in his circle could be harmed. Greene’s account, as quoted in the episode, says Trump urged her to withdraw support for a discharge petition and warned that friends would get hurt, but the episode provides no corroborating documentation. Kulinski interprets Greene’s break with Trump as partly motivated by rejected political ambitions, while also crediting her for criticizing him. The discussion then turns to a tense exchange about Greene’s past social-media activity and Sandy Hook, during which she disputes the interviewer’s characterization and threatens to end the interview. Kulinski concludes by criticizing U.S. media for being less confrontational than British media and lists other issues he says should have been raised with Greene.",
-      "topics": [
-        "Marjorie Taylor Greene",
-        "Donald Trump",
-        "Epstein files",
-        "Interview confrontation",
-        "Political media"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Greene said Trump urged her to withdraw from an Epstein-files discharge petition and warned that friends would be harmed if the files were released.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            93,
-            95,
-            97,
-            100,
-            105,
-            115,
-            119,
-            120,
-            163,
-            169,
-            170,
-            171,
-            172
-          ]
-        },
-        {
-          "claim": "Greene said Trump failed and lied by launching a foreign war and imposing tariffs while grocery prices rose.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            47,
-            48,
-            49,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58
-          ]
-        },
-        {
-          "claim": "The interviewer cited a 2021 Facebook exchange as evidence connected to Greene and Sandy Hook, which Greene disputed.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            191,
-            192,
-            193,
-            194,
-            195,
-            197,
-            198,
-            201,
-            202,
-            203,
-            204,
-            208,
-            209,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            219,
-            220,
-            221,
-            222
-          ]
-        },
-        {
-          "claim": "Kulinski says Greene was told by Trump allies to abandon a potential Senate or gubernatorial campaign because she was considered too extreme to win.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            61,
-            62,
-            63,
-            64,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            81,
-            82
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Greene’s interview comments are presented as a break with Trump over his record and the Epstein-files petition.",
-          "evidence_segment_indices": [
-            30,
-            31,
-            48,
-            49,
-            93,
-            94,
-            95,
-            96,
-            120,
-            121
-          ],
-          "start_seconds": 55.72,
-          "end_seconds": 233.252
-        },
-        {
-          "point": "Kulinski attributes Greene’s political shift partly to personal resentment after her ambitions were allegedly blocked.",
-          "evidence_segment_indices": [
-            61,
-            66,
-            67,
-            68,
-            71,
-            72,
-            80,
-            81,
-            82,
-            83
-          ],
-          "start_seconds": 110.819,
-          "end_seconds": 160.632
-        },
-        {
-          "point": "A dispute over Greene’s past statements escalates as she denies the interviewer’s interpretation and threatens to leave.",
-          "evidence_segment_indices": [
-            185,
-            186,
-            187,
-            188,
-            191,
-            195,
-            197,
-            201,
-            204,
-            205,
-            206,
-            208,
-            211,
-            214,
-            217,
-            219,
-            223,
-            224
-          ],
-          "start_seconds": 364.054,
-          "end_seconds": 434.875
-        },
-        {
-          "point": "Kulinski praises the interview’s confrontational style and argues that U.S. media should ask similarly difficult questions.",
-          "evidence_segment_indices": [
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            236,
-            237,
-            238,
-            282,
-            283,
-            284,
-            285,
-            286
-          ],
-          "start_seconds": 439.635,
-          "end_seconds": 561.217
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "c092e51c416f592b7415fb61ac0f0d8b2a4d1da5487bf6efe55d78d37d3884be",
-      "transcript_captured_at": "2026-12-16T02:03:10.384377Z",
-      "summary_generated_at": "2026-12-16T02:08:25.992615Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies solely on the supplied episode transcript and does not independently verify the interview, quotations, political events, or policy claims.",
-        "Automatic captions contain profanity redactions, repetitions, false starts, and likely transcription errors.",
-        "Several statements are interpretations or allegations by Kulinski or Greene rather than independently established facts.",
-        "The transcript does not provide the original interview video, cited posts, documents, or corroborating sources.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
