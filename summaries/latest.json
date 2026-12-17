@@ -1,11 +1,225 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:12:01.140850Z",
+  "generated_at": "2026-12-17T18:42:01.135606Z",
   "reporting_window": {
-    "start": "2026-12-10T16:12:01.140850Z",
-    "end": "2026-12-17T16:12:01.140850Z"
+    "start": "2026-12-10T18:42:01.135606Z",
+    "end": "2026-12-17T18:42:01.135606Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "9blENqRChFs",
+      "title": "TRUMP IS A P*DOPHILE & HE NEEDS TO RESIGN",
+      "url": "https://www.youtube.com/watch?v=9blENqRChFs",
+      "published_at": "2026-12-17T15:57:21.000000Z",
+      "summary": "The creator argues that Donald Trump’s reported veto of the Epstein Files Transparency Act is politically and legally consequential, while presenting Trump’s stated objections that the bill is unconstitutional and harmful to victims and witnesses. The episode says the measure passed the House and Senate with enough apparent support to permit a veto override, though those procedural and vote claims require verification. It also highlights Representative Tim Burchett saying he would support an override and agreeing that Trump may have lost influence within the Republican Party. The creator then makes extensive, highly serious allegations about Trump’s conduct, relationships, and knowledge concerning Jeffrey Epstein, including allegations involving minors, trafficking, and Epstein’s death. These claims are presented as proof that Trump should resign and as an explanation for withholding additional files, but the excerpt supplies no independent documentation beyond references to recordings, interviews, files, and unnamed experts. The material is therefore primarily commentary and allegation rather than independently established evidence.",
+      "topics": [
+        "Epstein files legislation",
+        "Trump veto and override",
+        "Republican Party politics",
+        "Allegations concerning Trump and Epstein"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump vetoed the Epstein Files Transparency Act and the legislation had passed both chambers with sufficient support for a veto override.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            1,
+            2,
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "claim": "Unreleased Epstein files specifically concern Trump, as attributed to the New York Times.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "claim": "Representative Tim Burchett said he would vote to override the veto and agreed that Trump had lost his grip on the Republican Party.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            67,
+            68,
+            77,
+            78,
+            79,
+            80,
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "claim": "The creator alleges that Trump engaged in sexual misconduct involving minors, was involved in Epstein-related trafficking, and may have contributed to Epstein’s death.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109
+          ]
+        },
+        {
+          "claim": "The creator says forensic experts concluded that Epstein definitely did not die by suicide.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on Trump’s reported veto and the possibility of a congressional override.",
+          "evidence_segment_indices": [
+            1,
+            2,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "start_seconds": 2.539,
+          "end_seconds": 46.279
+        },
+        {
+          "point": "Trump’s quoted statement calls the bill unconstitutional and harmful to victims and witnesses.",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "start_seconds": 59.4,
+          "end_seconds": 119.04
+        },
+        {
+          "point": "Burchett is presented as supporting an override and acknowledging weakened Republican control by Trump.",
+          "evidence_segment_indices": [
+            67,
+            77,
+            78,
+            79,
+            80,
+            82,
+            83,
+            84
+          ],
+          "start_seconds": 154.092,
+          "end_seconds": 184.892
+        },
+        {
+          "point": "The creator concludes that Trump should resign based on a series of allegations concerning Epstein and minors.",
+          "evidence_segment_indices": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109
+          ],
+          "start_seconds": 184.892,
+          "end_seconds": 249.054
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "42bb7911b7a1a3816db14038b61403ff0779a69357bb900e53945cf1457ad04b",
+      "transcript_captured_at": "2026-12-17T18:33:09.426167Z",
+      "summary_generated_at": "2026-12-17T18:38:25.869652Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The excerpt is commentary and includes allegations that are not independently substantiated within the source.",
+        "Several captions contain transcription defects, including duplicated words, incomplete phrases, and profanity placeholders.",
+        "The cited New York Times reporting, recordings, interviews, files, and expert statements are not provided for review.",
+        "The source does not establish whether the reported veto, vote counts, or override procedure occurred as described.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4750,214 +4964,6 @@
         "Captioning contains profanity placeholders, partial phrases, and possible name-recognition errors, including references rendered as “Mandami” and “Zoran.”",
         "The transcript provides no source citations for polling, legislative effects, crime statistics, approval ratings, or health-care comparisons.",
         "The episode includes quoted clips and commentary, but the supplied material does not independently verify the quoted speakers’ claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "JMFgBNk1N-E",
-      "title": "‘OVERTHROW CUBA!!’: Trump PANICS & Issues DEADLINE For Regime To Leave | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=JMFgBNk1N-E",
-      "published_at": "2026-12-15T22:30:32.000000Z",
-      "summary": "Kyle Kulinski argues that the Trump administration is escalating pressure on Cuba and may be preparing for regime change. He points to an NBC News report, as quoted in the episode, describing proposals for Cuban leaders to accept exile, official statements that something may happen soon, and discussion of possible successors. The episode also features comments attributed to Dan Crenshaw supporting military strikes aimed at regime change. Kulinski interprets these developments as evidence of aggressive U.S. foreign policy and criticizes the use of sanctions, threats, and military force. He further alleges that U.S. operations against vessels in the Eastern Pacific have killed fishermen rather than drug traffickers, while presenting official language describing a lethal strike and two deaths. The commentary broadens into criticism of U.S. interventions and alleged plans involving Cuba. Much of the episode consists of opinion, sarcasm, and claims attributed to unnamed reporting or officials; the transcript alone does not establish the underlying facts or confirm the reported plans.",
-      "topics": [
-        "U.S. policy toward Cuba",
-        "Regime change and military intervention",
-        "Sanctions and humanitarian impacts",
-        "Maritime counter-narcotics operations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Trump administration urged Cuban leaders to accept exile and was pursuing regime change in Cuba, according to sources cited by NBC News.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            19,
-            20,
-            21,
-            22,
-            23,
-            24,
-            33,
-            34
-          ]
-        },
-        {
-          "claim": "U.S. officials or military planners considered military strikes or an invasion of Cuba, including possible use of the 101st Airborne Division.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            173,
-            174,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376
-          ]
-        },
-        {
-          "claim": "A U.S.-directed strike on a vessel killed two alleged narcotics traffickers, while other reporting allegedly identified victims as fishermen and described subsequent abuses.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames official statements about Cuba as escalating threats and possible regime-change pressure.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16
-          ],
-          "start_seconds": 0.239,
-          "end_seconds": 43.299
-        },
-        {
-          "point": "The episode contrasts U.S. officials’ descriptions of Cuba’s crisis with Kulinski’s argument that sanctions contributed to the deterioration.",
-          "evidence_segment_indices": [
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146
-          ],
-          "start_seconds": 158.372,
-          "end_seconds": 291.634
-        },
-        {
-          "point": "An interview excerpt has Dan Crenshaw endorse military strikes aimed at regime change in Cuba.",
-          "evidence_segment_indices": [
-            170,
-            171,
-            172,
-            173,
-            174,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211
-          ],
-          "start_seconds": 332.574,
-          "end_seconds": 404.135
-        },
-        {
-          "point": "Kulinski criticizes lethal maritime operations and argues that suspected traffickers should be arrested and tried rather than attacked.",
-          "evidence_segment_indices": [
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329
-          ],
-          "start_seconds": 621.738,
-          "end_seconds": 653.658
-        },
-        {
-          "point": "The episode concludes by presenting Cuba as part of a broader pattern of alleged U.S. military interventions and threats.",
-          "evidence_segment_indices": [
-            347,
-            348,
-            349,
-            350,
-            353,
-            354,
-            355,
-            358,
-            359,
-            360,
-            361,
-            362,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373,
-            374,
-            375
-          ],
-          "start_seconds": 685.058,
-          "end_seconds": 747.719
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "aef1728615b45645356c848456acb25012f68029079ce3e42c0d760b8473440a",
-      "transcript_captured_at": "2026-12-16T01:33:44.619278Z",
-      "summary_generated_at": "2026-12-16T01:39:57.081311Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is source-only and does not independently verify cited news reports, official statements, leaked plans, or casualty claims.",
-        "Several allegations rely on unnamed reporting or Kulinski’s interpretation rather than quoted primary evidence.",
-        "Caption defects include redactions, overlapping segments, incomplete sentences, and occasional apparent transcription errors.",
-        "The excerpt does not provide enough context to assess the authenticity, timing, or full meaning of the quoted broadcasts and interviews.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
