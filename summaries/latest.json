@@ -1,11 +1,222 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T19:42:01.119652Z",
+  "generated_at": "2026-12-18T20:12:01.105794Z",
   "reporting_window": {
-    "start": "2026-12-11T19:42:01.119652Z",
-    "end": "2026-12-18T19:42:01.119652Z"
+    "start": "2026-12-11T20:12:01.105794Z",
+    "end": "2026-12-18T20:12:01.105794Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "WvhutmO7fOg",
+      "title": "LIVE | Raging Perspectives with Aaron Parnas and Jessica Tarlov",
+      "url": "https://www.youtube.com/watch?v=WvhutmO7fOg",
+      "published_at": "2026-12-18T19:04:05.000000Z",
+      "summary": "The creators frame the episode as a discussion of perceived Republican fractures, centering on Donald Trump's veto of an Epstein-files measure and the possibility that his influence within the party is weakening. They argue that the legislation could enable state attorneys general to challenge the Justice Department over withheld or redacted records, while predicting that legal challenges and further disclosures will follow. They also discuss lawsuits attributed to survivors and criticize the Justice Department's handling of identifying information, though these accounts are presented only through the conversation. A second major topic is Commerce Secretary Howard Lutnick's Capitol Hill testimony concerning Nvidia; the hosts characterize his performance as poor but not immediately career-ending and speculate that he could eventually be dismissed. The episode then turns to immigration detention, possible 2028 contenders, Kamala Harris's undecided status, Mike Johnson's future, and committees likely to scrutinize the administration. The discussion is opinion-driven, with several predictions and allegations left unresolved by the supplied captions.",
+      "topics": [
+        "Trump and Republican divisions",
+        "Epstein files and survivor lawsuits",
+        "Nvidia testimony and Howard Lutnick",
+        "Immigration and 2028 politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Republicans joined Democrats to override Trump's veto of an Epstein-files measure.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            35,
+            36
+          ]
+        },
+        {
+          "claim": "The Epstein-files legislation would allow state attorneys general to sue the Justice Department over noncompliance and seek unredacted documents.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ]
+        },
+        {
+          "claim": "Survivors filed lawsuits alleging that the Justice Department publicly released protected identifying information.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271
+          ]
+        },
+        {
+          "claim": "The hosts predicted that Howard Lutnick could be removed by the end of the year.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The hosts interpret recent congressional actions as evidence that Trump's grip on Republican lawmakers may be weakening.",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            35,
+            36,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "start_seconds": 89.36,
+          "end_seconds": 126.56
+        },
+        {
+          "point": "They distinguish between records that should remain private and previously redacted or unreleased materials they expect could become public.",
+          "evidence_segment_indices": [
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ],
+          "start_seconds": 331.12,
+          "end_seconds": 376.24
+        },
+        {
+          "point": "The discussion treats immigration detention and alleged conditions at Alligator Alcatraz as an important political and human-rights issue.",
+          "evidence_segment_indices": [
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            522,
+            523,
+            524,
+            525,
+            526,
+            527
+          ],
+          "start_seconds": 974.56,
+          "end_seconds": 1109.44
+        },
+        {
+          "point": "The hosts present Kamala Harris's potential 2028 candidacy as unresolved and identify family considerations and the political aftermath of the Biden years as possible factors.",
+          "evidence_segment_indices": [
+            704,
+            705,
+            706,
+            707,
+            715,
+            716,
+            717,
+            718,
+            729,
+            730,
+            731,
+            732,
+            733,
+            734,
+            735,
+            736,
+            737,
+            738,
+            739,
+            740,
+            741
+          ],
+          "start_seconds": 1481.279,
+          "end_seconds": 1565.919
+        },
+        {
+          "point": "The episode closes by identifying several congressional committees that may be important for oversight, including oversight, judiciary, banking, appropriations, foreign affairs, and intelligence.",
+          "evidence_segment_indices": [
+            844,
+            845,
+            846,
+            847,
+            848,
+            849,
+            850,
+            851,
+            852,
+            854,
+            855,
+            856,
+            857,
+            858,
+            859
+          ],
+          "start_seconds": 1768.399,
+          "end_seconds": 1799.44
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "43db88c7e01900980d1ba7379310bb728f4641154837cdb08bb338d5ed9620ef",
+      "transcript_captured_at": "2026-12-18T20:03:10.180759Z",
+      "summary_generated_at": "2026-12-18T20:08:26.673489Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "Captions contain frequent transcription errors, garbled names, and malformed phrases that obscure some details.",
+        "The episode is commentary and speculation; the supplied material does not independently establish the legal, political, or factual allegations discussed.",
+        "Several references to legislation, lawsuits, disclosures, polling, and political events are not accompanied by documents or corroborating sources in the supplied captions.",
+        "Some speaker attributions are ambiguous because overlapping or fragmented captions make it difficult to identify who is speaking.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5104,197 +5315,6 @@
         "The speech excerpt is incomplete and sometimes difficult to parse, limiting confidence about exact wording and context.",
         "Medical diagnoses and descriptions of McConnell’s condition are allegations or interpretations by the creator, not established by this source.",
         "Broader claims about infrastructure, health care, voting behavior, economic conditions, and political responsibility receive commentary but no supporting documentation here.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "7_BJdtLXCWc",
-      "title": "SHOCK: ICE M*rderer CHARGED In Alex Pretti Killing!! (Finally) | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=7_BJdtLXCWc",
-      "published_at": "2026-12-16T22:30:33.000000Z",
-      "summary": "Kyle Kulinski argues that Minnesota prosecutors’ charging of federal officer Jesus Ochoa in the shooting death of Alex Preddy represents a rare move toward accountability for alleged misconduct by ICE personnel. He says prosecutors allege Ochoa fired eight of ten shots, was not wearing a body camera, and claimed his view was obstructed; the episode also discusses his reported characterization of protesters as “agitators” or “insurrectionists.” Kulinski broadens the discussion into a denunciation of ICE, alleging unlawful raids, abuses in custody, and disregard for court rulings, while advocating abolition of the agency. He predicts that federal authorities may challenge the case through federalism or qualified-immunity arguments, but expects courts to permit the prosecution. He also presents the case as evidence that elections affect whether officials cooperate with arrest warrants. The segment is primarily commentary and advocacy, relying on cited media accounts and Kulinski’s own assertions rather than presenting underlying records or opposing accounts.",
-      "topics": [
-        "ICE prosecution",
-        "Alex Preddy shooting",
-        "Immigration enforcement",
-        "Federalism and accountability"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Minnesota prosecutors charged federal officer Jesus Ochoa with second-degree murder in Alex Preddy’s death and issued a nationwide arrest warrant.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            42,
-            43,
-            46,
-            123,
-            124,
-            125
-          ]
-        },
-        {
-          "claim": "Prosecutors said Ochoa fired eight of ten shots and was not wearing a body camera.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            57,
-            58,
-            59,
-            60,
-            61
-          ]
-        },
-        {
-          "claim": "Ochoa told investigators that his view was obstructed and characterized anti-ICE protesters as agitators or insurrectionists.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            61,
-            62,
-            63,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77
-          ]
-        },
-        {
-          "claim": "Authorities may face federalism or qualified-immunity issues in pursuing the case if Ochoa is outside Minnesota.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski treats the charge as evidence that accountability for alleged ICE misconduct is possible.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            27,
-            28,
-            29,
-            30,
-            41,
-            42
-          ],
-          "start_seconds": 0.28,
-          "end_seconds": 99.319
-        },
-        {
-          "point": "The episode links the shooting to broader allegations of misconduct by ICE and calls for abolishing the agency.",
-          "evidence_segment_indices": [
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            227,
-            228,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            293,
-            294
-          ],
-          "start_seconds": 458.895,
-          "end_seconds": 643.418
-        },
-        {
-          "point": "Kulinski argues that state leadership and elections could affect whether an arrest warrant is enforced.",
-          "evidence_segment_indices": [
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            311,
-            312,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318,
-            325
-          ],
-          "start_seconds": 648.098,
-          "end_seconds": 702.198
-        },
-        {
-          "point": "He predicts federal resistance may be litigated and possibly fail, while acknowledging uncertainty about how the case will proceed.",
-          "evidence_segment_indices": [
-            327,
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350
-          ],
-          "start_seconds": 702.198,
-          "end_seconds": 750.203
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a001809b6ee091e680e5cd306fd47527a467bc45e2bb28a99f17b0176bf528a6",
-      "transcript_captured_at": "2026-12-17T00:03:21.205556Z",
-      "summary_generated_at": "2026-12-17T00:08:52.981018Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic captioning record with profanity redactions, repetitions, and possible name or wording errors.",
-        "The source provides Kulinski’s account and references to media reporting but does not include court documents, full statements, or opposing accounts.",
-        "Several broader allegations about ICE conduct are asserted without supporting details in the supplied material.",
-        "The source contains uncertainty about Ochoa’s location and about how federalism or immunity issues would affect the case.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
