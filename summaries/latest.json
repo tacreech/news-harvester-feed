@@ -1,11 +1,243 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:42:00.554519Z",
+  "generated_at": "2026-12-18T15:12:01.159761Z",
   "reporting_window": {
-    "start": "2026-12-11T01:42:00.554519Z",
-    "end": "2026-12-18T01:42:00.554519Z"
+    "start": "2026-12-11T15:12:01.159761Z",
+    "end": "2026-12-18T15:12:01.159761Z"
   },
   "episodes": [
+    {
+      "creator": "House of El – AI",
+      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
+      "video_id": "fn2gWAGxCl8",
+      "title": "Anthropic’s $5B Junk Debt Disaster Just Killed AI",
+      "url": "https://www.youtube.com/watch?v=fn2gWAGxCl8",
+      "published_at": "2026-12-18T14:00:07.000000Z",
+      "summary": "The creator argues that AI’s rapid expansion is being financed through increasingly risky forms of borrowing, using a reported $5.25 billion Kentucky data-center deal for Anthropic as the opening example. The episode describes an approximately 11% yield, substantial projected interest costs, and Anthropic’s reported contribution toward the project’s financing, while noting that the arrangement’s details require verification. It then discusses reported early-stage talks for a much larger chip-backed loan, where declining hardware values could create lender risk. The creator broadens the argument to training data, describing reports that Meta planned to scan millions of books and contrasting fair-use claims with unresolved licensing questions. A separate discussion examines a reported review of scientific papers containing possible synthetic or reused measurements, while acknowledging that some matches may be legitimate simulations or forgotten placeholders. The episode closes by connecting financial, legal, scientific, cybersecurity, and regulatory concerns, and supports an AI Bill of Rights while recognizing that regulation could also impede innovation.",
+      "topics": [
+        "AI infrastructure finance",
+        "Data-center and chip debt",
+        "AI training data and copyright",
+        "Scientific data integrity",
+        "AI regulation and safety"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A company identified as TerraWolf borrowed about $5.25 billion for an Anthropic-related Kentucky data center at a yield near 11%, with Anthropic reportedly covering part of the interest.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "claim": "The Kentucky bonds could generate approximately $2.6 billion in interest over five years.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "claim": "Anthropic was reportedly in early-stage discussions to borrow about $17 billion to purchase Nvidia chips, secured against the chips rather than its balance sheet.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ]
+        },
+        {
+          "claim": "Blacklight reportedly identified 500 papers in a review of more than one million papers where computer-generated numbers appeared as real measurements, including a cited 2026 example matching a coding-tool sequence.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257
+          ]
+        },
+        {
+          "claim": "Newly unsealed documents reportedly showed that Meta planned to scan up to 20 million books for AI training, while publishers disputed its fair-use position.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator presents AI as an industry pursuing computing capacity before revenues or financing certainty are established.",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "start_seconds": 61.5,
+          "end_seconds": 87.639
+        },
+        {
+          "point": "Chip-backed financing may expose lenders to collateral that loses value as newer hardware is released.",
+          "evidence_segment_indices": [
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "start_seconds": 184.412,
+          "end_seconds": 226.292
+        },
+        {
+          "point": "The episode frames book acquisition and scanning as a legal and ethical dispute over training data, distinguishing purchased books from pirated copies.",
+          "evidence_segment_indices": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ],
+          "start_seconds": 303.954,
+          "end_seconds": 337.534
+        },
+        {
+          "point": "Possible integrity problems in scientific datasets could undermine trust in research used to build or evaluate AI systems.",
+          "evidence_segment_indices": [
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285
+          ],
+          "start_seconds": 602.117,
+          "end_seconds": 633.218
+        },
+        {
+          "point": "The creator favors precautionary AI oversight, while acknowledging that poorly calibrated regulation could stifle innovation.",
+          "evidence_segment_indices": [
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404
+          ],
+          "start_seconds": 827.419,
+          "end_seconds": 882.221
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "efe067a48912cc7c7e5a9f06b417c06ee6c35472f8d35b0a8d735a4a6b1ef46f",
+      "transcript_captured_at": "2026-12-18T15:03:12.325970Z",
+      "summary_generated_at": "2026-12-18T15:08:28.857100Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied automatic captions and does not independently verify named deals, reports, court rulings, or policy developments.",
+        "Several claims are attributed to unnamed analysts, investors, reports, or quoted commentators rather than directly documented evidence in the source.",
+        "Caption defects include apparent transcription errors and unclear wording, including a misspelled reference to shredding books.",
+        "The sponsor segment is omitted from the overview except where needed to distinguish it from the episode’s substantive claims.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5014,177 +5246,6 @@
         "Several captions are fragmented, overlapping, or unclear, especially around the press exchange.",
         "Health assessments, legal conclusions, financial allegations, casualty figures, and polling details are presented as commentary or reported claims, not established facts.",
         "The episode overview covers only the supplied transcript and does not independently verify the events discussed.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "eNTQrEqR-0w",
-      "title": "‘FIVE ALARM FIRE’ — AI Cyber Attacks OVERWHELM Government, Canada Urges to PREPARE—Trump ABSENT!",
-      "url": "https://www.youtube.com/watch?v=eNTQrEqR-0w",
-      "published_at": "2026-12-16T18:19:03.000000Z",
-      "summary": "Aaron Parnas presents AI-related cybersecurity as an urgent threat, opening with his characterization of a “five alarm fire.” He says the Justice Department was targeted through a Microsoft software vulnerability and links that report to broader alleged attacks on government systems. The episode also discusses Canadian preparedness messaging: a government speaker describes possible short-term critical-infrastructure disruptions and urges vigilance and resilience, while acknowledging gaps in safety measures, transparency, and reporting. Parnas then reviews House Democrats’ proposed AI Bill of Rights, including safety controls, privacy, worker and child protections, human oversight, and community input on data centers. In an interview, Congresswoman Sarah McBride argues that AI requires urgent regulation, liability standards, and safeguards against unchecked development, while describing planned Democratic priorities such as childcare support and incremental progress toward Medicare for All. The discussion includes strong predictions and allegations about AI’s risks, political influence, and corporate incentives; the transcript itself does not independently establish those claims.",
-      "topics": [
-        "AI cybersecurity",
-        "Critical infrastructure preparedness",
-        "AI regulation",
-        "Democratic policy priorities"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Justice Department and more than 80 federal agencies were targeted in AI-related cyberattacks, including an attack exploiting a Microsoft vulnerability.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            4,
-            6,
-            8,
-            38,
-            40,
-            41,
-            42,
-            47,
-            51,
-            54,
-            276,
-            279
-          ]
-        },
-        {
-          "claim": "The reported Justice Department incident involved access to an emergency communications system containing law-enforcement phone numbers and text communications.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            42,
-            43,
-            44,
-            45,
-            46
-          ]
-        },
-        {
-          "claim": "Canada warned residents to prepare for possible short-term disruptions to critical infrastructure associated with cyberattacks.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            56,
-            57,
-            60,
-            67,
-            71,
-            74,
-            78,
-            83,
-            284
-          ]
-        },
-        {
-          "claim": "AI has increased the frequency and potential severity of cyberattacks.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            110,
-            112,
-            113,
-            114,
-            115
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames reported government cyber incidents as an escalating AI-security emergency.",
-          "evidence_segment_indices": [
-            0,
-            4,
-            9,
-            10,
-            13,
-            14
-          ],
-          "start_seconds": 0.039,
-          "end_seconds": 35.0
-        },
-        {
-          "point": "A Canadian government speaker emphasizes preparedness, resilience, and improved coordination and reporting across critical infrastructure.",
-          "evidence_segment_indices": [
-            64,
-            73,
-            74,
-            78,
-            89,
-            93,
-            96,
-            98
-          ],
-          "start_seconds": 130.252,
-          "end_seconds": 223.672
-        },
-        {
-          "point": "The proposed AI Bill of Rights covers safety, civil rights, privacy, children, jobs, education, healthcare, and data-center impacts.",
-          "evidence_segment_indices": [
-            136,
-            139,
-            140,
-            142,
-            144,
-            146,
-            147,
-            148,
-            149,
-            155,
-            161
-          ],
-          "start_seconds": 294.194,
-          "end_seconds": 350.014
-        },
-        {
-          "point": "McBride advocates urgent AI regulation, liability rules, human involvement, and limits on recursive self-improvement.",
-          "evidence_segment_indices": [
-            289,
-            291,
-            323,
-            328,
-            330,
-            334,
-            337,
-            339,
-            344,
-            349
-          ],
-          "start_seconds": 616.418,
-          "end_seconds": 760.679
-        },
-        {
-          "point": "The interview also presents Democratic proposals on childcare affordability and a first step toward Medicare for All.",
-          "evidence_segment_indices": [
-            227,
-            229,
-            245,
-            246,
-            475,
-            478,
-            497,
-            503,
-            508,
-            565,
-            567
-          ],
-          "start_seconds": 474.755,
-          "end_seconds": 1251.225
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a8ce0d3e420e840bb8eb95a503c47f404414b2d662fe2b3e27c62a5e370fcd8f",
-      "transcript_captured_at": "2026-12-16T20:03:09.265601Z",
-      "summary_generated_at": "2026-12-16T20:08:25.515463Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not verify the reported incidents, policy status, or quoted statements.",
-        "Several captions contain transcription defects, interruptions, and unclear terms, including references to specific Canadian safety frameworks.",
-        "The transcript mixes reported events, interview opinions, predictions, political allegations, promotional material, and commentary; boundaries are not always explicit.",
-        "The source provides no supporting documents or detailed incident methodology, so the scale and attribution of alleged attacks remain uncertain.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
