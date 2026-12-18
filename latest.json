@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:32:50.946801Z",
+  "generated_at": "2026-12-18T17:00:30.639600Z",
   "reporting_window": {
-    "start": "2026-12-11T16:32:50.946801Z",
-    "end": "2026-12-18T16:32:50.946801Z",
+    "start": "2026-12-11T17:00:30.639600Z",
+    "end": "2026-12-18T17:00:30.639600Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -12,49 +12,71 @@
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-18T15:30:32.759210Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-18T17:00:25.260857Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-18T15:30:33.286593Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-18T17:00:26.472697Z",
       "warnings": []
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-18T15:30:34.410218Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-18T17:00:27.591274Z",
       "warnings": []
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-18T15:30:35.695740Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-18T17:00:28.771241Z",
       "warnings": []
     },
     {
       "creator": "House of El – AI",
       "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-18T15:30:37.038129Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-18T17:00:30.225505Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Ps0GWUFUEmk",
+      "title": "NEWS: A service member has taken his own life after returning home from the war in Iran.",
+      "published_at": "2026-12-18T16:34:50.000000Z",
+      "url": "https://www.youtube.com/watch?v=Ps0GWUFUEmk",
+      "first_seen": "2026-12-18T17:00:26.472697Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -125,7 +147,7 @@
       "creator": "House of El – AI",
       "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
       "video_id": "fn2gWAGxCl8",
-      "title": "Anthropic’s $5B Junk Debt Disaster Just Killed AI",
+      "title": "Microsoft Is Now Begging To Shut Down AI",
       "published_at": "2026-12-18T14:00:07.000000Z",
       "url": "https://www.youtube.com/watch?v=fn2gWAGxCl8",
       "first_seen": "2026-12-18T14:00:26.323627Z",
@@ -1850,7 +1872,7 @@
       "transcript_status": "not_queued",
       "pipeline": {
         "video_format": "short",
-        "format_evidence": "atom_shorts_link",
+        "format_evidence": "youtube_listing",
         "eligibility": "excluded_short",
         "summary_status": "not_queued",
         "summary_failure": null,
@@ -3561,28 +3583,6 @@
       "published_at": "2026-12-11T17:21:15.000000Z",
       "url": "https://www.youtube.com/watch?v=TFW8tooCeP4",
       "first_seen": "2026-12-11T18:00:33.970141Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "gMUYnP2K7l0",
-      "title": "‘BLOCKED’ — Congress GROWS A SPINE and Republicans Work to REJECT Trump’s War!!",
-      "published_at": "2026-12-11T16:55:53.000000Z",
-      "url": "https://www.youtube.com/watch?v=gMUYnP2K7l0",
-      "first_seen": "2026-12-11T17:30:34.227577Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired",
