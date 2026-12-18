@@ -1,11 +1,219 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:12:01.105794Z",
+  "generated_at": "2026-12-18T23:12:01.170378Z",
   "reporting_window": {
-    "start": "2026-12-11T20:12:01.105794Z",
-    "end": "2026-12-18T20:12:01.105794Z"
+    "start": "2026-12-11T23:12:01.170378Z",
+    "end": "2026-12-18T23:12:01.170378Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "N9XMvpvRMP0",
+      "title": "BREAKING: Republican Launches CRIMINAL Epstein Investigation, Sues Trump—this is HUGE!!",
+      "url": "https://www.youtube.com/watch?v=N9XMvpvRMP0",
+      "published_at": "2026-12-18T22:11:57.000000Z",
+      "summary": "Aaron Parnas presents a news commentary episode focused on alleged conflicts involving the Trump administration. He says Oklahoma Attorney General Gentner Drummond has sued the Justice Department over access to Epstein-related records and opened a criminal investigation, including records concerning alleged crimes involving Oklahoma women. Parnas emphasizes that names and other details remain redacted, limiting investigators’ ability to confirm or disprove the allegations. He also discusses remarks attributed to Donald Trump about Taiwan and China, contrasting them with the State Department’s stated position that U.S. policy has not changed. In an interview, Representative Jared Moskowitz argues that congressional oversight should expand into issues involving Epstein records, AI chips, and disaster aid. Moskowitz further alleges that restrictions on FEMA reimbursements could politicize emergency response and harm communities. The episode presents these matters through the speakers’ interpretations and claims; the captions provide no independent documentation, court filings, official statements, or corroborating reporting.",
+      "topics": [
+        "Epstein records and Oklahoma lawsuit",
+        "Taiwan policy remarks",
+        "Congressional oversight",
+        "AI chip security",
+        "FEMA disaster aid"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Oklahoma Attorney General Gentner Drummond sued the Justice Department under the Epstein Files Transparency Act and opened a criminal investigation.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            30,
+            31,
+            34,
+            35,
+            36,
+            38,
+            52,
+            53
+          ]
+        },
+        {
+          "claim": "An FBI tip described an alleged rape, a subsequent death in Oklahoma, and references to Donald Trump, but the relevant names remain redacted.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            77,
+            80,
+            81,
+            82,
+            83,
+            84
+          ]
+        },
+        {
+          "claim": "Trump referred to Taiwan as China while the State Department said U.S. Taiwan policy had not changed.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            112,
+            114,
+            127,
+            128,
+            140,
+            141,
+            143,
+            148,
+            149,
+            150,
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        {
+          "claim": "Advanced chips were allegedly transferred from a data center to China and possibly the Chinese military.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            391,
+            392,
+            393,
+            394,
+            399,
+            400,
+            401,
+            413,
+            416,
+            418,
+            420,
+            421,
+            422,
+            426,
+            428,
+            429
+          ]
+        },
+        {
+          "claim": "FEMA aid or reimbursements were halted for Minnesota because of a separate political or administrative dispute.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            463,
+            465,
+            466,
+            483,
+            484,
+            487,
+            488,
+            493,
+            494,
+            522,
+            523,
+            524
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on a reported Oklahoma lawsuit seeking broader access to Epstein-related records while excluding victim-identifying information.",
+          "evidence_segment_indices": [
+            34,
+            35,
+            38,
+            39,
+            40,
+            46,
+            48,
+            49,
+            50
+          ],
+          "start_seconds": 70.5,
+          "end_seconds": 103.559
+        },
+        {
+          "point": "Parnas says redactions prevent Oklahoma investigators from confirming or disproving allegations contained in an FBI tip.",
+          "evidence_segment_indices": [
+            67,
+            68,
+            81,
+            82,
+            84,
+            85,
+            92
+          ],
+          "start_seconds": 130.511,
+          "end_seconds": 184.392
+        },
+        {
+          "point": "The Taiwan discussion contrasts Trump’s reported wording with the State Department’s stated policy position.",
+          "evidence_segment_indices": [
+            114,
+            117,
+            127,
+            128,
+            143,
+            148,
+            149,
+            158,
+            159
+          ],
+          "start_seconds": 223.852,
+          "end_seconds": 328.314
+        },
+        {
+          "point": "Moskowitz predicts expanded congressional oversight and discusses alleged national-security risks involving advanced chips.",
+          "evidence_segment_indices": [
+            243,
+            245,
+            249,
+            250,
+            258,
+            260,
+            347,
+            353,
+            390,
+            429
+          ],
+          "start_seconds": 492.577,
+          "end_seconds": 859.921
+        },
+        {
+          "point": "Moskowitz argues that politicized disaster-aid decisions could delay emergency response, but these consequences are presented as his assessment.",
+          "evidence_segment_indices": [
+            484,
+            488,
+            505,
+            508,
+            523,
+            528,
+            534,
+            538,
+            548,
+            550
+          ],
+          "start_seconds": 968.001,
+          "end_seconds": 1099.022
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "4ab8c69d740e651c6d6a3fc3a38e40bfec98412ec93523430f95e3a8e37f97dd",
+      "transcript_captured_at": "2026-12-18T23:03:09.731857Z",
+      "summary_generated_at": "2026-12-18T23:08:27.251416Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a commentary episode and does not include independent verification or primary documents.",
+        "Several allegations rely on unnamed people, redacted records, or secondhand accounts.",
+        "Some captions are garbled or incomplete, especially in quoted remarks about chips and policy.",
+        "The source does not establish the legal status or outcomes of the reported lawsuits and investigations.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5101,220 +5309,6 @@
         "Many political, legal, electoral, and historical assertions are made by the creator or quoted speakers without supporting documentation in the source.",
         "Some references to future elections, polling, public figures, and events are ambiguous or difficult to interpret from captions alone.",
         "The overview reflects only this episode’s commentary and does not independently establish any allegation or prediction.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "1npKpiH5yRA",
-      "title": "Dying Sen McConnell Incoherently Babbles On Senate Floor | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=1npKpiH5yRA",
-      "published_at": "2026-12-16T23:00:32.000000Z",
-      "summary": "The creator opens by expressing confusion about reports of Mitch McConnell’s fall and hospitalization, then criticizes media portrayals of McConnell’s condition and alleged conversations with him. The episode presents a Senate-floor clip in which McConnell praises Susan Collins for attendance, productivity, and service, while the creator argues that the speech sounds confused and reflects a broader failure of political leadership. He distinguishes McConnell’s apparent condition, as portrayed in the clip, from age alone and says politicians should retain cognitive capacity for decisions involving war, regulation, and artificial intelligence. The commentary then expands into a denunciation of U.S. governance, contrasting political dysfunction with alleged weaknesses in infrastructure, health care, and economic opportunity. The creator also argues that Collins’s public independence was largely compatible with Republican voting alignment. The source is primarily opinion and reaction to an excerpted speech; it does not independently establish medical diagnoses, the accuracy of media accounts, or the broader social and economic claims.",
-      "topics": [
-        "Mitch McConnell",
-        "Susan Collins",
-        "Political leadership",
-        "Media credibility",
-        "U.S. governance"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "McConnell suffered a fall and spent an extended period hospitalized.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            4,
-            5,
-            8,
-            9,
-            15,
-            16
-          ]
-        },
-        {
-          "claim": "Scott Jennings said he had a detailed geopolitical conversation with McConnell shortly after the hospitalization began.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            18,
-            19,
-            20,
-            21,
-            22,
-            23,
-            24,
-            25
-          ]
-        },
-        {
-          "claim": "McConnell’s Senate-floor remarks were evidence of a medical condition or cognitive impairment.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            130,
-            131,
-            174,
-            175
-          ]
-        },
-        {
-          "claim": "Susan Collins generally voted with Republicans and Trump despite publicly signaling concern or independence.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            205,
-            206,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames McConnell’s reappearance as a test of whether his public role remains appropriate.",
-          "evidence_segment_indices": [
-            33,
-            34,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44
-          ],
-          "start_seconds": 65.68,
-          "end_seconds": 94.62
-        },
-        {
-          "point": "McConnell’s quoted remarks praise Susan Collins for attendance, productivity, and service.",
-          "evidence_segment_indices": [
-            55,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            67,
-            73,
-            74,
-            76,
-            78,
-            79
-          ],
-          "start_seconds": 112.22,
-          "end_seconds": 197.712
-        },
-        {
-          "point": "The creator connects the clip to concerns about political accountability and leadership capacity.",
-          "evidence_segment_indices": [
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            137,
-            138,
-            139,
-            140,
-            141,
-            249,
-            250,
-            251,
-            252,
-            253
-          ],
-          "start_seconds": 281.094,
-          "end_seconds": 560.257
-        },
-        {
-          "point": "The episode broadens into criticism of infrastructure, health care, military spending, and economic inequality.",
-          "evidence_segment_indices": [
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304
-          ],
-          "start_seconds": 349.414,
-          "end_seconds": 661.898
-        },
-        {
-          "point": "The source ends by characterizing the political system as decaying and dysfunctional.",
-          "evidence_segment_indices": [
-            263,
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            282,
-            283,
-            303,
-            304,
-            313,
-            314
-          ],
-          "start_seconds": 572.377,
-          "end_seconds": 690.658
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "6d2bbab96ab36ef8a4ced033adbbc1e3544293f5da9ef10bcb503d348cb7a3e8",
-      "transcript_captured_at": "2026-12-17T00:03:29.171482Z",
-      "summary_generated_at": "2026-12-17T00:09:22.028484Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "Automatic captions contain omissions, profanity redactions, overlapping segments, and apparent transcription errors.",
-        "The speech excerpt is incomplete and sometimes difficult to parse, limiting confidence about exact wording and context.",
-        "Medical diagnoses and descriptions of McConnell’s condition are allegations or interpretations by the creator, not established by this source.",
-        "Broader claims about infrastructure, health care, voting behavior, economic conditions, and political responsibility receive commentary but no supporting documentation here.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
