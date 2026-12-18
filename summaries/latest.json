@@ -1,11 +1,232 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:42:01.169237Z",
+  "generated_at": "2026-12-18T19:42:01.119652Z",
   "reporting_window": {
-    "start": "2026-12-11T17:42:01.169237Z",
-    "end": "2026-12-18T17:42:01.169237Z"
+    "start": "2026-12-11T19:42:01.119652Z",
+    "end": "2026-12-18T19:42:01.119652Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "M_LRnkk7bqc",
+      "title": "‘RESIGN’ — Republicans TURN on Trump Cabinet as White House Throws Secretary to the Wolves!!",
+      "url": "https://www.youtube.com/watch?v=M_LRnkk7bqc",
+      "published_at": "2026-12-18T17:41:00.000000Z",
+      "summary": "Aaron Parnas argues that Republican criticism of Commerce Secretary Howard Lutnick is intensifying after a Senate hearing about export controls, advanced Nvidia chips, and alleged access by Chinese entities. The episode presents Lutnick as a possible scapegoat, noting calls for his resignation from Democratic Senator Andy Kim and criticism from Republicans Dave McCormick and John Kennedy. McCormick says gaps involving remote access to chips and affiliates of entities on the Commerce Department’s restricted list undermine the administration’s stated goals. Lutnick denies blocking investigations or listing companies, while White House adviser Kevin Hassett says Lutnick spoke truthfully for himself. Parnas then predicts that the administration may distance itself from Lutnick and warns that evidence of broader knowledge or inaction by senior officials could produce a much larger political scandal, potentially including impeachment. These allegations and predictions are presented by the creator or quoted speakers; the transcript itself does not independently establish the underlying events or relationships.",
+      "topics": [
+        "Howard Lutnick",
+        "Export controls",
+        "Nvidia chips",
+        "China policy",
+        "Republican criticism"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Members of Congress alleged that Chinese entities accessed or obtained advanced Nvidia chips through remote data-center access, affiliates, or smuggling routes.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            53,
+            55,
+            56,
+            57,
+            58,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191
+          ]
+        },
+        {
+          "claim": "Senators Andy Kim and John Kennedy called for, or strongly suggested, Lutnick’s resignation.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            166,
+            167,
+            168,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            241,
+            242
+          ]
+        },
+        {
+          "claim": "Lutnick denied stopping investigations or blocking companies from being added to the entity list.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215
+          ]
+        },
+        {
+          "claim": "Senior administration officials knew about alleged relationships, chip transfers, or national-security concerns and chose not to act.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode portrays bipartisan or cross-party criticism of Lutnick after his Senate testimony.",
+          "evidence_segment_indices": [
+            19,
+            20,
+            21,
+            24,
+            25,
+            26,
+            64,
+            65,
+            66,
+            67
+          ],
+          "start_seconds": 30.426,
+          "end_seconds": 134.592
+        },
+        {
+          "point": "McCormick identifies remote access and entity-list affiliates as major export-control vulnerabilities.",
+          "evidence_segment_indices": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109
+          ],
+          "start_seconds": 160.672,
+          "end_seconds": 221.152
+        },
+        {
+          "point": "Lutnick disputes accusations that he halted investigations or prevented additions to the entity list.",
+          "evidence_segment_indices": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215
+          ],
+          "start_seconds": 407.135,
+          "end_seconds": 442.764
+        },
+        {
+          "point": "Parnas predicts that Lutnick could be removed and that broader findings could trigger a major political crisis.",
+          "evidence_segment_indices": [
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276
+          ],
+          "start_seconds": 522.237,
+          "end_seconds": 588.977
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d0903552d4525ef3b8c86d9366904ec0890e66a0f40abdb51218c27b222029d2",
+      "transcript_captured_at": "2026-12-18T19:33:15.588770Z",
+      "summary_generated_at": "2026-12-18T19:38:25.949724Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects and apparent name or wording errors, including references to a suspected spy and company names.",
+        "The source presents allegations, commentary, and predictions without independent documentation in the provided material.",
+        "Quoted speakers disagree about Lutnick’s conduct and the administration’s responsibility, so several claims remain disputed.",
+        "The episode’s coverage is limited to the transcript and does not establish the outcome of any investigation, resignation, or policy change.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5074,194 +5295,6 @@
         "The source provides Kulinski’s account and references to media reporting but does not include court documents, full statements, or opposing accounts.",
         "Several broader allegations about ICE conduct are asserted without supporting details in the supplied material.",
         "The source contains uncertainty about Ochoa’s location and about how federalism or immunity issues would affect the case.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "tin2FA4S1H4",
-      "title": "HOLY F*CK: Dems KILL WARRANTLESS SPYING BILL!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=tin2FA4S1H4",
-      "published_at": "2026-12-16T22:00:25.000000Z",
-      "summary": "The creator presents the House’s failure to advance a defense policy bill as a significant Democratic victory, arguing that the measure combined the National Defense Authorization Act with an extension of FISA surveillance authorities. He reports that the procedural vote failed 212–216 after four Republicans joined Democrats, leaving the bill without a clear path in the current Congress and potentially shifting negotiations to a Democratic-led Congress. The creator interprets the result as evidence of Republican disarray and increased Democratic leverage, while urging Democrats to pursue stronger limits on warrantless surveillance and military operations involving Iran. He also credits Democrats with postponing proposed Medicaid and food-assistance cuts, though he frames those outcomes as temporary. The episode is strongly opinionated: the creator criticizes Democrats’ approach to Iran while portraying the defense-bill defeat and benefit-cut postponements as meaningful, if limited, wins. The supplied transcript alone does not establish the legislation’s full text, procedural status, or the accuracy of the projected policy impacts.",
-      "topics": [
-        "Defense legislation",
-        "FISA surveillance",
-        "Congressional negotiations",
-        "Iran policy",
-        "Medicaid and food assistance"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The House procedural vote on the defense bill failed 212–216, with four Republicans joining Democrats.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36
-          ]
-        },
-        {
-          "claim": "The defense bill combined the NDAA with an extension of FISA surveillance authorities and lacks a clear path forward in the current Congress.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47
-          ]
-        },
-        {
-          "claim": "Democrats postponed proposed Medicaid and food-assistance cuts affecting millions of people.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            157,
-            158,
-            159,
-            160,
-            161,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator characterizes the bill’s defeat as a Democratic win against the NDAA-FISA package.",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            90,
-            91,
-            92,
-            93,
-            94
-          ],
-          "start_seconds": 6.119,
-          "end_seconds": 168.972
-        },
-        {
-          "point": "The cited report attributes the defeat to Republican defections and earlier bipartisan opposition.",
-          "evidence_segment_indices": [
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39
-          ],
-          "start_seconds": 60.319,
-          "end_seconds": 78.959
-        },
-        {
-          "point": "The creator says Democrats should use their future leverage to pursue surveillance reform.",
-          "evidence_segment_indices": [
-            97,
-            98,
-            99,
-            100,
-            104,
-            105,
-            106,
-            107,
-            108
-          ],
-          "start_seconds": 170.812,
-          "end_seconds": 194.972
-        },
-        {
-          "point": "The creator criticizes Democrats’ Iran strategy while acknowledging temporary concessions on social programs.",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89
-          ],
-          "start_seconds": 113.519,
-          "end_seconds": 160.932
-        },
-        {
-          "point": "The episode frames the result as temporary and subject to negotiation in the next congressional session.",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            24,
-            25,
-            98,
-            99,
-            196,
-            197,
-            198,
-            199,
-            200
-          ],
-          "start_seconds": 29.04,
-          "end_seconds": 369.615
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b632c2822c8a01d2db67dd82751b162d19f295c16a9ded874944d22cb3dea1e1",
-      "transcript_captured_at": "2026-12-17T00:03:13.729883Z",
-      "summary_generated_at": "2026-12-17T00:08:28.841909Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and a creator-read excerpt attributed to Politico.",
-        "Captions contain repeated words, profanity placeholders, and occasional transcription defects.",
-        "The transcript does not provide the bill text, vote record, or independent confirmation of the Medicaid and food-assistance projections.",
-        "The creator’s partisan interpretations and predictions are presented as commentary, not established fact.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
