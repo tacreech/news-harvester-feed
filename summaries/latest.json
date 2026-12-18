@@ -1,11 +1,463 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:12:01.122524Z",
+  "generated_at": "2026-12-18T01:42:00.554519Z",
   "reporting_window": {
-    "start": "2026-12-11T01:12:01.122524Z",
-    "end": "2026-12-18T01:12:01.122524Z"
+    "start": "2026-12-11T01:42:00.554519Z",
+    "end": "2026-12-18T01:42:00.554519Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "wx3GtFmac1A",
+      "title": "WATCH: US Soldier QUITS Military Over TRUMP’S T*RRORISM | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=wx3GtFmac1A",
+      "published_at": "2026-12-18T00:50:12.000000Z",
+      "summary": "Kyle Kulinski presents what he describes as a significant case involving Lieutenant Alejandro Muñiz Muñiz, an active-duty Air Force officer who says he left pilot training, sought conscientious-objector guidance, and received an honorable discharge. Kulinski attributes Muñiz’s decision to opposition to the bombing of a school and to rhetoric he considered troubling within the military. The episode also features Muñiz explaining that the Center on Conscience and War helped him understand the conscientious-objector process and express his views. Kulinski argues that increasing awareness of controversial military actions may undermine morale and lead more personnel to reconsider their service. He portrays conscientious objection as a potentially honorable response and encourages service members to explore their options. The discussion includes broader allegations and predictions about unlawful attacks, institutional culture, senior officials, and possible criminal accountability. Because the supplied material is a transcript of commentary and an interview excerpt, it documents the speakers’ claims and perspectives but does not independently establish the alleged events, legal violations, or wider trends.",
+      "topics": [
+        "Conscientious objection",
+        "Military morale",
+        "Air Force discharge",
+        "War-related allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Kulinski states that an honorable discharge was granted to a U.S. service member who filed as a conscientious objector after the Minab school bombing.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            271,
+            272
+          ]
+        },
+        {
+          "claim": "The speakers allege that the Minab school and nearby sports hall were struck repeatedly, including with a bomb producing tungsten pellets, causing civilian deaths and injuries.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that U.S. military personnel are being asked to commit war crimes and that attacks on fishermen and schools could warrant prosecution.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339
+          ]
+        },
+        {
+          "claim": "Kulinski says there was a substantial increase in soldiers seeking to leave after the school bombing.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Muñiz says he became unwilling to continue serving after events connected to a school bombing and rhetoric within the military.",
+          "evidence_segment_indices": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253
+          ],
+          "start_seconds": 242.494,
+          "end_seconds": 521.297
+        },
+        {
+          "point": "He says the Center on Conscience and War provided resources that helped him communicate his conscientious objection.",
+          "evidence_segment_indices": [
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261
+          ],
+          "start_seconds": 521.297,
+          "end_seconds": 538.937
+        },
+        {
+          "point": "The transcript says Muñiz received an honorable discharge on December 15.",
+          "evidence_segment_indices": [
+            271,
+            272
+          ],
+          "start_seconds": 563.857,
+          "end_seconds": 571.517
+        },
+        {
+          "point": "Kulinski argues that service members should be able to leave when their beliefs conflict with their duties.",
+          "evidence_segment_indices": [
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285
+          ],
+          "start_seconds": 578.357,
+          "end_seconds": 594.837
+        },
+        {
+          "point": "The episode contrasts Muñiz’s personal account with Kulinski’s broader criticism of military culture and leadership.",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174
+          ],
+          "start_seconds": 280.914,
+          "end_seconds": 352.354
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "865f5bb53dd59d94b6809f7e1b3b33e9f384dd91e78432265b55430c6020e896",
+      "transcript_captured_at": "2026-12-18T01:33:15.200199Z",
+      "summary_generated_at": "2026-12-18T01:38:50.970436Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, profanity redactions, overlapping segments, and unclear place-name transcription.",
+        "The source does not provide independent documentation for the discharge, bombing details, casualty claims, or alleged military conduct.",
+        "Several broader claims are commentary, recollection, or prediction rather than directly evidenced reporting.",
+        "The supplied excerpt covers one episode and cannot establish the prevalence of conscientious objections or changes in military morale.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "w_PC4kG6IuA",
+      "title": "Dem Presidential Hopeful CAVES TO TRUMP In Humiliating Fashion | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=w_PC4kG6IuA",
+      "published_at": "2026-12-18T00:15:05.000000Z",
+      "summary": "The creator argues that Pennsylvania Governor Josh Shapiro’s reported participation in a school-choice tax-credit program conflicts with Democratic voters’ priorities and could undermine his presidential ambitions. He characterizes Shapiro as overly imitating Barack Obama and portrays the education policy as a right-wing effort to weaken public schools, while acknowledging a community note’s distinction that the scholarships are funded by donors receiving tax credits rather than directly by tax dollars. The episode also revisits Shapiro’s positions on Israel, BDS, and campus protests, presenting them as incompatible with the creator’s account of the Democratic base’s preferences. Finally, it discusses allegations surrounding Ellen Greenberg’s death and Shapiro’s office’s later classification of the case as suicide, including claimed political connections. The creator concludes that Shapiro is poorly aligned with the party’s expected 2028 policy demands, including Palestinian rights, Medicare for All, labor protections, and higher taxes on wealthy people.",
+      "topics": [
+        "Josh Shapiro",
+        "School-choice tax credits",
+        "Democratic primary politics",
+        "Israel and Palestine policy",
+        "Ellen Greenberg case"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Josh Shapiro opted Pennsylvania into a presidential school-voucher or scholarship tax-credit program.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ]
+        },
+        {
+          "claim": "Shapiro’s office reviewed Ellen Greenberg’s case and classified her death as suicide amid alleged connections involving the Goldberg family.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            152,
+            153,
+            156,
+            157,
+            158,
+            159,
+            160,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171
+          ]
+        },
+        {
+          "claim": "Shapiro previously volunteered with the IDF and made the quoted comments about Palestinians and anti-genocide protests.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            94,
+            95,
+            99,
+            100,
+            101,
+            102,
+            103,
+            111,
+            112,
+            113,
+            116,
+            117,
+            118
+          ]
+        },
+        {
+          "claim": "The Democratic base broadly demands the policy positions described by the creator for a prospective 2028 candidate.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            182,
+            183,
+            186,
+            187,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on Shapiro’s reported education-policy alignment with Trump and the creator’s criticism of its implications for public schools.",
+          "evidence_segment_indices": [
+            39,
+            40,
+            41,
+            42,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            62,
+            65,
+            66,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73
+          ],
+          "start_seconds": 79.779,
+          "end_seconds": 153.692
+        },
+        {
+          "point": "A community note, as quoted in the episode, says the scholarships are funded by individual donors who receive federal tax credits.",
+          "evidence_segment_indices": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "start_seconds": 110.139,
+          "end_seconds": 127.652
+        },
+        {
+          "point": "The creator argues that Shapiro’s Israel-related record conflicts with the Democratic base he expects in a presidential primary.",
+          "evidence_segment_indices": [
+            82,
+            83,
+            84,
+            92,
+            93,
+            94,
+            100,
+            102,
+            104,
+            105,
+            106,
+            107,
+            108,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ],
+          "start_seconds": 165.532,
+          "end_seconds": 262.694
+        },
+        {
+          "point": "The episode presents the Greenberg matter as an allegation requiring scrutiny, not as an established finding.",
+          "evidence_segment_indices": [
+            125,
+            126,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            137,
+            140,
+            141,
+            156,
+            158,
+            159,
+            160,
+            162,
+            163,
+            164,
+            165,
+            168,
+            169,
+            170,
+            171
+          ],
+          "start_seconds": 274.054,
+          "end_seconds": 382.415
+        },
+        {
+          "point": "The creator concludes that Shapiro is unlikely to satisfy the policy demands he attributes to Democratic voters.",
+          "evidence_segment_indices": [
+            181,
+            182,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            200,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210
+          ],
+          "start_seconds": 404.315,
+          "end_seconds": 466.775
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "14b367760ef1a8618eaafd492d4ea4c83f2f056801e4908466c3f88d0a218427",
+      "transcript_captured_at": "2026-12-18T01:33:09.732761Z",
+      "summary_generated_at": "2026-12-18T01:38:29.439826Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview reflects one creator’s commentary and quoted source material, not independent verification.",
+        "The transcript contains profanity redactions, occasional disfluencies, and a likely “BDF” caption error in a policy list.",
+        "Several allegations and broad claims about public opinion, political relationships, and the Greenberg case are presented without supporting documentation in the source.",
+        "The episode does not provide full legal, financial, or policy context for the claims discussed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4733,377 +5185,6 @@
         "Several captions contain transcription defects, interruptions, and unclear terms, including references to specific Canadian safety frameworks.",
         "The transcript mixes reported events, interview opinions, predictions, political allegations, promotional material, and commentary; boundaries are not always explicit.",
         "The source provides no supporting documents or detailed incident methodology, so the scale and attribution of alleged attacks remain uncertain.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "Nn0inpf2Qgc",
-      "title": "'MASS EXODUS BEGINS' -- Troops LEAVE Military Over Iran War as REALITY Sets in for Trump",
-      "url": "https://www.youtube.com/watch?v=Nn0inpf2Qgc",
-      "published_at": "2026-12-16T15:00:53.000000Z",
-      "summary": "Aaron Parnas says the episode centers on mounting opposition to the Iran war, beginning with his report that Air Force Second Lieutenant Alejandro Munoz became the first known U.S. service member discharged as a conscientious objector over the conflict. Parnas attributes Munoz’s decision to an alleged U.S. strike on an Iranian elementary school and describes organizations reporting more than 250 formal conscientious-objector applications, while noting that approval requires opposition to war generally. He also reports renewed Iranian threats against U.S. naval forces and says the war has outlasted Donald Trump’s earlier prediction. Other segments examine Trump’s pending action on an Epstein-files transparency bill, including possible veto procedures; a lawsuit by four state attorneys general seeking limits and safety requirements for frontier AI development; and warnings about potential AI-enabled cyberattacks. The episode concludes with brief claims about Nvidia CEO Jensen Huang, the company’s struggling stock, and upcoming congressional questioning of Commerce Secretary Howard Lutnick.",
-      "topics": [
-        "Iran war and conscientious objection",
-        "Epstein-files transparency bill",
-        "State AI regulation lawsuit",
-        "AI cyberattack warnings",
-        "Nvidia and congressional oversight"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Parnas reports that Alejandro Munoz was the first known U.S. service member discharged as a conscientious objector over the Iran war.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31
-          ]
-        },
-        {
-          "claim": "Parnas reports that an alleged U.S. strike on an Iranian elementary school killed about 120 children and that a U.N. mission found grounds to believe U.S. forces committed a war crime.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45
-          ]
-        },
-        {
-          "claim": "Parnas says two organizations know of more than 250 formal conscientious-objector applications and hundreds of additional inquiries.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            56,
-            57,
-            58,
-            59,
-            60,
-            61
-          ]
-        },
-        {
-          "claim": "Parnas reports that four state attorneys general sued major AI companies seeking to halt new-model training until safety conditions are demonstrated.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Munoz says his view of service changed after the reported school strike and plans to attend law school.",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            46,
-            52,
-            53,
-            54,
-            55
-          ],
-          "start_seconds": 70.86,
-          "end_seconds": 115.58
-        },
-        {
-          "point": "The episode describes conscientious-objector approval as a lengthy process requiring opposition to war generally, not only one conflict.",
-          "evidence_segment_indices": [
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74
-          ],
-          "start_seconds": 134.492,
-          "end_seconds": 155.452
-        },
-        {
-          "point": "Parnas explains that the Epstein-files bill could become law without a veto, though adjournment could create a pocket-veto issue.",
-          "evidence_segment_indices": [
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            143,
-            144,
-            145,
-            146
-          ],
-          "start_seconds": 211.932,
-          "end_seconds": 304.734
-        },
-        {
-          "point": "The AI segment includes reported requests for safety monitors and incident disclosures, plus warnings about possible AI-driven cyberattacks.",
-          "evidence_segment_indices": [
-            171,
-            172,
-            173,
-            174,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189
-          ],
-          "start_seconds": 348.494,
-          "end_seconds": 451.015
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "f1ecaa9d3b393e2749358f011baefa2eaf4087a22274ceae15c20fa75754ae4d",
-      "transcript_captured_at": "2026-12-16T17:33:10.221775Z",
-      "summary_generated_at": "2026-12-16T17:57:31.824500Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify its reports.",
-        "Several captions contain apparent transcription defects, including repeated words and abrupt segment gaps.",
-        "The source presents allegations, predictions, and attributed statements without consistently providing opposing responses or supporting documents.",
-        "The transcript’s brief closing claims about Nvidia and other upcoming events receive limited detail.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "xx2g8bRZ9OI",
-      "title": "Why Democrats Like Jon Ossoff Are NOT Going to Save Us",
-      "url": "https://www.youtube.com/watch?v=xx2g8bRZ9OI",
-      "published_at": "2026-12-16T14:59:47.000000Z",
-      "summary": "The creator argues that Democratic voters should not treat John Ossoff’s charisma or apparent popularity as evidence that he would advance a sufficiently progressive agenda. The episode opens by highlighting Ossoff’s stated opposition to Medicare for All, the Green New Deal, expanding the Supreme Court, abolishing ICE, and defunding police, while noting his support for DC and Puerto Rican statehood. It then presents additional alleged voting and sponsorship records involving surveillance, ICE funding, Israel-related measures, Medicaid, a crypto bill, and missed votes. The creator connects these positions to a broader criticism of incrementalist or neoliberal Democratic politics, arguing that disappointing administrations could intensify economic frustration and strengthen future right-wing or fascist movements. The episode urges viewers to evaluate candidates’ records rather than personality, endorsements, or qualified progressive language. It advocates policies including Medicare for All, abolishing ICE, weapons restrictions on Israel, and a more expansive economic agenda, while acknowledging that no candidate is perfect.",
-      "topics": [
-        "John Ossoff’s policy positions",
-        "Democratic primary candidate vetting",
-        "Neoliberalism and fascism",
-        "Progressive policy priorities"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode alleges that Ossoff supported warrantless surveillance in 2024 and voted for measures involving ICE, Israel-related funding, Medicaid restrictions, and cryptocurrency.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            61,
-            62,
-            63,
-            64,
-            66,
-            67,
-            74,
-            75
-          ]
-        },
-        {
-          "claim": "The episode alleges that Ossoff missed multiple votes and underperformed Hillary Clinton in an earlier congressional campaign.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            76,
-            77,
-            78,
-            79,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            95,
-            96,
-            97
-          ]
-        },
-        {
-          "claim": "The episode predicts that another disappointing Democratic administration could increase support for a future right-wing or fascist candidate.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames Ossoff’s stated positions on major progressive issues as disqualifying for a 2028 Democratic nomination.",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            18,
-            40,
-            41,
-            42,
-            43
-          ],
-          "start_seconds": 21.98,
-          "end_seconds": 78.3
-        },
-        {
-          "point": "The episode’s central argument is that voters should inspect records and policy details rather than rely on charisma, popularity, or progressive-sounding language.",
-          "evidence_segment_indices": [
-            118,
-            119,
-            120,
-            177,
-            178,
-            179,
-            180,
-            181,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            219,
-            220,
-            221,
-            225
-          ],
-          "start_seconds": 272.494,
-          "end_seconds": 479.495
-        },
-        {
-          "point": "The creator calls for a bold agenda centered on healthcare expansion, immigration changes, restrictions on weapons transfers, and measures addressing material hardship.",
-          "evidence_segment_indices": [
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168
-          ],
-          "start_seconds": 347.094,
-          "end_seconds": 374.815
-        },
-        {
-          "point": "The episode encourages Democratic primary voters, particularly young people, to participate and vet every candidate carefully.",
-          "evidence_segment_indices": [
-            250,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324
-          ],
-          "start_seconds": 524.257,
-          "end_seconds": 671.698
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "cc08ddb28bd2399483c3eec648f26d126a655f65ce787059edf98707bbfe36b6",
-      "transcript_captured_at": "2026-12-16T17:03:10.609071Z",
-      "summary_generated_at": "2026-12-16T17:55:30.440386Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "This overview reflects the creator’s commentary and embedded claims; the cited voting, legislative, polling, and historical assertions are not independently verified here.",
-        "The transcript contains overlapping captions, profanity redactions, and occasional transcription defects.",
-        "The source provides limited context for the dates, names, legislation, and comparisons referenced in the episode.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
