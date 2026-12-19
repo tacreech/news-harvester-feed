@@ -1,11 +1,227 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T02:42:01.158576Z",
+  "generated_at": "2026-12-19T03:12:01.147353Z",
   "reporting_window": {
-    "start": "2026-12-12T02:42:01.158576Z",
-    "end": "2026-12-19T02:42:01.158576Z"
+    "start": "2026-12-12T03:12:01.147353Z",
+    "end": "2026-12-19T03:12:01.147353Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "ZGHjO52AR8c",
+      "title": "Reporters SPILLS THE TEA On ABUSIVE MAGA Rep",
+      "url": "https://www.youtube.com/watch?v=ZGHjO52AR8c",
+      "published_at": "2026-12-19T01:09:38.000000Z",
+      "summary": "Kyle Kulinski’s interview with reporter Prem Thakker focuses on Thakker’s account of a tense encounter with Republican representative Dan Meuser and on the practical challenges of reporting from Capitol Hill. Thakker says he approached Meuser without prior conflict and describes the initial exchange as cordial, while the hosts characterize Meuser’s later response as hostile and discuss his reported claims that the footage was misleading. Thakker argues that Meuser contradicted himself when discussing whether he had seen the video. The conversation then broadens to reporters’ routines, including positioning near corridors and votes where interactions can be recorded. Thakker also offers a personal interpretation of lawmakers’ behavior, suggesting that Washington’s political environment can diminish empathy and make powerful officials appear less exceptional than expected. The hosts raise an additional discussion about the Minaret girls school bombing and an Epstein-related veto, but the excerpt ends before Thakker’s substantive response on the latter. The material is an interview excerpt and reflects the speakers’ perspectives rather than independently verified findings.",
+      "topics": [
+        "Capitol Hill reporting",
+        "Dan Meuser encounter",
+        "Political accountability",
+        "Lawmakers and power",
+        "Interview excerpt limits"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Thakker says Meuser told him to drop dead and referred to him as “you people.”",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "claim": "Thakker says Meuser claimed the footage was deceptively clipped while also saying he had not seen it.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149
+          ]
+        },
+        {
+          "claim": "The interviewers state that Meuser was considered as a possible House leader and may seek a governorship.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249
+          ]
+        },
+        {
+          "claim": "The hosts characterize an Epstein-related veto as following overwhelming House and unanimous Senate votes.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            400,
+            401,
+            402,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Thakker describes approaching Meuser after votes without a prior feud.",
+          "evidence_segment_indices": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "start_seconds": 86.98,
+          "end_seconds": 110.98
+        },
+        {
+          "point": "He says Capitol reporters commonly wait near hallways, tunnels, steps, and vote routes to speak with lawmakers.",
+          "evidence_segment_indices": [
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267
+          ],
+          "start_seconds": 426.295,
+          "end_seconds": 457.215
+        },
+        {
+          "point": "Thakker interprets repeated exposure to Washington’s political environment as potentially eroding lawmakers’ empathy.",
+          "evidence_segment_indices": [
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340
+          ],
+          "start_seconds": 568.317,
+          "end_seconds": 597.097
+        },
+        {
+          "point": "The excerpt transitions to an Epstein-related veto but cuts off before the guest answers substantively.",
+          "evidence_segment_indices": [
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423
+          ],
+          "start_seconds": 686.918,
+          "end_seconds": 733.398
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "8b6b7a8269c755d104daaa47d85cd6419360e9a1c991cf57158afd8778d8589b",
+      "transcript_captured_at": "2026-12-19T03:03:19.289274Z",
+      "summary_generated_at": "2026-12-19T03:08:46.136495Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a partial interview excerpt and does not include the full discussion or surrounding context.",
+        "Captions contain overlaps, false starts, laughter markers, and apparent transcription defects.",
+        "Several allegations and characterizations are presented by the speakers and are not independently established here.",
+        "The final topic ends mid-response, so no conclusion can be drawn about the Epstein-related veto discussion.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -256,6 +472,172 @@
         "Captions contain transcription defects, profanity placeholders, laughter, repeated words, and apparent name or organization inconsistencies, including Azour/Azer.",
         "The transcript sometimes presents screenshots, documents, or reports without enough surrounding detail to identify or evaluate their provenance.",
         "Several statements are opinions, predictions, or rhetorical characterizations by the creator rather than independently established findings.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "r6hSxW15Myo",
+      "title": "🚨Trump Sparks GEOPOLITICAL EMERGENCY in Outrageous Press Conference!!!",
+      "url": "https://www.youtube.com/watch?v=r6hSxW15Myo",
+      "published_at": "2026-12-19T00:30:14.000000Z",
+      "summary": "Aaron Parnas presents the episode as a discussion of Donald Trump’s press conference and its alleged implications for U.S. alliances, national security, and domestic politics. Parnas says Trump appeared to describe Taiwan as part of China and suggested that U.S. troops could leave South Korea if Seoul did not pay more, while Trump cited military costs and a trade deficit. The episode then examines Republican resistance to Trump over an Epstein-files veto, including legal arguments about disclosure and claims that survivors are suing the Justice Department. A discussion of Commerce Secretary Howard Lutnick considers his Capitol Hill testimony and predicts he could lose his position. The hosts also address alleged abuses at Florida’s Alligator Alcatraz detention center, possible 2028 presidential contenders, Kamala Harris’s undecided status, immigration enforcement, and Mike Johnson’s future. Much of the episode consists of commentary, speculation, and quoted political statements; the transcript alone does not independently establish the factual or legal claims discussed.",
+      "topics": [
+        "Trump foreign policy",
+        "Epstein files",
+        "Republican politics",
+        "Immigration policy",
+        "2028 elections"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump’s comments allegedly suggested Taiwan is part of China and that U.S. troops might leave South Korea over payment and trade issues.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            6,
+            27,
+            39,
+            56,
+            61,
+            62,
+            78,
+            90,
+            96,
+            98
+          ]
+        },
+        {
+          "claim": "Epstein survivors are reportedly suing the Justice Department over file disclosure and alleged exposure of personal information.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            447,
+            449,
+            452,
+            454,
+            456,
+            458,
+            462
+          ]
+        },
+        {
+          "claim": "Howard Lutnick’s testimony concerned alleged Nvidia export-control issues, and the hosts predicted Trump might dismiss him.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            540,
+            551,
+            556,
+            578,
+            652,
+            660,
+            661
+          ]
+        },
+        {
+          "claim": "The hosts discussed reported human-rights abuses at Florida’s Alligator Alcatraz detention center.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            686,
+            691,
+            693,
+            748,
+            751,
+            753
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames Trump’s Taiwan and South Korea remarks as a potential geopolitical and national-security crisis.",
+          "evidence_segment_indices": [
+            0,
+            6,
+            10,
+            11,
+            12,
+            56,
+            61,
+            62
+          ],
+          "start_seconds": 0.079,
+          "end_seconds": 144.652
+        },
+        {
+          "point": "Trump said South Korea should pay more for military protection and linked that issue to a reported trade deficit.",
+          "evidence_segment_indices": [
+            67,
+            72,
+            74,
+            75,
+            90,
+            96,
+            98,
+            121,
+            125
+          ],
+          "start_seconds": 150.412,
+          "end_seconds": 276.834
+        },
+        {
+          "point": "The episode contrasts Trump’s constitutional justification for the Epstein veto with commentary about state lawsuits and future document releases.",
+          "evidence_segment_indices": [
+            237,
+            249,
+            285,
+            305,
+            307,
+            313,
+            331,
+            336
+          ],
+          "start_seconds": 498.937,
+          "end_seconds": 691.058
+        },
+        {
+          "point": "The hosts discuss possible 2028 contenders, including Harris, and emphasize that her decision to run remains uncertain.",
+          "evidence_segment_indices": [
+            944,
+            952,
+            976,
+            978,
+            980,
+            1018,
+            1021,
+            1031
+          ],
+          "start_seconds": 1892.491,
+          "end_seconds": 2073.153
+        },
+        {
+          "point": "The program covers immigration enforcement, detention-center allegations, and questions about Mike Johnson’s continued political role.",
+          "evidence_segment_indices": [
+            749,
+            763,
+            768,
+            772,
+            858,
+            865,
+            872,
+            883
+          ],
+          "start_seconds": 1499.187,
+          "end_seconds": 1778.83
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "5330ffc7b33f97756edd447dac9b7f3566343755f138d4edf69e8cda325fc279",
+      "transcript_captured_at": "2026-12-19T03:03:11.878301Z",
+      "summary_generated_at": "2026-12-19T03:08:25.031564Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied transcript and does not verify statements, lawsuits, figures, or legal interpretations.",
+        "Some captions contain speaker interruptions, transcription errors, and ambiguous names or phrases.",
+        "The episode mixes direct quotations with commentary, predictions, and allegations; these are not independently established here.",
+        "The source includes a lengthy advertisement and conversational material that are not central to the political analysis.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4968,444 +5350,6 @@
         "Captioning contains overlaps, omissions, profanity placeholders, and apparent name or wording errors.",
         "Several causal explanations and predictions are presented as Kulinski’s interpretation rather than established fact.",
         "The transcript includes embedded reports and interviews whose speakers and source contexts are not always fully identified.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "3Adbs1BzLPA",
-      "title": "New AI Dystopia Unlocked | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=3Adbs1BzLPA",
-      "published_at": "2026-12-17T00:05:08.000000Z",
-      "summary": "Kyle Kulinski argues that a newly released AI product, presented through demonstrations of calendar management, online ordering, email handling, mapping, and creative work, represents a dystopian shift rather than a liberating one. He contrasts earlier promises that AI would reduce work and enable greater freedom with his interpretation that it will instead pressure employees to perform multiple jobs. Kulinski also questions whether users will accept extensive access to personal data and highlights alleged capabilities involving password inference from video, lip-reading, and reconstruction of shredded documents. He portrays these examples as evidence that AI’s risks to privacy, security, employment, energy use, and democratic accountability are being minimized. The episode relies heavily on reactions to promotional material and social-media examples; the transcript itself does not establish whether the named products or demonstrations work as described. Kulinski concludes by advocating immediate regulation, international coordination, and possibly a moratorium on self-improving AI, while predicting that unchecked development could become catastrophic.",
-      "topics": [
-        "AI automation and labor",
-        "Privacy and surveillance",
-        "AI regulation",
-        "Data centers and energy",
-        "Technology risk"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The discussed AI product was released by OpenAI and received almost 34 million views.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3
-          ]
-        },
-        {
-          "claim": "AI systems can infer passwords from finger movements, lip-read public conversations, and reconstruct shredded documents.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            199,
-            200,
-            201,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216
-          ]
-        },
-        {
-          "claim": "AI-related data centers increase energy bills and cause noise, air pollution, and illness, including near a Grok data center in Memphis.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247
-          ]
-        },
-        {
-          "claim": "The American public is unanimously opposed to unregulated AI expansion and data centers.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            331,
-            332,
-            333,
-            334,
-            335,
-            336
-          ]
-        },
-        {
-          "claim": "AI development is already a catastrophe and will become progressively worse without immediate regulation.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            265,
-            266,
-            267,
-            268,
-            269,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The demonstration shows an AI assistant handling routine scheduling, shopping, email, mapping, and creative tasks.",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            20,
-            21,
-            83,
-            84,
-            85,
-            88,
-            94,
-            95,
-            101,
-            102,
-            108,
-            110,
-            111,
-            112
-          ],
-          "start_seconds": 29.299,
-          "end_seconds": 241.172
-        },
-        {
-          "point": "Kulinski interprets AI automation as increasing workplace productivity demands rather than eliminating work.",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            44,
-            45,
-            46,
-            47,
-            48
-          ],
-          "start_seconds": 59.22,
-          "end_seconds": 113.86
-        },
-        {
-          "point": "He frames privacy and surveillance as central risks of granting AI broad access to personal information.",
-          "evidence_segment_indices": [
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145
-          ],
-          "start_seconds": 272.934,
-          "end_seconds": 300.294
-        },
-        {
-          "point": "He calls for strong regulation, international cooperation, and controls on self-improving AI.",
-          "evidence_segment_indices": [
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311,
-            312,
-            313
-          ],
-          "start_seconds": 570.497,
-          "end_seconds": 601.377
-        },
-        {
-          "point": "The episode ends with a warning that AI development is being driven by profit and competition without sufficient democratic input.",
-          "evidence_segment_indices": [
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330
-          ],
-          "start_seconds": 609.777,
-          "end_seconds": 633.738
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "e400cdaf632bfdc0e075d6702c34a4ad64a0293e18156ba392ab724e2ffd219d",
-      "transcript_captured_at": "2026-12-17T02:03:10.281556Z",
-      "summary_generated_at": "2026-12-17T02:08:29.161213Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic caption record with profanity omissions and occasional recognition errors.",
-        "Product names and technical demonstrations are discussed through the episode and quoted examples, but are not independently substantiated here.",
-        "The source presents Kulinski’s interpretations and predictions; it does not provide balanced counterarguments or technical verification.",
-        "Some references, including the alleged Memphis impacts and public opinion, lack supporting detail in the transcript.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "XpKi38xOYHM",
-      "title": "‘TERRIFIED’ — Trump ALL ALONE as WORST NIGHTMARE Coming True | Kamala Harris SPEAKS!!",
-      "url": "https://www.youtube.com/watch?v=XpKi38xOYHM",
-      "published_at": "2026-12-17T00:01:56.000000Z",
-      "summary": "Aaron Parnas presents a news commentary episode that, in his framing, links the G20 summit, U.S.-Russia policy, reported cyber incidents, Pentagon changes, and pending legislation to concerns about American leadership. He describes alleged tensions among the United States, Canada, Mexico, and Brazil, and questions the administration’s handling of Russia and Ukraine. The episode then features Parnas’s interview with former Vice President Kamala Harris, who argues that the United States remains internationally influential despite Trump, criticizes his approach to alliances and Ukraine, and says Democrats should focus on affordability, accountability, and ending the Iran war. Harris proposes raising the federal minimum wage to $25, restoring Medicaid funding, expanding home healthcare through Medicare, and pursuing universal coverage. She says she is considering a 2028 presidential run but has made no decision. She also advocates eliminating the Senate filibuster and using legislative votes to hold Republicans accountable. The transcript supports a summary of the episode’s claims and opinions, but does not independently establish its reported events.",
-      "topics": [
-        "G20 and U.S. alliances",
-        "Russia and Ukraine",
-        "Cybersecurity and Pentagon policy",
-        "Harris’s policy and 2028 outlook"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode alleges that Canada, Mexico, and Brazil announced a partnership to reduce dependence on the United States, while Brazil declined to sign the summit statement.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            46,
-            47,
-            48,
-            49,
-            50,
-            51
-          ]
-        },
-        {
-          "claim": "The episode reports AI-enabled cyberattacks affecting federal, state, local, and court systems, including backdoors on 81 government servers.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111
-          ]
-        },
-        {
-          "claim": "The episode reports that an Atlantic investigation described fear at the Pentagon and changes in the number and composition of senior military leaders under Pete Hegseth.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas characterizes the G20 as evidence of weakening U.S. influence and highlights alleged friction with neighboring countries.",
-          "evidence_segment_indices": [
-            22,
-            45,
-            46,
-            47,
-            48,
-            49,
-            52,
-            53,
-            54,
-            55
-          ],
-          "start_seconds": 43.68,
-          "end_seconds": 116.94
-        },
-        {
-          "point": "The episode questions the administration’s Russia policy, while Harris states that Russia invaded Ukraine and violated international norms.",
-          "evidence_segment_indices": [
-            56,
-            57,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            214,
-            215,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223
-          ],
-          "start_seconds": 114.98,
-          "end_seconds": 485.755
-        },
-        {
-          "point": "Harris emphasizes affordability and recommends a $25 federal minimum wage, restored Medicaid funding, and Medicare coverage for home healthcare.",
-          "evidence_segment_indices": [
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            270,
-            278,
-            279,
-            280,
-            286,
-            287,
-            288,
-            289,
-            290,
-            325,
-            326,
-            327,
-            328,
-            339,
-            340
-          ],
-          "start_seconds": 544.897,
-          "end_seconds": 755.699
-        },
-        {
-          "point": "Harris says she is considering a 2028 presidential campaign but has not decided, and supports ending the filibuster.",
-          "evidence_segment_indices": [
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423
-          ],
-          "start_seconds": 842.599,
-          "end_seconds": 942.721
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "91066bcf2c0e2c4c6b0d723eddbd6895d71580a0b72fde753d268d7b5ce7738f",
-      "transcript_captured_at": "2026-12-17T01:33:09.758225Z",
-      "summary_generated_at": "2026-12-17T01:38:29.913366Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is commentary and interview material, so reported events and numerical claims are source assertions requiring independent verification.",
-        "Several captions contain apparent recognition errors, including names and fragmented or overlapping speech.",
-        "The episode’s opening news segment is selectively summarized and does not provide underlying documents or source details for its allegations.",
-        "Harris’s statements are opinions, proposals, or political judgments and should not be treated as independently established outcomes.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
