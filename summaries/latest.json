@@ -1,11 +1,214 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:12:01.141486Z",
+  "generated_at": "2026-12-19T21:12:00.228295Z",
   "reporting_window": {
-    "start": "2026-12-12T17:12:01.141486Z",
-    "end": "2026-12-19T17:12:01.141486Z"
+    "start": "2026-12-12T21:12:00.228295Z",
+    "end": "2026-12-19T21:12:00.228295Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "spELth04l50",
+      "title": "Epstein Files EMBROIL Melania Trump as Russia Caught BOMBING Europe, this is URGENT!!",
+      "url": "https://www.youtube.com/watch?v=spELth04l50",
+      "published_at": "2026-12-19T19:28:22.000000Z",
+      "summary": "Aaron Parnas frames the episode as a roundup of urgent political and security developments, beginning with a dispute involving Melania Trump and Representative Thomas Massie over the Epstein files. Parnas presents Massie’s theory that the files could contain embarrassing information about Melania, then reports her public rejection of his allegations as lies. He distinguishes speculation from what he describes as documented emails and a photograph linking Melania socially to Jeffrey Epstein and Ghislaine Maxwell, while noting that she has not been accused of wrongdoing. The episode next discusses a reported U.S. intelligence assessment attributing a deadly Serbian weapons-factory explosion to Russia’s GRU, alongside warnings about possible Russian activity in Europe. Parnas also covers Trump administration actions and rhetoric concerning Russia, Cuba, and immigration enforcement, including military exercises at Guantanamo Bay and reported ICE arrests near schools. The account is commentary based on the supplied transcript, and its allegations and geopolitical claims are not independently established here.",
+      "topics": [
+        "Epstein files dispute",
+        "Russia and European security",
+        "U.S.-Cuba tensions",
+        "Immigration enforcement"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Massie suggested that Epstein-file disclosures could contain embarrassing information about Melania Trump and explain efforts to keep the files secret.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            25,
+            26,
+            27,
+            35,
+            36,
+            37,
+            51,
+            52,
+            63,
+            64
+          ]
+        },
+        {
+          "claim": "Melania Trump exchanged emails with Ghislaine Maxwell, according to the episode’s account of released documents.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            114,
+            115,
+            116,
+            117
+          ]
+        },
+        {
+          "claim": "U.S. intelligence reportedly concluded that Russia’s GRU was responsible for explosions at a Serbian weapons factory that killed 14 people and injured more than 1,700.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157
+          ]
+        },
+        {
+          "claim": "The United States is sending Marines to Guantanamo Bay for military exercises intended to pressure Cuba.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206
+          ]
+        },
+        {
+          "claim": "ICE is reportedly increasing arrests in Fairfax County, including activity at elementary schools.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            224,
+            225,
+            226,
+            227,
+            228
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas describes a public clash between Melania Trump and Thomas Massie over allegations concerning the Epstein files.",
+          "evidence_segment_indices": [
+            20,
+            21,
+            22,
+            66,
+            67,
+            68,
+            69,
+            77,
+            78,
+            79,
+            83,
+            84,
+            85,
+            86,
+            87
+          ],
+          "start_seconds": 38.2,
+          "end_seconds": 165.532
+        },
+        {
+          "point": "The episode separates allegations from its stated record, noting Melania has not been accused of wrongdoing.",
+          "evidence_segment_indices": [
+            93,
+            94,
+            95,
+            96,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          "start_seconds": 175.812,
+          "end_seconds": 264.214
+        },
+        {
+          "point": "Parnas reports a Russian intelligence attribution for a deadly explosion at a Serbian weapons factory and broader European security concerns.",
+          "evidence_segment_indices": [
+            144,
+            145,
+            148,
+            149,
+            150,
+            151,
+            155,
+            156,
+            164,
+            170,
+            171,
+            172,
+            176
+          ],
+          "start_seconds": 267.854,
+          "end_seconds": 340.234
+        },
+        {
+          "point": "The episode links Trump administration actions involving Cuba, Russia, and immigration to a broader argument about escalating executive power.",
+          "evidence_segment_indices": [
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            198,
+            199,
+            200,
+            207,
+            208,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236
+          ],
+          "start_seconds": 337.114,
+          "end_seconds": 461.555
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d086b704464d39ac9a800ba9f7393fa3b821d608a4d3f912b67d4892dd62894b",
+      "transcript_captured_at": "2026-12-19T21:03:10.236321Z",
+      "summary_generated_at": "2026-12-19T21:08:26.014882Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single commentary transcript and does not provide independent corroboration.",
+        "Several allegations are attributed to Parnas, Massie, unnamed officials, or reported intelligence rather than established directly in the transcript.",
+        "Some captions contain transcription defects, including duplicated or garbled wording.",
+        "The transcript summarizes documents and reporting without supplying the underlying records or full context.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5176,167 +5379,6 @@
         "The episode discusses a predicted future override; no completed vote result is provided in the source.",
         "Automatic captions contain apparent wording defects and occasional speaker-attribution ambiguity.",
         "Some allegations and characterizations, including claims of a cover-up or protecting criminals, are presented by speakers and are not verified here.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "N1ruudaj4kU",
-      "title": "Cocaine Trade SKYROCKETS After Trump Pardons Drug Kingpin | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=N1ruudaj4kU",
-      "published_at": "2026-12-17T01:00:21.000000Z",
-      "summary": "Kyle Kulinski argues that the Trump administration’s campaign against alleged drug boats has harmed fishermen while failing to reduce cocaine availability. He cites reporting that wholesale cocaine prices in Spain have fallen as supply increased, despite U.S. military strikes on boats described as suspected trafficking vessels. Kulinski also discusses claims that Trump pardoned former Honduran President Juan Orlando Hernández after his U.S. cocaine-trafficking conviction, and that Ecuadorian authorities linked cocaine shipments to a company associated with President Daniel Noboa’s family. He presents these examples as evidence of hypocrisy: harsh military action against small boats alongside political support for figures alleged or convicted of ties to drug trafficking. The episode further alleges that intelligence-linked groups tortured survivors and that investigators were killed, then extends the argument to claims that Trump personally profits from the cocaine trade. These latter assertions are presented rhetorically and are not substantiated within the transcript. The segment is commentary built around cited reporting and contains no independently documented evidence package.",
-      "topics": [
-        "drug policy",
-        "cocaine supply and prices",
-        "military strikes",
-        "political pardons",
-        "Latin American alliances"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "U.S. military strikes killed at least 251 people in attacks on about 75 alleged drug boats, with no public evidence that the boats carried drugs.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            73,
-            74,
-            75,
-            76
-          ]
-        },
-        {
-          "claim": "Wholesale cocaine prices in Spain fell substantially as supply increased.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70
-          ]
-        },
-        {
-          "claim": "Donald Trump pardoned former Honduran President Juan Orlando Hernández after his U.S. cocaine-trafficking conviction and 45-year sentence.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            99,
-            100
-          ]
-        },
-        {
-          "claim": "Ecuadorian authorities said a trafficking network used banana shipments from a company associated with Daniel Noboa’s family to move cocaine to Europe.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            86,
-            87,
-            88,
-            89,
-            90
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski characterizes the boat strikes as unlawful violence and says many victims were fishermen rather than traffickers.",
-          "evidence_segment_indices": [
-            10,
-            16,
-            17,
-            18,
-            19,
-            20,
-            36,
-            37,
-            38,
-            39,
-            40
-          ],
-          "start_seconds": 28.1,
-          "end_seconds": 92.68
-        },
-        {
-          "point": "The episode contrasts the stated anti-drug campaign with reported declines in European cocaine prices and increased supply.",
-          "evidence_segment_indices": [
-            46,
-            47,
-            48,
-            49,
-            58,
-            59,
-            62,
-            63,
-            64,
-            69,
-            70,
-            71,
-            72
-          ],
-          "start_seconds": 100.319,
-          "end_seconds": 162.412
-        },
-        {
-          "point": "Kulinski frames Trump’s pardon of Hernández and support for Noboa as evidence of inconsistent anti-drug policy.",
-          "evidence_segment_indices": [
-            91,
-            96,
-            97,
-            98,
-            99,
-            100,
-            112,
-            113,
-            134,
-            135,
-            136
-          ],
-          "start_seconds": 198.012,
-          "end_seconds": 316.354
-        },
-        {
-          "point": "The creator alleges personal financial involvement by Trump and intelligence-linked abuses, but the transcript does not establish those allegations.",
-          "evidence_segment_indices": [
-            157,
-            158,
-            159,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207
-          ],
-          "start_seconds": 355.814,
-          "end_seconds": 462.235
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "af4d9ca24e0c12062b38567f4322ccf039e9b3cf5fdd7d20cf02c6635caf7010",
-      "transcript_captured_at": "2026-12-17T02:03:20.944036Z",
-      "summary_generated_at": "2026-12-17T02:09:12.716574Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is opinion commentary and frequently uses emphatic or speculative language.",
-        "Several claims rely on unnamed or briefly identified reporting, so the underlying sources and methodology are not provided here.",
-        "Automatic captions contain omissions, profanity placeholders, and apparent transcription errors.",
-        "The source covers only the creator’s presentation and does not provide corroborating responses from the individuals or institutions discussed.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
