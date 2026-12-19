@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T23:00:24.621315Z",
+  "generated_at": "2026-12-19T23:30:16.033432Z",
   "reporting_window": {
-    "start": "2026-12-12T23:00:24.621315Z",
-    "end": "2026-12-19T23:00:24.621315Z",
+    "start": "2026-12-12T23:30:16.033432Z",
+    "end": "2026-12-19T23:30:16.033432Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -12,9 +12,9 @@
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-19T23:00:20.266573Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-19T23:30:13.488122Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-19T23:00:21.542654Z",
+      "last_successful_poll": "2026-12-19T23:30:14.177480Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-19T23:00:21.776215Z",
+      "last_successful_poll": "2026-12-19T23:30:14.769414Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-19T23:00:23.020027Z",
+      "last_successful_poll": "2026-12-19T23:30:15.234004Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-19T23:00:24.280387Z",
+      "last_successful_poll": "2026-12-19T23:30:15.675629Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "dA5BrPPQEVc",
+      "title": "BREAKING: JD Vance MERCILESSLY BOOED At TPUSA Speech!! (He CRASHES OUT)",
+      "published_at": "2026-12-19T23:11:42.000000Z",
+      "url": "https://www.youtube.com/watch?v=dA5BrPPQEVc",
+      "first_seen": "2026-12-19T23:30:13.488122Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -2311,9 +2333,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
