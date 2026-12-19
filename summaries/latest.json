@@ -1,11 +1,266 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T23:12:01.170378Z",
+  "generated_at": "2026-12-19T02:42:01.158576Z",
   "reporting_window": {
-    "start": "2026-12-11T23:12:01.170378Z",
-    "end": "2026-12-18T23:12:01.170378Z"
+    "start": "2026-12-12T02:42:01.158576Z",
+    "end": "2026-12-19T02:42:01.158576Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "kRov4vB8UxY",
+      "title": "I Was Right, The Hacking Has Begun...",
+      "url": "https://www.youtube.com/watch?v=kRov4vB8UxY",
+      "published_at": "2026-12-19T00:55:10.000000Z",
+      "summary": "Mutahar argues that a reported Alberta government data breach illustrates the risks of concentrating sensitive personal information in large, interconnected systems. He describes claims that an organization calling itself Azour exposed archives containing employee, financial, operational, and personal data, while noting uncertainty about the group’s history and the authenticity or scope of some material. He connects the incident to broader concerns about proposed internet registries, attacks on encryption, third-party data handling, and the difficulty individuals face when government agencies must retain identifying information. The episode also discusses the creator’s view that artificial intelligence may lower barriers to cyberattacks and contribute to more outages or service disruptions, though he does not predict a total doomsday scenario. Mutahar recommends limiting personal-data disclosures, using strong passwords and multifactor authentication, maintaining backups and alternate payment options, and keeping some emergency supplies. He ultimately says there is no definitive personal solution and calls for public scrutiny and policy reconsideration.",
+      "topics": [
+        "Alberta data breach allegations",
+        "Privacy and encryption",
+        "AI-enabled cyberattacks",
+        "Cyber preparedness"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Investigators reportedly confirmed that some data released in the alleged Alberta breach was genuine and exposed information about thousands of people.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            130,
+            131,
+            132,
+            133,
+            135,
+            136,
+            137,
+            138,
+            139
+          ]
+        },
+        {
+          "claim": "The alleged breach involved sensitive information such as names, birth dates, addresses, health numbers, and social insurance numbers.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160
+          ]
+        },
+        {
+          "claim": "The alleged attackers accessed development or training systems containing a mixture of real and invented records.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169
+          ]
+        },
+        {
+          "claim": "The creator attributes a growing cyber threat to AI systems that can accelerate vulnerability discovery and increase the potency of attacks.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Mutahar presents the alleged Alberta breach as an example of how exposed government-held data can affect ordinary people.",
+          "evidence_segment_indices": [
+            10,
+            11,
+            18,
+            19,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28
+          ],
+          "start_seconds": 17.76,
+          "end_seconds": 61.44
+        },
+        {
+          "point": "He questions why real personal information would be stored in a training environment when synthetic records could be generated quickly.",
+          "evidence_segment_indices": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194
+          ],
+          "start_seconds": 367.28,
+          "end_seconds": 421.599
+        },
+        {
+          "point": "He criticizes policies that may weaken privacy protections while expanding registries and data collection.",
+          "evidence_segment_indices": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            114,
+            115,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ],
+          "start_seconds": 59.359,
+          "end_seconds": 279.36
+        },
+        {
+          "point": "He recommends basic preparedness measures but says he lacks a definitive way for individuals to protect themselves from institutional breaches.",
+          "evidence_segment_indices": [
+            255,
+            256,
+            257,
+            265,
+            266,
+            267,
+            271,
+            272,
+            273,
+            275,
+            276,
+            277,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505
+          ],
+          "start_seconds": 549.839,
+          "end_seconds": 1083.52
+        },
+        {
+          "point": "He expresses skepticism about the alleged hacking group’s limited public history and says the episode does not establish a full doomsday scenario.",
+          "evidence_segment_indices": [
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            352,
+            353,
+            354,
+            355
+          ],
+          "start_seconds": 754.56,
+          "end_seconds": 865.519
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d3d8ce091942a8abf8ec145ae6298937f005bfb0b2c820bbf5633f5547e5e3b8",
+      "transcript_captured_at": "2026-12-19T02:33:09.479822Z",
+      "summary_generated_at": "2026-12-19T02:38:27.752507Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript; no external confirmation of the breach, actors, laws, statistics, or cited organizations is provided.",
+        "Captions contain transcription defects, profanity placeholders, laughter, repeated words, and apparent name or organization inconsistencies, including Azour/Azer.",
+        "The transcript sometimes presents screenshots, documents, or reports without enough surrounding detail to identify or evaluate their provenance.",
+        "Several statements are opinions, predictions, or rhetorical characterizations by the creator rather than independently established findings.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5151,164 +5406,6 @@
         "Several captions contain apparent recognition errors, including names and fragmented or overlapping speech.",
         "The episode’s opening news segment is selectively summarized and does not provide underlying documents or source details for its allegations.",
         "Harris’s statements are opinions, proposals, or political judgments and should not be treated as independently established outcomes.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "Q7tYRB_Sft8",
-      "title": "Alex Jones BETRAYS Nick Fuentes & Fuentes COOKS HIM!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=Q7tYRB_Sft8",
-      "published_at": "2026-12-16T23:30:33.000000Z",
-      "summary": "The creator argues that a political split between Alex Jones and Nick Fuentes is widening over support for JD Vance and Republican electoral strategy. He presents Jones as moving from an apparently nonaligned posture toward backing Vance, while Fuentes accepts that Jones remains a friend but says they will oppose one another politically. The episode frames their disagreement as part of a broader conflict over whether right-wing audiences should vote Republican, abstain, or reject lesser-evil arguments. The creator criticizes Jones’s reasoning about Vance, Democrats, Elon Musk, and alleged political persecution, and portrays Fuentes as challenging Jones’s record and consistency. He also argues that Vance’s positioning may satisfy neither conventional Republican voters nor people seeking economic moderation. The episode concludes with the creator predicting that the dispute will intensify and may produce accusations that one figure is controlled by government agencies, wealthy patrons, or other actors. These claims and predictions are presented as commentary rather than independently established findings.",
-      "topics": [
-        "Alex Jones and Nick Fuentes",
-        "JD Vance and Republican strategy",
-        "Right-wing political conflict",
-        "Electoral predictions"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Alex Jones has shifted toward supporting JD Vance and Republican candidates, while Nick Fuentes opposes that strategy.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            15,
-            21,
-            40,
-            154,
-            168,
-            172,
-            173,
-            203,
-            268,
-            369
-          ]
-        },
-        {
-          "claim": "The creator says Joe Biden’s first term involved more deportations than Donald Trump’s first term.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            240,
-            243,
-            244,
-            245
-          ]
-        },
-        {
-          "claim": "The creator says JD Vance’s standing among Republican voters has declined relative to Marco Rubio.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            532,
-            536,
-            537,
-            540,
-            541
-          ]
-        },
-        {
-          "claim": "The creator predicts that Jones and Fuentes will eventually accuse one another of being government agents or being bought by powerful interests.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            560,
-            564,
-            567,
-            568,
-            571,
-            576
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on a disagreement over whether supporting Vance is strategically necessary for right-wing voters.",
-          "evidence_segment_indices": [
-            87,
-            97,
-            149,
-            164,
-            168,
-            369,
-            444,
-            468
-          ],
-          "start_seconds": 168.479,
-          "end_seconds": 857.519
-        },
-        {
-          "point": "Fuentes is quoted as maintaining personal ties with Jones while predicting increasingly open political conflict.",
-          "evidence_segment_indices": [
-            153,
-            159,
-            163,
-            175,
-            185,
-            192,
-            194,
-            196
-          ],
-          "start_seconds": 288.16,
-          "end_seconds": 371.6
-        },
-        {
-          "point": "The creator criticizes Jones’s appeals to lesser-evil voting and his portrayals of Democratic consequences.",
-          "evidence_segment_indices": [
-            212,
-            220,
-            226,
-            254,
-            258,
-            268,
-            273,
-            274
-          ],
-          "start_seconds": 397.679,
-          "end_seconds": 498.16
-        },
-        {
-          "point": "The creator portrays Vance as a candidate whose message may alienate both left-leaning voters and parts of the Republican base.",
-          "evidence_segment_indices": [
-            503,
-            510,
-            515,
-            518,
-            522,
-            527,
-            530,
-            532
-          ],
-          "start_seconds": 920.159,
-          "end_seconds": 974.399
-        },
-        {
-          "point": "The episode ends by treating the feud as evidence of a broader right-wing realignment and forecasting further escalation.",
-          "evidence_segment_indices": [
-            489,
-            493,
-            558,
-            559,
-            577,
-            580,
-            582
-          ],
-          "start_seconds": 891.279,
-          "end_seconds": 1070.4
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "7f78b2d86abaaea5f4762b746015a9397ec1ce825c90fc4bb2cf7d0bf5bc5422",
-      "transcript_captured_at": "2026-12-17T00:03:36.533943Z",
-      "summary_generated_at": "2026-12-17T00:09:47.604659Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic caption record with profanity redactions, repetitions, and several apparent transcription errors.",
-        "Many political, legal, electoral, and historical assertions are made by the creator or quoted speakers without supporting documentation in the source.",
-        "Some references to future elections, polling, public figures, and events are ambiguous or difficult to interpret from captions alone.",
-        "The overview reflects only this episode’s commentary and does not independently establish any allegation or prediction.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
