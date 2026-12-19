@@ -1,11 +1,204 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T03:12:01.147353Z",
+  "generated_at": "2026-12-19T17:12:01.141486Z",
   "reporting_window": {
-    "start": "2026-12-12T03:12:01.147353Z",
-    "end": "2026-12-19T03:12:01.147353Z"
+    "start": "2026-12-12T17:12:01.141486Z",
+    "end": "2026-12-19T17:12:01.141486Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "5zd1tzc-dHM",
+      "title": "🚨 Epstein Problem Rapidly Escalates for Trump as he Spreads QANON Conspiracies to DISTRACT!!",
+      "url": "https://www.youtube.com/watch?v=5zd1tzc-dHM",
+      "published_at": "2026-12-19T15:20:38.000000Z",
+      "summary": "Aaron Parnas argues that discussion of alleged election conspiracies is distracting from the Epstein files and related legal disputes. He describes an intelligence-community review of foreign interference in the 2026 midterms, saying it concerns foreign actors and possible sanctions rather than domestic-fraud claims or changing certified results. Parnas portrays Trump’s promotion of QAnon-related claims as politically timed, while acknowledging the transcript’s assertions are presented without the underlying report or evidence. The episode also covers a reported Justice Department challenge to parts of the Epstein Files Transparency Act and includes comments attributed to Todd Blanche defending constitutional objections. Parnas further recounts speculative remarks attributed to Thomas Massie about possible motives involving Melania Trump, which are explicitly framed as hypothetical. A substantial final segment is an interview with Colorado Secretary of State-elect Amanda Gonzalez about election administration, cybersecurity capacity, ballot access, voting protections, and anticipated federal voting restrictions. The source is a single creator’s commentary and interview transcript, not independent corroboration.",
+      "topics": [
+        "Epstein files and transparency litigation",
+        "Foreign-interference review and election conspiracies",
+        "QAnon claims and political messaging",
+        "Colorado election administration",
+        "Voting access and election security"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The intelligence community completed a review of foreign interference in the 2026 midterms, with a classified report distributed to specified officials and committees.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "claim": "Congress overrode Trump’s veto of the Epstein files legislation with six Republicans supporting the override, and the Justice Department is preparing a constitutional challenge.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            80,
+            81,
+            82,
+            83,
+            92,
+            93,
+            94,
+            95,
+            96
+          ]
+        },
+        {
+          "claim": "A judge criticized the Trump administration for pursuing headlines instead of constructing viable cases.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            167,
+            168,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas says the foreign-interference review cannot address domestic voter-fraud claims, alter vote counts, reverse results, or block congressional swearing-ins.",
+          "evidence_segment_indices": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "start_seconds": 69.419,
+          "end_seconds": 99.739
+        },
+        {
+          "point": "He links renewed election-conspiracy messaging to pressure over the Epstein files, but the transcript supplies no independent proof of that motive.",
+          "evidence_segment_indices": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "start_seconds": 115.94,
+          "end_seconds": 171.732
+        },
+        {
+          "point": "Amanda Gonzalez discusses training, cybersecurity, communications capacity, ballot-by-mail, vote centers, same-day registration, and accessibility measures.",
+          "evidence_segment_indices": [
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256
+          ],
+          "start_seconds": 412.875,
+          "end_seconds": 504.177
+        },
+        {
+          "point": "Gonzalez argues that election threats require vigilance while emphasizing decentralized election administration and limits on presidential authority.",
+          "evidence_segment_indices": [
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421
+          ],
+          "start_seconds": 777.979,
+          "end_seconds": 843.799
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "be30c18ee09a6762444ec5bbb747bb1c3d104fc13ed04fba3c7de1e71498bfe9",
+      "transcript_captured_at": "2026-12-19T17:03:10.049829Z",
+      "summary_generated_at": "2026-12-19T17:08:25.555267Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping segments, filler, and occasional caption defects that may obscure exact wording.",
+        "Several claims are creator commentary or interviewee opinion rather than documented findings in the supplied source.",
+        "The source provides no linked documents, full quotations, or independent corroboration for the legal, electoral, or political assertions.",
+        "Some names, titles, dates, and legislative descriptions should be checked against primary records.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5144,212 +5337,6 @@
         "Several claims rely on unnamed or briefly identified reporting, so the underlying sources and methodology are not provided here.",
         "Automatic captions contain omissions, profanity placeholders, and apparent transcription errors.",
         "The source covers only the creator’s presentation and does not provide corroborating responses from the individuals or institutions discussed.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "GpdTtOYLy2A",
-      "title": "RED ALERT: Trump Now SENDING TROOPS To Cuba | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=GpdTtOYLy2A",
-      "published_at": "2026-12-17T00:35:03.000000Z",
-      "summary": "Kyle Kulinski argues that reported U.S. troop exercises at Guantanamo Bay, alongside sanctions and pressure on Cuba, signal possible preparation for military action or regime change. The cited report says potentially hundreds of troops may arrive for training, while officials described the movements as readiness exercises and said no operation had been ordered. Kulinski connects this development to President Trump’s stated two-year timeline for Cuba and to reported Cuban pardons and privatization, interpreting those steps as concessions under pressure. The episode also presents footage and testimony describing blackouts, fuel shortages, food insecurity, waste-collection failures, strained hospitals, and agricultural disruption. Kulinski attributes much of this suffering to the U.S. embargo, while the included reporting shows Cubans expressing differing views, including criticism of both U.S. sanctions and Cuba’s government. He warns that further military action could intensify civilian hardship and provoke nationalist resistance, but the episode does not establish that an invasion is planned.",
-      "topics": [
-        "U.S.–Cuba tensions",
-        "Military readiness and intervention",
-        "Sanctions and civilian hardship",
-        "Cuban political and economic change"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Pentagon planned to move potentially hundreds of troops to Guantanamo Bay for training exercises, with some arriving before the end of the year.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            8,
-            9,
-            10,
-            11,
-            18,
-            19,
-            20,
-            21
-          ]
-        },
-        {
-          "claim": "The United States imposed an oil or fuel blockade that substantially contributed to Cuba’s reported shortages, blackouts, and infrastructure failures.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            85,
-            86,
-            87,
-            88,
-            89,
-            135,
-            136,
-            140,
-            141,
-            142,
-            202,
-            203,
-            204,
-            272,
-            273
-          ]
-        },
-        {
-          "claim": "Cuba granted pardons to 709 people and increased privatization amid pressure from the United States.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            112,
-            113,
-            114,
-            115
-          ]
-        },
-        {
-          "claim": "The team associated with the operation against Venezuela was focused on Cuba, and U.S. policy sought regime change there.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            81,
-            82,
-            83,
-            84,
-            394,
-            395,
-            396
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The cited officials said no military operation had been ordered, though the exercises could support rapid readiness.",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17
-          ],
-          "start_seconds": 27.7,
-          "end_seconds": 39.599
-        },
-        {
-          "point": "Kulinski interprets troop movements and diplomatic pressure as threats or preparation for takeover, but this remains his assessment.",
-          "evidence_segment_indices": [
-            37,
-            40,
-            41,
-            42,
-            43
-          ],
-          "start_seconds": 74.639,
-          "end_seconds": 93.139
-        },
-        {
-          "point": "Included reporting depicts severe reported hardships involving electricity, fuel, food, waste, transport, and medical care.",
-          "evidence_segment_indices": [
-            139,
-            140,
-            141,
-            142,
-            197,
-            198,
-            199,
-            200,
-            275,
-            276,
-            277,
-            341,
-            342,
-            343,
-            344,
-            345,
-            346,
-            347
-          ],
-          "start_seconds": 278.374,
-          "end_seconds": 693.538
-        },
-        {
-          "point": "Interviewed Cubans express mixed views, including opposition to sanctions, desire for change, and resistance to foreign intervention.",
-          "evidence_segment_indices": [
-            309,
-            310,
-            311,
-            312,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            402,
-            403,
-            404
-          ],
-          "start_seconds": 622.798,
-          "end_seconds": 803.899
-        },
-        {
-          "point": "Kulinski predicts that military action could worsen suffering and generate nationalist opposition rather than regime change.",
-          "evidence_segment_indices": [
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253
-          ],
-          "start_seconds": 432.175,
-          "end_seconds": 517.896
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "2933489295784ecc189eaf63e5c4e7b27cf1a0c09e34add23ffc191e73ebf460",
-      "transcript_captured_at": "2026-12-17T02:03:15.792670Z",
-      "summary_generated_at": "2026-12-17T02:08:51.139986Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify its cited reports or allegations.",
-        "Captioning contains overlaps, omissions, profanity placeholders, and apparent name or wording errors.",
-        "Several causal explanations and predictions are presented as Kulinski’s interpretation rather than established fact.",
-        "The transcript includes embedded reports and interviews whose speakers and source contexts are not always fully identified.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
