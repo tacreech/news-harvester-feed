@@ -1,11 +1,219 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T18:42:01.176711Z",
+  "generated_at": "2026-12-20T22:42:01.167437Z",
   "reporting_window": {
-    "start": "2026-12-13T18:42:01.176711Z",
-    "end": "2026-12-20T18:42:01.176711Z"
+    "start": "2026-12-13T22:42:01.167437Z",
+    "end": "2026-12-20T22:42:01.167437Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "ei2jI5Z5qiY",
+      "title": "'THEY GOT HIM' -- Republicans FLEE as Trump Family Races to LAWYER UP, Corruption EXPOSED!!",
+      "url": "https://www.youtube.com/watch?v=ei2jI5Z5qiY",
+      "published_at": "2026-12-20T20:30:01.000000Z",
+      "summary": "Aaron Parnas presents a commentary episode arguing that accountability and congressional investigations may increasingly affect the Trump family and administration. He highlights a reported $6.1 million settlement involving Goldco, a precious-metals dealer promoted by Donald Trump Jr. and Lara Trump, while emphasizing that the settlement reportedly provided no direct recovery to investors and included no admission of wrongdoing. Parnas recounts allegations that salespeople encouraged retirement savers to move money into self-directed IRAs and charged substantial markups on gold and silver coins. He then discusses remarks by Mike Johnson about future oversight and by John Kennedy about enforcement of chip-export controls, including concerns involving Nvidia and China. The episode also addresses Agriculture Secretary Brooke Rollins’s defense of SNAP work requirements and claimed reductions in participation. Parnas characterizes these developments as evidence of coming investigations and political accountability. The overview reflects the episode’s commentary and quoted claims; the supplied captions alone do not independently establish the underlying figures, legal findings, policy effects, or predictions.",
+      "topics": [
+        "Trump family accountability",
+        "Goldco settlement allegations",
+        "Congressional oversight",
+        "Chip-export enforcement",
+        "SNAP policy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Goldco agreed to a $6.1 million settlement over federal allegations involving retirement savers, without admitting wrongdoing and without direct investor recovery.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            8,
+            9,
+            10,
+            42,
+            43,
+            44,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "claim": "The SEC alleged that Goldco salespeople encouraged customers to move funds into self-directed IRAs and sold metals at substantial markups.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ]
+        },
+        {
+          "claim": "Donald Trump Jr. and Lara Trump promoted Goldco around the time of the settlement.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            73,
+            74,
+            75,
+            76,
+            79,
+            80,
+            81,
+            82
+          ]
+        },
+        {
+          "claim": "Brooke Rollins said that approximately six and a half million people had moved off food stamps in about a year and a half.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            184,
+            185,
+            190,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209
+          ]
+        },
+        {
+          "claim": "A farm bill delayed SNAP cuts for two years.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the episode around anticipated accountability and investigations involving Trump-related figures.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            21,
+            22,
+            236,
+            237
+          ],
+          "start_seconds": 0.18,
+          "end_seconds": 481.055
+        },
+        {
+          "point": "The central case discussed is a Goldco settlement described as unusually lenient by former SEC attorneys quoted by the episode.",
+          "evidence_segment_indices": [
+            11,
+            12,
+            13,
+            45,
+            46,
+            47,
+            48
+          ],
+          "start_seconds": 21.94,
+          "end_seconds": 105.819
+        },
+        {
+          "point": "The episode includes Mike Johnson’s qualified comments about future oversight of the Trump family.",
+          "evidence_segment_indices": [
+            88,
+            89,
+            90,
+            91,
+            104,
+            105,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117
+          ],
+          "start_seconds": 181.792,
+          "end_seconds": 234.792
+        },
+        {
+          "point": "John Kennedy discusses alleged failures to enforce chip-export controls and calls the issue serious.",
+          "evidence_segment_indices": [
+            127,
+            128,
+            129,
+            130,
+            131,
+            140,
+            142,
+            143,
+            144,
+            151,
+            152,
+            153,
+            160,
+            161,
+            162,
+            163
+          ],
+          "start_seconds": 252.554,
+          "end_seconds": 336.174
+        },
+        {
+          "point": "Rollins defends SNAP work requirements and related policy changes, while Parnas criticizes the reported reductions in participation.",
+          "evidence_segment_indices": [
+            190,
+            191,
+            193,
+            195,
+            196,
+            197,
+            198,
+            199,
+            203,
+            204,
+            229,
+            230,
+            231,
+            232
+          ],
+          "start_seconds": 388.815,
+          "end_seconds": 471.495
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "4eb6553477070c47eb28a38e0ceda5c828a43bf59b5464053466c63205744717",
+      "transcript_captured_at": "2026-12-20T22:33:13.782308Z",
+      "summary_generated_at": "2026-12-20T22:38:31.028468Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single commentary episode with automatic captions, not independent documentation.",
+        "Some captions contain transcription defects, including repeated or malformed words and unclear phrasing.",
+        "Several claims are attributed to speakers or cited reports within the episode and require independent verification.",
+        "The episode’s predictions about future investigations, oversight, and accountability are commentary rather than established outcomes.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5009,241 +5217,6 @@
         "The overview reflects one commentator’s presentation and does not independently verify the cited campaign, polling, spending, or policy-effect claims.",
         "Caption redactions and transcription errors obscure some wording, names, and phrases.",
         "The source provides limited supporting detail for references to polls, midterm outcomes, and other news coverage.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "-xvyb8uTunA",
-      "title": "Trump PANICS As Stock Market TUMBLES!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=-xvyb8uTunA",
-      "published_at": "2026-12-17T20:15:07.000000Z",
-      "summary": "Kyle Kulinski argues that a broad market decline may signal an AI-driven bubble bursting, while acknowledging that the ultimate outcome remains uncertain. He highlights claims that the Nasdaq has erased its 2026 gains, the S&P 500’s losses have intensified, major banks have entered bear-market territory, and Nvidia has suffered a historically large decline. Kulinski connects these reported market movements to household debt, unaffordable housing, weaker worker compensation, and what he describes as an overfinancialized economy. He criticizes Donald Trump’s stated effort to prevent a crash by bringing back Nvidia CEO Jensen Huang, alleging that the intervention produced only a temporary boost and that Trump’s policies resemble those associated with Herbert Hoover. The episode also includes Trump discussing Lehman Brothers and Hoover, alongside Kulinski’s broader argument that wealth inequality has weakened consumer demand. The supplied excerpt ends before the other segments announced in the introduction are presented, so the overview is limited mainly to the market and economic discussion.",
-      "topics": [
-        "Stock-market decline",
-        "AI bubble concerns",
-        "Nvidia and banking losses",
-        "Housing affordability and debt",
-        "Wealth inequality"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Nasdaq erased all of its 2026 gains and turned negative for the year.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            62,
-            63,
-            64
-          ]
-        },
-        {
-          "claim": "The S&P 500 was down 6.14% in December and had nearly surrendered its 2026 rally.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93
-          ]
-        },
-        {
-          "claim": "All ten largest U.S. banks were in a bear market, while the KBW Nasdaq Bank Index had fallen 24% from its peak.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137
-          ]
-        },
-        {
-          "claim": "Nvidia fell 51% from its October 6 record high, erasing $3 trillion in market capitalization in 49 trading days.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153
-          ]
-        },
-        {
-          "claim": "Redfin data showed home sellers outnumbering buyers by 72.6%, a reported gap of 651,000.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            200,
-            201,
-            202,
-            203,
-            204,
-            205
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents the market decline as a possible AI-bubble collapse but says it is too early to declare a definitive crash.",
-          "evidence_segment_indices": [
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            361,
-            362,
-            363,
-            364
-          ],
-          "start_seconds": 131.352,
-          "end_seconds": 788.179
-        },
-        {
-          "point": "He links financial stress to household leverage, credit-card and student-loan debt, and installment financing for necessities.",
-          "evidence_segment_indices": [
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120
-          ],
-          "start_seconds": 215.072,
-          "end_seconds": 253.574
-        },
-        {
-          "point": "He argues that housing-market weakness and declining worker income reflect deeper affordability and distribution problems.",
-          "evidence_segment_indices": [
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286
-          ],
-          "start_seconds": 433.775,
-          "end_seconds": 627.938
-        },
-        {
-          "point": "Kulinski interprets Trump’s comments about Lehman Brothers and Herbert Hoover as evidence of political concern about a crash, then criticizes Trump’s policies.",
-          "evidence_segment_indices": [
-            293,
-            294,
-            295,
-            296,
-            299,
-            300,
-            301,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307,
-            308,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318
-          ],
-          "start_seconds": 637.178,
-          "end_seconds": 693.998
-        },
-        {
-          "point": "The excerpt’s opening announces additional discussions involving JD Vance, a prospective Republican presidential candidate, and a former soldier, but those discussions are not included here.",
-          "evidence_segment_indices": [
-            10,
-            11,
-            13,
-            14,
-            16,
-            17,
-            19,
-            20,
-            21,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32
-          ],
-          "start_seconds": 21.299,
-          "end_seconds": 71.879
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "efa26a3ce170e0893a60886691de8c17582da18f09e0290fe8c6f8bbd6dfb9da",
-      "transcript_captured_at": "2026-12-17T22:03:12.325928Z",
-      "summary_generated_at": "2026-12-17T22:08:29.218897Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript excerpt; no external verification of market, housing, historical, or survey figures is provided.",
-        "Several numerical and historical claims are presented by Kulinski or quoted material without source details in the excerpt.",
-        "Some captions contain profanity placeholders, repetitions, and possible transcription defects, including the phrase about a September–December losing streak.",
-        "The excerpt may omit context surrounding quoted statements and announced segments.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
