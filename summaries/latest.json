@@ -1,11 +1,234 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T02:12:01.149738Z",
+  "generated_at": "2026-12-20T18:42:01.176711Z",
   "reporting_window": {
-    "start": "2026-12-13T02:12:01.149738Z",
-    "end": "2026-12-20T02:12:01.149738Z"
+    "start": "2026-12-13T18:42:01.176711Z",
+    "end": "2026-12-20T18:42:01.176711Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "l2YL2hi6i8g",
+      "title": "Trump Family CONSUMED as Epstein Files OVERWHELM White House, they are TERRIFIED of the TRUTH!!",
+      "url": "https://www.youtube.com/watch?v=l2YL2hi6i8g",
+      "published_at": "2026-12-20T17:27:38.000000Z",
+      "summary": "The creator argues that the Epstein-files dispute is creating severe internal pressure for the White House and says the Trump family is privately unhappy with the files’ release. He contrasts that account with public White House claims that President Trump supported congressional approval while vetoing the bill over constitutional, legal-system, and victim-privacy concerns. The creator challenges those explanations, pointing to conflicting claims about whether documents were fully released, whether redactions remain, and whether millions of pages are still inaccessible. The episode also presents allegations from congressional figures that Trump’s opposition suggests damaging information may exist, including claims involving Melania Trump. Those allegations are disputed in the source: Melania is quoted demanding evidence, while the creator acknowledges that his suggestion about her is speculation. The available transcript consists largely of commentary, quoted political statements, and interview excerpts; it does not independently establish the status of the files, the motives of officials, or the truth of the allegations.",
+      "topics": [
+        "Epstein files transparency",
+        "White House messaging",
+        "Trump veto dispute",
+        "Congressional conflict",
+        "Unverified allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "White House officials privately regard the Epstein-files controversy as consuming the administration, and the Trump family is unhappy about the release.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            17,
+            18,
+            19,
+            248,
+            249,
+            250
+          ]
+        },
+        {
+          "claim": "The White House says Trump urged Republicans to support the bill but vetoed it because of constitutional, legal-system, and victim-privacy concerns.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            36,
+            37,
+            38,
+            39,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            54,
+            55,
+            56,
+            157,
+            158,
+            165,
+            166,
+            168,
+            169,
+            170
+          ]
+        },
+        {
+          "claim": "Millions of pages remain unavailable or redacted despite claims of transparency and congressional access.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            105,
+            106,
+            107,
+            108,
+            109,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            135,
+            136,
+            137,
+            140
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the episode around a conflict between private concerns and public White House messaging.",
+          "evidence_segment_indices": [
+            2,
+            3,
+            16,
+            17,
+            18,
+            19,
+            20,
+            36,
+            144,
+            145,
+            146
+          ],
+          "start_seconds": 3.24,
+          "end_seconds": 296.914
+        },
+        {
+          "point": "White House representatives characterize the veto as a constitutional measure rather than opposition to transparency.",
+          "evidence_segment_indices": [
+            45,
+            46,
+            47,
+            48,
+            50,
+            51,
+            157,
+            158,
+            165,
+            166,
+            168,
+            169,
+            173,
+            174
+          ],
+          "start_seconds": 91.8,
+          "end_seconds": 363.434
+        },
+        {
+          "point": "The creator disputes claims that the relevant records are fully available and unredacted.",
+          "evidence_segment_indices": [
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            122,
+            123,
+            124,
+            125,
+            128,
+            129,
+            130,
+            135,
+            136,
+            137,
+            142,
+            143
+          ],
+          "start_seconds": 195.612,
+          "end_seconds": 291.874
+        },
+        {
+          "point": "Claims about potentially embarrassing information involving Melania are presented without publicly supplied proof and are challenged in the interview.",
+          "evidence_segment_indices": [
+            187,
+            188,
+            189,
+            190,
+            191,
+            193,
+            194,
+            195,
+            196,
+            197,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            244,
+            245,
+            246,
+            247
+          ],
+          "start_seconds": 387.815,
+          "end_seconds": 530.557
+        },
+        {
+          "point": "The episode closes with the creator maintaining that the Trump family remains unnerved, while acknowledging speculation about motives.",
+          "evidence_segment_indices": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250
+          ],
+          "start_seconds": 509.197,
+          "end_seconds": 535.457
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "f0a1770c81d671c87c003aeebc86195f7c9ca4133f1bbb40599af34649f5ff58",
+      "transcript_captured_at": "2026-12-20T18:33:09.729047Z",
+      "summary_generated_at": "2026-12-20T18:38:25.369375Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is captioned and contains overlaps, interruptions, fragmentary wording, and speaker-label artifacts.",
+        "The source presents conflicting accounts of document availability, redactions, and the veto without supporting records.",
+        "Motives attributed to Trump, the White House, and the Trump family are commentary or speculation in the source.",
+        "Allegations concerning embarrassing information about Melania are not substantiated by evidence in the transcript.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5021,244 +5244,6 @@
         "Several numerical and historical claims are presented by Kulinski or quoted material without source details in the excerpt.",
         "Some captions contain profanity placeholders, repetitions, and possible transcription defects, including the phrase about a September–December losing streak.",
         "The excerpt may omit context surrounding quoted statements and announced segments.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "kVKcrIKaKD0",
-      "title": "BREAKING: Senate OVERRIDES Trump’s Epstein Veto in WATERSHED Moment, IT’S OVER!!!",
-      "url": "https://www.youtube.com/watch?v=kVKcrIKaKD0",
-      "published_at": "2026-12-17T18:44:30.000000Z",
-      "summary": "Aaron Parnas presents what he describes as a Senate override of President Donald Trump's veto of the Epstein Files Transparency Act 2.0, following an earlier House override. He says the measure would expand access to unredacted files for survivors and state attorneys general, impose accountability for obstructing or destroying documents, and trigger further legal disputes. The episode includes statements attributed to Epstein survivors, Congressman Thomas Massie, and Congressman Robert Garcia. Massie argues that Trump may be acting to protect himself or associates, while Garcia questions the president's motives and criticizes his treatment of survivors; these are presented as political opinions and allegations, not independently established facts. Parnas then discusses possible lawsuits, subpoenas, constitutional challenges, and Supreme Court litigation. A lengthy interview with retired Judge David Tatel addresses congressional subpoena limits, emergency court action, judicial delays, judicial appointments, filibuster rules, court expansion, and term limits. The source is a single creator's commentary and embedded interviews, with no independent documentation provided.",
-      "topics": [
-        "Epstein Files Transparency Act",
-        "Presidential veto override",
-        "Survivor access and accountability",
-        "Constitutional and subpoena litigation",
-        "Judicial reform"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Senate reached the 67-vote threshold to override Trump's veto, after the House had also voted to override it.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            9,
-            10,
-            11,
-            31,
-            32,
-            33
-          ]
-        },
-        {
-          "claim": "The Epstein Files Transparency Act 2.0 would provide survivors and state attorneys general access to unredacted files and impose criminal responsibility for obstructing or destroying documents.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            34,
-            37,
-            38,
-            39,
-            42,
-            43,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53
-          ]
-        },
-        {
-          "claim": "The Department of Justice failed for more than a year to fulfill obligations under the original Transparency Act and denied access to relevant files or evidence.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82
-          ]
-        },
-        {
-          "claim": "Trump told Marjorie Taylor Greene that releasing documents could hurt his friends, as described by Thomas Massie.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101
-          ]
-        },
-        {
-          "claim": "The legislation could lead to constitutional litigation, subpoenas, and eventual Supreme Court proceedings.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the reported congressional action as a bipartisan confrontation with the White House and a major development for survivors.",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20
-          ],
-          "start_seconds": 26.28,
-          "end_seconds": 46.08
-        },
-        {
-          "point": "The episode says the legislation is intended to increase access to records and strengthen enforcement against interference with documents.",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53
-          ],
-          "start_seconds": 70.48,
-          "end_seconds": 115.62
-        },
-        {
-          "point": "Massie and Garcia offer allegations and interpretations about Trump's motives, treatment of survivors, and possible political consequences.",
-          "evidence_segment_indices": [
-            84,
-            85,
-            86,
-            87,
-            93,
-            94,
-            108,
-            109,
-            110,
-            111,
-            118,
-            119,
-            120,
-            149,
-            150,
-            151,
-            152,
-            168,
-            169,
-            170
-          ],
-          "start_seconds": 169.172,
-          "end_seconds": 353.194
-        },
-        {
-          "point": "Judge David Tatel discusses limits on congressional subpoenas and the courts' authority to issue temporary orders or preserve the status quo.",
-          "evidence_segment_indices": [
-            274,
-            275,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            313,
-            314,
-            315,
-            317,
-            318,
-            319,
-            340,
-            345,
-            346,
-            347,
-            348
-          ],
-          "start_seconds": 572.337,
-          "end_seconds": 768.339
-        },
-        {
-          "point": "Tatel favors restoring a judicial filibuster, opposes expanding the Supreme Court, and expresses support for term limits while questioning their constitutionality.",
-          "evidence_segment_indices": [
-            468,
-            474,
-            475,
-            476,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485,
-            503,
-            504,
-            505,
-            506,
-            514,
-            517,
-            518,
-            520,
-            521
-          ],
-          "start_seconds": 1048.682,
-          "end_seconds": 1168.363
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3f43c8e2469a644326a4aac502adff21dc1268468666850b6c054c20427b6b0a",
-      "transcript_captured_at": "2026-12-17T19:33:09.215608Z",
-      "summary_generated_at": "2026-12-17T19:38:27.782529Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies solely on one creator's transcript and embedded interviews; no documents or external corroboration are supplied.",
-        "Several legal and political assertions are framed as predictions, opinions, or allegations rather than established findings.",
-        "The transcript contains overlapping captions, hesitations, omissions, and occasional unclear wording.",
-        "The source does not provide the bill text, vote record, veto document, or independent confirmation of the reported events.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
