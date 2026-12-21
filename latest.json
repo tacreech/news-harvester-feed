@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:00:28.709913Z",
+  "generated_at": "2026-12-21T17:30:29.082945Z",
   "reporting_window": {
-    "start": "2026-12-14T17:00:28.709913Z",
-    "end": "2026-12-21T17:00:28.709913Z",
+    "start": "2026-12-14T17:30:29.082945Z",
+    "end": "2026-12-21T17:30:29.082945Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T17:00:24.170915Z",
+      "last_successful_poll": "2026-12-21T17:30:24.833115Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T17:00:24.692099Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-21T17:30:25.949196Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T17:00:25.815728Z",
+      "last_successful_poll": "2026-12-21T17:30:26.145303Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T17:00:27.096888Z",
+      "last_successful_poll": "2026-12-21T17:30:27.326431Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T17:00:28.295891Z",
+      "last_successful_poll": "2026-12-21T17:30:28.677308Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "52bDe23P2OQ",
+      "title": "John McEntee said he gives homeless Americans fake money so they’d get arrested.",
+      "published_at": "2026-12-21T17:04:50.000000Z",
+      "url": "https://www.youtube.com/watch?v=52bDe23P2OQ",
+      "first_seen": "2026-12-21T17:30:25.949196Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -65,11 +87,11 @@
       "first_seen": "2026-12-21T16:30:34.573196Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "retryable_failure",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -747,7 +769,7 @@
       "first_seen": "2026-12-19T15:30:32.862788Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready",
+      "transcript_status": "expired",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
