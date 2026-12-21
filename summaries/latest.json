@@ -1,11 +1,252 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T22:42:01.167437Z",
+  "generated_at": "2026-12-21T00:12:00.511019Z",
   "reporting_window": {
-    "start": "2026-12-13T22:42:01.167437Z",
-    "end": "2026-12-20T22:42:01.167437Z"
+    "start": "2026-12-14T00:12:00.511019Z",
+    "end": "2026-12-21T00:12:00.511019Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "zOS7LDGKxdI",
+      "title": "‘RECESSION’ — Economy SOUNDS ALARM as Trump White House PANICS About Future!!",
+      "url": "https://www.youtube.com/watch?v=zOS7LDGKxdI",
+      "published_at": "2026-12-20T23:30:18.000000Z",
+      "summary": "Aaron Parnas argues that a U.S. recession may be approaching, presenting the possibility as a warning echoed by White House officials rather than an established outcome. He cites market volatility, persistent inflation, expected interest-rate increases, and a claimed decline in labor’s share of national income as signs of economic vulnerability. The episode frames an internal dispute over responsibility: Peter Navarro and Treasury Secretary Scott Bessent criticize the Federal Reserve, while Rand Paul attributes higher prices partly to deficits, tariffs, and energy costs. Trade Representative Jamieson Greer defends continuing targeted tariffs and cites manufacturing gains, while acknowledging the need to recalibrate trade policy. The discussion also covers possible future tax increases and market concerns about regulation. Parnas concludes that any recession would occur under the Trump administration, though the excerpts mainly present competing claims and forecasts without providing underlying datasets, full citations, or independent analysis.",
+      "topics": [
+        "U.S. recession risk",
+        "Inflation and interest rates",
+        "Tariff policy",
+        "Income distribution",
+        "Federal Reserve accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode claims workers received less than half of national income for the first time since 1929, citing federal data and media reports.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "claim": "The episode presents forecasts that the United States may enter a recession within months.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            15,
+            16,
+            17,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            77,
+            83,
+            84,
+            85
+          ]
+        },
+        {
+          "claim": "Rand Paul attributes high prices to deficit spending, energy costs, and tariffs, and calls for balancing the budget and reducing tariffs on construction inputs.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109
+          ]
+        },
+        {
+          "claim": "The trade representative claims manufacturing expanded for 11 months, adding 117,000 jobs, while supporting continued targeted tariffs.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas links recession risk to inflation, market swings, and possible further rate increases.",
+          "evidence_segment_indices": [
+            0,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 31.04
+        },
+        {
+          "point": "The episode portrays officials as disputing whether the Federal Reserve or White House tariff policy is chiefly responsible.",
+          "evidence_segment_indices": [
+            18,
+            19,
+            20,
+            65,
+            81,
+            83,
+            84,
+            155,
+            156
+          ],
+          "start_seconds": 35.08,
+          "end_seconds": 322.914
+        },
+        {
+          "point": "Rand Paul says inflation, energy costs, and tariffs are making goods and housing more expensive.",
+          "evidence_segment_indices": [
+            91,
+            92,
+            93,
+            98,
+            99,
+            100,
+            101,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ],
+          "start_seconds": 190.892,
+          "end_seconds": 249.614
+        },
+        {
+          "point": "Greer defends targeted tariffs and cites favorable manufacturing and agricultural-trade outcomes.",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ],
+          "start_seconds": 281.719,
+          "end_seconds": 312.114
+        },
+        {
+          "point": "The episode says markets have sold off amid concerns about future taxes and regulation.",
+          "evidence_segment_indices": [
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217
+          ],
+          "start_seconds": 404.495,
+          "end_seconds": 469.135
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "63f81f2e063d4349e79b38cf9eb8b14d770d7701676da75ce9cd04c5a4419e6f",
+      "transcript_captured_at": "2026-12-21T00:03:12.424667Z",
+      "summary_generated_at": "2026-12-21T00:08:26.200035Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping, fragmented captions and occasional garbled wording.",
+        "Several numerical and historical claims are attributed to unnamed or partially named sources and are not independently substantiated here.",
+        "The source presents commentary, interviews, and forecasts; it does not establish that a recession will occur.",
+        "The excerpt provides only source-reported coverage, without full documents, datasets, dates for some referenced events, or broader economic context.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5025,198 +5266,6 @@
         "Several captions contain redactions, transcription defects, overlapping speech, and unclear wording.",
         "Claims about political support, polling, personal relationships, and alleged backers are presented only as source commentary here.",
         "The source does not provide dates, pollsters, sample sizes, or full context for the cited comparisons.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "nKcE7y5E-zo",
-      "title": "Diet-MAGA Dems DIABOLICAL Plan To RATF*CK The Primaries | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=nKcE7y5E-zo",
-      "published_at": "2026-12-17T20:45:35.000000Z",
-      "summary": "Kyle Kulinski argues that a centrist Democratic group’s reported $11 million pro-data-center advertising campaign in several early-primary states is an effort to reshape Democratic voters’ views before 2028. He rejects the framing of a genuine internal “data center war,” asserting that opposition is broad among Democratic voters and that the campaign reflects corporate influence rather than a substantive ideological divide. Kulinski highlights alleged costs and effects of data centers, including higher energy bills, water consumption, pollution, noise, and potential job displacement from AI. He characterizes the sponsoring group and similar organizations as aligned with right-wing interests, despite their Democratic branding. The episode broadens this criticism into an argument that corporate-funded groups are weakening progressive priorities and could push voters toward Republicans. Kulinski concludes by advocating progressive economic and social policies and urging viewers to oppose outside influence in Democratic politics.",
-      "topics": [
-        "Data-center politics",
-        "2028 Democratic primary",
-        "Corporate political spending",
-        "Progressive Democratic priorities"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A centrist Democratic group is spending $11 million on pro-data-center advertising in Virginia, New Mexico, Michigan, South Carolina, Nevada, and New Hampshire.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "claim": "The campaign is affiliated with New Democrat and the Progressive Policy Institute.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            64,
-            65,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72
-          ]
-        },
-        {
-          "claim": "Data centers increase energy costs, consume substantial fresh water, and create pollution and noise.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57
-          ]
-        },
-        {
-          "claim": "Opposition to data centers was a major reason Democrats performed well in the midterms.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames the advertising campaign as an attempt to influence Democratic primary politics before 2028.",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            7,
-            121,
-            122,
-            123,
-            124
-          ],
-          "start_seconds": 6.92,
-          "end_seconds": 277.654
-        },
-        {
-          "point": "He disputes the idea that Democrats are evenly divided over data centers, describing the conflict as manufactured.",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33
-          ],
-          "start_seconds": 44.919,
-          "end_seconds": 81.68
-        },
-        {
-          "point": "He presents data-center opposition as connected to concerns about household costs, water use, pollution, and AI-related job loss.",
-          "evidence_segment_indices": [
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177
-          ],
-          "start_seconds": 119.4,
-          "end_seconds": 380.895
-        },
-        {
-          "point": "He argues that corporate-funded political messaging undermines progressive priorities and may drive voters toward Republicans.",
-          "evidence_segment_indices": [
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204
-          ],
-          "start_seconds": 234.372,
-          "end_seconds": 425.415
-        },
-        {
-          "point": "Kulinski concludes with a call for progressive policies including expanded social programs, labor protections, and reduced corporate influence.",
-          "evidence_segment_indices": [
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            190,
-            191,
-            192
-          ],
-          "start_seconds": 345.814,
-          "end_seconds": 408.135
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "15c90daf1abd5a47df64fc648e942def3a95bdc5f958851762a92b03cd471f0e",
-      "transcript_captured_at": "2026-12-17T22:03:17.946559Z",
-      "summary_generated_at": "2026-12-17T22:08:48.949633Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview reflects one commentator’s presentation and does not independently verify the cited campaign, polling, spending, or policy-effect claims.",
-        "Caption redactions and transcription errors obscure some wording, names, and phrases.",
-        "The source provides limited supporting detail for references to polls, midterm outcomes, and other news coverage.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
