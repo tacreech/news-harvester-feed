@@ -1,11 +1,200 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T01:42:01.176344Z",
+  "generated_at": "2026-12-21T16:12:01.149997Z",
   "reporting_window": {
-    "start": "2026-12-14T01:42:01.176344Z",
-    "end": "2026-12-21T01:42:01.176344Z"
+    "start": "2026-12-14T16:12:01.149997Z",
+    "end": "2026-12-21T16:12:01.149997Z"
   },
   "episodes": [
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "v-qpqlNer3M",
+      "title": "Satanic Prayer at City Council Meeting Causes All Hell to Break Loose",
+      "url": "https://www.youtube.com/watch?v=v-qpqlNer3M",
+      "published_at": "2026-12-21T14:59:51.000000Z",
+      "summary": "The creator argues that a Satanic Temple member’s invocation at an Ottumwa, Iowa, city council meeting exposed tensions in a policy allowing religious invocations. The prayer invoked Luciferian themes, skepticism, personal sovereignty, and ended with “Hail Satan”; the mayor then halted proceedings and called for a moment of silence, describing the words as a curse on the city. The creator presents the episode as an example of equal-access religious expression producing a result some Christian residents did not expect, and connects it to disputes over religious displays at Iowa’s state capitol. The discussion includes the city’s statement that it could not discriminate among denominations and did not endorse speakers’ remarks. A later invocation emphasized religious liberty, pluralism, and freedom of conscience, while another attendee recited the Lord’s Prayer over it. The creator concludes that governments applying such policies must treat religious and nonreligious viewpoints equally, while acknowledging the controversy through strongly opinionated commentary and selected reactions.",
+      "topics": [
+        "Religious invocations",
+        "Satanic Temple",
+        "Ottumwa city council",
+        "Religious liberty",
+        "Church-state disputes"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Ottumwa adopted an invocation policy in January 2026 that required equal treatment of denominations.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            205,
+            206,
+            207,
+            209,
+            210,
+            211,
+            212
+          ]
+        },
+        {
+          "claim": "A federal judge ordered Iowa officials to allow a Satanic Temple display at the state capitol.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175
+          ]
+        },
+        {
+          "claim": "A later invocation by the same speaker occurred on November 3 and was followed by a competing recitation of the Lord’s Prayer.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            360,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            372,
+            373,
+            374,
+            419,
+            421,
+            423,
+            425,
+            427,
+            430,
+            432,
+            434,
+            435,
+            438,
+            439
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The opening invocation used Satanic Temple language centered on knowledge, skepticism, and resistance to arbitrary authority.",
+          "evidence_segment_indices": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            22
+          ],
+          "start_seconds": 4.04,
+          "end_seconds": 51.08
+        },
+        {
+          "point": "The mayor stopped the meeting and called for a moment of silence after characterizing the invocation as a curse.",
+          "evidence_segment_indices": [
+            37,
+            38,
+            39,
+            40,
+            49,
+            50,
+            51,
+            55,
+            56,
+            63,
+            66,
+            70,
+            72
+          ],
+          "start_seconds": 84.76,
+          "end_seconds": 156.052
+        },
+        {
+          "point": "The city said its policy barred discrimination among denominations and did not require officials to endorse invocations.",
+          "evidence_segment_indices": [
+            205,
+            209,
+            210,
+            212,
+            213,
+            214,
+            215,
+            216
+          ],
+          "start_seconds": 406.975,
+          "end_seconds": 431.895
+        },
+        {
+          "point": "The creator frames the dispute as a conflict over equal religious representation in public institutions.",
+          "evidence_segment_indices": [
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            288,
+            289,
+            301,
+            302,
+            303,
+            304,
+            305
+          ],
+          "start_seconds": 205.452,
+          "end_seconds": 604.177
+        },
+        {
+          "point": "A subsequent speaker advocated pluralism and freedom of conscience before attendees exchanged competing religious responses.",
+          "evidence_segment_indices": [
+            375,
+            376,
+            381,
+            383,
+            385,
+            387,
+            390,
+            398,
+            402,
+            407,
+            410,
+            412,
+            413,
+            414,
+            418,
+            420,
+            422,
+            419,
+            421,
+            423,
+            425,
+            427
+          ],
+          "start_seconds": 727.018,
+          "end_seconds": 834.959
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "870439f7664e99b2bc31fa63945fbd73de7202a7200f206be38be957773f18b1",
+      "transcript_captured_at": "2026-12-21T16:03:12.037893Z",
+      "summary_generated_at": "2026-12-21T16:08:24.446975Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied captions and creator commentary; no independent verification was performed.",
+        "Several captions contain speaker-name inconsistencies and overlapping or interrupted dialogue.",
+        "The source mixes footage, quoted reactions, commentary, and legal or political assertions, so attribution is important.",
+        "Some later claims about Iowa politics, court orders, and constitutional law are presented without supporting documents in the supplied material.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5137,185 +5326,6 @@
         "Casualty figures vary within the captions, including 120, 150, and 156, so the number is unresolved here.",
         "The source is a commentary episode summarizing or reacting to reported interviews; it does not provide independent documentation of the strike, its legality, intent, or subsequent accountability.",
         "Some speaker identities and quotations are difficult to verify from captions alone.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "-CNdJsm1OPg",
-      "title": "‘HE’S F*CKED’ — Trump Admin in FREE FALL Over Epstein as Congress Launches Major INVESTIGATION!!",
-      "url": "https://www.youtube.com/watch?v=-CNdJsm1OPg",
-      "published_at": "2026-12-17T22:00:08.000000Z",
-      "summary": "Aaron Parnas presents the day as a major political setback for Donald Trump, reporting that Congress overrode his veto of the Epstein Files Transparency Act by wide margins in both chambers. The episode says Robert Garcia sought Justice Department records involving Jeffrey Epstein, associates, and Trump, while survivors and other plaintiffs filed lawsuits seeking access to withheld material and damages. It also notes that Attorney General Todd Blanche intends to challenge parts of the law, although the transcript says the statute does not require immediate release. A second storyline concerns Commerce Secretary Howard Lutnick’s Senate testimony about Nvidia chips reaching China. Parnas reports that Lutnick blamed multiple officials and predicted an indictment, while Blanche said he had not authorized discussion of potential charges; lawmakers reportedly criticized the disclosure and some called for Lutnick’s resignation. The episode further discusses an ethics referral involving Representative Andy Ogles. Interviews with Senator Ruben Gallego and journalist Pablo Manriquez frame the votes as evidence of Republican disillusionment and weakening support for Trump. These interpretations and allegations come from the episode’s participants and are not independently established here.",
-      "topics": [
-        "Epstein files legislation",
-        "Congressional oversight",
-        "Nvidia export controls",
-        "Trump administration politics"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Congress overrode Trump’s veto of the Epstein Files Transparency Act by votes of 415–5 in the House and 98–1 in the Senate.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            2,
-            3,
-            4
-          ]
-        },
-        {
-          "claim": "Lawsuits by Epstein survivors allege that victim identities were improperly exposed and seek damages from the Justice Department and Todd Blanche.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            128,
-            129,
-            130,
-            136,
-            139,
-            143,
-            144,
-            145
-          ]
-        },
-        {
-          "claim": "Howard Lutnick said an Nvidia-related executive would soon be indicted, while Todd Blanche said he had not authorized discussion of potential charges.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            210,
-            211,
-            214,
-            216,
-            218,
-            219,
-            220
-          ]
-        },
-        {
-          "claim": "The House Ethics Committee referred Andy Ogles to the Justice Department over alleged campaign-finance misreporting.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            231,
-            234,
-            235,
-            237,
-            241,
-            242,
-            244,
-            252,
-            253
-          ]
-        },
-        {
-          "claim": "Interviewees characterized the congressional votes as evidence that Trump is losing support or influence within his party.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            688,
-            690,
-            691,
-            692,
-            693,
-            702,
-            703,
-            709,
-            713
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode reports a broad congressional override of Trump’s veto and describes follow-on demands for Epstein-related records.",
-          "evidence_segment_indices": [
-            7,
-            8,
-            9,
-            39,
-            40,
-            41,
-            42,
-            43
-          ],
-          "start_seconds": 16.479,
-          "end_seconds": 89.459
-        },
-        {
-          "point": "The reported transparency law gives Congress and other parties mechanisms to demand records, but does not require immediate publication.",
-          "evidence_segment_indices": [
-            55,
-            56,
-            57,
-            58,
-            70,
-            71,
-            72,
-            73
-          ],
-          "start_seconds": 107.4,
-          "end_seconds": 147.532
-        },
-        {
-          "point": "Blanche is described as planning a legal challenge, making the law’s implementation uncertain.",
-          "evidence_segment_indices": [
-            78,
-            79,
-            80,
-            299,
-            300,
-            301,
-            302
-          ],
-          "start_seconds": 152.812,
-          "end_seconds": 606.977
-        },
-        {
-          "point": "The Nvidia segment centers on disputed responsibility for chip diversions and Lutnick’s disclosure of possible charges.",
-          "evidence_segment_indices": [
-            153,
-            154,
-            155,
-            156,
-            161,
-            162,
-            164,
-            210,
-            211,
-            218,
-            223,
-            224
-          ],
-          "start_seconds": 297.034,
-          "end_seconds": 451.675
-        },
-        {
-          "point": "Interviews interpret the day’s events as reflecting low Republican morale and reduced alignment with Trump.",
-          "evidence_segment_indices": [
-            556,
-            557,
-            581,
-            586,
-            587,
-            648,
-            649,
-            690,
-            702
-          ],
-          "start_seconds": 1081.282,
-          "end_seconds": 1381.326
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b566df8c3d35022f3c84f6109eadf1d6710beea4fb9068f7ba735ea213b358c6",
-      "transcript_captured_at": "2026-12-17T23:33:09.659725Z",
-      "summary_generated_at": "2026-12-17T23:38:29.775454Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping captions, speaker-label ambiguity, and apparent transcription errors.",
-        "Most legal, electoral, and misconduct assertions are presented through the creator or interviewees rather than independently documented evidence.",
-        "The source is a single commentary episode and does not establish whether reported allegations, lawsuits, votes, or predicted prosecutions were ultimately confirmed.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
