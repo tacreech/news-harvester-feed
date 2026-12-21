@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:30:07.522246Z",
+  "generated_at": "2026-12-21T01:00:37.220307Z",
   "reporting_window": {
-    "start": "2026-12-14T00:30:07.522246Z",
-    "end": "2026-12-21T00:30:07.522246Z",
+    "start": "2026-12-14T01:00:37.220307Z",
+    "end": "2026-12-21T01:00:37.220307Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T00:30:05.064817Z",
+      "last_successful_poll": "2026-12-21T01:00:32.764492Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T00:30:05.648195Z",
+      "last_successful_poll": "2026-12-21T01:00:33.996676Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T00:30:05.965350Z",
+      "last_successful_poll": "2026-12-21T01:00:34.524983Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T00:30:06.713220Z",
+      "last_successful_poll": "2026-12-21T01:00:35.691201Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T00:30:07.161915Z",
+      "last_successful_poll": "2026-12-21T01:00:36.866177Z",
       "warnings": []
     }
   ],
@@ -1102,7 +1102,7 @@
       "transcript_status": "not_queued",
       "pipeline": {
         "video_format": "short",
-        "format_evidence": "atom_shorts_link",
+        "format_evidence": "youtube_listing",
         "eligibility": "excluded_short",
         "summary_status": "not_queued",
         "summary_failure": null,
@@ -1124,7 +1124,7 @@
       "transcript_status": "not_queued",
       "pipeline": {
         "video_format": "short",
-        "format_evidence": "atom_shorts_link",
+        "format_evidence": "youtube_listing",
         "eligibility": "excluded_short",
         "summary_status": "not_queued",
         "summary_failure": null,
@@ -3627,28 +3627,6 @@
       "published_at": "2026-12-14T01:10:14.000000Z",
       "url": "https://www.youtube.com/watch?v=61MCI6u9X8Y",
       "first_seen": "2026-12-14T02:00:01.856220Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "ZgfWYcicau0",
-      "title": "🚨 Epstein BOMBSHELL Revealed as Investigation Sends White House into SPIRAL, the TRUTH!!",
-      "published_at": "2026-12-14T00:30:12.000000Z",
-      "url": "https://www.youtube.com/watch?v=ZgfWYcicau0",
-      "first_seen": "2026-12-14T01:00:12.362217Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired",
