@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:30:37.704465Z",
+  "generated_at": "2026-12-21T23:00:05.895688Z",
   "reporting_window": {
-    "start": "2026-12-14T22:30:37.704465Z",
-    "end": "2026-12-21T22:30:37.704465Z",
+    "start": "2026-12-14T23:00:05.895688Z",
+    "end": "2026-12-21T23:00:05.895688Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -12,9 +12,9 @@
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T22:30:33.390359Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-21T23:00:04.022213Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-21T22:30:33.886115Z",
+      "last_successful_poll": "2026-12-21T23:00:04.380450Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T22:30:34.970714Z",
+      "last_successful_poll": "2026-12-21T23:00:04.709426Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T22:30:36.110983Z",
+      "last_successful_poll": "2026-12-21T23:00:05.108451Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T22:30:37.322313Z",
+      "last_successful_poll": "2026-12-21T23:00:05.549328Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "cnzjvJFmBTg",
+      "title": "TPUSA Amfest Was A STANKIN HOT MESS!! | The Kyle Kulinski Show",
+      "published_at": "2026-12-21T22:35:31.000000Z",
+      "url": "https://www.youtube.com/watch?v=cnzjvJFmBTg",
+      "first_seen": "2026-12-21T23:00:04.022213Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "1YpuOv3LwS0",
+      "title": "Lauren Boebert has officially resigned. She’s no longer a member of Congress.",
+      "published_at": "2026-12-21T22:27:25.000000Z",
+      "url": "https://www.youtube.com/watch?v=1YpuOv3LwS0",
+      "first_seen": "2026-12-21T23:00:04.380450Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -87,16 +131,16 @@
       "first_seen": "2026-12-21T22:00:04.893427Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -791,7 +835,7 @@
       "first_seen": "2026-12-19T22:00:12.041208Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "captions_ready",
+      "transcript_status": "expired",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
@@ -1636,7 +1680,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -3529,28 +3573,6 @@
         "transcript_completed": false,
         "previously_published": false,
         "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "BkHKveNdKBg",
-      "title": "AOC Makes SHOCK Announcement You Have To See To Believe | The Kyle Kulinski Show",
-      "published_at": "2026-12-14T22:50:18.000000Z",
-      "url": "https://www.youtube.com/watch?v=BkHKveNdKBg",
-      "first_seen": "2026-12-14T23:00:12.399038Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
       }
     }
   ]
