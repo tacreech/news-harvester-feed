@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:30:38.273567Z",
+  "generated_at": "2026-12-21T19:00:32.479127Z",
   "reporting_window": {
-    "start": "2026-12-14T18:30:38.273567Z",
-    "end": "2026-12-21T18:30:38.273567Z",
+    "start": "2026-12-14T19:00:32.479127Z",
+    "end": "2026-12-21T19:00:32.479127Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T18:30:33.605013Z",
+      "last_successful_poll": "2026-12-21T19:00:27.220378Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T18:30:34.841972Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-21T19:00:28.418470Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T18:30:36.084233Z",
+      "last_successful_poll": "2026-12-21T19:00:29.643938Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T18:30:36.666656Z",
+      "last_successful_poll": "2026-12-21T19:00:30.890400Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-21T18:30:37.896787Z",
+      "last_successful_poll": "2026-12-21T19:00:32.133727Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "ktclcnYhjq8",
+      "title": "'LOSING CONTROL' - AI Company Shuts Down Experiment as Trump DOWNPLAYS Urgent Threat!!",
+      "published_at": "2026-12-21T18:48:17.000000Z",
+      "url": "https://www.youtube.com/watch?v=ktclcnYhjq8",
+      "first_seen": "2026-12-21T19:00:28.418470Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1937,9 +1959,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -1959,9 +1981,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -3605,28 +3627,6 @@
       "published_at": "2026-12-14T19:21:06.000000Z",
       "url": "https://www.youtube.com/watch?v=2-_jVwn5_rE",
       "first_seen": "2026-12-14T19:30:54.615521Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "8e3k5WrJ0r8",
-      "title": "The Prime Minister of the United Kingdom shows moral clarity in front of Trump and calls out Putin",
-      "published_at": "2026-12-14T18:59:19.000000Z",
-      "url": "https://www.youtube.com/watch?v=8e3k5WrJ0r8",
-      "first_seen": "2026-12-14T19:00:54.741463Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
