@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:12:01.160808Z",
+  "generated_at": "2026-12-22T03:12:01.094171Z",
   "reporting_window": {
-    "start": "2026-12-15T02:12:01.160808Z",
-    "end": "2026-12-22T02:12:01.160808Z"
+    "start": "2026-12-15T03:12:01.094171Z",
+    "end": "2026-12-22T03:12:01.094171Z"
   },
   "episodes": [
     {
@@ -185,6 +185,216 @@
         "Several names, quotations, and political references may contain captioning errors or transcription omissions.",
         "Predictions about El-Sayed’s support and primary prospects are explicitly speculative commentary.",
         "The transcript does not establish El-Sayed’s current position beyond the creator’s characterization of his statements.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "e8l-toTrE6o",
+      "title": "The FBI Found Their Hackers…",
+      "url": "https://www.youtube.com/watch?v=e8l-toTrE6o",
+      "published_at": "2026-12-22T01:16:58.000000Z",
+      "summary": "The creator presents a follow-up to an earlier discussion of an alleged Shiny Hunters breach involving the FBI, saying the group threatened to disclose personnel information but later did not publish it. He reports that an indictment names two alleged participants, Adele Zoharani and Raphael Lenor, and describes prosecutors’ allegations of phishing, social engineering, unauthorized access, data theft, and operation of an illicit forum. The creator emphasizes that an indictment contains allegations and that the defendants remain innocent unless proven guilty. He also discusses a Dutch investigation involving Pepin Vonzer Steep, including alleged links to the group, murder-for-hire suspicions, cryptocurrency seizures, and disputed interpretations of ChatGPT account activity. Much of the episode explains how phishing and manipulated employees can enable large breaches, while framing the developments as evidence of intensified law-enforcement action. The account is based solely on the creator’s commentary and includes unclear or garbled captions, so names, dates, legal details, and investigative claims require independent verification.",
+      "topics": [
+        "Shiny Hunters",
+        "FBI indictment",
+        "Cybercrime allegations",
+        "Phishing and social engineering",
+        "Dutch investigation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The FBI unsealed an indictment naming Adele Zoharani and Raphael Lenor in connection with alleged Shiny Hunters activity.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            110,
+            111,
+            112
+          ]
+        },
+        {
+          "claim": "Prosecutors allege the defendants used phishing, social engineering, unauthorized access, and data sales involving protected computers and online forums.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            127,
+            128,
+            129,
+            145,
+            146,
+            147,
+            148,
+            149,
+            178,
+            179,
+            180,
+            191,
+            192,
+            193,
+            194,
+            195
+          ]
+        },
+        {
+          "claim": "Dutch police allegedly connected Pepin Vonzer Steep to Shiny Hunters and investigated suspected murder-for-hire plots.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            281,
+            282,
+            283,
+            284,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309
+          ]
+        },
+        {
+          "claim": "Police allegedly seized cryptocurrency from Steep and obtained ChatGPT-related account records relevant to the investigation.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            310,
+            311,
+            312,
+            313,
+            316,
+            317,
+            367,
+            368,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the episode as a follow-up to an earlier alleged FBI breach and Shiny Hunters threat.",
+          "evidence_segment_indices": [
+            5,
+            8,
+            9,
+            10,
+            11,
+            16,
+            17,
+            20,
+            21,
+            24,
+            25,
+            26,
+            41,
+            42,
+            43,
+            44
+          ],
+          "start_seconds": 8.96,
+          "end_seconds": 102.72
+        },
+        {
+          "point": "The episode describes alleged phishing and human-targeted social engineering as central methods in the reported attacks.",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            117,
+            119,
+            120,
+            121,
+            123,
+            124,
+            125,
+            126,
+            127,
+            228,
+            229,
+            230,
+            235,
+            236,
+            237,
+            241,
+            242,
+            262,
+            263,
+            264
+          ],
+          "start_seconds": 248.319,
+          "end_seconds": 570.64
+        },
+        {
+          "point": "The creator repeatedly distinguishes allegations from proven guilt.",
+          "evidence_segment_indices": [
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            402,
+            403,
+            404,
+            405
+          ],
+          "start_seconds": 339.199,
+          "end_seconds": 884.0
+        },
+        {
+          "point": "The reported developments span FBI and Dutch law-enforcement investigations.",
+          "evidence_segment_indices": [
+            109,
+            110,
+            111,
+            112,
+            281,
+            282,
+            303,
+            304,
+            445,
+            446,
+            447
+          ],
+          "start_seconds": 237.04,
+          "end_seconds": 970.24
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "4cc667e04d13c4c695695fbdcfb55120aeb74002ab82c17a901544766b77ae50",
+      "transcript_captured_at": "2026-12-22T03:03:10.368178Z",
+      "summary_generated_at": "2026-12-22T03:08:25.589306Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single creator’s commentary, not primary legal or investigative documentation.",
+        "Captions contain frequent garbling, profanity omissions, misheard words, and ambiguous names or dates.",
+        "Several legal, investigative, victim, and cryptocurrency details are presented as allegations or interpretations and require independent verification.",
+        "The episode does not establish court outcomes or independently confirm the reported evidence.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4857,214 +5067,6 @@
         "Some captions contain speaker interruptions, transcription errors, and ambiguous names or phrases.",
         "The episode mixes direct quotations with commentary, predictions, and allegations; these are not independently established here.",
         "The source includes a lengthy advertisement and conversational material that are not central to the political analysis.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "N9XMvpvRMP0",
-      "title": "BREAKING: Republican Launches CRIMINAL Epstein Investigation, Sues Trump—this is HUGE!!",
-      "url": "https://www.youtube.com/watch?v=N9XMvpvRMP0",
-      "published_at": "2026-12-18T22:11:57.000000Z",
-      "summary": "Aaron Parnas presents a news commentary episode focused on alleged conflicts involving the Trump administration. He says Oklahoma Attorney General Gentner Drummond has sued the Justice Department over access to Epstein-related records and opened a criminal investigation, including records concerning alleged crimes involving Oklahoma women. Parnas emphasizes that names and other details remain redacted, limiting investigators’ ability to confirm or disprove the allegations. He also discusses remarks attributed to Donald Trump about Taiwan and China, contrasting them with the State Department’s stated position that U.S. policy has not changed. In an interview, Representative Jared Moskowitz argues that congressional oversight should expand into issues involving Epstein records, AI chips, and disaster aid. Moskowitz further alleges that restrictions on FEMA reimbursements could politicize emergency response and harm communities. The episode presents these matters through the speakers’ interpretations and claims; the captions provide no independent documentation, court filings, official statements, or corroborating reporting.",
-      "topics": [
-        "Epstein records and Oklahoma lawsuit",
-        "Taiwan policy remarks",
-        "Congressional oversight",
-        "AI chip security",
-        "FEMA disaster aid"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Oklahoma Attorney General Gentner Drummond sued the Justice Department under the Epstein Files Transparency Act and opened a criminal investigation.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            30,
-            31,
-            34,
-            35,
-            36,
-            38,
-            52,
-            53
-          ]
-        },
-        {
-          "claim": "An FBI tip described an alleged rape, a subsequent death in Oklahoma, and references to Donald Trump, but the relevant names remain redacted.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            67,
-            68,
-            69,
-            70,
-            71,
-            74,
-            77,
-            80,
-            81,
-            82,
-            83,
-            84
-          ]
-        },
-        {
-          "claim": "Trump referred to Taiwan as China while the State Department said U.S. Taiwan policy had not changed.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            112,
-            114,
-            127,
-            128,
-            140,
-            141,
-            143,
-            148,
-            149,
-            150,
-            157,
-            158,
-            159,
-            160
-          ]
-        },
-        {
-          "claim": "Advanced chips were allegedly transferred from a data center to China and possibly the Chinese military.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            391,
-            392,
-            393,
-            394,
-            399,
-            400,
-            401,
-            413,
-            416,
-            418,
-            420,
-            421,
-            422,
-            426,
-            428,
-            429
-          ]
-        },
-        {
-          "claim": "FEMA aid or reimbursements were halted for Minnesota because of a separate political or administrative dispute.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            463,
-            465,
-            466,
-            483,
-            484,
-            487,
-            488,
-            493,
-            494,
-            522,
-            523,
-            524
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on a reported Oklahoma lawsuit seeking broader access to Epstein-related records while excluding victim-identifying information.",
-          "evidence_segment_indices": [
-            34,
-            35,
-            38,
-            39,
-            40,
-            46,
-            48,
-            49,
-            50
-          ],
-          "start_seconds": 70.5,
-          "end_seconds": 103.559
-        },
-        {
-          "point": "Parnas says redactions prevent Oklahoma investigators from confirming or disproving allegations contained in an FBI tip.",
-          "evidence_segment_indices": [
-            67,
-            68,
-            81,
-            82,
-            84,
-            85,
-            92
-          ],
-          "start_seconds": 130.511,
-          "end_seconds": 184.392
-        },
-        {
-          "point": "The Taiwan discussion contrasts Trump’s reported wording with the State Department’s stated policy position.",
-          "evidence_segment_indices": [
-            114,
-            117,
-            127,
-            128,
-            143,
-            148,
-            149,
-            158,
-            159
-          ],
-          "start_seconds": 223.852,
-          "end_seconds": 328.314
-        },
-        {
-          "point": "Moskowitz predicts expanded congressional oversight and discusses alleged national-security risks involving advanced chips.",
-          "evidence_segment_indices": [
-            243,
-            245,
-            249,
-            250,
-            258,
-            260,
-            347,
-            353,
-            390,
-            429
-          ],
-          "start_seconds": 492.577,
-          "end_seconds": 859.921
-        },
-        {
-          "point": "Moskowitz argues that politicized disaster-aid decisions could delay emergency response, but these consequences are presented as his assessment.",
-          "evidence_segment_indices": [
-            484,
-            488,
-            505,
-            508,
-            523,
-            528,
-            534,
-            538,
-            548,
-            550
-          ],
-          "start_seconds": 968.001,
-          "end_seconds": 1099.022
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "4ab8c69d740e651c6d6a3fc3a38e40bfec98412ec93523430f95e3a8e37f97dd",
-      "transcript_captured_at": "2026-12-18T23:03:09.731857Z",
-      "summary_generated_at": "2026-12-18T23:08:27.251416Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a commentary episode and does not include independent verification or primary documents.",
-        "Several allegations rely on unnamed people, redacted records, or secondhand accounts.",
-        "Some captions are garbled or incomplete, especially in quoted remarks about chips and policy.",
-        "The source does not establish the legal status or outcomes of the reported lawsuits and investigations.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
