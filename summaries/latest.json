@@ -1,11 +1,248 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:42:01.146867Z",
+  "generated_at": "2026-12-22T19:42:01.138807Z",
   "reporting_window": {
-    "start": "2026-12-15T18:42:01.146867Z",
-    "end": "2026-12-22T18:42:01.146867Z"
+    "start": "2026-12-15T19:42:01.138807Z",
+    "end": "2026-12-22T19:42:01.138807Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "wVgrrPZGqPU",
+      "title": "🚨‘HE WON’T LEAVE’ — Trump Launches Plan to BUY White House, this is URGENT!!",
+      "url": "https://www.youtube.com/watch?v=wVgrrPZGqPU",
+      "published_at": "2026-12-22T18:14:44.000000Z",
+      "summary": "The creator says Donald Trump’s presidential library foundation has agreed to buy a block near the White House, including the American Red Cross headquarters, for $25 million, with Trump describing potential use as additional White House space. The episode reports that the property was not publicly offered, that the Red Cross was not consulted, and that public records value it above $111 million, while other cited estimates reach $200 million. It also notes a 90-day due-diligence period and uncertainty about the Red Cross’s future use of its historic headquarters. The creator argues that the transaction may conflict with a 1913 law concerning the property, federal property-disposal rules, administrative-law standards, and historic-preservation requirements. The GSA is presented as asserting that the sale complies with applicable law and relies on Section 412. The episode also describes criticism from Red Cross officials and Democratic lawmakers, who call for blocking the sale. Legal conclusions, allegations of self-dealing, and predictions about court challenges are presented as opinions or claims rather than established facts.",
+      "topics": [
+        "White House expansion",
+        "Red Cross headquarters",
+        "Federal property sale",
+        "Presidential library foundation",
+        "Legal and political challenges"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Trump Presidential Library Foundation agreed to purchase the block for $25 million, while public records value it at more than $111 million.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            64,
+            67,
+            70,
+            71,
+            75,
+            76
+          ]
+        },
+        {
+          "claim": "The property was not publicly listed for sale and no competing bidders were given an opportunity to bid.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ]
+        },
+        {
+          "claim": "The Red Cross was not consulted and says there is no mechanism consistent with federal law for selling its headquarters.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ]
+        },
+        {
+          "claim": "The GSA relies on Section 412 and says the sale followed applicable federal property-disposal laws.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170
+          ]
+        },
+        {
+          "claim": "The sale could violate the 1913 property statute, administrative law, or historic-preservation requirements.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            107,
+            108,
+            109,
+            110,
+            111,
+            187,
+            188,
+            189,
+            190,
+            191,
+            232,
+            233,
+            234,
+            265,
+            266,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Trump reportedly described the purchase as a way to add space to the White House complex, while the foundation would remain privately controlled by his family.",
+          "evidence_segment_indices": [
+            32,
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            40,
+            47,
+            48,
+            49,
+            50,
+            130,
+            131,
+            132,
+            133
+          ],
+          "start_seconds": 65.198,
+          "end_seconds": 263.654
+        },
+        {
+          "point": "The reported transaction covers a full city block used by the Red Cross and priced below cited assessed and expert valuations.",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81
+          ],
+          "start_seconds": 133.312,
+          "end_seconds": 165.632
+        },
+        {
+          "point": "The Red Cross reportedly learned of the deal through news coverage and questioned its legal basis and effects on its mission.",
+          "evidence_segment_indices": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106
+          ],
+          "start_seconds": 190.152,
+          "end_seconds": 214.652
+        },
+        {
+          "point": "The creator presents several legal objections, including statutory conflict, allegedly arbitrary process, possible self-dealing, and historic-preservation concerns.",
+          "evidence_segment_indices": [
+            177,
+            178,
+            180,
+            181,
+            182,
+            183,
+            184,
+            187,
+            188,
+            189,
+            190,
+            191,
+            228,
+            229,
+            230,
+            232,
+            233,
+            234,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255
+          ],
+          "start_seconds": 342.114,
+          "end_seconds": 498.697
+        },
+        {
+          "point": "Democratic lawmakers said they intended to use congressional or legal measures to challenge the sale before the reported 90-day closing period ends.",
+          "evidence_segment_indices": [
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            298,
+            299,
+            300,
+            349,
+            350,
+            351,
+            352,
+            353
+          ],
+          "start_seconds": 558.417,
+          "end_seconds": 685.898
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6df07405d8aa7a7e77b6ca0113bd6ad677881546b68441a4e30798e557b38f88",
+      "transcript_captured_at": "2026-12-22T19:33:09.714729Z",
+      "summary_generated_at": "2026-12-22T19:38:28.127089Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied captions and does not independently establish the transaction’s legal status or valuation.",
+        "Several captions contain repetitions, clipped wording, or transcription errors, including around the Red Cross and White House references.",
+        "The source presents competing accounts from Trump, the GSA, the Red Cross, lawmakers, and the creator; their assertions are not resolved here.",
+        "The captions do not provide the full contract, appraisal, lease terms, statutory text, or court filings.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4909,222 +5146,6 @@
         "Several claims are creator commentary or interviewee opinion rather than documented findings in the supplied source.",
         "The source provides no linked documents, full quotations, or independent corroboration for the legal, electoral, or political assertions.",
         "Some names, titles, dates, and legislative descriptions should be checked against primary records.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ZGHjO52AR8c",
-      "title": "Reporters SPILLS THE TEA On ABUSIVE MAGA Rep",
-      "url": "https://www.youtube.com/watch?v=ZGHjO52AR8c",
-      "published_at": "2026-12-19T01:09:38.000000Z",
-      "summary": "Kyle Kulinski’s interview with reporter Prem Thakker focuses on Thakker’s account of a tense encounter with Republican representative Dan Meuser and on the practical challenges of reporting from Capitol Hill. Thakker says he approached Meuser without prior conflict and describes the initial exchange as cordial, while the hosts characterize Meuser’s later response as hostile and discuss his reported claims that the footage was misleading. Thakker argues that Meuser contradicted himself when discussing whether he had seen the video. The conversation then broadens to reporters’ routines, including positioning near corridors and votes where interactions can be recorded. Thakker also offers a personal interpretation of lawmakers’ behavior, suggesting that Washington’s political environment can diminish empathy and make powerful officials appear less exceptional than expected. The hosts raise an additional discussion about the Minaret girls school bombing and an Epstein-related veto, but the excerpt ends before Thakker’s substantive response on the latter. The material is an interview excerpt and reflects the speakers’ perspectives rather than independently verified findings.",
-      "topics": [
-        "Capitol Hill reporting",
-        "Dan Meuser encounter",
-        "Political accountability",
-        "Lawmakers and power",
-        "Interview excerpt limits"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Thakker says Meuser told him to drop dead and referred to him as “you people.”",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42
-          ]
-        },
-        {
-          "claim": "Thakker says Meuser claimed the footage was deceptively clipped while also saying he had not seen it.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149
-          ]
-        },
-        {
-          "claim": "The interviewers state that Meuser was considered as a possible House leader and may seek a governorship.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249
-          ]
-        },
-        {
-          "claim": "The hosts characterize an Epstein-related veto as following overwhelming House and unanimous Senate votes.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            400,
-            401,
-            402,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Thakker describes approaching Meuser after votes without a prior feud.",
-          "evidence_segment_indices": [
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60
-          ],
-          "start_seconds": 86.98,
-          "end_seconds": 110.98
-        },
-        {
-          "point": "He says Capitol reporters commonly wait near hallways, tunnels, steps, and vote routes to speak with lawmakers.",
-          "evidence_segment_indices": [
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266,
-            267
-          ],
-          "start_seconds": 426.295,
-          "end_seconds": 457.215
-        },
-        {
-          "point": "Thakker interprets repeated exposure to Washington’s political environment as potentially eroding lawmakers’ empathy.",
-          "evidence_segment_indices": [
-            328,
-            329,
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            339,
-            340
-          ],
-          "start_seconds": 568.317,
-          "end_seconds": 597.097
-        },
-        {
-          "point": "The excerpt transitions to an Epstein-related veto but cuts off before the guest answers substantively.",
-          "evidence_segment_indices": [
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            417,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423
-          ],
-          "start_seconds": 686.918,
-          "end_seconds": 733.398
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "8b6b7a8269c755d104daaa47d85cd6419360e9a1c991cf57158afd8778d8589b",
-      "transcript_captured_at": "2026-12-19T03:03:19.289274Z",
-      "summary_generated_at": "2026-12-19T03:08:46.136495Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a partial interview excerpt and does not include the full discussion or surrounding context.",
-        "Captions contain overlaps, false starts, laughter markers, and apparent transcription defects.",
-        "Several allegations and characterizations are presented by the speakers and are not independently established here.",
-        "The final topic ends mid-response, so no conclusion can be drawn about the Epstein-related veto discussion.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
