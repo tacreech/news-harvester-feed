@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:00:37.740121Z",
+  "generated_at": "2026-12-22T12:30:36.146007Z",
   "reporting_window": {
-    "start": "2026-12-15T12:00:37.740121Z",
-    "end": "2026-12-22T12:00:37.740121Z",
+    "start": "2026-12-15T12:30:36.146007Z",
+    "end": "2026-12-22T12:30:36.146007Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-22T12:00:32.654487Z",
+      "last_successful_poll": "2026-12-22T12:30:32.404772Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-22T12:00:33.770269Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-22T12:30:32.863124Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-22T12:00:34.919899Z",
+      "last_successful_poll": "2026-12-22T12:30:34.002750Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-22T12:00:36.083848Z",
+      "last_successful_poll": "2026-12-22T12:30:34.438297Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-22T12:00:37.330333Z",
+      "last_successful_poll": "2026-12-22T12:30:35.692008Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "QMer-0hYqWk",
+      "title": "Melania’s Epstein problem is growing this morning as Republicans say ‘let it rip.’",
+      "published_at": "2026-12-22T12:24:58.000000Z",
+      "url": "https://www.youtube.com/watch?v=QMer-0hYqWk",
+      "first_seen": "2026-12-22T12:30:32.863124Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
