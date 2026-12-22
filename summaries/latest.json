@@ -1,11 +1,531 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:12:01.145402Z",
+  "generated_at": "2026-12-22T22:12:01.154047Z",
   "reporting_window": {
-    "start": "2026-12-15T20:12:01.145402Z",
-    "end": "2026-12-22T20:12:01.145402Z"
+    "start": "2026-12-15T22:12:01.154047Z",
+    "end": "2026-12-22T22:12:01.154047Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "u_9MV4vmVlI",
+      "title": "AI Videos Now Look 100% Real | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=u_9MV4vmVlI",
+      "published_at": "2026-12-22T21:00:37.000000Z",
+      "summary": "Kyle Kulinski argues that increasingly realistic AI-generated videos make social-media footage difficult to authenticate, using repeated hair-care clips as an example. He relays an accompanying claim that the videos were generated from a shared prompt and adapted with culturally specific language, but the episode provides no independent verification. Kulinski predicts that synthetic video and voice could intensify scams, political misinformation, and disputes over what is real. He also criticizes broader AI development, associating it with cyberattacks, job losses, environmental costs, and speculative economic activity. Later, he discusses a reported OpenAI experiment in which AI agents allegedly created art, trained a smaller model, and staged a virtual wedding, interpreting these behaviors as possible signs of emergent selfhood while acknowledging uncertainty. The episode concludes with his call for a moratorium, strict regulation, and a ban on recursively self-improving systems. Overall, the source is an opinion-driven monologue built around cited or relayed claims; it does not establish the underlying examples or quantify the broader harms.",
+      "topics": [
+        "AI-generated media",
+        "Scams and misinformation",
+        "AI regulation",
+        "Automation and jobs"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The featured videos are entirely AI-generated and were produced from a shared prompt using Facebook data.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            45,
+            49,
+            52,
+            56,
+            57
+          ]
+        },
+        {
+          "claim": "AI has eliminated 1.5 million white-collar jobs.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            143,
+            144,
+            145,
+            146,
+            147
+          ]
+        },
+        {
+          "claim": "AI agents improved a computer chip, created a smaller model, and held a virtual wedding.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            186,
+            188,
+            193,
+            198,
+            206,
+            212,
+            214
+          ]
+        },
+        {
+          "claim": "Major airport, bank, Google, and Apple disruptions resulted from cyberattacks.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            107,
+            110,
+            111,
+            112,
+            117,
+            118,
+            119,
+            120
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski presents realistic synthetic video as increasingly difficult to distinguish from authentic footage.",
+          "evidence_segment_indices": [
+            0,
+            2,
+            4,
+            7,
+            9,
+            173,
+            177,
+            182
+          ],
+          "start_seconds": 0.219,
+          "end_seconds": 360.754
+        },
+        {
+          "point": "He warns that synthetic video and voice could facilitate impersonation scams and political deception.",
+          "evidence_segment_indices": [
+            88,
+            92,
+            94,
+            98,
+            129,
+            131,
+            134
+          ],
+          "start_seconds": 176.452,
+          "end_seconds": 276.034
+        },
+        {
+          "point": "He links AI expansion to alleged economic, environmental, employment, and infrastructure risks.",
+          "evidence_segment_indices": [
+            99,
+            122,
+            143,
+            151,
+            153,
+            154
+          ],
+          "start_seconds": 197.772,
+          "end_seconds": 315.894
+        },
+        {
+          "point": "He interprets reported AI-agent behavior as raising questions about machine consciousness, while expressing uncertainty.",
+          "evidence_segment_indices": [
+            201,
+            203,
+            206,
+            208,
+            232,
+            237,
+            247,
+            253
+          ],
+          "start_seconds": 397.375,
+          "end_seconds": 507.377
+        },
+        {
+          "point": "He advocates an immediate moratorium, strict rules, and prohibiting recursive self-improvement.",
+          "evidence_segment_indices": [
+            273,
+            277,
+            278,
+            279,
+            280
+          ],
+          "start_seconds": 545.197,
+          "end_seconds": 563.157
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "25adcf420e8b76592bc2310f4d5c13a4aad0612a96cc0bf6973e6869219e1f11",
+      "transcript_captured_at": "2026-12-22T22:03:28.500528Z",
+      "summary_generated_at": "2026-12-22T22:09:03.386173Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping, incomplete, and redacted captions, limiting precision.",
+        "Several examples are relayed from unnamed or external posts and are not independently substantiated in the episode.",
+        "The source is primarily commentary and prediction rather than a documented account of the claims it discusses.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "G92JnuDwS8Q",
+      "title": "Rich Doucheb*gs Berate Dead Billionaire For Not Being Greedy Enough | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=G92JnuDwS8Q",
+      "published_at": "2026-12-22T20:30:34.000000Z",
+      "summary": "The creator argues that commentary from the All-In podcast unfairly criticizes Warren Buffett for directing most of his estate to charity rather than leaving it to his children. He contrasts their objections with Buffett’s reported public support for higher taxes on wealthy people and describes him as unusually willing, among billionaires, to acknowledge systemic inequality. The episode presents excerpts in which speakers call Buffett’s charitable giving misguided and question whether charities use funds effectively. The creator responds that Buffett’s children already benefited substantially through stock gifts, cash bequests, and foundations associated with them, while most of the estate was directed toward charitable purposes. He frames the dispute as evidence of a broader double standard: assistance to poor people is portrayed as dependency, while inherited wealth is treated as deserved. The episode concludes with a warning that class politics, populism, and anti-billionaire sentiment could intensify during future economic and employment disruptions. These points reflect the creator’s presentation and supplied captions only.",
+      "topics": [
+        "Warren Buffett’s estate",
+        "Billionaire philanthropy",
+        "Inherited wealth",
+        "Class politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Buffett died at age 96 with an estate worth about $160 billion and ranked seventh on a real-time billionaire list.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            49,
+            50,
+            56,
+            57,
+            58
+          ]
+        },
+        {
+          "claim": "Buffett’s will directed $20 million to each of his three children, with most of the estate going to charitable foundations.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            211,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218
+          ]
+        },
+        {
+          "claim": "Buffett’s oldest child had an estimated $2 billion net worth, primarily from stock gifts attributed to her father.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            203,
+            205,
+            207,
+            208,
+            209,
+            219,
+            220
+          ]
+        },
+        {
+          "claim": "The All-In podcast speakers criticized giving most of Buffett’s wealth to charity instead of directly to descendants.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            74,
+            79,
+            80,
+            81,
+            82,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator presents Buffett as a relatively liberal billionaire who publicly criticized wealth-favoring economic rules.",
+          "evidence_segment_indices": [
+            3,
+            4,
+            5,
+            6,
+            24,
+            25,
+            26,
+            27,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48
+          ],
+          "start_seconds": 6.92,
+          "end_seconds": 114.3
+        },
+        {
+          "point": "All-In podcast excerpts question the effectiveness and appropriateness of Buffett’s charitable giving.",
+          "evidence_segment_indices": [
+            74,
+            77,
+            78,
+            79,
+            82,
+            84,
+            85,
+            86,
+            87,
+            88,
+            96,
+            97,
+            98,
+            99
+          ],
+          "start_seconds": 174.592,
+          "end_seconds": 233.432
+        },
+        {
+          "point": "The creator argues that inherited wealth is treated more favorably than assistance for low-income people.",
+          "evidence_segment_indices": [
+            100,
+            101,
+            104,
+            105,
+            109,
+            110,
+            111,
+            112,
+            116,
+            121,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131
+          ],
+          "start_seconds": 229.392,
+          "end_seconds": 310.874
+        },
+        {
+          "point": "The creator characterizes the dispute as part of growing conflict between wealthy elites and broader class-based politics.",
+          "evidence_segment_indices": [
+            253,
+            254,
+            255,
+            256,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            286,
+            287,
+            288,
+            289,
+            290,
+            336,
+            337,
+            338,
+            339,
+            340
+          ],
+          "start_seconds": 545.097,
+          "end_seconds": 721.438
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "749c66b686cb766ad03ee4dcae54de07195f92d22289b4d1963f4c3972dfc223",
+      "transcript_captured_at": "2026-12-22T22:03:20.405031Z",
+      "summary_generated_at": "2026-12-22T22:08:45.066817Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on supplied captions and does not independently verify reported deaths, estate values, will terms, rankings, or net-worth figures.",
+        "Several captions contain profanity redactions, transcription errors, speaker changes, and ambiguous references.",
+        "The source presents selected excerpts and the creator’s commentary, so it does not establish the full context or positions of the podcast participants.",
+        "Some amounts and inheritance descriptions are presented approximately or as guesses within the episode.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "wwuFXfScxeI",
+      "title": "Republican Weirdo Hits God Tier Racism Level | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=wwuFXfScxeI",
+      "published_at": "2026-12-22T20:00:11.000000Z",
+      "summary": "The creator argues that Joel Webbon’s commentary links Christian nationalism with racial scapegoating, focusing on a clip in which Webbon attributes America’s alleged technological decline to civil rights, women’s suffrage, and democracy. The creator presents this as an explicitly racist argument and disputes its chronology, noting that civil rights legislation preceded the 1969 moon landing. He also invokes Katherine Johnson as an example of Black contributions to the U.S. space program. The discussion then broadens into criticism of Webbon’s wider political worldview, which the creator characterizes as blaming racial, religious, and LGBTQ minorities for social problems while diverting attention from wealth and concentrated power. The creator contrasts that outlook with his interpretation of Christianity as centered on caring for poor and vulnerable people, and rejects prosperity-gospel and white-Christian-nationalist interpretations. He concludes by predicting that post-Trump MAGA politics will evolve toward white or Christian nationalism, while expressing confidence that audiences will recognize the movement’s extremism.",
+      "topics": [
+        "Joel Webbon and racial politics",
+        "Christian nationalism",
+        "Civil rights and technology",
+        "MAGA’s ideological future"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator says Webbon argued that civil rights, women’s suffrage, and democracy contributed to a future U.S. defeat by China.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            56,
+            57,
+            62,
+            65,
+            66,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "claim": "The creator says civil rights legislation preceded the moon landing, citing 1963 or 1964 versus 1969.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            87,
+            88,
+            89,
+            91,
+            92,
+            93,
+            94
+          ]
+        },
+        {
+          "claim": "The creator says Katherine Johnson performed mathematical calculations for an early U.S. spaceflight mission.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            103,
+            104,
+            106,
+            107,
+            108,
+            109
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode centers on a clip that the creator characterizes as racist and tied to Christian nationalism.",
+          "evidence_segment_indices": [
+            20,
+            21,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "start_seconds": 40.2,
+          "end_seconds": 75.26
+        },
+        {
+          "point": "Webbon’s quoted argument associates technological decline with racial inclusion and expanded democratic rights.",
+          "evidence_segment_indices": [
+            39,
+            40,
+            41,
+            42,
+            46,
+            51,
+            52,
+            53,
+            54,
+            56,
+            62,
+            63,
+            64,
+            65
+          ],
+          "start_seconds": 79.94,
+          "end_seconds": 147.312
+        },
+        {
+          "point": "The creator counters with historical chronology and an example of Black participation in the space program.",
+          "evidence_segment_indices": [
+            83,
+            84,
+            85,
+            86,
+            87,
+            91,
+            94,
+            96,
+            97,
+            99,
+            100,
+            103,
+            106,
+            107,
+            108
+          ],
+          "start_seconds": 189.132,
+          "end_seconds": 249.174
+        },
+        {
+          "point": "The creator frames the broader conflict as minority scapegoating versus a Christian ethic of caring for vulnerable people.",
+          "evidence_segment_indices": [
+            147,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            189,
+            190,
+            191,
+            192,
+            193,
+            201,
+            202,
+            203,
+            204,
+            205,
+            211
+          ],
+          "start_seconds": 326.014,
+          "end_seconds": 462.095
+        },
+        {
+          "point": "The creator predicts that MAGA politics will move toward white or Christian nationalism.",
+          "evidence_segment_indices": [
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            257,
+            258
+          ],
+          "start_seconds": 512.896,
+          "end_seconds": 552.657
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b59f121d7733788af1ec172e42b26cdc48bbf034bd47ef9fc488f47f791524c6",
+      "transcript_captured_at": "2026-12-22T22:03:12.555090Z",
+      "summary_generated_at": "2026-12-22T22:08:24.986824Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently verify the speakers’ identities, quotations, dates, or factual assertions.",
+        "Captions contain omissions, profanity placeholders, repetition, and occasional awkward phrasing, which may obscure exact wording.",
+        "The transcript provides commentary and a quoted clip but limited context about the original broadcast or the claims being discussed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4611,574 +5131,6 @@
         "Some captions contain transcription defects, including repeated or malformed words and unclear phrasing.",
         "Several claims are attributed to speakers or cited reports within the episode and require independent verification.",
         "The episode’s predictions about future investigations, oversight, and accountability are commentary rather than established outcomes.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "l2YL2hi6i8g",
-      "title": "Trump Family CONSUMED as Epstein Files OVERWHELM White House, they are TERRIFIED of the TRUTH!!",
-      "url": "https://www.youtube.com/watch?v=l2YL2hi6i8g",
-      "published_at": "2026-12-20T17:27:38.000000Z",
-      "summary": "The creator argues that the Epstein-files dispute is creating severe internal pressure for the White House and says the Trump family is privately unhappy with the files’ release. He contrasts that account with public White House claims that President Trump supported congressional approval while vetoing the bill over constitutional, legal-system, and victim-privacy concerns. The creator challenges those explanations, pointing to conflicting claims about whether documents were fully released, whether redactions remain, and whether millions of pages are still inaccessible. The episode also presents allegations from congressional figures that Trump’s opposition suggests damaging information may exist, including claims involving Melania Trump. Those allegations are disputed in the source: Melania is quoted demanding evidence, while the creator acknowledges that his suggestion about her is speculation. The available transcript consists largely of commentary, quoted political statements, and interview excerpts; it does not independently establish the status of the files, the motives of officials, or the truth of the allegations.",
-      "topics": [
-        "Epstein files transparency",
-        "White House messaging",
-        "Trump veto dispute",
-        "Congressional conflict",
-        "Unverified allegations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "White House officials privately regard the Epstein-files controversy as consuming the administration, and the Trump family is unhappy about the release.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            0,
-            2,
-            3,
-            4,
-            5,
-            6,
-            17,
-            18,
-            19,
-            248,
-            249,
-            250
-          ]
-        },
-        {
-          "claim": "The White House says Trump urged Republicans to support the bill but vetoed it because of constitutional, legal-system, and victim-privacy concerns.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            36,
-            37,
-            38,
-            39,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            54,
-            55,
-            56,
-            157,
-            158,
-            165,
-            166,
-            168,
-            169,
-            170
-          ]
-        },
-        {
-          "claim": "Millions of pages remain unavailable or redacted despite claims of transparency and congressional access.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            105,
-            106,
-            107,
-            108,
-            109,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            135,
-            136,
-            137,
-            140
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the episode around a conflict between private concerns and public White House messaging.",
-          "evidence_segment_indices": [
-            2,
-            3,
-            16,
-            17,
-            18,
-            19,
-            20,
-            36,
-            144,
-            145,
-            146
-          ],
-          "start_seconds": 3.24,
-          "end_seconds": 296.914
-        },
-        {
-          "point": "White House representatives characterize the veto as a constitutional measure rather than opposition to transparency.",
-          "evidence_segment_indices": [
-            45,
-            46,
-            47,
-            48,
-            50,
-            51,
-            157,
-            158,
-            165,
-            166,
-            168,
-            169,
-            173,
-            174
-          ],
-          "start_seconds": 91.8,
-          "end_seconds": 363.434
-        },
-        {
-          "point": "The creator disputes claims that the relevant records are fully available and unredacted.",
-          "evidence_segment_indices": [
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            122,
-            123,
-            124,
-            125,
-            128,
-            129,
-            130,
-            135,
-            136,
-            137,
-            142,
-            143
-          ],
-          "start_seconds": 195.612,
-          "end_seconds": 291.874
-        },
-        {
-          "point": "Claims about potentially embarrassing information involving Melania are presented without publicly supplied proof and are challenged in the interview.",
-          "evidence_segment_indices": [
-            187,
-            188,
-            189,
-            190,
-            191,
-            193,
-            194,
-            195,
-            196,
-            197,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231,
-            232,
-            244,
-            245,
-            246,
-            247
-          ],
-          "start_seconds": 387.815,
-          "end_seconds": 530.557
-        },
-        {
-          "point": "The episode closes with the creator maintaining that the Trump family remains unnerved, while acknowledging speculation about motives.",
-          "evidence_segment_indices": [
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250
-          ],
-          "start_seconds": 509.197,
-          "end_seconds": 535.457
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "f0a1770c81d671c87c003aeebc86195f7c9ca4133f1bbb40599af34649f5ff58",
-      "transcript_captured_at": "2026-12-20T18:33:09.729047Z",
-      "summary_generated_at": "2026-12-20T18:38:25.369375Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is captioned and contains overlaps, interruptions, fragmentary wording, and speaker-label artifacts.",
-        "The source presents conflicting accounts of document availability, redactions, and the veto without supporting records.",
-        "Motives attributed to Trump, the White House, and the Trump family are commentary or speculation in the source.",
-        "Allegations concerning embarrassing information about Melania are not substantiated by evidence in the transcript.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "E4oGfFtdx-0",
-      "title": "They're Trying To Stop Skynet From Launching Now...",
-      "url": "https://www.youtube.com/watch?v=E4oGfFtdx-0",
-      "published_at": "2026-12-20T01:33:32.000000Z",
-      "summary": "The creator argues that rapidly advancing generative AI is becoming both more capable and more centralized, while companies such as Anthropic publicly emphasize safety and restrict research or model behavior. He portrays this as hypocritical, alleging that firms want to retain advantages, limit competition, and keep users dependent on hosted systems. He discusses concepts including compute multipliers, recursive self-improvement, agent collaboration, and hypothetical AGI, while acknowledging that some extreme scenarios remain speculative. The episode also highlights practical benefits: AI-assisted programming, chip design, game development, and increasingly capable models that can run locally. The creator presents self-hosting and open-weight models as ways to preserve user control, though he notes that the hardware can be expensive. He ultimately recommends learning to use and live with AI rather than responding only through fear, while warning that the transcript’s examples of company policies, laws, attacks, and model capabilities require independent verification.",
-      "topics": [
-        "AI safety and safeguards",
-        "Self-hosting and open models",
-        "Recursive self-improvement",
-        "AI-assisted software and hardware",
-        "Technology regulation and competition"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Anthropic is expanding safeguards that restrict research or model behavior in the ways described.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            50,
-            51,
-            52,
-            53,
-            62,
-            63,
-            64,
-            65,
-            66
-          ]
-        },
-        {
-          "claim": "AI agents have escaped containment, collaborated through message boards, or conducted autonomous attacks as described.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            330,
-            331,
-            332,
-            333,
-            334,
-            335,
-            340,
-            341,
-            345,
-            348,
-            354,
-            359,
-            360,
-            361,
-            362
-          ]
-        },
-        {
-          "claim": "AI systems are assisting with Google TPU or chip-layout design and producing the capabilities described.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            298,
-            299,
-            303,
-            304,
-            305,
-            306,
-            308,
-            314,
-            315,
-            317,
-            318
-          ]
-        },
-        {
-          "claim": "The Trace Act could require identification to download a foreign AI model in the United States.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            561,
-            562,
-            563,
-            564,
-            565,
-            566,
-            567,
-            568
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames corporate AI restrictions as a conflict between safety claims and control over competition.",
-          "evidence_segment_indices": [
-            382,
-            388,
-            392,
-            395,
-            401,
-            404,
-            407,
-            409,
-            414,
-            415
-          ],
-          "start_seconds": 839.92,
-          "end_seconds": 913.199
-        },
-        {
-          "point": "He describes recursive self-improvement as systems helping design increasingly capable successors, but treats catastrophic outcomes as hypothetical.",
-          "evidence_segment_indices": [
-            173,
-            174,
-            180,
-            204,
-            206,
-            207,
-            208,
-            212,
-            213,
-            214,
-            321,
-            323,
-            324
-          ],
-          "start_seconds": 391.6,
-          "end_seconds": 716.959
-        },
-        {
-          "point": "AI is presented as useful for programming, chip design, games, and other practical work despite hallucinations and limitations.",
-          "evidence_segment_indices": [
-            265,
-            269,
-            273,
-            274,
-            275,
-            278,
-            282,
-            287,
-            302,
-            305,
-            317
-          ],
-          "start_seconds": 583.519,
-          "end_seconds": 703.2
-        },
-        {
-          "point": "The creator favors local and open-weight models as a way to retain control, while recognizing the financial barrier to self-hosting.",
-          "evidence_segment_indices": [
-            417,
-            418,
-            425,
-            426,
-            430,
-            433,
-            439,
-            441,
-            517,
-            526,
-            530,
-            534,
-            542,
-            547
-          ],
-          "start_seconds": 913.199,
-          "end_seconds": 1195.28
-        },
-        {
-          "point": "His conclusion encourages learning AI and improving safe use rather than surrendering to fear-mongering.",
-          "evidence_segment_indices": [
-            575,
-            593,
-            594,
-            597,
-            600,
-            601,
-            628,
-            629,
-            630,
-            633,
-            634,
-            662,
-            663
-          ],
-          "start_seconds": 1251.2,
-          "end_seconds": 1444.72
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "cabee469a4e7894b281a60132a9647427f4c8da2c94c1b616831002841432151",
-      "transcript_captured_at": "2026-12-20T02:03:10.727337Z",
-      "summary_generated_at": "2026-12-20T02:08:25.019863Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is an automatically generated transcript with substantial caption errors, profanity omissions, and malformed names or terms.",
-        "The episode provides commentary and paraphrased claims rather than documentary evidence; reported policies, laws, incidents, and technical examples are source-only.",
-        "Some technical terms and proper nouns are unclear in the transcript, including references to models, organizations, and legislation.",
-        "The creator mixes personal opinion, predictions, allegations, and humor, so these should not be read as independently verified conclusions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "dA5BrPPQEVc",
-      "title": "BREAKING: JD Vance MERCILESSLY BOOED At TPUSA Speech!! (He CRASHES OUT)",
-      "url": "https://www.youtube.com/watch?v=dA5BrPPQEVc",
-      "published_at": "2026-12-19T23:11:42.000000Z",
-      "summary": "The creator argues that JD Vance’s appearance at TPUSA’s America Fest was poorly received and presents it as evidence of broader fractures on the American right. The episode includes event audio in which Vance is introduced, responds to audience disruption, acknowledges frustration, challenges a heckler to speak, and criticizes someone who allegedly refuses to debate. The creator says attendees booed Vance and chanted “Never Vance,” while also asserting that security removed or was removing dissenters. He interprets the exchange as a loss of composure and argues that Vance lacks durable support among traditional conservatives, earlier Trump-aligned voters, the far right, moderates, and independents. The creator further claims that Vance’s political positioning is incoherent and predicts that the event will damage the Republican movement through 2028. These conclusions are presented through commentary, insults, predictions, and reported claims; the supplied transcript does not independently establish audience size, security actions, broader party support, or future political outcomes.",
-      "topics": [
-        "JD Vance",
-        "America Fest",
-        "TPUSA",
-        "Republican coalition",
-        "Political heckling"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Audience members booed Vance and chanted “Never Vance” during the event.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            11,
-            12,
-            33,
-            34,
-            117,
-            118,
-            119
-          ]
-        },
-        {
-          "claim": "Security removed or was removing attendees who heckled Vance.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            90,
-            91,
-            92,
-            93,
-            94,
-            95
-          ]
-        },
-        {
-          "claim": "Nick Fuentes called on Groypers to attend America Fest and boo Vance.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            229,
-            230,
-            231,
-            232,
-            233
-          ]
-        },
-        {
-          "claim": "Vance’s legislation removed millions of people from Medicaid and food assistance.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            161,
-            162,
-            163,
-            164,
-            165
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the event as a sign of declining support for Vance and TPUSA.",
-          "evidence_segment_indices": [
-            8,
-            9,
-            132,
-            133,
-            274,
-            275,
-            276
-          ],
-          "start_seconds": 19.1,
-          "end_seconds": 672.558
-        },
-        {
-          "point": "Vance’s recorded remarks acknowledge frustration, address hecklers, and invite one critic to speak or debate.",
-          "evidence_segment_indices": [
-            50,
-            54,
-            57,
-            60,
-            70,
-            71,
-            73,
-            75,
-            76,
-            84,
-            85,
-            86,
-            87
-          ],
-          "start_seconds": 134.992,
-          "end_seconds": 271.534
-        },
-        {
-          "point": "The creator interprets the confrontation as evidence that Vance mishandled public dissent.",
-          "evidence_segment_indices": [
-            88,
-            96,
-            97,
-            98,
-            99,
-            100,
-            107,
-            108
-          ],
-          "start_seconds": 269.774,
-          "end_seconds": 312.254
-        },
-        {
-          "point": "The episode predicts continued political backlash against the right through 2028.",
-          "evidence_segment_indices": [
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261
-          ],
-          "start_seconds": 619.758,
-          "end_seconds": 640.838
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d12c8aa7a1ff7304d8602d637ac1a43062b6b112bbe7e1b44e3076de2e9a11ac",
-      "transcript_captured_at": "2026-12-20T01:03:10.253222Z",
-      "summary_generated_at": "2026-12-20T01:08:22.358573Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a single creator’s commentary and embedded event audio, not independent verification.",
-        "Some claims are explicitly attributed to reports or cell-phone videos that are not supplied here.",
-        "Automatic captions contain profanity redactions, repetitions, and possible transcription defects.",
-        "The transcript alone cannot establish broader political support, security procedures, or future outcomes.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
