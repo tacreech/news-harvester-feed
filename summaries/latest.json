@@ -1,11 +1,262 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T22:12:01.154047Z",
+  "generated_at": "2026-12-22T23:42:01.171723Z",
   "reporting_window": {
-    "start": "2026-12-15T22:12:01.154047Z",
-    "end": "2026-12-22T22:12:01.154047Z"
+    "start": "2026-12-15T23:42:01.171723Z",
+    "end": "2026-12-22T23:42:01.171723Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "4h8UJiYHi7Y",
+      "title": "🚨 Donald Trump is Poisoning America’s Food and Water Supply | Here’s How",
+      "url": "https://www.youtube.com/watch?v=4h8UJiYHi7Y",
+      "published_at": "2026-12-22T22:42:35.000000Z",
+      "summary": "Aaron Parnas argues that the Trump administration is weakening environmental protections across air, food, water, and oceans, benefiting regulated industries while increasing public risks. He cites alleged exemptions for 202 industrial facilities from air-pollution standards, including a Texas plant near a school where EPA testing reportedly found substantially higher benzene and ethylene oxide levels than predicted. He also describes alleged approvals of PFAS pesticides, continued atrazine contamination, proposed reductions in wetland protections, and lower financial-assurance requirements for offshore oil and gas cleanup. The episode links these actions to campaign donations, industry lobbying, and personnel movement between advocacy groups, agencies, and law firms. Parnas further criticizes Health Secretary Robert F. Kennedy Jr., arguing that he has limited influence over pesticide policy while promoting or entertaining unsupported theories about health risks. The overview reflects the creator’s presentation and quoted material; the transcript alone does not independently establish the factual accuracy, legal status, or causal implications of the cited claims.",
+      "topics": [
+        "Environmental regulation",
+        "Pesticides and pollution",
+        "Public health policy",
+        "Industry influence",
+        "Ocean protections"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The administration exempted 202 facilities across 39 states and Puerto Rico from new air standards, affecting about 3.3 million nearby residents.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ]
+        },
+        {
+          "claim": "EPA testing near the Indorama Ventures plant in Port Neches reportedly found benzene and ethylene oxide levels above the plant’s estimates and calculated elevated cancer risk.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "claim": "The episode says Trump’s EPA approved five PFAS pesticides during his second term, compared with one during Biden’s four years.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151
+          ]
+        },
+        {
+          "claim": "The administration’s proposed water rule could remove Clean Water Act protection from about 80% of remaining wetlands, according to the episode.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467,
+            468,
+            469,
+            470
+          ]
+        },
+        {
+          "claim": "The episode alleges that offshore cleanup requirements were lowered and that more than a million square miles of protected ocean could be opened to industrial fishing.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            505,
+            506
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator presents air-pollution waivers and a Texas plant as examples of alleged public-health risks.",
+          "evidence_segment_indices": [
+            45,
+            51,
+            65,
+            68,
+            73,
+            78,
+            85
+          ],
+          "start_seconds": 97.879,
+          "end_seconds": 193.712
+        },
+        {
+          "point": "The episode contrasts pesticide approvals with Kennedy’s public concern about environmental causes of disease.",
+          "evidence_segment_indices": [
+            146,
+            147,
+            150,
+            164,
+            165,
+            186,
+            189,
+            192,
+            212,
+            216,
+            221,
+            222
+          ],
+          "start_seconds": 308.034,
+          "end_seconds": 491.577
+        },
+        {
+          "point": "Parnas portrays industry donations, lobbying, and personnel changes as evidence of regulatory influence.",
+          "evidence_segment_indices": [
+            87,
+            88,
+            89,
+            93,
+            94,
+            95,
+            97,
+            100,
+            101,
+            102,
+            103,
+            105,
+            107,
+            108,
+            111,
+            112,
+            113,
+            114
+          ],
+          "start_seconds": 193.712,
+          "end_seconds": 252.294
+        },
+        {
+          "point": "Water and ocean sections focus on atrazine, wetlands, offshore cleanup funding, and marine protections.",
+          "evidence_segment_indices": [
+            440,
+            442,
+            443,
+            447,
+            450,
+            462,
+            463,
+            467,
+            474,
+            489,
+            497,
+            500,
+            501,
+            505,
+            509,
+            513,
+            514,
+            515
+          ],
+          "start_seconds": 987.342,
+          "end_seconds": 1135.743
+        },
+        {
+          "point": "The episode concludes that the pattern reflects policy choices favoring polluters, a conclusion attributed to the creator.",
+          "evidence_segment_indices": [
+            518,
+            519,
+            526,
+            529,
+            532,
+            533,
+            536,
+            537,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547,
+            549
+          ],
+          "start_seconds": 1137.443,
+          "end_seconds": 1204.343
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "2c419bf0b9c6d9ea01755f1231f610ac572373762bb40eb452c052816cb1d997",
+      "transcript_captured_at": "2026-12-22T23:33:08.601720Z",
+      "summary_generated_at": "2026-12-22T23:38:29.121987Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is creator narration and selected quotations, not the underlying documents or independent reporting.",
+        "Several numerical, legal, and causal claims are presented without full citations or methodological detail.",
+        "Captioning contains overlaps, interruptions, and apparent transcription defects, especially in quoted testimony.",
+        "The source covers the creator’s interpretation of events and does not establish whether proposed policies were finalized or upheld.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4923,214 +5174,6 @@
         "Several numerical and historical claims are attributed to unnamed or partially named sources and are not independently substantiated here.",
         "The source presents commentary, interviews, and forecasts; it does not establish that a recession will occur.",
         "The excerpt provides only source-reported coverage, without full documents, datasets, dates for some referenced events, or broader economic context.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "ei2jI5Z5qiY",
-      "title": "'THEY GOT HIM' -- Republicans FLEE as Trump Family Races to LAWYER UP, Corruption EXPOSED!!",
-      "url": "https://www.youtube.com/watch?v=ei2jI5Z5qiY",
-      "published_at": "2026-12-20T20:30:01.000000Z",
-      "summary": "Aaron Parnas presents a commentary episode arguing that accountability and congressional investigations may increasingly affect the Trump family and administration. He highlights a reported $6.1 million settlement involving Goldco, a precious-metals dealer promoted by Donald Trump Jr. and Lara Trump, while emphasizing that the settlement reportedly provided no direct recovery to investors and included no admission of wrongdoing. Parnas recounts allegations that salespeople encouraged retirement savers to move money into self-directed IRAs and charged substantial markups on gold and silver coins. He then discusses remarks by Mike Johnson about future oversight and by John Kennedy about enforcement of chip-export controls, including concerns involving Nvidia and China. The episode also addresses Agriculture Secretary Brooke Rollins’s defense of SNAP work requirements and claimed reductions in participation. Parnas characterizes these developments as evidence of coming investigations and political accountability. The overview reflects the episode’s commentary and quoted claims; the supplied captions alone do not independently establish the underlying figures, legal findings, policy effects, or predictions.",
-      "topics": [
-        "Trump family accountability",
-        "Goldco settlement allegations",
-        "Congressional oversight",
-        "Chip-export enforcement",
-        "SNAP policy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Goldco agreed to a $6.1 million settlement over federal allegations involving retirement savers, without admitting wrongdoing and without direct investor recovery.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            8,
-            9,
-            10,
-            42,
-            43,
-            44,
-            67,
-            68,
-            69
-          ]
-        },
-        {
-          "claim": "The SEC alleged that Goldco salespeople encouraged customers to move funds into self-directed IRAs and sold metals at substantial markups.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66
-          ]
-        },
-        {
-          "claim": "Donald Trump Jr. and Lara Trump promoted Goldco around the time of the settlement.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            73,
-            74,
-            75,
-            76,
-            79,
-            80,
-            81,
-            82
-          ]
-        },
-        {
-          "claim": "Brooke Rollins said that approximately six and a half million people had moved off food stamps in about a year and a half.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            184,
-            185,
-            190,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209
-          ]
-        },
-        {
-          "claim": "A farm bill delayed SNAP cuts for two years.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the episode around anticipated accountability and investigations involving Trump-related figures.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            21,
-            22,
-            236,
-            237
-          ],
-          "start_seconds": 0.18,
-          "end_seconds": 481.055
-        },
-        {
-          "point": "The central case discussed is a Goldco settlement described as unusually lenient by former SEC attorneys quoted by the episode.",
-          "evidence_segment_indices": [
-            11,
-            12,
-            13,
-            45,
-            46,
-            47,
-            48
-          ],
-          "start_seconds": 21.94,
-          "end_seconds": 105.819
-        },
-        {
-          "point": "The episode includes Mike Johnson’s qualified comments about future oversight of the Trump family.",
-          "evidence_segment_indices": [
-            88,
-            89,
-            90,
-            91,
-            104,
-            105,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117
-          ],
-          "start_seconds": 181.792,
-          "end_seconds": 234.792
-        },
-        {
-          "point": "John Kennedy discusses alleged failures to enforce chip-export controls and calls the issue serious.",
-          "evidence_segment_indices": [
-            127,
-            128,
-            129,
-            130,
-            131,
-            140,
-            142,
-            143,
-            144,
-            151,
-            152,
-            153,
-            160,
-            161,
-            162,
-            163
-          ],
-          "start_seconds": 252.554,
-          "end_seconds": 336.174
-        },
-        {
-          "point": "Rollins defends SNAP work requirements and related policy changes, while Parnas criticizes the reported reductions in participation.",
-          "evidence_segment_indices": [
-            190,
-            191,
-            193,
-            195,
-            196,
-            197,
-            198,
-            199,
-            203,
-            204,
-            229,
-            230,
-            231,
-            232
-          ],
-          "start_seconds": 388.815,
-          "end_seconds": 471.495
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "4eb6553477070c47eb28a38e0ceda5c828a43bf59b5464053466c63205744717",
-      "transcript_captured_at": "2026-12-20T22:33:13.782308Z",
-      "summary_generated_at": "2026-12-20T22:38:31.028468Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single commentary episode with automatic captions, not independent documentation.",
-        "Some captions contain transcription defects, including repeated or malformed words and unclear phrasing.",
-        "Several claims are attributed to speakers or cited reports within the episode and require independent verification.",
-        "The episode’s predictions about future investigations, oversight, and accountability are commentary rather than established outcomes.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
