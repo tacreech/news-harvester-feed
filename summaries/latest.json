@@ -1,11 +1,206 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T00:12:01.115205Z",
+  "generated_at": "2026-12-22T01:42:01.149625Z",
   "reporting_window": {
-    "start": "2026-12-15T00:12:01.115205Z",
-    "end": "2026-12-22T00:12:01.115205Z"
+    "start": "2026-12-15T01:42:01.149625Z",
+    "end": "2026-12-22T01:42:01.149625Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "ysPQHoPeAik",
+      "title": "‘IT’S OVER’ - Republican House IMPLODES on Last Day as Dems Prepare to TAKE POWER!",
+      "url": "https://www.youtube.com/watch?v=ysPQHoPeAik",
+      "published_at": "2026-12-22T00:30:09.000000Z",
+      "summary": "Aaron Parnas presents the end of the Republican-led House’s 119th Congress as a politically consequential transition, saying the final House calendar day has passed while formal status remains pending until January 3. He characterizes the Congress as dysfunctional and low-producing, then features lawmakers’ reflections and expectations for the next Congress. Democratic members express optimism about increased power, accountability, lower costs, and restoring public trust, while Republican Representative Tim Burchett describes missed opportunities and messaging failures. The episode also includes Representative Lauren Boebert’s announced resignation from Congress and closes with Parnas asserting that Democrats will control the House beginning January 3. Much of the episode consists of partisan assessments, predictions, and interview excerpts rather than independently documented analysis. The transcript contains several caption errors and unclear names or dates, so institutional changes, election outcomes, and resignation details should be checked against official records.",
+      "topics": [
+        "House leadership transition",
+        "119th Congress assessment",
+        "Democratic expectations",
+        "Lawmakers’ reflections",
+        "Lauren Boebert resignation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Democrats will control the House beginning January 3, with more than 260 Democratic members.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            50,
+            51,
+            52,
+            283,
+            284,
+            285
+          ]
+        },
+        {
+          "claim": "Lauren Boebert announced her immediate resignation from the United States Congress.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            213,
+            214,
+            227,
+            228,
+            229,
+            230
+          ]
+        },
+        {
+          "claim": "The 119th Congress had among the fewest legislative accomplishments in American history.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "claim": "The House’s final calendar day was December 21, with formal status ending January 3.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas says House activity ended for the year, while formal transition remains pending.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "start_seconds": 16.52,
+          "end_seconds": 35.0
+        },
+        {
+          "point": "Democratic lawmakers describe the next Congress as an opportunity for accountability, action, and rebuilding trust.",
+          "evidence_segment_indices": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185
+          ],
+          "start_seconds": 134.132,
+          "end_seconds": 383.735
+        },
+        {
+          "point": "Representative Ansari advises incoming members to do their own preparation and remain connected to constituents.",
+          "evidence_segment_indices": [
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ],
+          "start_seconds": 200.672,
+          "end_seconds": 245.534
+        },
+        {
+          "point": "Burchett calls the Congress a series of missed opportunities and criticizes Republican messaging.",
+          "evidence_segment_indices": [
+            262,
+            263,
+            264,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274
+          ],
+          "start_seconds": 539.737,
+          "end_seconds": 564.597
+        },
+        {
+          "point": "Boebert’s speech announces her resignation and says she intends to continue political or public service.",
+          "evidence_segment_indices": [
+            227,
+            228,
+            229,
+            230,
+            240,
+            241,
+            248,
+            249,
+            250
+          ],
+          "start_seconds": 456.495,
+          "end_seconds": 518.177
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "db085a8de7b2416285a310ba26e56e23ad7eef6f4c785953b38e32b02ea92cb2",
+      "transcript_captured_at": "2026-12-22T01:33:12.969701Z",
+      "summary_generated_at": "2026-12-22T01:38:24.810931Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "Captions contain malformed names, dates, and phrases, including references rendered as “207,” “1/19th,” and “Midas Touch” variants.",
+        "The source is a partisan creator’s presentation and interview excerpts; judgments about corruption, chaos, effectiveness, and public opinion are not independently established here.",
+        "The transcript does not provide supporting documents for the claimed election result, House control, legislative ranking, or resignation status.",
+        "Some overlapping and disordered segments may reflect caption timing defects rather than the exact spoken sequence.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4972,238 +5167,6 @@
         "Caption text contains transcription defects, including inconsistent spellings of DeRuso’s name, omitted profanity, overlapping segments, and occasional unclear wording.",
         "The alleged compensation for pro-Israel content is explicitly described as unconfirmed speculation.",
         "The episode provides limited procedural information about the lawsuit’s status and does not include independently reviewed court records or responses from every person named.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "House of El – AI",
-      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
-      "video_id": "fn2gWAGxCl8",
-      "title": "Anthropic’s $5B Junk Debt Disaster Just Killed AI",
-      "url": "https://www.youtube.com/watch?v=fn2gWAGxCl8",
-      "published_at": "2026-12-18T14:00:07.000000Z",
-      "summary": "The creator argues that AI’s rapid expansion is being financed through increasingly risky forms of borrowing, using a reported $5.25 billion Kentucky data-center deal for Anthropic as the opening example. The episode describes an approximately 11% yield, substantial projected interest costs, and Anthropic’s reported contribution toward the project’s financing, while noting that the arrangement’s details require verification. It then discusses reported early-stage talks for a much larger chip-backed loan, where declining hardware values could create lender risk. The creator broadens the argument to training data, describing reports that Meta planned to scan millions of books and contrasting fair-use claims with unresolved licensing questions. A separate discussion examines a reported review of scientific papers containing possible synthetic or reused measurements, while acknowledging that some matches may be legitimate simulations or forgotten placeholders. The episode closes by connecting financial, legal, scientific, cybersecurity, and regulatory concerns, and supports an AI Bill of Rights while recognizing that regulation could also impede innovation.",
-      "topics": [
-        "AI infrastructure finance",
-        "Data-center and chip debt",
-        "AI training data and copyright",
-        "Scientific data integrity",
-        "AI regulation and safety"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A company identified as TerraWolf borrowed about $5.25 billion for an Anthropic-related Kentucky data center at a yield near 11%, with Anthropic reportedly covering part of the interest.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19
-          ]
-        },
-        {
-          "claim": "The Kentucky bonds could generate approximately $2.6 billion in interest over five years.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57
-          ]
-        },
-        {
-          "claim": "Anthropic was reportedly in early-stage discussions to borrow about $17 billion to purchase Nvidia chips, secured against the chips rather than its balance sheet.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86
-          ]
-        },
-        {
-          "claim": "Blacklight reportedly identified 500 papers in a review of more than one million papers where computer-generated numbers appeared as real measurements, including a cited 2026 example matching a coding-tool sequence.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257
-          ]
-        },
-        {
-          "claim": "Newly unsealed documents reportedly showed that Meta planned to scan up to 20 million books for AI training, while publishers disputed its fair-use position.",
-          "attributed_to": "House of El – AI",
-          "evidence_segment_indices": [
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator presents AI as an industry pursuing computing capacity before revenues or financing certainty are established.",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37
-          ],
-          "start_seconds": 61.5,
-          "end_seconds": 87.639
-        },
-        {
-          "point": "Chip-backed financing may expose lenders to collateral that loses value as newer hardware is released.",
-          "evidence_segment_indices": [
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98
-          ],
-          "start_seconds": 184.412,
-          "end_seconds": 226.292
-        },
-        {
-          "point": "The episode frames book acquisition and scanning as a legal and ethical dispute over training data, distinguishing purchased books from pirated copies.",
-          "evidence_segment_indices": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ],
-          "start_seconds": 303.954,
-          "end_seconds": 337.534
-        },
-        {
-          "point": "Possible integrity problems in scientific datasets could undermine trust in research used to build or evaluate AI systems.",
-          "evidence_segment_indices": [
-            272,
-            273,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285
-          ],
-          "start_seconds": 602.117,
-          "end_seconds": 633.218
-        },
-        {
-          "point": "The creator favors precautionary AI oversight, while acknowledging that poorly calibrated regulation could stifle innovation.",
-          "evidence_segment_indices": [
-            380,
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            397,
-            398,
-            399,
-            400,
-            401,
-            402,
-            403,
-            404
-          ],
-          "start_seconds": 827.419,
-          "end_seconds": 882.221
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "efe067a48912cc7c7e5a9f06b417c06ee6c35472f8d35b0a8d735a4a6b1ef46f",
-      "transcript_captured_at": "2026-12-18T15:03:12.325970Z",
-      "summary_generated_at": "2026-12-18T15:08:28.857100Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied automatic captions and does not independently verify named deals, reports, court rulings, or policy developments.",
-        "Several claims are attributed to unnamed analysts, investors, reports, or quoted commentators rather than directly documented evidence in the source.",
-        "Caption defects include apparent transcription errors and unclear wording, including a misspelled reference to shredding books.",
-        "The sponsor segment is omitted from the overview except where needed to distinguish it from the episode’s substantive claims.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
