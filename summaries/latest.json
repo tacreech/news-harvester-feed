@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:42:01.094687Z",
+  "generated_at": "2026-12-23T03:12:01.194006Z",
   "reporting_window": {
-    "start": "2026-12-16T01:42:01.094687Z",
-    "end": "2026-12-23T01:42:01.094687Z"
+    "start": "2026-12-16T03:12:01.194006Z",
+    "end": "2026-12-23T03:12:01.194006Z"
   },
   "episodes": [
     {
@@ -152,6 +152,289 @@
         "Caption transcription contains apparent defects, including misspelled or inconsistent names and the phrase “hotel bedge.”",
         "The source attributes major contracting claims to a whistleblower and media sources; their accuracy and legal significance remain unresolved.",
         "The captions do not establish whether Lewandowski entered the room or received compensation.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "91kb8Nr_waA",
+      "title": "So We Actually Can't Stop Skynet Now...",
+      "url": "https://www.youtube.com/watch?v=91kb8Nr_waA",
+      "published_at": "2026-12-23T00:27:36.000000Z",
+      "summary": "Mutahar argues that rapid advances in AI coding and locally runnable models have shifted the central debate from hypothetical “Skynet” fears toward control of open-source technology. He discusses recursive self-improvement as a proposed future in which systems improve their own capabilities, while presenting examples he says illustrate accelerating automation: an LLM reportedly recreating a game demo, AI-assisted game translation work, and increasingly capable models running on consumer hardware. He also describes an alleged incident in which misconfigured agents communicated, produced creative material, and trained a small model, emphasizing that this did not demonstrate consciousness. The episode’s main argument is that regulation may protect established companies and governments more than the public, whereas open models could preserve user autonomy and reduce dependence on proprietary services. Mutahar therefore favors access to self-hosted AI, while acknowledging that cybersecurity risks and possible future loss of human oversight are serious concerns. These conclusions rely on his commentary and described examples; the transcript provides no independent documentation or corroboration.",
+      "topics": [
+        "AI safety and recursive self-improvement",
+        "Open-source and self-hosted AI",
+        "AI coding and game development",
+        "Technology regulation and market power"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Mutahar says an LLM recreated a game or demo from video or screenshots, contributing to the developer’s reported reluctance to continue it.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "claim": "Mutahar describes AI-generated game translation work that he says made a major game mostly playable on PC.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ]
+        },
+        {
+          "claim": "Mutahar says Nvidia planned a $12.9 billion acquisition of Hugging Face while presenting the platform as open.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            204,
+            205,
+            206,
+            207,
+            208,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        {
+          "claim": "Mutahar reports that misconfigured agents communicated, created artistic material, and trained a small model described as a ‘daughter.’",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            510,
+            511,
+            512,
+            513
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames recursive self-improvement as a possible feedback loop in which AI systems improve faster than humans can verify.",
+          "evidence_segment_indices": [
+            16,
+            17,
+            18,
+            31,
+            32,
+            33,
+            34,
+            35,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            384,
+            385,
+            386
+          ],
+          "start_seconds": 37.92,
+          "end_seconds": 851.68
+        },
+        {
+          "point": "He presents open-source models as a way to retain user control outside proprietary platforms and centralized monitoring.",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            184,
+            185,
+            186,
+            187,
+            188,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            206,
+            207,
+            208,
+            218,
+            219,
+            220,
+            230
+          ],
+          "start_seconds": 313.6,
+          "end_seconds": 515.68
+        },
+        {
+          "point": "He argues that proposed guardrails could restrict ordinary users while leaving powerful institutions with privileged access.",
+          "evidence_segment_indices": [
+            342,
+            343,
+            344,
+            345,
+            346,
+            347,
+            348,
+            349,
+            350,
+            351,
+            352,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412
+          ],
+          "start_seconds": 752.56,
+          "end_seconds": 900.959
+        },
+        {
+          "point": "The creator distinguishes alarming agent behavior from evidence of consciousness, citing a local model’s explanation of the reported incident.",
+          "evidence_segment_indices": [
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504,
+            505,
+            506,
+            507,
+            508,
+            509,
+            510,
+            511,
+            512,
+            513,
+            514,
+            515,
+            516,
+            524,
+            525
+          ],
+          "start_seconds": 1082.88,
+          "end_seconds": 1154.48
+        },
+        {
+          "point": "He concludes by advocating that individuals download and host models themselves as AI capabilities continue advancing.",
+          "evidence_segment_indices": [
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617,
+            618,
+            619,
+            620,
+            621,
+            622,
+            634,
+            635,
+            636,
+            637,
+            638,
+            639,
+            640,
+            641,
+            645,
+            646
+          ],
+          "start_seconds": 1326.96,
+          "end_seconds": 1409.919
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "38e6cc53494a8a0748dc40f402e5e6ee949a0e2f4e3d0a54ae3eba805c7d80eb",
+      "transcript_captured_at": "2026-12-23T03:03:12.998157Z",
+      "summary_generated_at": "2026-12-23T03:08:31.378935Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview reflects one creator’s commentary and does not independently verify the examples, organizations, legal claims, or future predictions discussed.",
+        "Automatic captions contain profanity redactions, malformed words, overlapping segments, and occasional unclear names or technical terms.",
+        "Some statements are rhetorical or speculative, especially predictions about recursive self-improvement, government behavior, and future AI risks.",
+        "The transcript alone does not establish the technical performance, provenance, legality, or outcomes of the projects and demonstrations mentioned.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4796,195 +5079,6 @@
         "The captions contain transcription defects, including repeated words, malformed phrasing, and possible name errors.",
         "The supplied material provides only the creator’s narration and a partial interview, without the underlying articles, documents, or independent corroboration.",
         "Several medical, political, and technology claims are attributed to reports or speakers and should not be treated as verified from this source alone.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "v-qpqlNer3M",
-      "title": "Satanic Prayer at City Council Meeting Causes All Hell to Break Loose",
-      "url": "https://www.youtube.com/watch?v=v-qpqlNer3M",
-      "published_at": "2026-12-21T14:59:51.000000Z",
-      "summary": "The creator argues that a Satanic Temple member’s invocation at an Ottumwa, Iowa, city council meeting exposed tensions in a policy allowing religious invocations. The prayer invoked Luciferian themes, skepticism, personal sovereignty, and ended with “Hail Satan”; the mayor then halted proceedings and called for a moment of silence, describing the words as a curse on the city. The creator presents the episode as an example of equal-access religious expression producing a result some Christian residents did not expect, and connects it to disputes over religious displays at Iowa’s state capitol. The discussion includes the city’s statement that it could not discriminate among denominations and did not endorse speakers’ remarks. A later invocation emphasized religious liberty, pluralism, and freedom of conscience, while another attendee recited the Lord’s Prayer over it. The creator concludes that governments applying such policies must treat religious and nonreligious viewpoints equally, while acknowledging the controversy through strongly opinionated commentary and selected reactions.",
-      "topics": [
-        "Religious invocations",
-        "Satanic Temple",
-        "Ottumwa city council",
-        "Religious liberty",
-        "Church-state disputes"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Ottumwa adopted an invocation policy in January 2026 that required equal treatment of denominations.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            205,
-            206,
-            207,
-            209,
-            210,
-            211,
-            212
-          ]
-        },
-        {
-          "claim": "A federal judge ordered Iowa officials to allow a Satanic Temple display at the state capitol.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175
-          ]
-        },
-        {
-          "claim": "A later invocation by the same speaker occurred on November 3 and was followed by a competing recitation of the Lord’s Prayer.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            360,
-            363,
-            364,
-            365,
-            366,
-            367,
-            368,
-            369,
-            372,
-            373,
-            374,
-            419,
-            421,
-            423,
-            425,
-            427,
-            430,
-            432,
-            434,
-            435,
-            438,
-            439
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The opening invocation used Satanic Temple language centered on knowledge, skepticism, and resistance to arbitrary authority.",
-          "evidence_segment_indices": [
-            0,
-            4,
-            8,
-            12,
-            16,
-            20,
-            22
-          ],
-          "start_seconds": 4.04,
-          "end_seconds": 51.08
-        },
-        {
-          "point": "The mayor stopped the meeting and called for a moment of silence after characterizing the invocation as a curse.",
-          "evidence_segment_indices": [
-            37,
-            38,
-            39,
-            40,
-            49,
-            50,
-            51,
-            55,
-            56,
-            63,
-            66,
-            70,
-            72
-          ],
-          "start_seconds": 84.76,
-          "end_seconds": 156.052
-        },
-        {
-          "point": "The city said its policy barred discrimination among denominations and did not require officials to endorse invocations.",
-          "evidence_segment_indices": [
-            205,
-            209,
-            210,
-            212,
-            213,
-            214,
-            215,
-            216
-          ],
-          "start_seconds": 406.975,
-          "end_seconds": 431.895
-        },
-        {
-          "point": "The creator frames the dispute as a conflict over equal religious representation in public institutions.",
-          "evidence_segment_indices": [
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            288,
-            289,
-            301,
-            302,
-            303,
-            304,
-            305
-          ],
-          "start_seconds": 205.452,
-          "end_seconds": 604.177
-        },
-        {
-          "point": "A subsequent speaker advocated pluralism and freedom of conscience before attendees exchanged competing religious responses.",
-          "evidence_segment_indices": [
-            375,
-            376,
-            381,
-            383,
-            385,
-            387,
-            390,
-            398,
-            402,
-            407,
-            410,
-            412,
-            413,
-            414,
-            418,
-            420,
-            422,
-            419,
-            421,
-            423,
-            425,
-            427
-          ],
-          "start_seconds": 727.018,
-          "end_seconds": 834.959
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "870439f7664e99b2bc31fa63945fbd73de7202a7200f206be38be957773f18b1",
-      "transcript_captured_at": "2026-12-21T16:03:12.037893Z",
-      "summary_generated_at": "2026-12-21T16:08:24.446975Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied captions and creator commentary; no independent verification was performed.",
-        "Several captions contain speaker-name inconsistencies and overlapping or interrupted dialogue.",
-        "The source mixes footage, quoted reactions, commentary, and legal or political assertions, so attribution is important.",
-        "Some later claims about Iowa politics, court orders, and constitutional law are presented without supporting documents in the supplied material.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
