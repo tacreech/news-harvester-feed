@@ -1,11 +1,301 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:12:01.149774Z",
+  "generated_at": "2026-12-23T20:12:01.117440Z",
   "reporting_window": {
-    "start": "2026-12-16T16:12:01.149774Z",
-    "end": "2026-12-23T16:12:01.149774Z"
+    "start": "2026-12-16T20:12:01.117440Z",
+    "end": "2026-12-23T20:12:01.117440Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "hVDdTw5wnlM",
+      "title": "LIVE | Raging Perspectives with Aaron Parnas and Jessica Tarlov",
+      "url": "https://www.youtube.com/watch?v=hVDdTw5wnlM",
+      "published_at": "2026-12-23T18:05:33.000000Z",
+      "summary": "The hosts discuss what they portray as a consequential end-of-year political news cycle, focusing first on the reported $25 million purchase of the American Red Cross headquarters and the legal and political obstacles they believe could challenge it. They characterize the proposed transaction as lacking competitive bidding and predict litigation, while also speculating about motivations including future White House space, influence, or tax benefits. They then examine reported cryptocurrency payments involving Trump and his family, framing the issue as a potential ethics, financial, and oversight controversy while distinguishing unethical conduct from conduct prosecutors could prove criminal. The conversation turns to forthcoming congressional hearings, possible action involving Iran and Cuba, and disputes over proposed restrictions on advanced Nvidia chips exported to China. The hosts also discuss Israeli leadership, possible military escalation, and the Republican Party’s future, including online figures they view as lacking broad electoral support. Audience questions address document access, immunity, and the legality of a possible Cuba operation. The episode ends with holiday remarks and plans to return in 2027.",
+      "topics": [
+        "Red Cross headquarters sale",
+        "Trump family cryptocurrency finances",
+        "Congressional oversight and accountability",
+        "Iran, Cuba, and Israel policy",
+        "China chip controls and Republican politics"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump's library foundation reportedly agreed to purchase the Red Cross headquarters for $25 million, despite a cited valuation of $111 million and without consulting the organization.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "claim": "A ProPublica investigation reportedly traced $366 million in cryptocurrency payouts to Trump and his sons, including funds from investors seeking favorable treatment.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258
+          ]
+        },
+        {
+          "claim": "American-made Nvidia chips were reportedly found inside Iranian drones used to attack U.S. forces.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            505,
+            506,
+            507,
+            508
+          ]
+        },
+        {
+          "claim": "A proposed China chip-export restriction passed the Senate unanimously and the House by a reported 331-0 vote.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            509,
+            510,
+            511,
+            512,
+            513
+          ]
+        },
+        {
+          "claim": "A possible U.S. invasion of Cuba is discussed as an imminent or developing prospect, with disagreement about its legality and feasibility.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            26,
+            27,
+            28,
+            621,
+            622,
+            625,
+            626,
+            627,
+            628,
+            629,
+            630,
+            831,
+            832,
+            833
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The hosts predict that legal challenges could delay or block the Red Cross headquarters sale, but acknowledge that ownership and contract details remain unclear.",
+          "evidence_segment_indices": [
+            53,
+            54,
+            55,
+            60,
+            61,
+            62,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ],
+          "start_seconds": 229.212,
+          "end_seconds": 299.054
+        },
+        {
+          "point": "They debate whether reported Trump-family crypto activity is unethical, criminal, or more likely to produce civil litigation and financial losses than imprisonment.",
+          "evidence_segment_indices": [
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            319,
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            378,
+            379,
+            380,
+            382,
+            383,
+            384,
+            385
+          ],
+          "start_seconds": 749.819,
+          "end_seconds": 929.121
+        },
+        {
+          "point": "They expect new congressional hearings to be combative but argue that subpoenas and evidence-gathering would matter more than televised hearings alone.",
+          "evidence_segment_indices": [
+            432,
+            433,
+            434,
+            446,
+            448,
+            449,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            466,
+            467
+          ],
+          "start_seconds": 1011.922,
+          "end_seconds": 1096.662
+        },
+        {
+          "point": "The hosts describe uncertainty around Iran and Cuba policy, including whether military escalation is planned and whether Congress can impose effective restraints before a power transition.",
+          "evidence_segment_indices": [
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            551,
+            552,
+            553,
+            554,
+            598,
+            599,
+            600,
+            601,
+            602,
+            603,
+            604,
+            621,
+            622,
+            625,
+            626,
+            627,
+            628,
+            831
+          ],
+          "start_seconds": 1126.783,
+          "end_seconds": 1833.35
+        },
+        {
+          "point": "They discuss proposed China chip controls as potentially consequential for trade and supply chains, while noting that a veto override is not guaranteed.",
+          "evidence_segment_indices": [
+            666,
+            667,
+            670,
+            671,
+            672,
+            673,
+            674,
+            675,
+            676,
+            677,
+            678,
+            681,
+            682,
+            683,
+            684,
+            685,
+            695,
+            696,
+            697,
+            698,
+            699,
+            701,
+            702,
+            703
+          ],
+          "start_seconds": 1485.187,
+          "end_seconds": 1557.407
+        },
+        {
+          "point": "Audience questions prompt discussion of redacted files, presidential immunity, and the distinction between allegations, unethical conduct, and provable crimes.",
+          "evidence_segment_indices": [
+            797,
+            798,
+            803,
+            804,
+            805,
+            807,
+            808,
+            809,
+            810,
+            811,
+            852,
+            853,
+            854,
+            856,
+            858,
+            859,
+            860,
+            861,
+            862,
+            863,
+            864,
+            865,
+            866,
+            867
+          ],
+          "start_seconds": 1761.87,
+          "end_seconds": 1910.072
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d31164cec26ea9599d79924d1b12c6a9302d2b3696c16c885375b39283a780ac",
+      "transcript_captured_at": "2026-12-23T20:03:10.879135Z",
+      "summary_generated_at": "2026-12-23T20:08:30.687206Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied captions and does not independently verify the reported events, figures, legal interpretations, or names.",
+        "Several captions contain transcription defects, overlapping speech, incomplete phrases, and uncertain proper nouns.",
+        "Some statements are explicitly predictions, speculation, satire, or opinion rather than established facts.",
+        "Coverage is selective: the supplied excerpt emphasizes political commentary and may not represent the full episode.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4918,220 +5208,6 @@
         "Some captions contain apparent speaker-label or transcription defects, including a closing reference to Governor Lujan Grisham after an interview identified as Deb Haaland.",
         "The transcript includes commentary, quoted clips, interview responses, and promotional material, so attribution is not always explicit in every segment.",
         "Several claims are reported secondhand or with differing casualty figures, limiting certainty from the source alone.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "WXo4lxAp-xo",
-      "title": "TRUMP IS GETTING VERY VERY DESPERATE | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=WXo4lxAp-xo",
-      "published_at": "2026-12-21T21:45:10.000000Z",
-      "summary": "Kyle Kulinski argues that Donald Trump is becoming increasingly desperate and politically isolated, framing recent statements and actions as attempts to preserve influence. He criticizes Trump’s claims about election fraud, including references to the 2026 midterms and 2012 voting machines, while disputing the implications and presenting the available election figures as evidence against them. Kulinski also interprets Trump’s attacks on Republican lawmakers and imagery depicting political opponents in a “graveyard” as intimidation and a warning to others. The episode further alleges that Trump authorized a large weapons transfer to Israel, withheld federal grants from Democratic-leaning states, traded stocks before an administration-linked business announcement, operated a paid pardon system, and hired a January 6 rally organizer. Kulinski presents these as signs of corruption and escalating authoritarianism. He concludes by warning that Trump may resist a peaceful political decline, including potentially exploiting war-related conditions to challenge a future election. The transcript supplies commentary and quoted claims but little independent corroboration.",
-      "topics": [
-        "Trump’s political behavior",
-        "Election-fraud claims",
-        "Republican factional conflict",
-        "Foreign policy and Israel",
-        "Allegations of corruption"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump submitted or referenced a classified report alleging election fraud and foreign interference in the 2026 midterms.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184
-          ]
-        },
-        {
-          "claim": "Trump bypassed Congress to authorize a $7 billion transfer of 60,000 heavy bombs to Israel and planned further strikes on Iran.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392
-          ]
-        },
-        {
-          "claim": "A judge ordered the administration to reinstate billions in grants to Democratic-leaning states after finding political motivation in their cancellation.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            408,
-            409,
-            410,
-            411,
-            412
-          ]
-        },
-        {
-          "claim": "Trump bought IBM stock before an announcement of a $1 billion IBM deal and traded securities connected to administration investments.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            444,
-            445,
-            446,
-            447,
-            448,
-            449,
-            450
-          ]
-        },
-        {
-          "claim": "Trump engaged in paid pardons and sold early access to presidential posts for potential financial advantage.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            457,
-            458,
-            459,
-            460,
-            464,
-            465,
-            466,
-            467,
-            468,
-            475,
-            476,
-            477,
-            478,
-            479
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski portrays Trump’s recent posts as evidence of desperation and declining influence.",
-          "evidence_segment_indices": [
-            69,
-            70,
-            71,
-            72,
-            86,
-            87,
-            347,
-            348,
-            349
-          ],
-          "start_seconds": 148.272,
-          "end_seconds": 751.499
-        },
-        {
-          "point": "He challenges Trump’s election-related claims and says Trump is reviving older voting-machine allegations.",
-          "evidence_segment_indices": [
-            193,
-            194,
-            195,
-            196,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238
-          ],
-          "start_seconds": 413.815,
-          "end_seconds": 527.677
-        },
-        {
-          "point": "He interprets attacks on Republican lawmakers and “graveyard” imagery as efforts to enforce loyalty through threats.",
-          "evidence_segment_indices": [
-            266,
-            267,
-            268,
-            269,
-            300,
-            301,
-            302,
-            303,
-            306,
-            307,
-            308,
-            309,
-            310,
-            311
-          ],
-          "start_seconds": 579.917,
-          "end_seconds": 676.598
-        },
-        {
-          "point": "The episode links foreign policy, grant decisions, financial activity, pardons, and staffing choices to a broader accusation of corruption and authoritarianism.",
-          "evidence_segment_indices": [
-            381,
-            382,
-            408,
-            409,
-            444,
-            445,
-            457,
-            464,
-            489,
-            490,
-            491,
-            492,
-            493
-          ],
-          "start_seconds": 809.219,
-          "end_seconds": 1058.902
-        },
-        {
-          "point": "Kulinski predicts Trump will not leave power quietly and speculates about exploiting a war to postpone an election.",
-          "evidence_segment_indices": [
-            511,
-            512,
-            513,
-            514,
-            515,
-            516,
-            517,
-            519,
-            520,
-            521,
-            522,
-            523,
-            524,
-            525,
-            526,
-            527,
-            528,
-            529,
-            530,
-            531
-          ],
-          "start_seconds": 1090.742,
-          "end_seconds": 1137.303
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "234dd4d721023df794e087675242224506a69c69b49572f61a4c78c5dae6e334",
-      "transcript_captured_at": "2026-12-21T22:33:09.983176Z",
-      "summary_generated_at": "2026-12-21T22:38:25.998370Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is commentary from a single creator and does not independently establish the allegations it discusses.",
-        "Several numerical and political claims are presented without supporting source documents or context.",
-        "Caption redactions and fragmented phrasing obscure some names and details.",
-        "The transcript does not include the promised discussion of several opening topics, so coverage is incomplete.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
