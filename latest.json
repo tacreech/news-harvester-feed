@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:30:38.903224Z",
+  "generated_at": "2026-12-23T01:00:22.636397Z",
   "reporting_window": {
-    "start": "2026-12-16T00:30:38.903224Z",
-    "end": "2026-12-23T00:30:38.903224Z",
+    "start": "2026-12-16T01:00:22.636397Z",
+    "end": "2026-12-23T01:00:22.636397Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,25 +14,25 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T00:30:33.520988Z",
+      "last_successful_poll": "2026-12-23T01:00:20.720724Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T00:30:34.646967Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-23T01:00:21.244867Z",
       "warnings": []
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T00:30:35.771002Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-23T01:00:21.500662Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T00:30:36.966192Z",
+      "last_successful_poll": "2026-12-23T01:00:21.960449Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T00:30:38.446033Z",
+      "last_successful_poll": "2026-12-23T01:00:22.315235Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "LguvKYPFKoQ",
+      "title": "'CAUGHT ON TAPE' -- Trump Official CAUGHT in Possible MAJOR Crime, and it's ON TAPE!!",
+      "published_at": "2026-12-23T00:59:44.000000Z",
+      "url": "https://www.youtube.com/watch?v=LguvKYPFKoQ",
+      "first_seen": "2026-12-23T01:00:21.244867Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "91kb8Nr_waA",
+      "title": "So We Actually Can't Stop Skynet Now...",
+      "published_at": "2026-12-23T00:27:36.000000Z",
+      "url": "https://www.youtube.com/watch?v=91kb8Nr_waA",
+      "first_seen": "2026-12-23T01:00:21.500662Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -3605,28 +3649,6 @@
       "published_at": "2026-12-16T01:10:36.000000Z",
       "url": "https://www.youtube.com/watch?v=2XAftkXaLBQ",
       "first_seen": "2026-12-16T01:30:10.866228Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "59ovzUHw6YI",
-      "title": "Fetterman CRASHES OUT At Reporter In PRO-GENOC*DE MELTDOWN | The Kyle Kulinski Show",
-      "published_at": "2026-12-16T00:45:33.000000Z",
-      "url": "https://www.youtube.com/watch?v=59ovzUHw6YI",
-      "first_seen": "2026-12-16T01:00:30.501337Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired",
