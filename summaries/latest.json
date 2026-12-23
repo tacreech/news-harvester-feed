@@ -1,11 +1,162 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:12:01.180554Z",
+  "generated_at": "2026-12-23T01:42:01.094687Z",
   "reporting_window": {
-    "start": "2026-12-16T00:12:01.180554Z",
-    "end": "2026-12-23T00:12:01.180554Z"
+    "start": "2026-12-16T01:42:01.094687Z",
+    "end": "2026-12-23T01:42:01.094687Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "LguvKYPFKoQ",
+      "title": "'HE'S F*CKED' -- Trump Official CAUGHT in Possible MAJOR Crime, and it's ON TAPE!!",
+      "url": "https://www.youtube.com/watch?v=LguvKYPFKoQ",
+      "published_at": "2026-12-23T00:59:44.000000Z",
+      "summary": "Aaron Parnas presents allegations that former Trump adviser Corey Lewandowski displayed Department of Homeland Security credentials at a Washington hotel while seeking access to former DHS Secretary Kristi Noem’s room, prompting an internal DHS investigation. The episode says investigators are examining how Lewandowski obtained the badge, whether he could legally possess it, and why he used it after leaving government service. Parnas also discusses a Justice Department investigation into whether Lewandowski profited from his DHS role, including allegations involving a $220 million advertising contract and contacts with Geo Group; Lewandowski and Geo Group deny the claims described. A separate whistleblower disclosure, as presented by Parnas, alleges DHS improperly helped steer more than $1 billion in contracts to Salus Worldwide Solutions, including contracts related to a self-deportation program and aircraft. The source does not establish the allegations as fact, and it says it remains unclear whether Lewandowski entered Noem’s room or whether questioned compensation was received.",
+      "topics": [
+        "Lewandowski hotel badge video",
+        "DHS and Justice Department investigations",
+        "Government contracting allegations",
+        "Whistleblower disclosure"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Lewandowski displayed DHS law-enforcement credentials at a Washington hotel while seeking access to Noem’s room.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            28,
+            30,
+            33,
+            35,
+            36,
+            38,
+            39
+          ]
+        },
+        {
+          "claim": "DHS opened an internal investigation into Lewandowski’s badge and its use after he left government service.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            45,
+            49,
+            50,
+            51,
+            52,
+            53
+          ]
+        },
+        {
+          "claim": "The Justice Department is investigating whether Lewandowski profited from his DHS role, including alleged contacts with Geo Group concerning government contracts.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            143,
+            145,
+            146,
+            148,
+            150,
+            154,
+            155,
+            156,
+            157,
+            160,
+            161
+          ]
+        },
+        {
+          "claim": "A whistleblower alleges DHS helped steer more than $1 billion in contracts to Salus Worldwide Solutions.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            193,
+            196,
+            197,
+            198,
+            199,
+            200,
+            202,
+            209
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The video reportedly shows Lewandowski holding credentials for more than 20 seconds at a hotel desk.",
+          "evidence_segment_indices": [
+            30,
+            33,
+            35,
+            36
+          ],
+          "start_seconds": 58.639,
+          "end_seconds": 74.9
+        },
+        {
+          "point": "The source says it is unclear whether Lewandowski entered Noem’s room.",
+          "evidence_segment_indices": [
+            38,
+            39,
+            40
+          ],
+          "start_seconds": 74.9,
+          "end_seconds": 81.839
+        },
+        {
+          "point": "Noem declined or could not answer questions about Lewandowski’s compensation in the cited exchange.",
+          "evidence_segment_indices": [
+            172,
+            176,
+            177,
+            182,
+            183,
+            185,
+            188
+          ],
+          "start_seconds": 361.134,
+          "end_seconds": 399.895
+        },
+        {
+          "point": "The whistleblower allegations include a $915 million program contract and a $464 million aircraft contract.",
+          "evidence_segment_indices": [
+            202,
+            203,
+            205,
+            208,
+            209,
+            210,
+            212,
+            213
+          ],
+          "start_seconds": 422.595,
+          "end_seconds": 449.575
+        },
+        {
+          "point": "Lewandowski and Geo Group are described as denying the contracting allegations.",
+          "evidence_segment_indices": [
+            160,
+            161,
+            162
+          ],
+          "start_seconds": 337.574,
+          "end_seconds": 346.934
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "54d640cf058b711ac1bba1339c2508564c1d32a7fee81b9525ef9e838353cecf",
+      "transcript_captured_at": "2026-12-23T01:33:09.630171Z",
+      "summary_generated_at": "2026-12-23T01:38:23.523230Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied captions and does not independently verify the reported investigations, video, contracts, or allegations.",
+        "Caption transcription contains apparent defects, including misspelled or inconsistent names and the phrase “hotel bedge.”",
+        "The source attributes major contracting claims to a whistleblower and media sources; their accuracy and legal significance remain unresolved.",
+        "The captions do not establish whether Lewandowski entered the room or received compensation.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4834,281 +4985,6 @@
         "Several captions contain speaker-name inconsistencies and overlapping or interrupted dialogue.",
         "The source mixes footage, quoted reactions, commentary, and legal or political assertions, so attribution is important.",
         "Some later claims about Iowa politics, court orders, and constitutional law are presented without supporting documents in the supplied material.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "wwxAZTa1btI",
-      "title": "They're Trying To Shut Down The Internet's Archives...",
-      "url": "https://www.youtube.com/watch?v=wwxAZTa1btI",
-      "published_at": "2026-12-20T23:52:10.000000Z",
-      "summary": "Mutahar argues that the reported shutdown of Anna’s Archive illustrates a broader conflict between copyright enforcement, digital preservation, and AI companies’ use of books and other media. He describes the archive as a large repository for books and papers, says its operators reported losing server access, and emphasizes that volunteers had backed up some data. He also discusses allegations and reported court materials involving Nvidia, Anthropic, and Meta, presenting them as examples of companies potentially obtaining or scanning copyrighted books for AI development. The episode compares this with community preservation of unavailable video games, arguing that access can outlast commercial availability. Mutahar acknowledges that piracy is illegal and that creators deserve compensation, but contends that inaccessible or discontinued works have preservation value. The discussion is advocacy-oriented and relies heavily on cited documents, reported allegations, and the creator’s interpretation; the transcript itself does not independently establish the legal or factual claims.",
-      "topics": [
-        "Anna’s Archive",
-        "Digital preservation",
-        "Copyright and piracy",
-        "AI training data",
-        "Game preservation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Anna’s Archive was taken down or lost server access through an enforcement action, while volunteers backed up some data.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40
-          ]
-        },
-        {
-          "claim": "Documents allegedly show Nvidia considered including Anna’s Archive in pre-training data.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            75,
-            80,
-            81,
-            82,
-            83,
-            84,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131
-          ]
-        },
-        {
-          "claim": "A district court held that using pirated books for Anthropic’s permanent digital library was not fair use.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185
-          ]
-        },
-        {
-          "claim": "Meta allegedly planned to scan up to 20 million books and destroy them after scanning for AI-related use.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            395,
-            396,
-            397,
-            400,
-            401,
-            402,
-            403,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434,
-            435,
-            436,
-            437
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames Anna’s Archive as both a piracy site and a preservation resource for books and papers that may be difficult to obtain elsewhere.",
-          "evidence_segment_indices": [
-            47,
-            48,
-            49,
-            50,
-            52,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72
-          ],
-          "start_seconds": 99.68,
-          "end_seconds": 164.959
-        },
-        {
-          "point": "The episode contrasts community archiving with AI companies’ alleged acquisition, scanning, and retention of copyrighted material for model development.",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131
-          ],
-          "start_seconds": 214.08,
-          "end_seconds": 292.4
-        },
-        {
-          "point": "Mutahar argues that unavailable or discontinued games demonstrate why independent preservation can matter when official sales or access disappear.",
-          "evidence_segment_indices": [
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223
-          ],
-          "start_seconds": 437.28,
-          "end_seconds": 492.08
-        },
-        {
-          "point": "He maintains that piracy remains illegal and compensation matters, while arguing that preservation and public access create a moral tension around enforcement.",
-          "evidence_segment_indices": [
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            68,
-            69,
-            70,
-            71,
-            72,
-            313,
-            314,
-            315,
-            316,
-            317,
-            318
-          ],
-          "start_seconds": 17.119,
-          "end_seconds": 684.959
-        },
-        {
-          "point": "The episode ends by warning that takedowns may reduce public access to cultural and historical repositories, while acknowledging that some repositories may have violated the law.",
-          "evidence_segment_indices": [
-            552,
-            553,
-            554,
-            555,
-            556,
-            557,
-            558,
-            559,
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566,
-            567,
-            568,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574,
-            575
-          ],
-          "start_seconds": 1182.4,
-          "end_seconds": 1238.08
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "553d1a40818c0abf71ff6b33849c15bc768bff418af0cea5e493cbac2bd1cdde",
-      "transcript_captured_at": "2026-12-21T01:33:10.006525Z",
-      "summary_generated_at": "2026-12-21T01:38:28.626527Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is caption-derived and contains profanity redactions, misrecognitions, and unclear names or terms.",
-        "The source presents allegations, quoted documents, and the creator’s interpretations without attached primary records or independent verification.",
-        "Legal rulings, company conduct, takedowns, and numerical collection claims should be checked against authoritative documents.",
-        "Coverage reflects one episode’s framing and does not establish the broader historical or legal context.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
