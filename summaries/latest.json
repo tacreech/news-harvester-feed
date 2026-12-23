@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T23:42:01.171723Z",
+  "generated_at": "2026-12-23T00:12:01.180554Z",
   "reporting_window": {
-    "start": "2026-12-15T23:42:01.171723Z",
-    "end": "2026-12-22T23:42:01.171723Z"
+    "start": "2026-12-16T00:12:01.180554Z",
+    "end": "2026-12-23T00:12:01.180554Z"
   },
   "episodes": [
     {
@@ -252,6 +252,182 @@
         "Several numerical, legal, and causal claims are presented without full citations or methodological detail.",
         "Captioning contains overlaps, interruptions, and apparent transcription defects, especially in quoted testimony.",
         "The source covers the creator’s interpretation of events and does not establish whether proposed policies were finalized or upheld.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "nNmZusgDsRo",
+      "title": "Fox News Boomers GO TO WAR With Nick Fuentes | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=nNmZusgDsRo",
+      "published_at": "2026-12-22T21:30:10.000000Z",
+      "summary": "Kyle Kulinski argues that a public dispute is emerging within the political right between Fox News commentators, Nick Fuentes, and Groyper-aligned activists. He discusses commentary describing JD Vance’s booing at a Turning Point conference as an organized disruption intended to pressure or embarrass Republican figures, while also noting claims that the incident involved only a small, dispersed group. Kulinski contends that Republicans risk alienating younger voters and some Hispanic voters, but says Fuentes-aligned activists overestimate their ability to reshape the party. He further argues that disagreements over Israel and the Iran war expose a deeper divide, while portraying the Republican base as generally more supportive of war than Democratic voters. The episode presents these points through Kulinski’s commentary and excerpts from Fox News discussions, and concludes with his hope that the conflict intensifies and reveals a broader right-wing rift. The transcript alone does not establish the event details, polling figures, or political predictions.",
+      "topics": [
+        "Right-wing factional conflict",
+        "Nick Fuentes and Groyper activism",
+        "JD Vance booing incident",
+        "Republican voter coalition",
+        "Israel and Iran war attitudes"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "JD Vance was booed at a Turning Point conference and the disruption was organized by Nick Fuentes-aligned activists.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            15,
+            17,
+            18,
+            20,
+            21,
+            32,
+            37,
+            38,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "claim": "Trump won the 2024 popular vote by 1.5 percentage points and received record Republican support from Hispanic voters and young people.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ]
+        },
+        {
+          "claim": "The Republican base had 73% support for the war discussed in the episode.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            230,
+            231,
+            232,
+            233,
+            234
+          ]
+        },
+        {
+          "claim": "Republicans risk electoral losses if they fail to regain support among Hispanic voters, independents, and young people.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            55,
+            56,
+            57,
+            58,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Fox News excerpts characterize the Vance incident as a deliberate stunt, while also describing it as limited in scale.",
+          "evidence_segment_indices": [
+            17,
+            18,
+            21,
+            26,
+            37,
+            38,
+            40,
+            41,
+            42,
+            43,
+            44,
+            145,
+            146,
+            147,
+            148
+          ],
+          "start_seconds": 38.5,
+          "end_seconds": 319.194
+        },
+        {
+          "point": "Kulinski says Fuentes-aligned activists overestimate their power to take over the Republican Party.",
+          "evidence_segment_indices": [
+            170,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            241,
+            242,
+            243,
+            244,
+            245
+          ],
+          "start_seconds": 355.214,
+          "end_seconds": 501.297
+        },
+        {
+          "point": "Kulinski frames foreign-policy disagreements over Israel and Iran as a source of conflict within the right.",
+          "evidence_segment_indices": [
+            141,
+            142,
+            143,
+            184,
+            185,
+            186,
+            187,
+            188,
+            195,
+            196,
+            197,
+            198,
+            199
+          ],
+          "start_seconds": 301.514,
+          "end_seconds": 419.135
+        },
+        {
+          "point": "The episode ends with Kulinski expressing hope that the dispute intensifies and exposes divisions on the right.",
+          "evidence_segment_indices": [
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265
+          ],
+          "start_seconds": 516.597,
+          "end_seconds": 539.817
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3943304ddfd8ad1709295634bde18825815411a4528fe0348e2f2c4aa584dc30",
+      "transcript_captured_at": "2026-12-23T00:03:14.221203Z",
+      "summary_generated_at": "2026-12-23T00:08:27.450679Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains fragmented captions, profanity redactions, overlaps, and missing audio segments.",
+        "The source is a commentary episode with selected Fox News excerpts, not an independent account of the events discussed.",
+        "Attributions and allegations in the episode are not independently verified by the transcript.",
+        "Some references, including the war and polling figures, are insufficiently specified for precise interpretation.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4933,247 +5109,6 @@
         "The source presents allegations, quoted documents, and the creator’s interpretations without attached primary records or independent verification.",
         "Legal rulings, company conduct, takedowns, and numerical collection claims should be checked against authoritative documents.",
         "Coverage reflects one episode’s framing and does not establish the broader historical or legal context.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "zOS7LDGKxdI",
-      "title": "‘RECESSION’ — Economy SOUNDS ALARM as Trump White House PANICS About Future!!",
-      "url": "https://www.youtube.com/watch?v=zOS7LDGKxdI",
-      "published_at": "2026-12-20T23:30:18.000000Z",
-      "summary": "Aaron Parnas argues that a U.S. recession may be approaching, presenting the possibility as a warning echoed by White House officials rather than an established outcome. He cites market volatility, persistent inflation, expected interest-rate increases, and a claimed decline in labor’s share of national income as signs of economic vulnerability. The episode frames an internal dispute over responsibility: Peter Navarro and Treasury Secretary Scott Bessent criticize the Federal Reserve, while Rand Paul attributes higher prices partly to deficits, tariffs, and energy costs. Trade Representative Jamieson Greer defends continuing targeted tariffs and cites manufacturing gains, while acknowledging the need to recalibrate trade policy. The discussion also covers possible future tax increases and market concerns about regulation. Parnas concludes that any recession would occur under the Trump administration, though the excerpts mainly present competing claims and forecasts without providing underlying datasets, full citations, or independent analysis.",
-      "topics": [
-        "U.S. recession risk",
-        "Inflation and interest rates",
-        "Tariff policy",
-        "Income distribution",
-        "Federal Reserve accountability"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode claims workers received less than half of national income for the first time since 1929, citing federal data and media reports.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51
-          ]
-        },
-        {
-          "claim": "The episode presents forecasts that the United States may enter a recession within months.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            77,
-            83,
-            84,
-            85
-          ]
-        },
-        {
-          "claim": "Rand Paul attributes high prices to deficit spending, energy costs, and tariffs, and calls for balancing the budget and reducing tariffs on construction inputs.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109
-          ]
-        },
-        {
-          "claim": "The trade representative claims manufacturing expanded for 11 months, adding 117,000 jobs, while supporting continued targeted tariffs.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas links recession risk to inflation, market swings, and possible further rate increases.",
-          "evidence_segment_indices": [
-            0,
-            4,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14
-          ],
-          "start_seconds": 0.039,
-          "end_seconds": 31.04
-        },
-        {
-          "point": "The episode portrays officials as disputing whether the Federal Reserve or White House tariff policy is chiefly responsible.",
-          "evidence_segment_indices": [
-            18,
-            19,
-            20,
-            65,
-            81,
-            83,
-            84,
-            155,
-            156
-          ],
-          "start_seconds": 35.08,
-          "end_seconds": 322.914
-        },
-        {
-          "point": "Rand Paul says inflation, energy costs, and tariffs are making goods and housing more expensive.",
-          "evidence_segment_indices": [
-            91,
-            92,
-            93,
-            98,
-            99,
-            100,
-            101,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118
-          ],
-          "start_seconds": 190.892,
-          "end_seconds": 249.614
-        },
-        {
-          "point": "Greer defends targeted tariffs and cites favorable manufacturing and agricultural-trade outcomes.",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150
-          ],
-          "start_seconds": 281.719,
-          "end_seconds": 312.114
-        },
-        {
-          "point": "The episode says markets have sold off amid concerns about future taxes and regulation.",
-          "evidence_segment_indices": [
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216,
-            217
-          ],
-          "start_seconds": 404.495,
-          "end_seconds": 469.135
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "63f81f2e063d4349e79b38cf9eb8b14d770d7701676da75ce9cd04c5a4419e6f",
-      "transcript_captured_at": "2026-12-21T00:03:12.424667Z",
-      "summary_generated_at": "2026-12-21T00:08:26.200035Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping, fragmented captions and occasional garbled wording.",
-        "Several numerical and historical claims are attributed to unnamed or partially named sources and are not independently substantiated here.",
-        "The source presents commentary, interviews, and forecasts; it does not establish that a recession will occur.",
-        "The excerpt provides only source-reported coverage, without full documents, datasets, dates for some referenced events, or broader economic context.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
