@@ -1,11 +1,730 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T20:12:01.117440Z",
+  "generated_at": "2026-12-23T22:12:01.110559Z",
   "reporting_window": {
-    "start": "2026-12-16T20:12:01.117440Z",
-    "end": "2026-12-23T20:12:01.117440Z"
+    "start": "2026-12-16T22:12:01.110559Z",
+    "end": "2026-12-23T22:12:01.110559Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "AP3a8Pwejfs",
+      "title": "New Trump Poll SO BAD He Wants To K*LL HIMSELF | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=AP3a8Pwejfs",
+      "published_at": "2026-12-23T21:00:03.000000Z",
+      "summary": "Kyle Kulinski argues that Donald Trump’s approval has collapsed and presents polling figures he attributes to American Research Group: 28% approval versus 69% disapproval, alongside a sharply negative public view of the economy. He predicts further declines, linking them to possible market turmoil, unemployment, hunger, and what he describes as unpopular military interventions. Kulinski also speculates that Trump could resign to obtain a pardon through JD Vance, while acknowledging that Trump’s ego may prevent this. The episode contrasts Trump’s current term with selected actions Kulinski viewed favorably from the first term, then broadens its criticism to alleged interventions in Iran and Venezuela and possible future action against Cuba. Kulinski cites a separate figure attributed to Latino Metrics showing Trump’s approval among Venezuelans falling from 92.2% to 6.4%. The material is an opinionated monologue with overlapping captions and limited methodological detail about the cited polls, while many geopolitical and legal assertions are presented without corroborating evidence.",
+      "topics": [
+        "Trump approval polling",
+        "Economic pessimism",
+        "Foreign policy criticism",
+        "Venezuela and Cuba",
+        "Presidential resignation speculation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "American Research Group polling shows Trump at 28% approval and 69% disapproval.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            14,
+            16,
+            17,
+            19,
+            22,
+            23
+          ]
+        },
+        {
+          "claim": "The same polling reports 71% saying the national economy is worsening and 4% saying it is improving.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            149,
+            151,
+            152,
+            153,
+            154,
+            156
+          ]
+        },
+        {
+          "claim": "Latino Metrics reports Trump’s approval among Venezuelans fell from 92.2% to 6.4%.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            174,
+            176,
+            177,
+            183,
+            185,
+            186
+          ]
+        },
+        {
+          "claim": "Kulinski alleges U.S. military actions in Iran and Venezuela caused civilian deaths and involved regime change or resource extraction.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            84,
+            90,
+            94,
+            95,
+            100,
+            101,
+            179,
+            180,
+            211,
+            216,
+            217,
+            218
+          ]
+        },
+        {
+          "claim": "Kulinski predicts imminent U.S. military action or regime change efforts in Cuba.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            301,
+            303,
+            304,
+            305,
+            306,
+            307,
+            313,
+            314
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames the reported 28% approval figure as historically and politically catastrophic.",
+          "evidence_segment_indices": [
+            2,
+            4,
+            5,
+            14,
+            17,
+            24,
+            47,
+            49
+          ],
+          "start_seconds": 4.48,
+          "end_seconds": 127.672
+        },
+        {
+          "point": "He forecasts approval could fall into the 20s, especially if economic conditions deteriorate.",
+          "evidence_segment_indices": [
+            25,
+            27,
+            30,
+            32,
+            34,
+            36,
+            40,
+            41,
+            47
+          ],
+          "start_seconds": 67.339,
+          "end_seconds": 123.672
+        },
+        {
+          "point": "He speculates that resignation followed by a Vance pardon could be a legal strategy, but treats it as uncertain.",
+          "evidence_segment_indices": [
+            52,
+            54,
+            56,
+            61,
+            63,
+            64,
+            65,
+            66,
+            70,
+            72,
+            76
+          ],
+          "start_seconds": 129.712,
+          "end_seconds": 187.692
+        },
+        {
+          "point": "He argues that perceived foreign-policy failures and economic hardship explain public dissatisfaction.",
+          "evidence_segment_indices": [
+            79,
+            81,
+            84,
+            101,
+            102,
+            103,
+            104,
+            111,
+            117,
+            118
+          ],
+          "start_seconds": 189.692,
+          "end_seconds": 267.334
+        },
+        {
+          "point": "He uses Venezuelan opinion as an example of support allegedly collapsing after intervention.",
+          "evidence_segment_indices": [
+            174,
+            177,
+            185,
+            186,
+            188,
+            193,
+            198,
+            209,
+            227,
+            228
+          ],
+          "start_seconds": 378.975,
+          "end_seconds": 497.857
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "ac26db8aa9225ca0ea91b0db8c99e6ac7294515b1be094fa61d9a6ae6ad43fcf",
+      "transcript_captured_at": "2026-12-23T22:03:21.195968Z",
+      "summary_generated_at": "2026-12-23T22:09:14.627199Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a partisan commentary segment, not an independently verified report.",
+        "Poll methodology, sample sizes, dates, wording, and margins of error are not provided.",
+        "Captions contain profanity redactions, overlaps, and occasional transcription defects.",
+        "Many military, legal, and humanitarian allegations are asserted by the creator without supporting documentation in the source.",
+        "Some references to events and political conditions are ambiguous or lack sufficient context for independent interpretation.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "LiXC65ng-0g",
+      "title": "Trump STEALS Land By White House To Build Monument To Himself | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=LiXC65ng-0g",
+      "published_at": "2026-12-23T20:30:05.000000Z",
+      "summary": "Kyle Kulinski argues that several alleged conflicts of interest and misuse of public resources illustrate a broader pattern of corruption around the Trump administration. He focuses first on the reported agreement to sell the Red Cross Square property near the White House to a Trump presidential library foundation for $25 million, contrasting that price with higher assessed and estimated market values and questioning the transaction’s purpose. He then discusses reported federal aid to Florida connected to an older hurricane and claims the money was redirected toward immigration enforcement, presenting this as part of a wider self-dealing pattern. The episode also cites reporting about cryptocurrency transactions involving Trump-linked wallets, including alleged payments tied to favorable treatment. Finally, Kulinski connects Trump’s investments and technology-policy interventions to reports about advanced chips reaching adversaries, while alleging personal financial motives. These accounts are presented through commentary and cited reports; the transcript itself does not independently establish the underlying facts or legal conclusions.",
+      "topics": [
+        "Trump property transaction",
+        "Government aid and alleged self-dealing",
+        "Trump-linked cryptocurrency",
+        "Technology exports and national security",
+        "Political corruption allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A government-related agreement would sell the Red Cross Square property near the White House to a Trump library foundation for $25 million, below cited assessed and estimated market values, without publicly seeking other bidders.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "claim": "Reporting cited in the episode alleges that nearly $100 million in additional federal aid went to Florida for an older hurricane and was used through a fund associated with immigration enforcement.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            267,
+            268,
+            269,
+            270,
+            271,
+            281,
+            282,
+            283,
+            284
+          ]
+        },
+        {
+          "claim": "ProPublica reporting cited by Kulinski alleges that crypto transactions moved hundreds of millions of dollars to Trump and his sons, including a reported $186 million transfer after Eric Trump promoted Ethereum.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            342,
+            343,
+            344,
+            354,
+            355,
+            356,
+            358,
+            359,
+            360,
+            361,
+            367,
+            368,
+            369,
+            370,
+            373,
+            374,
+            377,
+            378,
+            379
+          ]
+        },
+        {
+          "claim": "The episode alleges that Nvidia chips reached Iranian drones used against U.S. forces and that Trump financially benefited from related policy decisions.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            428,
+            429,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            441,
+            442,
+            443,
+            445,
+            446,
+            447,
+            448
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski characterizes the Red Cross property deal as a potentially undervalued transaction serving presidential or library-related purposes.",
+          "evidence_segment_indices": [
+            25,
+            26,
+            27,
+            28,
+            29,
+            39,
+            40,
+            41,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "start_seconds": 52.54,
+          "end_seconds": 149.292
+        },
+        {
+          "point": "He contrasts Trump’s stated rationale for expanding White House facilities with his own interpretation that the project is self-aggrandizing.",
+          "evidence_segment_indices": [
+            112,
+            113,
+            114,
+            115,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            140,
+            141,
+            142,
+            143,
+            145,
+            146,
+            147,
+            148
+          ],
+          "start_seconds": 240.732,
+          "end_seconds": 314.974
+        },
+        {
+          "point": "The episode presents Florida disaster aid and the Alligator Alcatraz project as alleged examples of politically connected spending and self-dealing.",
+          "evidence_segment_indices": [
+            267,
+            268,
+            269,
+            270,
+            271,
+            282,
+            283,
+            286,
+            287,
+            288,
+            289,
+            296,
+            297,
+            303,
+            304,
+            305,
+            318,
+            319,
+            320,
+            321
+          ],
+          "start_seconds": 552.657,
+          "end_seconds": 684.238
+        },
+        {
+          "point": "It cites alleged crypto payments and possible pay-to-play arrangements involving Trump-linked entities and outside investors.",
+          "evidence_segment_indices": [
+            343,
+            344,
+            348,
+            349,
+            354,
+            355,
+            356,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            386,
+            387,
+            388,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397
+          ],
+          "start_seconds": 735.299,
+          "end_seconds": 852.499
+        },
+        {
+          "point": "Kulinski links alleged technology-policy conflicts to national-security consequences, while presenting the connection as his interpretation of cited reporting.",
+          "evidence_segment_indices": [
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            428,
+            429,
+            430,
+            431,
+            432,
+            433,
+            434,
+            435,
+            436,
+            437,
+            438,
+            439,
+            440,
+            441,
+            442,
+            443,
+            444,
+            445
+          ],
+          "start_seconds": 886.681,
+          "end_seconds": 956.881
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "ca084efe67b05cea4aa280fd39cb2cd838e046b77f85480ace765eb13156a889",
+      "transcript_captured_at": "2026-12-23T22:03:15.551760Z",
+      "summary_generated_at": "2026-12-23T22:08:54.118705Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is commentary that summarizes or quotes unnamed or externally attributed reporting; the source material alone does not verify those reports.",
+        "Some captions contain omissions, profanity placeholders, repetitions, and unclear wording.",
+        "Several claims are presented as speculation or interpretation by Kulinski rather than established findings.",
+        "The transcript provides no underlying documents, transaction records, legal rulings, or responses from the people and institutions discussed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "U68dg4Yb7dY",
+      "title": "BREAKING: Trump’s Veins COLLAPSE From ‘IV Cardiac Medication’?? | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=U68dg4Yb7dY",
+      "published_at": "2026-12-23T20:00:07.000000Z",
+      "summary": "The creator frames the episode as a critical commentary on President Trump, previewing discussions of alleged land acquisition near the White House, unfavorable polling, tensions with JD Vance, Nick Fuentes’s rally, China and Cuba, Netanyahu, and a botched cosmetic procedure (segments 6-74). In the supplied material, the episode focuses mainly on Trump’s social-media posts, an allegedly AI-generated image involving the White House ballroom, and speculation about his cognitive and physical health (segments 217-327, 335-491). The creator argues that Trump may have believed or knowingly promoted a fake image and interprets his public behavior as evidence of cognitive decline, while also repeating unverified claims about dementia, cardiac disease, medications, medical procedures, and possible impeachment consequences (segments 266-327, 338-391, 476-530). A quoted physical therapist offers theories about bruising, damaged veins, and IV cardiac medications, but the transcript provides no medical records or independent confirmation. The source is partisan commentary, contains inflammatory language, and ends before the other advertised subjects are developed.",
+      "topics": [
+        "Trump social-media posts",
+        "AI-generated imagery",
+        "Health speculation",
+        "Political commentary",
+        "Impeachment predictions"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump posted or reposted an allegedly AI-generated image depicting a Corinthian column associated with the White House ballroom.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            219,
+            224,
+            225,
+            226,
+            227,
+            228,
+            246,
+            247,
+            249,
+            250,
+            277,
+            278,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ]
+        },
+        {
+          "claim": "Trump has dementia, cognitive decline, congestive heart failure, or other serious health conditions inferred from public appearances and reported absences.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            307,
+            308,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            338,
+            339,
+            359,
+            360,
+            361,
+            362,
+            369,
+            370
+          ]
+        },
+        {
+          "claim": "Trump is receiving IV cardiac medications that are damaging veins in his hands and may be undergoing a related medical procedure.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            389,
+            390,
+            391,
+            446,
+            450,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            461,
+            462,
+            463,
+            464,
+            465,
+            476,
+            477,
+            478,
+            479
+          ]
+        },
+        {
+          "claim": "Trump’s statements about Iran, military operations, gas prices, and the Strait of Hormuz accurately describe current conditions.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            165,
+            166
+          ]
+        },
+        {
+          "claim": "Trump’s conduct could lead Senate Republicans to convict him in an impeachment proceeding.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            320,
+            321,
+            322,
+            323,
+            324,
+            325,
+            326,
+            327,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator previews numerous political and cultural topics, but the supplied transcript develops mainly Trump-related commentary.",
+          "evidence_segment_indices": [
+            6,
+            18,
+            28,
+            38,
+            46,
+            50,
+            51,
+            58,
+            107,
+            108
+          ],
+          "start_seconds": 13.1,
+          "end_seconds": 238.352
+        },
+        {
+          "point": "The creator argues that Trump promoted an obviously fake or AI-generated image and questions whether he recognized it as false.",
+          "evidence_segment_indices": [
+            219,
+            224,
+            225,
+            228,
+            249,
+            250,
+            266,
+            267,
+            268,
+            269,
+            277,
+            278
+          ],
+          "start_seconds": 458.535,
+          "end_seconds": 587.537
+        },
+        {
+          "point": "A quoted physical therapist speculates that hand bruising and vein damage could reflect IV cardiac medications, while the creator links this to broader health theories.",
+          "evidence_segment_indices": [
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            406,
+            407,
+            409,
+            410,
+            446,
+            450,
+            451,
+            452,
+            453,
+            454
+          ],
+          "start_seconds": 801.959,
+          "end_seconds": 920.021
+        },
+        {
+          "point": "The transcript presents health and political conclusions as speculation or commentary, without supplying medical records or corroborating sources.",
+          "evidence_segment_indices": [
+            411,
+            412,
+            413,
+            434,
+            435,
+            476,
+            477,
+            478,
+            493,
+            494,
+            495,
+            496
+          ],
+          "start_seconds": 835.039,
+          "end_seconds": 988.942
+        },
+        {
+          "point": "The supplied material ends with a call to like and subscribe rather than covering all topics announced at the opening.",
+          "evidence_segment_indices": [
+            531,
+            532,
+            533,
+            534,
+            535,
+            536
+          ],
+          "start_seconds": 1055.722,
+          "end_seconds": 1067.302
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "300f6c5a5143c47f56d2390fe39f47541138c00ebf2b8930469298459f1bd2fe",
+      "transcript_captured_at": "2026-12-23T22:03:09.758576Z",
+      "summary_generated_at": "2026-12-23T22:08:30.247811Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is caption-derived and includes omissions, profanity placeholders, overlaps, and apparent transcription errors.",
+        "Medical and political claims are presented by the creator or a quoted commentator, not independently verified in the source.",
+        "The supplied segments cover only part of the announced episode topics, so the overview cannot assess whether later sections address them.",
+        "Some quoted statements and speaker transitions are ambiguous because the transcript does not consistently identify speakers.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4542,672 +5261,6 @@
         "Several captions are incomplete, overlapping, mistranscribed, or contain redactions.",
         "Claims attributed to Channel 12, Haaretz, the Guardian, Drop Site, Al Jazeera, and U.S. intelligence are not independently verified here.",
         "The source provides limited context for dates, methodologies, and the exact status of the alleged investigations and ceasefire figures.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "q1CPqHPm9ho",
-      "title": "Melania PANICS As Dark Epstein Past HAUNTS HER!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=q1CPqHPm9ho",
-      "published_at": "2026-12-21T23:40:38.000000Z",
-      "summary": "The creator argues that a congressional override of the alleged Epstein Transparency Act veto intensified political pressure on Donald Trump and prompted public criticism involving Melania Trump. The episode centers on claims by Thomas Massie and Ro Khanna that unreleased Epstein-related material could contain embarrassing information about Melania, while Melania denies the accusations and demands specific evidence. The creator discusses a purported 2002 email exchange involving Melania and Ghislaine Maxwell, photographs said to show them together, and allegations about Melania’s relationships, immigration history, and associates. It also presents Amanda Ungaro’s reported accusations and Massie’s more qualified suggestion that the files might contain an undisclosed relationship or interaction. The creator ultimately rejects the idea that Trump’s principal motive is protecting Melania, asserting instead that he is protecting himself, while making additional allegations about Trump’s conduct and connections. Much of the episode relies on commentary, reported claims, and interpretation rather than independently established evidence.",
-      "topics": [
-        "Epstein files",
-        "Trump and Melania",
-        "Congressional oversight",
-        "Political allegations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Congress and the Senate overrode Trump’s veto of the Epstein Transparency Act 2.0.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4
-          ]
-        },
-        {
-          "claim": "Massie and Khanna said unreleased Epstein files may contain compromising information about Melania Trump.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            50
-          ]
-        },
-        {
-          "claim": "A 2002 email exchange between Melania Trump and Ghislaine Maxwell exists as described.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118
-          ]
-        },
-        {
-          "claim": "Amanda Ungaro said she witnessed highly compromising interactions and would testify before the House Oversight Committee.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            317,
-            318,
-            319,
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            331
-          ]
-        },
-        {
-          "claim": "The remaining Epstein files contain evidence implicating Trump in criminal conduct or Epstein’s death.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the veto override as a major political setback for Trump.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17
-          ],
-          "start_seconds": 0.18,
-          "end_seconds": 45.7
-        },
-        {
-          "point": "Melania denies Massie’s accusations and asks him to identify evidence supporting them.",
-          "evidence_segment_indices": [
-            51,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62
-          ],
-          "start_seconds": 107.839,
-          "end_seconds": 129.812
-        },
-        {
-          "point": "The episode reviews alleged emails, photographs, and associations involving Melania, Maxwell, and Epstein.",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138
-          ],
-          "start_seconds": 183.892,
-          "end_seconds": 262.814
-        },
-        {
-          "point": "Massie’s comments are presented as tentative, while the creator makes stronger interpretations about the files’ significance.",
-          "evidence_segment_indices": [
-            417,
-            418,
-            419,
-            420,
-            425,
-            426,
-            427,
-            428,
-            429,
-            430,
-            431,
-            432,
-            433,
-            434,
-            435,
-            436,
-            437,
-            444,
-            445,
-            446
-          ],
-          "start_seconds": 802.219,
-          "end_seconds": 847.319
-        },
-        {
-          "point": "The creator concludes that Trump is chiefly motivated by fear of damaging information about himself, not Melania.",
-          "evidence_segment_indices": [
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467,
-            468,
-            473,
-            474,
-            475,
-            476,
-            477,
-            478,
-            479,
-            480
-          ],
-          "start_seconds": 863.661,
-          "end_seconds": 914.601
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b34bf0e5e85fd682a8cf3bd8b5c94dc3c3fb2ef39d9d630321b6a75f8a57074a",
-      "transcript_captured_at": "2026-12-22T00:03:26.414670Z",
-      "summary_generated_at": "2026-12-22T00:09:38.121249Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a commentary episode and does not independently establish the allegations it discusses.",
-        "Several statements are attributed to unnamed reporting, edited clips, or third parties whose underlying materials are not provided.",
-        "The transcript contains profanity redactions, overlapping segments, and occasional unclear wording.",
-        "Coverage ends mid-discussion, so the source may not include the episode’s conclusion.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "fUBrJrKm9oU",
-      "title": "‘F*CK YOU!’: MAGA Hack CRASHES OUT As Adam Mockler FILETS HIM!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=fUBrJrKm9oU",
-      "published_at": "2026-12-21T23:15:22.000000Z",
-      "summary": "The creator presents Adam Mockler’s debate with Andrew Wilson at a Turning Point USA event as a forceful clash over voting rights, offensive rhetoric, healthcare, taxation, and immigration. The creator argues that Wilson’s positions reveal opposition to universal suffrage and inadequate condemnation of alleged slurs by Myron Gaines, while emphasizing that anger does not establish correctness. On healthcare, Mockler proposes funding expanded coverage through closing tax loopholes and broadening public insurance participation; Wilson challenges the specificity and feasibility of those proposals. The discussion then turns to progressive taxation, where Mockler and the creator argue that wealthy people can reduce tax exposure through legal structures and borrowing. On immigration, Wilson favors selection criteria including education, English proficiency, and Western alignment, while Mockler supports a secure border without singling out groups and the creator advocates a stronger defense of immigrants. The episode is an editorial reaction built around selected debate excerpts, not an independent examination of the participants’ claims.",
-      "topics": [
-        "Adam Mockler and Andrew Wilson debate",
-        "Voting rights and political rhetoric",
-        "Universal healthcare and taxation",
-        "Immigration policy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The creator says universal health coverage could save $1 trillion and 114,000 lives annually, attributing the figures to Yale School of Public Health.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            353,
-            354,
-            355,
-            356
-          ]
-        },
-        {
-          "claim": "The creator repeats claims that the bottom 80% of Americans hold 7% of wealth and that the top 1% gained $80 trillion from the bottom 90% since the 1970s.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            381,
-            384,
-            388,
-            389,
-            390
-          ]
-        },
-        {
-          "claim": "The discussion includes claims that immigrants are less likely to commit crimes than U.S.-born people and that immigration has broad economic benefits.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            701,
-            702,
-            703,
-            717,
-            718,
-            719,
-            720,
-            721,
-            722,
-            723,
-            724
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the debate as a decisive confrontation and criticizes Wilson’s positions on voting and rhetoric.",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            34,
-            39,
-            40,
-            41,
-            42,
-            43,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            114,
-            115,
-            116,
-            117,
-            121,
-            122
-          ],
-          "start_seconds": 71.68,
-          "end_seconds": 244.16
-        },
-        {
-          "point": "Mockler proposes tax-loophole reforms and public insurance expansion; Wilson challenges the plan’s specificity and cost.",
-          "evidence_segment_indices": [
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            279,
-            280
-          ],
-          "start_seconds": 424.075,
-          "end_seconds": 494.677
-        },
-        {
-          "point": "The taxation exchange contrasts progressive taxation with claims about wealth, legal loopholes, and borrowing against assets.",
-          "evidence_segment_indices": [
-            399,
-            400,
-            401,
-            402,
-            403,
-            404,
-            405,
-            406,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412,
-            413,
-            414,
-            415,
-            416,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426
-          ],
-          "start_seconds": 732.919,
-          "end_seconds": 783.779
-        },
-        {
-          "point": "The immigration segment contrasts Wilson’s selection-based approach with Mockler’s opposition to race-based limits and the creator’s broader defense of immigrants.",
-          "evidence_segment_indices": [
-            608,
-            609,
-            610,
-            611,
-            612,
-            613,
-            614,
-            615,
-            629,
-            630,
-            631,
-            632,
-            636,
-            637,
-            643,
-            644,
-            645,
-            646,
-            647,
-            648,
-            649,
-            650,
-            653,
-            654
-          ],
-          "start_seconds": 1141.663,
-          "end_seconds": 1221.603
-        },
-        {
-          "point": "The episode consists of commentary and selected excerpts, with the creator explicitly criticizing Mockler’s framing in part of the immigration discussion.",
-          "evidence_segment_indices": [
-            560,
-            561,
-            562,
-            563,
-            564,
-            565,
-            566,
-            567,
-            568,
-            569,
-            570,
-            571,
-            572,
-            573,
-            574,
-            575,
-            576,
-            577,
-            578,
-            579,
-            580
-          ],
-          "start_seconds": 1044.722,
-          "end_seconds": 1089.822
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "dec0534a0de9518995c989e547d5943385033f7161bb270bebc50f359ce7bd46",
-      "transcript_captured_at": "2026-12-22T00:03:21.018656Z",
-      "summary_generated_at": "2026-12-22T00:09:14.884409Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption defects, profanity redactions, overlapping segments, and occasional unclear wording.",
-        "The source provides the creator’s framing and selected debate excerpts, not the complete event or independent corroboration.",
-        "Several numerical, historical, and policy claims are presented by speakers without supporting documentation in the transcript.",
-        "Some speaker attribution is difficult to determine in short, overlapping caption segments.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "_OAdJwpwv3w",
-      "title": "🚨‘SHOCK RESIGNATION’ — Trump TURNS on Vance as China THREATENS America Over Impending INVASION!!",
-      "url": "https://www.youtube.com/watch?v=_OAdJwpwv3w",
-      "published_at": "2026-12-21T22:10:35.000000Z",
-      "summary": "Aaron Parnas presents a commentary-driven overview claiming that tensions between Donald Trump and JD Vance have become public, citing Trump’s amplification of Mark Levin’s criticism and his reported praise for Johnny McEntee after a Turning Point USA event. Parnas also reports Lauren Boebert’s immediate resignation from Congress and frames it as part of broader political turmoil. The episode then alleges escalating international tensions, including U.S. military activity involving Iraq, possible Pentagon planning related to Cuba, and China’s warning against threats to Cuba. In an interview, New Mexico governor-elect Deb Haaland discusses her transition, priorities for the legislative session, healthcare access, childcare, immigration enforcement, and proposed guardrails for data centers. She emphasizes state support for Medicaid coverage, childcare infrastructure, warrant requirements for immigration arrests, water protection, transparency, and clean-energy goals. The transcript records the creator’s presentation and interview excerpts but does not independently establish the reported political, military, or policy claims.",
-      "topics": [
-        "Trump–Vance tensions",
-        "Congressional resignation",
-        "Cuba and China tensions",
-        "New Mexico transition policy",
-        "Healthcare and childcare"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump amplified a video criticizing JD Vance and reportedly called Johnny McEntee to praise his speech.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            36,
-            39,
-            50,
-            56,
-            64,
-            76,
-            81,
-            84
-          ]
-        },
-        {
-          "claim": "Lauren Boebert resigned immediately from the United States Congress.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            110,
-            112,
-            125,
-            127,
-            128,
-            134
-          ]
-        },
-        {
-          "claim": "The Pentagon was discussing possible military plans involving Cuba, while China warned the United States against threatening Cuba with force.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            142,
-            145,
-            149,
-            150,
-            151,
-            152
-          ]
-        },
-        {
-          "claim": "The United States carried out a strike in Iraq against an Iranian-backed militia, with differing reported death counts.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            155,
-            156,
-            157,
-            160,
-            161,
-            164,
-            165
-          ]
-        },
-        {
-          "claim": "The Trump administration was cutting nearly 90,000 people from New Mexico Medicaid rolls.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            226,
-            228,
-            229,
-            230
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator interprets Trump’s media activity and McEntee’s reception at a political event as evidence of possible strain with Vance.",
-          "evidence_segment_indices": [
-            52,
-            55,
-            56,
-            60,
-            61,
-            64,
-            76,
-            80,
-            86
-          ],
-          "start_seconds": 111.5,
-          "end_seconds": 184.072
-        },
-        {
-          "point": "Boebert’s resignation is presented through excerpts from her floor speech and the creator’s commentary.",
-          "evidence_segment_indices": [
-            110,
-            115,
-            125,
-            127,
-            128,
-            134,
-            135
-          ],
-          "start_seconds": 228.852,
-          "end_seconds": 287.174
-        },
-        {
-          "point": "Haaland describes a transition team and priorities including early education, childcare, healthcare, and a state response to potential Medicaid losses.",
-          "evidence_segment_indices": [
-            181,
-            193,
-            197,
-            209,
-            216,
-            226,
-            230,
-            239,
-            244,
-            249
-          ],
-          "start_seconds": 374.595,
-          "end_seconds": 549.437
-        },
-        {
-          "point": "Haaland says she wants immigration arrests in New Mexico supported by warrants and favors guardrails for data centers to protect water and clean-energy goals.",
-          "evidence_segment_indices": [
-            343,
-            347,
-            356,
-            367,
-            370,
-            372,
-            374,
-            377,
-            381,
-            388
-          ],
-          "start_seconds": 762.419,
-          "end_seconds": 879.281
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a1f21bf9413d4a47df1d443862a65ba86aa9505106f701281a8c5e0232433cb8",
-      "transcript_captured_at": "2026-12-22T00:03:09.891319Z",
-      "summary_generated_at": "2026-12-22T00:08:26.171016Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify its political, military, election, or policy assertions.",
-        "Some captions contain apparent speaker-label or transcription defects, including a closing reference to Governor Lujan Grisham after an interview identified as Deb Haaland.",
-        "The transcript includes commentary, quoted clips, interview responses, and promotional material, so attribution is not always explicit in every segment.",
-        "Several claims are reported secondhand or with differing casualty figures, limiting certainty from the source alone.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
