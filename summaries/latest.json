@@ -1,11 +1,192 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:12:01.185243Z",
+  "generated_at": "2026-12-24T19:12:01.131883Z",
   "reporting_window": {
-    "start": "2026-12-17T17:12:01.185243Z",
-    "end": "2026-12-24T17:12:01.185243Z"
+    "start": "2026-12-17T19:12:01.131883Z",
+    "end": "2026-12-24T19:12:01.131883Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "F28DTJ7R3G4",
+      "title": "‘WHAT IS THAT’ — Trump Health Concerns ESCALATE as Washington CONSUMES White House",
+      "url": "https://www.youtube.com/watch?v=F28DTJ7R3G4",
+      "published_at": "2026-12-24T17:30:30.000000Z",
+      "summary": "Aaron Parnas presents his interpretation that Donald Trump’s visible hand bandages and bruising are prompting health questions, while emphasizing that the episode provides no medical confirmation. He connects that speculation to succession discussions, saying some Republicans may favor John McEntee over JD Vance or Marco Rubio, although the cited interview shows McEntee welcoming broad support and declining to disavow controversial figures. Parnas also describes a reported effort by former Justice Department officials to investigate alleged public corruption outside the administration and coordinate findings with state attorneys general. A commentator in the excerpt predicts that congressional oversight could be delayed by executive-privilege arguments and says courts have lost confidence in the Justice Department, but these are presented as source opinions rather than established facts. The episode’s framing is strongly adversarial toward Trump and his administration. It combines visual interpretation, political commentary, interview excerpts, and attributed reporting, but does not independently substantiate the health concerns, succession prospects, or alleged shadow-DOJ activities.",
+      "topics": [
+        "Trump health speculation",
+        "Republican succession debate",
+        "John McEntee interview",
+        "Justice Department oversight",
+        "Alleged shadow DOJ"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump’s hand bruising and bandages indicate a potentially serious health issue.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            2,
+            3,
+            25,
+            33,
+            35,
+            42,
+            45
+          ]
+        },
+        {
+          "claim": "Some Republicans may view John McEntee as a possible successor favored over JD Vance or Marco Rubio.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            6,
+            7,
+            8,
+            9,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            131,
+            132
+          ]
+        },
+        {
+          "claim": "Former Justice Department officials are creating a shadow department to investigate public corruption and work with state attorneys general.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            142,
+            143,
+            144,
+            148,
+            149,
+            150,
+            152,
+            153,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194
+          ]
+        },
+        {
+          "claim": "Washington judges have lost faith and trust in the Justice Department because of politicized cases.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            202,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            215,
+            216
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas interprets new hand bandages and bruising as raising questions about Trump’s health, without medical confirmation.",
+          "evidence_segment_indices": [
+            25,
+            33,
+            35,
+            40,
+            42,
+            45,
+            46
+          ],
+          "start_seconds": 57.7,
+          "end_seconds": 107.099
+        },
+        {
+          "point": "The episode discusses uncertainty over Trump’s eventual Republican successor and highlights John McEntee.",
+          "evidence_segment_indices": [
+            48,
+            49,
+            50,
+            53,
+            54,
+            131,
+            132
+          ],
+          "start_seconds": 107.099,
+          "end_seconds": 276.054
+        },
+        {
+          "point": "McEntee is shown saying his movement welcomes supporters and will not issue disavowals, including over controversial rhetoric.",
+          "evidence_segment_indices": [
+            63,
+            65,
+            66,
+            67,
+            74,
+            80,
+            83,
+            87
+          ],
+          "start_seconds": 143.072,
+          "end_seconds": 190.732
+        },
+        {
+          "point": "Former DOJ officials and state attorneys general are portrayed as potential channels for investigations outside federal oversight.",
+          "evidence_segment_indices": [
+            176,
+            177,
+            182,
+            183,
+            185,
+            186,
+            189,
+            193,
+            194
+          ],
+          "start_seconds": 367.535,
+          "end_seconds": 403.015
+        },
+        {
+          "point": "The episode argues that dismissed officials and congressional Democrats are preparing resistance to the administration.",
+          "evidence_segment_indices": [
+            16,
+            17,
+            18,
+            148,
+            149,
+            212,
+            213,
+            225,
+            228,
+            230,
+            233
+          ],
+          "start_seconds": 39.0,
+          "end_seconds": 474.695
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "78a851b69da368d451af049f5aceff5c8c1a0197a81e1bbf4153cab168daf38c",
+      "transcript_captured_at": "2026-12-24T19:03:11.853004Z",
+      "summary_generated_at": "2026-12-24T19:08:24.420316Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is caption-derived, with overlapping segments, verbal fillers, and several grammatical defects.",
+        "The health discussion relies on visual interpretation and attributed online commentary; no diagnosis or medical record is provided.",
+        "Succession claims are framed as speculation and do not establish Republican consensus or Trump’s endorsement.",
+        "The alleged shadow-DOJ effort and judicial distrust are described through commentary and excerpts, without underlying documents or independent corroboration.",
+        "Coverage is limited to the episode transcript and does not establish the broader context of the cited events.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4901,180 +5082,6 @@
         "The overview relies only on the supplied transcript and does not independently verify the speakers’ identities, quotations, dates, or factual assertions.",
         "Captions contain omissions, profanity placeholders, repetition, and occasional awkward phrasing, which may obscure exact wording.",
         "The transcript provides commentary and a quoted clip but limited context about the original broadcast or the claims being discussed.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "DzYcvlWc8Ok",
-      "title": "‘F*GGOT!’: Psycho Republican Makes Tim Miller Regret His Life Choices | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=DzYcvlWc8Ok",
-      "published_at": "2026-12-22T19:30:13.000000Z",
-      "summary": "Kyle Kulinski argues that Tim Miller’s debate-style appearance with a conservative participant descended into repeated profanity, disputed claims about January 6, and an apparent inability to sustain a conventional political discussion. Kulinski describes the participant as a convicted January 6 insurrectionist and Virginia Proud Boys president, while the excerpt shows the participant defending police actions, describing entering the Capitol area, and saying he climbed the inaugural stage. Kulinski interprets the exchange as evidence that Miller’s attempt at dialogue failed and broadens the criticism into a condemnation of the contemporary Republican Party. He invokes remarks attributed to Noam Chomsky and Bill Maher to portray Republicans as unusually dangerous, radical, or detached from mainstream politics, then questions how such a movement could attract independents, younger voters, Hispanics, or moderate Democrats. The source is a partisan commentary segment built around selected dialogue and contains profanity, overlapping captions, and several claims that are presented without independent corroboration.",
-      "topics": [
-        "Tim Miller debate segment",
-        "January 6 discussion",
-        "Political rhetoric and polarization",
-        "Republican Party criticism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The participant is a convicted January 6 insurrectionist and president of the Virginia Proud Boys.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14
-          ]
-        },
-        {
-          "claim": "The participant entered the Capitol grounds, climbed the inaugural stage, and served 51 months.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            57,
-            58,
-            59,
-            94,
-            95,
-            97,
-            98,
-            100
-          ]
-        },
-        {
-          "claim": "The excerpt accurately represents Noam Chomsky's cited statements about the Republican Party and ISIS or Al-Qaeda.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            162,
-            163,
-            164,
-            165,
-            166,
-            171,
-            177,
-            186,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski presents the event as a failed attempt at reasoned debate.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            16,
-            17
-          ],
-          "start_seconds": 0.219,
-          "end_seconds": 43.459
-        },
-        {
-          "point": "The exchange includes accusations involving slurs and disagreement over January 6 police conduct.",
-          "evidence_segment_indices": [
-            19,
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            65,
-            66,
-            67,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79
-          ],
-          "start_seconds": 43.459,
-          "end_seconds": 153.732
-        },
-        {
-          "point": "The participant describes climbing the inaugural stage and wanting to smoke marijuana there.",
-          "evidence_segment_indices": [
-            94,
-            95,
-            97,
-            98,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107
-          ],
-          "start_seconds": 171.072,
-          "end_seconds": 194.992
-        },
-        {
-          "point": "Kulinski expands the segment into a broader argument that Republicans have become radical and electorally unappealing.",
-          "evidence_segment_indices": [
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            216,
-            217,
-            218,
-            219,
-            220,
-            237,
-            238,
-            239,
-            240,
-            242,
-            243,
-            244,
-            245
-          ],
-          "start_seconds": 363.374,
-          "end_seconds": 473.795
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d2d8840c8d3c5e16efa6a740bb77fdf61c134c82307eea8b3266ee679aa11391",
-      "transcript_captured_at": "2026-12-22T20:03:26.597166Z",
-      "summary_generated_at": "2026-12-22T20:09:05.849864Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "Captions contain redactions, overlap, interruptions, and incomplete phrases, especially around profanity and slurs.",
-        "The source is Kulinski's commentary and selected dialogue, not a complete independently verified record of the event.",
-        "Several descriptions and quotations are attributed within the segment but are not corroborated by the supplied evidence.",
-        "The excerpt does not establish the broader electoral or organizational claims made in the commentary.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
