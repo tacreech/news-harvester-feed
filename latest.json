@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:00:38.382733Z",
+  "generated_at": "2026-12-24T21:30:38.321105Z",
   "reporting_window": {
-    "start": "2026-12-17T21:00:38.382733Z",
-    "end": "2026-12-24T21:00:38.382733Z",
+    "start": "2026-12-17T21:30:38.321105Z",
+    "end": "2026-12-24T21:30:38.321105Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-24T21:00:33.391646Z",
+      "last_successful_poll": "2026-12-24T21:30:33.258938Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-24T21:00:34.537403Z",
+      "last_successful_poll": "2026-12-24T21:30:34.388464Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-24T21:00:35.635201Z",
+      "last_successful_poll": "2026-12-24T21:30:35.563637Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-24T21:00:36.729925Z",
+      "last_successful_poll": "2026-12-24T21:30:36.721768Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-24T21:00:37.956949Z",
+      "last_successful_poll": "2026-12-24T21:30:37.938577Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "F5oJDE0rOtY",
+      "title": "SHUT THE F*CK UP | The Kyle Kulinski Show",
+      "published_at": "2026-12-24T21:00:45.000000Z",
+      "url": "https://www.youtube.com/watch?v=F5oJDE0rOtY",
+      "first_seen": "2026-12-24T21:30:33.258938Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -67,9 +89,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -89,9 +111,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -111,9 +133,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -2267,9 +2289,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
