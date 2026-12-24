@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:32:37.867915Z",
+  "generated_at": "2026-12-24T03:01:40.654856Z",
   "reporting_window": {
-    "start": "2026-12-17T02:32:37.867915Z",
-    "end": "2026-12-24T02:32:37.867915Z",
+    "start": "2026-12-17T03:01:40.654856Z",
+    "end": "2026-12-24T03:01:40.654856Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,25 +14,25 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-24T02:30:32.617854Z",
+      "last_successful_poll": "2026-12-24T03:00:33.396303Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-24T02:00:34.548092Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-24T03:00:34.573006Z",
       "warnings": []
     },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "identity_status": "verified",
-      "health": "feed_unavailable",
-      "discovery_status": "feed_unavailable",
-      "last_successful_poll": "2026-12-24T02:00:35.674076Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-24T03:00:35.697381Z",
       "warnings": []
     },
     {
@@ -67,9 +67,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -81,22 +81,22 @@
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
       "video_id": "z-bhyI9gPu8",
-      "title": "Another Internet Archive Got Taken Down...",
+      "title": "They Shut Down Vimm's Lair...",
       "published_at": "2026-12-24T01:21:06.000000Z",
       "url": "https://www.youtube.com/watch?v=z-bhyI9gPu8",
       "first_seen": "2026-12-24T02:00:35.674076Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -976,7 +976,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
