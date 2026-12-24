@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:30:34.891907Z",
+  "generated_at": "2026-12-24T00:00:34.510670Z",
   "reporting_window": {
-    "start": "2026-12-16T23:30:34.891907Z",
-    "end": "2026-12-23T23:30:34.891907Z",
+    "start": "2026-12-17T00:00:34.510670Z",
+    "end": "2026-12-24T00:00:34.510670Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-23T23:30:32.575732Z",
+      "last_successful_poll": "2026-12-24T00:00:32.585291Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T23:30:33.027220Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-24T00:00:32.847684Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T23:30:33.526439Z",
+      "last_successful_poll": "2026-12-24T00:00:33.010817Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T23:30:33.845490Z",
+      "last_successful_poll": "2026-12-24T00:00:33.566079Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-23T23:30:34.509787Z",
+      "last_successful_poll": "2026-12-24T00:00:34.148094Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "wFcj4FUDRG4",
+      "title": "'WAR CRIMINAL' - Musk ADMITS to Helping Russia as Democrats Launch MAJOR Investigations, this is BIG",
+      "published_at": "2026-12-23T23:30:25.000000Z",
+      "url": "https://www.youtube.com/watch?v=wFcj4FUDRG4",
+      "first_seen": "2026-12-24T00:00:32.847684Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "FkxR3rGt3XU",
+      "title": "Netanyahu COUP PLOT BACKFIRES; He DEMANDS IRAN ATTACK!! | The Kyle Kulinski Show",
+      "published_at": "2026-12-23T23:30:12.000000Z",
+      "url": "https://www.youtube.com/watch?v=FkxR3rGt3XU",
+      "first_seen": "2026-12-24T00:00:32.585291Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -87,16 +131,16 @@
       "first_seen": "2026-12-23T23:00:32.893587Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -153,16 +197,16 @@
       "first_seen": "2026-12-23T22:30:32.472170Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -197,16 +241,16 @@
       "first_seen": "2026-12-23T22:00:32.444873Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
         "video_format": "long_form",
         "format_evidence": "youtube_listing",
         "eligibility": "eligible",
-        "summary_status": "not_queued",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -1108,7 +1152,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -1152,7 +1196,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -1174,7 +1218,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
@@ -2223,9 +2267,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -2311,9 +2355,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
