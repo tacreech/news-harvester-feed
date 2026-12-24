@@ -1,11 +1,163 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:42:01.177959Z",
+  "generated_at": "2026-12-24T03:12:01.166863Z",
   "reporting_window": {
-    "start": "2026-12-17T02:42:01.177959Z",
-    "end": "2026-12-24T02:42:01.177959Z"
+    "start": "2026-12-17T03:12:01.166863Z",
+    "end": "2026-12-24T03:12:01.166863Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "8LCvW2XoBZM",
+      "title": "HE’S INSANE’ - Trump Administration THREATENS NATO Ally as Chaos ERUPTS in White House",
+      "url": "https://www.youtube.com/watch?v=8LCvW2XoBZM",
+      "published_at": "2026-12-24T01:30:15.000000Z",
+      "summary": "Aaron Parnas presents an episode arguing that the Trump administration is generating controversy through pressure on Belgium, a proposed Red Cross headquarters transaction, cryptocurrency-related financial ties, foreign-policy disputes, and proposed restrictions on chip sales to China. Parnas describes Ambassador Bill White’s social-media remarks as threatening Belgium over defense commitments and military purchases. In discussion with Jessica Tarlov, the hosts debate whether a reported $25 million deal involving the Red Cross building could face legal challenges, while emphasizing that ownership and statutory questions remain unresolved. They also discuss reports alleging substantial cryptocurrency payments connected to Trump and his sons, considering possible congressional investigations and legal exposure. The conversation turns to Iran, Cuba, Israel, Venezuela, and China, with the speakers offering predictions about military action, sanctions, trade consequences, and future accountability. Much of the episode consists of commentary, speculation, and political interpretation rather than independently established findings.",
+      "topics": [
+        "Belgium and NATO",
+        "Red Cross building dispute",
+        "Cryptocurrency and accountability",
+        "Iran, Cuba, and China policy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The U.S. ambassador to Belgium threatened Belgium over defense commitments, readiness standards, and military purchases.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            1,
+            8,
+            11,
+            26,
+            30,
+            47,
+            54,
+            60,
+            67,
+            71,
+            73
+          ]
+        },
+        {
+          "claim": "A Trump-linked foundation reportedly agreed to a $25 million Red Cross headquarters deal despite a stated $111 million valuation, with legal challenges anticipated.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            97,
+            98,
+            100,
+            101,
+            105,
+            110,
+            112,
+            118,
+            124,
+            140,
+            142,
+            148
+          ]
+        },
+        {
+          "claim": "A ProPublica investigation reportedly traced $366 million in cryptocurrency payouts to Trump and his sons, including money from investors seeking favorable treatment.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            313,
+            314,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321
+          ]
+        },
+        {
+          "claim": "American-made chips were reportedly found in Iranian drones, while proposed restrictions on chip sales to China could trigger significant economic consequences.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            808,
+            809
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The opening segment frames the Belgium controversy as part of a broader pattern of threats toward U.S. allies.",
+          "evidence_segment_indices": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 20.0
+        },
+        {
+          "point": "The hosts distinguish allegations of unethical conduct from conduct that could be proven criminally, and they discuss possible investigations.",
+          "evidence_segment_indices": [
+            358,
+            363,
+            384,
+            444,
+            449,
+            452
+          ],
+          "start_seconds": 760.459,
+          "end_seconds": 948.921
+        },
+        {
+          "point": "Predictions about Cuba, Iran, congressional hearings, and accountability are presented as commentary rather than settled outcomes.",
+          "evidence_segment_indices": [
+            518,
+            539,
+            540,
+            628,
+            631,
+            700,
+            837,
+            937
+          ],
+          "start_seconds": 1083.262,
+          "end_seconds": 1914.192
+        },
+        {
+          "point": "The episode closes by returning to chip legislation and acknowledging that further review of the bill is needed.",
+          "evidence_segment_indices": [
+            968,
+            971,
+            980,
+            986,
+            990,
+            992
+          ],
+          "start_seconds": 1973.573,
+          "end_seconds": 2023.213
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3403917ce95476b2e31f52cc03c9bb397d739b73c5126a7b3ad0a545f6fad49d",
+      "transcript_captured_at": "2026-12-24T03:03:11.451849Z",
+      "summary_generated_at": "2026-12-24T03:08:24.236640Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping, fragmented, and occasionally defective captions, including unclear names and interrupted phrases.",
+        "Several legal, financial, military, and foreign-policy assertions are presented by the speakers or attributed to cited reports, but the source provides no underlying documents or corroboration.",
+        "The episode mixes reported developments with predictions, hypotheticals, opinions, satire, and sponsor material, limiting what can be treated as established fact.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4972,204 +5124,6 @@
         "Some captions contain profanity redactions, false starts, overlapping speech, and transcription errors.",
         "The transcript does not establish the date, outcome, or factual background of the described war and political events.",
         "The alleged AI manipulation of the video is asserted through commentary and a cited publication excerpt, without source files or independent verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "t5z7xFErpQs",
-      "title": "Marco Rubio PANICS Over 2028 & Reveals SHOCK TRUTH | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=t5z7xFErpQs",
-      "published_at": "2026-12-22T18:30:05.000000Z",
-      "summary": "Creator Kyle Kulinski argues that Republicans are approaching the 2028 presidential election from a position of unusual weakness. He highlights reported uncertainty around possible bids by Marco Rubio, J.D. Vance, and Ron DeSantis, while noting that Brian Kemp is considering a campaign and that other figures may enter the field. Kulinski interprets this hesitation as evidence that Republican leaders expect an anti-Republican backlash tied to Donald Trump and his administration. He predicts a bitter primary in which the eventual nominee could be especially combative, pro-war, and focused on scapegoating. He contrasts his forecast with 2008, when John McCain remained competitive despite George W. Bush’s unpopularity, and says the current situation appears closer to a conceded election. The episode presents these conclusions as commentary and prediction, relying on cited reports and Kulinski’s interpretation rather than independently established polling or broader evidence.",
-      "topics": [
-        "2028 Republican primary",
-        "Marco Rubio and J.D. Vance",
-        "Ron DeSantis and Brian Kemp",
-        "Trump’s political impact",
-        "Kulinski’s election forecast"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Newswire reportedly said Marco Rubio privately doubted that any Republican could win the 2028 presidential election.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            21,
-            22,
-            23,
-            24
-          ]
-        },
-        {
-          "claim": "The Floridian reportedly said Ron DeSantis would not run in 2028 and might consider 2032 or 2036 instead.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            49,
-            50,
-            51,
-            52,
-            53,
-            54
-          ]
-        },
-        {
-          "claim": "Brian Kemp has reportedly begun outreach to Republicans outside Georgia and is considering a 2028 presidential bid.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            66,
-            67,
-            68,
-            69,
-            70
-          ]
-        },
-        {
-          "claim": "Kulinski predicts that the Republican nominee will be the most extreme or objectionable candidate in the field.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200
-          ]
-        },
-        {
-          "claim": "Kulinski says Republicans control the House, Senate, and presidency after 2024 and forecasts an anti-Republican backlash.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            157,
-            158,
-            159,
-            160,
-            161
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski says Rubio and Vance are viewed as leading prospective Republican candidates but have expressed uncertainty about running.",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30
-          ],
-          "start_seconds": 29.78,
-          "end_seconds": 73.519
-        },
-        {
-          "point": "He adds DeSantis to the list of possible top-tier candidates reportedly wavering, while Kemp is presented as considering a bid.",
-          "evidence_segment_indices": [
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            66,
-            67,
-            68,
-            69,
-            70
-          ],
-          "start_seconds": 108.019,
-          "end_seconds": 160.372
-        },
-        {
-          "point": "The episode attributes Republican vulnerability primarily to Trump’s record and argues Democrats could benefit from backlash.",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160
-          ],
-          "start_seconds": 298.774,
-          "end_seconds": 343.994
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "aa018c12b7c3c035b0ce7997ac350b8ebc84bf62e463d16d673bb39ccd6b52a2",
-      "transcript_captured_at": "2026-12-22T20:03:11.908176Z",
-      "summary_generated_at": "2026-12-22T20:08:26.037284Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains frequent profanity redactions and some caption errors or unclear wording.",
-        "Reported statements are presented through the creator’s narration; the underlying reports are not independently available in the source material.",
-        "Predictions about the 2028 field, election outcome, and eventual nominee are opinion rather than established facts.",
-        "The source is a single commentary episode and does not provide complete polling, corroboration, or opposing perspectives.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
