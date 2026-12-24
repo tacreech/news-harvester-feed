@@ -1,11 +1,996 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:42:01.111257Z",
+  "generated_at": "2026-12-24T23:12:01.119097Z",
   "reporting_window": {
-    "start": "2026-12-17T21:42:01.111257Z",
-    "end": "2026-12-24T21:42:01.111257Z"
+    "start": "2026-12-17T23:12:01.119097Z",
+    "end": "2026-12-24T23:12:01.119097Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "HGDGQiD6M7I",
+      "title": "‘HE’LL K*LL YOU!!’: Dave Rubin Has Titty-Baby Crashout Over Zohran | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=HGDGQiD6M7I",
+      "published_at": "2026-12-24T22:30:12.000000Z",
+      "summary": "Kyle Kulinski argues that Dave Rubin’s warnings about Zohran Mamdani reflect political alarmism and a weakening position after earlier predictions about Iran allegedly proved wrong. Kulinski criticizes Rubin for presenting louder Arabic music and more halal food carts in New York as signs that Muslims are “emboldened,” then highlights Rubin’s prediction that New Yorkers—especially Jewish residents and landlords—should leave because pogroms and displacement would follow. Kulinski treats these warnings as unsupported and contrasts them with his account of Mamdani’s popularity and reported governing priorities, including crime reduction, rent freezes, childcare, subway maintenance, pothole repairs, and taxing wealthy residents. He also argues that Republican efforts to portray Mamdani as an extremist have backfired, suggesting that Trump’s interactions with him further normalized his image. Near the end, Kulinski alleges that Rubin boosts selected video view counts through paid advertising. The episode is a strongly partisan commentary segment; its claims about polling, crime, policy outcomes, political reactions, and advertising practices are presented without supporting documentation in the transcript.",
+      "topics": [
+        "Dave Rubin’s warnings about Mamdani",
+        "Zohran Mamdani’s popularity and policies",
+        "Political alarmism and partisan framing",
+        "Halal carts and cultural rhetoric",
+        "Alleged paid promotion of videos"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode states that Mamdani has a 69% approval rating in New York City.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            135,
+            136,
+            137,
+            190,
+            191
+          ]
+        },
+        {
+          "claim": "Kulinski says crime has fallen at a record pace and attributes several policy actions to Mamdani, including rent freezing, universal childcare, subway cleaning, and pothole repairs.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            191,
+            193,
+            194,
+            195,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217
+          ]
+        },
+        {
+          "claim": "Kulinski alleges that Rubin pays to have selected videos played as advertisements, increasing their view counts.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278
+          ]
+        },
+        {
+          "claim": "The episode says Trump’s interactions with Mamdani helped humanize him and included efforts affecting people in ICE custody.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            176,
+            177,
+            178,
+            185,
+            186,
+            187,
+            188,
+            189
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames Rubin’s commentary as increasingly alarmist and focused on Mamdani.",
+          "evidence_segment_indices": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            31,
+            32
+          ],
+          "start_seconds": 29.719,
+          "end_seconds": 72.319
+        },
+        {
+          "point": "Rubin’s quoted remarks interpret louder Arabic music and more halal carts as evidence of social danger; Kulinski mocks that interpretation.",
+          "evidence_segment_indices": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            53,
+            54,
+            55,
+            57,
+            58,
+            60,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "start_seconds": 79.599,
+          "end_seconds": 164.772
+        },
+        {
+          "point": "Rubin is quoted predicting pogroms, class warfare, and forced removals from apartments; Kulinski rejects those predictions.",
+          "evidence_segment_indices": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            109,
+            110,
+            111,
+            114,
+            115,
+            116,
+            117,
+            118
+          ],
+          "start_seconds": 183.192,
+          "end_seconds": 239.912
+        },
+        {
+          "point": "Kulinski argues that Republican attacks on Mamdani failed and that his popularity reflects perceived benefits to New Yorkers.",
+          "evidence_segment_indices": [
+            135,
+            136,
+            137,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            190,
+            191,
+            192
+          ],
+          "start_seconds": 276.094,
+          "end_seconds": 403.855
+        },
+        {
+          "point": "The segment closes by alleging that Rubin and similar outlets use artificial methods to improve apparent audience metrics.",
+          "evidence_segment_indices": [
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293
+          ],
+          "start_seconds": 583.097,
+          "end_seconds": 623.318
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "dec19693b0ec95b9bcc64210de12019efbc6ed3f5d16a200e02eb66174f4ed87",
+      "transcript_captured_at": "2026-12-24T23:03:39.427358Z",
+      "summary_generated_at": "2026-12-24T23:09:36.984110Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is a partisan host’s commentary interspersed with quoted clips, not an independently documented account.",
+        "Claims about polling, crime, policy results, political reactions, and advertising practices lack corroborating source material here.",
+        "Automatic captions contain profanity redactions, filler, and possible name-transcription ambiguity, including the repeated rendering of Mamdani’s first name as “Zoran.”",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "9mCBOo_R-yc",
+      "title": "RFK Wants You To Inject Bleach (He Literally Just Legalized It) | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=9mCBOo_R-yc",
+      "published_at": "2026-12-24T22:00:03.000000Z",
+      "summary": "Kyle Kulinski argues that an alleged FDA-approved cancer trial involving direct tumor injections of concentrated chlorine dioxide exposes what he sees as a dangerous collapse of scientific standards. He says the proposal came from independent inventor Shuai Wu, who lacks a medical degree, and links the trial’s approval to a letter Wu reportedly sent to RFK Jr. Kulinski contrasts skepticism toward pharmaceutical companies with acceptance of unsupported alternative treatments, arguing that this amounts to hostility toward modern medicine. He also criticizes RFK Jr. over reported statements and policies concerning bleach warnings, vaccines, measles, and public-health trust. A featured clip claims Wu previously sold the procedure in Germany and that one patient experienced severe pain while her cancer progressed. The episode further alleges cuts to cancer research alongside approval of the trial and connects falling measles protection to anti-vaccine messaging. The supplied transcript is an opinionated monologue containing profanity, satire, and embedded assertions; it does not independently establish the underlying medical, regulatory, or policy claims.",
+      "topics": [
+        "Cancer trial controversy",
+        "RFK Jr. and public health",
+        "Alternative medicine",
+        "Vaccination and measles",
+        "Science funding"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The FDA approved a clinical trial involving concentrated chlorine dioxide injections into tumors of about 100 cancer patients.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            86,
+            87,
+            90,
+            91,
+            92,
+            93,
+            94
+          ]
+        },
+        {
+          "claim": "Shuai Wu lacks a medical degree and previously charged patients in Germany for a chlorine dioxide procedure, with one reported severe adverse outcome.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            95,
+            96,
+            97,
+            98,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108
+          ]
+        },
+        {
+          "claim": "The trial followed a letter from Wu to RFK Jr., and bleach-related warnings were removed from the FDA website after RFK Jr.'s appointment.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            170,
+            171,
+            172,
+            173,
+            174,
+            177,
+            178,
+            179,
+            180
+          ]
+        },
+        {
+          "claim": "The United States lost measles-elimination status and RFK Jr. is leading an initiative to increase vaccination rates and public-health trust.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259
+          ]
+        },
+        {
+          "claim": "The administration canceled substantial cancer-research funding while permitting the alleged bleach-injection experiment.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski frames the alleged trial as evidence of inconsistent standards for evaluating medical claims.",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209
+          ],
+          "start_seconds": 64.239,
+          "end_seconds": 416.035
+        },
+        {
+          "point": "The featured clip presents the proposal, its reported origin, and an alleged prior patient experience.",
+          "evidence_segment_indices": [
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            111
+          ],
+          "start_seconds": 196.832,
+          "end_seconds": 237.252
+        },
+        {
+          "point": "The episode links alternative-health rhetoric to broader concerns about vaccination and public-health credibility.",
+          "evidence_segment_indices": [
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267
+          ],
+          "start_seconds": 330.634,
+          "end_seconds": 531.097
+        },
+        {
+          "point": "Kulinski distinguishes opposition to pharmaceutical profiteering from rejection of established medicines such as vaccines and antibiotics.",
+          "evidence_segment_indices": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218
+          ],
+          "start_seconds": 387.255,
+          "end_seconds": 436.755
+        },
+        {
+          "point": "The episode uses extensive ridicule and profanity, so its presentation is advocacy rather than a neutral account.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            14,
+            20,
+            21,
+            34,
+            35,
+            36,
+            37,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            81,
+            82,
+            83
+          ],
+          "start_seconds": 0.18,
+          "end_seconds": 195.672
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "8556e886eb0001db5a9a70f164715514e990dc6dd8759ed6695086bf9f31b43e",
+      "transcript_captured_at": "2026-12-24T23:03:31.087364Z",
+      "summary_generated_at": "2026-12-24T23:09:13.328937Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is a single creator's commentary plus an embedded clip, not independently corroborated reporting.",
+        "Several passages are sarcastic, hyperbolic, or comedic, making literal interpretation uncertain.",
+        "Caption redactions and fragmented wording obscure some statements.",
+        "The supplied material does not provide source documents, study identifiers, or corroborating evidence for the consequential allegations.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "mDbkQE_okvg",
+      "title": "AI Companies PANIC, Turn To ‘Witches & Psychics’ For Answers | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=mDbkQE_okvg",
+      "published_at": "2026-12-24T21:30:30.000000Z",
+      "summary": "Kyle Kulinski argues that Silicon Valley’s confidence in AI expertise deserves skepticism, comparing today’s technology leaders with Wall Street figures whose presumed competence preceded the financial crisis. He presents a Business Insider account describing anxious technology executives seeking guidance from witches, psychics, astrologers, religious figures, and even a horse, while noting that some elements are characterized as rumors or gossip. Kulinski treats this reported spiritual turn as evidence of irrationality among people shaping consequential technology. He also criticizes AI’s contrasting public narratives: promised medical and social benefits alongside warnings about job displacement, cyberattacks, oversight failures, and potentially dangerous behavior. The episode connects these concerns to wider anxieties about AI replacing workers and threatening human control, while mocking prominent technology figures’ transhumanist ideas and preparations for catastrophe. The source is primarily commentary and reported excerpts, so its allegations, numerical claims, and examples are not independently established here.",
+      "topics": [
+        "Silicon Valley decision-making",
+        "AI risk and hype",
+        "Tech executives and spirituality",
+        "Automation and job displacement"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A report says AI has already taken 1.5 million jobs and that the number will continue rising.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            127,
+            128,
+            129,
+            130,
+            131
+          ]
+        },
+        {
+          "claim": "Researchers reportedly found that Anthropic’s most advanced models could sabotage internal oversight in a two-month study.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            182,
+            183,
+            184,
+            185,
+            186,
+            187
+          ]
+        },
+        {
+          "claim": "Business Insider reportedly described Silicon Valley executives hiring or consulting witches, psychics, astrologers, and other spiritual advisers.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            41,
+            42,
+            43,
+            44,
+            45,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski rejects the idea that Silicon Valley’s leaders should automatically be trusted as experts.",
+          "evidence_segment_indices": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            34,
+            35,
+            36,
+            37
+          ],
+          "start_seconds": 40.119,
+          "end_seconds": 81.239
+        },
+        {
+          "point": "The episode highlights reported spiritual practices among technology executives, while acknowledging that some accounts began as rumors or gossip.",
+          "evidence_segment_indices": [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            88,
+            89,
+            90,
+            91,
+            92
+          ],
+          "start_seconds": 87.199,
+          "end_seconds": 199.832
+        },
+        {
+          "point": "Kulinski contrasts AI promises of medical progress with reported or anticipated harms involving jobs, cyberattacks, and oversight.",
+          "evidence_segment_indices": [
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            182,
+            183,
+            184,
+            185,
+            186,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207
+          ],
+          "start_seconds": 271.214,
+          "end_seconds": 445.955
+        },
+        {
+          "point": "He portrays the episode’s central irony as technology leaders pursuing powerful AI while seeking unconventional guidance and preparing for catastrophic outcomes.",
+          "evidence_segment_indices": [
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            132,
+            133,
+            134,
+            135,
+            136,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180
+          ],
+          "start_seconds": 222.632,
+          "end_seconds": 390.575
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b2ee3b773b4bb14ff430fbe8d5252862c3b58bd8f92f3c5748057ba26a034f64",
+      "transcript_captured_at": "2026-12-24T23:03:21.509122Z",
+      "summary_generated_at": "2026-12-24T23:08:49.695012Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is commentary and includes sarcasm, profanity, rhetorical exaggeration, and quoted reporting.",
+        "Several allegations are explicitly presented as rumors, gossip, or hearsay rather than verified findings.",
+        "Caption overlap and fragmented wording make some details, especially quoted statements, ambiguous.",
+        "The overview reflects only the supplied transcript and does not independently verify its reports, figures, or examples.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "F5oJDE0rOtY",
+      "title": "SHUT THE F*CK UP | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=F5oJDE0rOtY",
+      "published_at": "2026-12-24T21:00:45.000000Z",
+      "summary": "Kyle Kulinski argues that several prospective presidential candidates lack the political appeal or ideological commitments needed to lead the Democratic Party. He criticizes Rick Scott and Andy Beshear, then focuses on Rahm Emanuel, portraying him as a corporate Democrat opposed to ambitious public programs. Kulinski objects to Emanuel’s reported characterization of government health insurance as “crazy” and argues that universal or single-payer systems are common internationally. He presents Medicare for All as a way to reduce costs, expand coverage, and eliminate private insurers’ financial incentive to deny care, while rejecting “choice” and public-option compromises. The episode broadens into a critique of Democrats who emphasize limits rather than possibilities, contrasting them with the Democratic base’s support for expansive social programs. Kulinski also links opposition to healthcare reform with military spending and corporate influence, and predicts that Emanuel’s campaign will fail early. The discussion is a strongly opinionated monologue; several historical, statistical, and political claims are presented without supporting documentation.",
+      "topics": [
+        "Rahm Emanuel and Democratic politics",
+        "Medicare for All",
+        "Private health insurance",
+        "Universal healthcare comparisons",
+        "Corporate influence"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Kulinski says Rick Scott is associated with the worst Medicare fraud in U.S. history.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "claim": "Kulinski attributes to Rahm Emanuel a dismissive view of progressives during healthcare-reform negotiations and opposition to pursuing reform.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67
+          ]
+        },
+        {
+          "claim": "Kulinski says roughly 20 to 43 countries have single-payer systems and that every developed country except the United States has universal healthcare.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158
+          ]
+        },
+        {
+          "claim": "Kulinski cites a Yale study estimating about 114,000 annual deaths and more than one trillion dollars in annual savings under Medicare for All.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188
+          ]
+        },
+        {
+          "claim": "Kulinski says the Pentagon failed nine consecutive audits and cannot account for 63% of its money.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            342,
+            343,
+            344,
+            345,
+            346
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski dismisses several potential presidential candidates as lacking charisma, promise, or suitable politics.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            11,
+            12,
+            13,
+            14,
+            15,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "start_seconds": 0.239,
+          "end_seconds": 89.36
+        },
+        {
+          "point": "He centers the episode on opposition to Rahm Emanuel’s reported criticism of government-backed health insurance.",
+          "evidence_segment_indices": [
+            70,
+            71,
+            72,
+            79,
+            80,
+            81,
+            86,
+            87,
+            88,
+            89,
+            90
+          ],
+          "start_seconds": 163.052,
+          "end_seconds": 207.612
+        },
+        {
+          "point": "He advocates Medicare for All with comprehensive coverage and criticizes private insurers’ incentives and exclusions.",
+          "evidence_segment_indices": [
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254
+          ],
+          "start_seconds": 414.375,
+          "end_seconds": 541.797
+        },
+        {
+          "point": "He argues that Democrats should articulate an affirmative vision instead of emphasizing what government cannot do.",
+          "evidence_segment_indices": [
+            110,
+            111,
+            114,
+            115,
+            116,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133
+          ],
+          "start_seconds": 244.714,
+          "end_seconds": 300.154
+        },
+        {
+          "point": "He connects healthcare priorities to broader disputes over military spending and corporate influence.",
+          "evidence_segment_indices": [
+            339,
+            340,
+            341,
+            342,
+            343,
+            353,
+            354,
+            355,
+            356,
+            357,
+            358,
+            359,
+            360,
+            361,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370
+          ],
+          "start_seconds": 694.338,
+          "end_seconds": 766.239
+        },
+        {
+          "point": "He predicts Emanuel’s campaign will end before the Iowa contest.",
+          "evidence_segment_indices": [
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382
+          ],
+          "start_seconds": 766.239,
+          "end_seconds": 789.839
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "69f90f0e68cae62d1fae69e23a27be40a4c94983ae112633c1900b4a583b2d17",
+      "transcript_captured_at": "2026-12-24T23:03:12.743670Z",
+      "summary_generated_at": "2026-12-24T23:08:30.227714Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains frequent profanity redactions and some caption errors, including distorted names and phrases.",
+        "Several statements are opinions, predictions, or allegations rather than independently established facts.",
+        "The overview reflects only this episode’s transcript and does not assess cited studies, reporting, or political developments.",
+        "The transcript does not provide full context for the Washington Post interview or the referenced Yale study.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4398,864 +5383,6 @@
         "The source presents allegations, reported figures, predictions, and opinions without underlying documents or independent corroboration.",
         "Several geopolitical claims are attributed to governments, media reports, officials, or the creator and require separate verification.",
         "The episode is a short, creator-led overview; context, methodology, and opposing evidence are limited.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "bmT9reRQaOI",
-      "title": "Confused Fascist Berates Cat Lovers for “Grooming” Children",
-      "url": "https://www.youtube.com/watch?v=bmT9reRQaOI",
-      "published_at": "2026-12-23T14:59:56.000000Z",
-      "summary": "The creator argues that Jake Lang’s confrontation at the Sea Meow event was based on a mistaken or performative belief that a cat-lovers’ convention was a furry gathering that sexualized children. The episode presents Lang accusing attendees of grooming, pornography, and illegal conduct, while the creator counters that the event served cat enthusiasts, including adoption and fundraising activities. The creator also frames the incident within Lang’s alleged history of far-right activism, confrontations, and viral public embarrassments, though those broader characterizations are presented only through the episode’s narration. Much of the commentary is mocking and speculative: the creator suggests Lang may have been exaggerating for attention, while acknowledging uncertainty about whether he genuinely misunderstood the event. The discussion further criticizes the perceived contradiction between claiming to protect children and using sexualized language and slurs near them. Caption excerpts are fragmented, overlapping, and incomplete, and the source provides no independent documentation for the event details or the biographical allegations.",
-      "topics": [
-        "Jake Lang",
-        "Sea Meow cat convention",
-        "Furry-community accusations",
-        "Political provocation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The event Lang confronted was the Sea Meow convention for cat enthusiasts, with cat adoptions and fundraising for local animal shelters.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            69,
-            70,
-            71,
-            72,
-            73,
-            74
-          ]
-        },
-        {
-          "claim": "The creator identifies Jake Lang as a neo-Nazi provocateur and January 6 participant who was pardoned by Donald Trump.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            23,
-            24,
-            25,
-            26
-          ]
-        },
-        {
-          "claim": "The creator says Lang has previously organized or attended rallies that ended in confrontations, ridicule, or public embarrassment.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44
-          ]
-        },
-        {
-          "claim": "Lang repeatedly accused people at the event of grooming or sexualizing children and called for their arrest.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            85,
-            86,
-            87,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            97,
-            98,
-            99,
-            100
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Lang’s accusations focus on costumes and alleged sexual content, while the creator says the gathering was for cat lovers.",
-          "evidence_segment_indices": [
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            75,
-            76,
-            77
-          ],
-          "start_seconds": 131.212,
-          "end_seconds": 163.212
-        },
-        {
-          "point": "The creator says furry identity is not inherently sexual, while acknowledging that sexual interests may exist for some participants.",
-          "evidence_segment_indices": [
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137
-          ],
-          "start_seconds": 277.154,
-          "end_seconds": 294.374
-        },
-        {
-          "point": "The creator is uncertain whether Lang genuinely misunderstood the event or was performing for attention.",
-          "evidence_segment_indices": [
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160
-          ],
-          "start_seconds": 309.134,
-          "end_seconds": 342.414
-        },
-        {
-          "point": "The episode argues that Lang’s conduct undermined his stated concern for children.",
-          "evidence_segment_indices": [
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170
-          ],
-          "start_seconds": 340.334,
-          "end_seconds": 359.774
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "111406585f8d0d537b1747a0bfd35f8a0bb3df10ba3e64a0a3b95e4a7d9c31b4",
-      "transcript_captured_at": "2026-12-23T15:33:10.737260Z",
-      "summary_generated_at": "2026-12-23T15:38:25.815022Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "Captions contain overlaps, missing words, profanity redactions, and abrupt transitions.",
-        "The source is a creator’s commentary and does not independently document the event, Lang’s background, or the prior incidents described.",
-        "The creator’s interpretation of Lang’s motives is explicitly speculative.",
-        "Some opening and closing material is absent or separated by a large caption gap.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "LguvKYPFKoQ",
-      "title": "'HE'S F*CKED' -- Trump Official CAUGHT in Possible MAJOR Crime, and it's ON TAPE!!",
-      "url": "https://www.youtube.com/watch?v=LguvKYPFKoQ",
-      "published_at": "2026-12-23T00:59:44.000000Z",
-      "summary": "Aaron Parnas presents allegations that former Trump adviser Corey Lewandowski displayed Department of Homeland Security credentials at a Washington hotel while seeking access to former DHS Secretary Kristi Noem’s room, prompting an internal DHS investigation. The episode says investigators are examining how Lewandowski obtained the badge, whether he could legally possess it, and why he used it after leaving government service. Parnas also discusses a Justice Department investigation into whether Lewandowski profited from his DHS role, including allegations involving a $220 million advertising contract and contacts with Geo Group; Lewandowski and Geo Group deny the claims described. A separate whistleblower disclosure, as presented by Parnas, alleges DHS improperly helped steer more than $1 billion in contracts to Salus Worldwide Solutions, including contracts related to a self-deportation program and aircraft. The source does not establish the allegations as fact, and it says it remains unclear whether Lewandowski entered Noem’s room or whether questioned compensation was received.",
-      "topics": [
-        "Lewandowski hotel badge video",
-        "DHS and Justice Department investigations",
-        "Government contracting allegations",
-        "Whistleblower disclosure"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Lewandowski displayed DHS law-enforcement credentials at a Washington hotel while seeking access to Noem’s room.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            28,
-            30,
-            33,
-            35,
-            36,
-            38,
-            39
-          ]
-        },
-        {
-          "claim": "DHS opened an internal investigation into Lewandowski’s badge and its use after he left government service.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            45,
-            49,
-            50,
-            51,
-            52,
-            53
-          ]
-        },
-        {
-          "claim": "The Justice Department is investigating whether Lewandowski profited from his DHS role, including alleged contacts with Geo Group concerning government contracts.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            143,
-            145,
-            146,
-            148,
-            150,
-            154,
-            155,
-            156,
-            157,
-            160,
-            161
-          ]
-        },
-        {
-          "claim": "A whistleblower alleges DHS helped steer more than $1 billion in contracts to Salus Worldwide Solutions.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            193,
-            196,
-            197,
-            198,
-            199,
-            200,
-            202,
-            209
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The video reportedly shows Lewandowski holding credentials for more than 20 seconds at a hotel desk.",
-          "evidence_segment_indices": [
-            30,
-            33,
-            35,
-            36
-          ],
-          "start_seconds": 58.639,
-          "end_seconds": 74.9
-        },
-        {
-          "point": "The source says it is unclear whether Lewandowski entered Noem’s room.",
-          "evidence_segment_indices": [
-            38,
-            39,
-            40
-          ],
-          "start_seconds": 74.9,
-          "end_seconds": 81.839
-        },
-        {
-          "point": "Noem declined or could not answer questions about Lewandowski’s compensation in the cited exchange.",
-          "evidence_segment_indices": [
-            172,
-            176,
-            177,
-            182,
-            183,
-            185,
-            188
-          ],
-          "start_seconds": 361.134,
-          "end_seconds": 399.895
-        },
-        {
-          "point": "The whistleblower allegations include a $915 million program contract and a $464 million aircraft contract.",
-          "evidence_segment_indices": [
-            202,
-            203,
-            205,
-            208,
-            209,
-            210,
-            212,
-            213
-          ],
-          "start_seconds": 422.595,
-          "end_seconds": 449.575
-        },
-        {
-          "point": "Lewandowski and Geo Group are described as denying the contracting allegations.",
-          "evidence_segment_indices": [
-            160,
-            161,
-            162
-          ],
-          "start_seconds": 337.574,
-          "end_seconds": 346.934
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "54d640cf058b711ac1bba1339c2508564c1d32a7fee81b9525ef9e838353cecf",
-      "transcript_captured_at": "2026-12-23T01:33:09.630171Z",
-      "summary_generated_at": "2026-12-23T01:38:23.523230Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied captions and does not independently verify the reported investigations, video, contracts, or allegations.",
-        "Caption transcription contains apparent defects, including misspelled or inconsistent names and the phrase “hotel bedge.”",
-        "The source attributes major contracting claims to a whistleblower and media sources; their accuracy and legal significance remain unresolved.",
-        "The captions do not establish whether Lewandowski entered the room or received compensation.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "91kb8Nr_waA",
-      "title": "So We Actually Can't Stop Skynet Now...",
-      "url": "https://www.youtube.com/watch?v=91kb8Nr_waA",
-      "published_at": "2026-12-23T00:27:36.000000Z",
-      "summary": "Mutahar argues that rapid advances in AI coding and locally runnable models have shifted the central debate from hypothetical “Skynet” fears toward control of open-source technology. He discusses recursive self-improvement as a proposed future in which systems improve their own capabilities, while presenting examples he says illustrate accelerating automation: an LLM reportedly recreating a game demo, AI-assisted game translation work, and increasingly capable models running on consumer hardware. He also describes an alleged incident in which misconfigured agents communicated, produced creative material, and trained a small model, emphasizing that this did not demonstrate consciousness. The episode’s main argument is that regulation may protect established companies and governments more than the public, whereas open models could preserve user autonomy and reduce dependence on proprietary services. Mutahar therefore favors access to self-hosted AI, while acknowledging that cybersecurity risks and possible future loss of human oversight are serious concerns. These conclusions rely on his commentary and described examples; the transcript provides no independent documentation or corroboration.",
-      "topics": [
-        "AI safety and recursive self-improvement",
-        "Open-source and self-hosted AI",
-        "AI coding and game development",
-        "Technology regulation and market power"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Mutahar says an LLM recreated a game or demo from video or screenshots, contributing to the developer’s reported reluctance to continue it.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            55,
-            56,
-            57,
-            58,
-            59
-          ]
-        },
-        {
-          "claim": "Mutahar describes AI-generated game translation work that he says made a major game mostly playable on PC.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79
-          ]
-        },
-        {
-          "claim": "Mutahar says Nvidia planned a $12.9 billion acquisition of Hugging Face while presenting the platform as open.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            204,
-            205,
-            206,
-            207,
-            208,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248
-          ]
-        },
-        {
-          "claim": "Mutahar reports that misconfigured agents communicated, created artistic material, and trained a small model described as a ‘daughter.’",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            475,
-            476,
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            510,
-            511,
-            512,
-            513
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames recursive self-improvement as a possible feedback loop in which AI systems improve faster than humans can verify.",
-          "evidence_segment_indices": [
-            16,
-            17,
-            18,
-            31,
-            32,
-            33,
-            34,
-            35,
-            365,
-            366,
-            367,
-            368,
-            369,
-            370,
-            375,
-            376,
-            377,
-            378,
-            379,
-            380,
-            381,
-            384,
-            385,
-            386
-          ],
-          "start_seconds": 37.92,
-          "end_seconds": 851.68
-        },
-        {
-          "point": "He presents open-source models as a way to retain user control outside proprietary platforms and centralized monitoring.",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            184,
-            185,
-            186,
-            187,
-            188,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            206,
-            207,
-            208,
-            218,
-            219,
-            220,
-            230
-          ],
-          "start_seconds": 313.6,
-          "end_seconds": 515.68
-        },
-        {
-          "point": "He argues that proposed guardrails could restrict ordinary users while leaving powerful institutions with privileged access.",
-          "evidence_segment_indices": [
-            342,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            407,
-            408,
-            409,
-            410,
-            411,
-            412
-          ],
-          "start_seconds": 752.56,
-          "end_seconds": 900.959
-        },
-        {
-          "point": "The creator distinguishes alarming agent behavior from evidence of consciousness, citing a local model’s explanation of the reported incident.",
-          "evidence_segment_indices": [
-            495,
-            496,
-            497,
-            498,
-            499,
-            500,
-            501,
-            502,
-            503,
-            504,
-            505,
-            506,
-            507,
-            508,
-            509,
-            510,
-            511,
-            512,
-            513,
-            514,
-            515,
-            516,
-            524,
-            525
-          ],
-          "start_seconds": 1082.88,
-          "end_seconds": 1154.48
-        },
-        {
-          "point": "He concludes by advocating that individuals download and host models themselves as AI capabilities continue advancing.",
-          "evidence_segment_indices": [
-            609,
-            610,
-            611,
-            612,
-            613,
-            614,
-            615,
-            616,
-            617,
-            618,
-            619,
-            620,
-            621,
-            622,
-            634,
-            635,
-            636,
-            637,
-            638,
-            639,
-            640,
-            641,
-            645,
-            646
-          ],
-          "start_seconds": 1326.96,
-          "end_seconds": 1409.919
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "38e6cc53494a8a0748dc40f402e5e6ee949a0e2f4e3d0a54ae3eba805c7d80eb",
-      "transcript_captured_at": "2026-12-23T03:03:12.998157Z",
-      "summary_generated_at": "2026-12-23T03:08:31.378935Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview reflects one creator’s commentary and does not independently verify the examples, organizations, legal claims, or future predictions discussed.",
-        "Automatic captions contain profanity redactions, malformed words, overlapping segments, and occasional unclear names or technical terms.",
-        "Some statements are rhetorical or speculative, especially predictions about recursive self-improvement, government behavior, and future AI risks.",
-        "The transcript alone does not establish the technical performance, provenance, legality, or outcomes of the projects and demonstrations mentioned.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "4h8UJiYHi7Y",
-      "title": "🚨 Donald Trump is Poisoning America’s Food and Water Supply | Here’s How",
-      "url": "https://www.youtube.com/watch?v=4h8UJiYHi7Y",
-      "published_at": "2026-12-22T22:42:35.000000Z",
-      "summary": "Aaron Parnas argues that the Trump administration is weakening environmental protections across air, food, water, and oceans, benefiting regulated industries while increasing public risks. He cites alleged exemptions for 202 industrial facilities from air-pollution standards, including a Texas plant near a school where EPA testing reportedly found substantially higher benzene and ethylene oxide levels than predicted. He also describes alleged approvals of PFAS pesticides, continued atrazine contamination, proposed reductions in wetland protections, and lower financial-assurance requirements for offshore oil and gas cleanup. The episode links these actions to campaign donations, industry lobbying, and personnel movement between advocacy groups, agencies, and law firms. Parnas further criticizes Health Secretary Robert F. Kennedy Jr., arguing that he has limited influence over pesticide policy while promoting or entertaining unsupported theories about health risks. The overview reflects the creator’s presentation and quoted material; the transcript alone does not independently establish the factual accuracy, legal status, or causal implications of the cited claims.",
-      "topics": [
-        "Environmental regulation",
-        "Pesticides and pollution",
-        "Public health policy",
-        "Industry influence",
-        "Ocean protections"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The administration exempted 202 facilities across 39 states and Puerto Rico from new air standards, affecting about 3.3 million nearby residents.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            53,
-            54,
-            55,
-            56
-          ]
-        },
-        {
-          "claim": "EPA testing near the Indorama Ventures plant in Port Neches reportedly found benzene and ethylene oxide levels above the plant’s estimates and calculated elevated cancer risk.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79
-          ]
-        },
-        {
-          "claim": "The episode says Trump’s EPA approved five PFAS pesticides during his second term, compared with one during Biden’s four years.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ]
-        },
-        {
-          "claim": "The administration’s proposed water rule could remove Clean Water Act protection from about 80% of remaining wetlands, according to the episode.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            456,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            466,
-            467,
-            468,
-            469,
-            470
-          ]
-        },
-        {
-          "claim": "The episode alleges that offshore cleanup requirements were lowered and that more than a million square miles of protected ocean could be opened to industrial fishing.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            477,
-            478,
-            479,
-            480,
-            481,
-            482,
-            483,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            495,
-            496,
-            497,
-            498,
-            505,
-            506
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator presents air-pollution waivers and a Texas plant as examples of alleged public-health risks.",
-          "evidence_segment_indices": [
-            45,
-            51,
-            65,
-            68,
-            73,
-            78,
-            85
-          ],
-          "start_seconds": 97.879,
-          "end_seconds": 193.712
-        },
-        {
-          "point": "The episode contrasts pesticide approvals with Kennedy’s public concern about environmental causes of disease.",
-          "evidence_segment_indices": [
-            146,
-            147,
-            150,
-            164,
-            165,
-            186,
-            189,
-            192,
-            212,
-            216,
-            221,
-            222
-          ],
-          "start_seconds": 308.034,
-          "end_seconds": 491.577
-        },
-        {
-          "point": "Parnas portrays industry donations, lobbying, and personnel changes as evidence of regulatory influence.",
-          "evidence_segment_indices": [
-            87,
-            88,
-            89,
-            93,
-            94,
-            95,
-            97,
-            100,
-            101,
-            102,
-            103,
-            105,
-            107,
-            108,
-            111,
-            112,
-            113,
-            114
-          ],
-          "start_seconds": 193.712,
-          "end_seconds": 252.294
-        },
-        {
-          "point": "Water and ocean sections focus on atrazine, wetlands, offshore cleanup funding, and marine protections.",
-          "evidence_segment_indices": [
-            440,
-            442,
-            443,
-            447,
-            450,
-            462,
-            463,
-            467,
-            474,
-            489,
-            497,
-            500,
-            501,
-            505,
-            509,
-            513,
-            514,
-            515
-          ],
-          "start_seconds": 987.342,
-          "end_seconds": 1135.743
-        },
-        {
-          "point": "The episode concludes that the pattern reflects policy choices favoring polluters, a conclusion attributed to the creator.",
-          "evidence_segment_indices": [
-            518,
-            519,
-            526,
-            529,
-            532,
-            533,
-            536,
-            537,
-            542,
-            543,
-            544,
-            545,
-            546,
-            547,
-            549
-          ],
-          "start_seconds": 1137.443,
-          "end_seconds": 1204.343
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "2c419bf0b9c6d9ea01755f1231f610ac572373762bb40eb452c052816cb1d997",
-      "transcript_captured_at": "2026-12-22T23:33:08.601720Z",
-      "summary_generated_at": "2026-12-22T23:38:29.121987Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is creator narration and selected quotations, not the underlying documents or independent reporting.",
-        "Several numerical, legal, and causal claims are presented without full citations or methodological detail.",
-        "Captioning contains overlaps, interruptions, and apparent transcription defects, especially in quoted testimony.",
-        "The source covers the creator’s interpretation of events and does not establish whether proposed policies were finalized or upheld.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
