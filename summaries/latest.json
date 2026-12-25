@@ -1,11 +1,180 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T01:12:01.168663Z",
+  "generated_at": "2026-12-25T17:12:01.149435Z",
   "reporting_window": {
-    "start": "2026-12-18T01:12:01.168663Z",
-    "end": "2026-12-25T01:12:01.168663Z"
+    "start": "2026-12-18T17:12:01.149435Z",
+    "end": "2026-12-25T17:12:01.149435Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "y05v7VPhJQQ",
+      "title": "'HE'S LOSING IT' -- Trump has Christmas EPISODE and MELT DOWN as Republicans REBUKE Him",
+      "url": "https://www.youtube.com/watch?v=y05v7VPhJQQ",
+      "published_at": "2026-12-25T15:04:49.000000Z",
+      "summary": "Aaron Parnas argues that Donald Trump appeared confused and forgetful during a Christmas interaction involving military personnel, children, and Melania Trump. Parnas highlights moments in which Trump asks for clarification, appears to mishear a question about a favorite Christmas memory, and gives an unfocused answer before discussing Christmas songs. He also criticizes Trump’s response to a question about Antarctica, claiming the president confused it with Greenland and made inaccurate statements about control and resources. The episode then turns to Trump’s exchange with a Washington Post reporter about Vice President J.D. Vance being booed at a Turning Point event; Trump says Vance was cheered more than booed, while the reporter disputes that characterization. Parnas presents these clips as evidence of decline and says some Republicans have raised concerns about Trump’s health, but the supplied excerpt does not identify those Republicans or provide independent medical assessment. The material is therefore a creator-led interpretation of selected clips, with caption quality and context limiting firm conclusions.",
+      "topics": [
+        "Trump Christmas interaction",
+        "Perceived confusion and memory",
+        "Antarctica remarks",
+        "J.D. Vance event reaction",
+        "Media and political commentary"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump confused or misheard questions during the Christmas interaction.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            41,
+            46,
+            49,
+            87,
+            91,
+            115,
+            116
+          ]
+        },
+        {
+          "claim": "Trump confused Antarctica with Greenland and claimed the United States had control over Antarctica.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            134,
+            135,
+            136,
+            137,
+            148,
+            149,
+            150,
+            161,
+            162,
+            163
+          ]
+        },
+        {
+          "claim": "Trump said J.D. Vance was cheered more than booed at the Turning Point event.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            190,
+            192,
+            194,
+            204,
+            205,
+            206,
+            207,
+            210,
+            211,
+            212,
+            214,
+            215
+          ]
+        },
+        {
+          "claim": "Some Republicans commented that Trump’s health was declining.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames Trump’s Christmas appearance as evidence of mental or cognitive decline.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            8,
+            14,
+            15,
+            36,
+            37
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 87.279
+        },
+        {
+          "point": "The excerpt includes exchanges about family traditions, Christmas films, and a favorite Christmas memory or melody.",
+          "evidence_segment_indices": [
+            41,
+            42,
+            44,
+            45,
+            53,
+            54,
+            56,
+            65,
+            70,
+            86,
+            88,
+            92,
+            95,
+            100,
+            108
+          ],
+          "start_seconds": 90.0,
+          "end_seconds": 243.594
+        },
+        {
+          "point": "Trump answers questions about Artemis and Antarctica, including comments about icebreakers, resources, and territorial claims.",
+          "evidence_segment_indices": [
+            127,
+            128,
+            129,
+            130,
+            133,
+            135,
+            137,
+            143,
+            145,
+            148,
+            150,
+            152
+          ],
+          "start_seconds": 275.154,
+          "end_seconds": 331.554
+        },
+        {
+          "point": "Trump disputes a reporter’s account of booing directed at Vice President Vance, while the reporter maintains that Vance was largely booed.",
+          "evidence_segment_indices": [
+            190,
+            192,
+            194,
+            195,
+            196,
+            204,
+            206,
+            210,
+            214,
+            215
+          ],
+          "start_seconds": 415.935,
+          "end_seconds": 469.035
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "399d9795fb5abfac750fde55287c3d8e03f87828b9d4127a1437226d2da3e14d",
+      "transcript_captured_at": "2026-12-25T17:03:09.166039Z",
+      "summary_generated_at": "2026-12-25T17:08:24.489226Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The episode is commentary by Parnas and presents selected clips rather than a complete recording or independent assessment.",
+        "Several captions are awkward or potentially defective, including the melody-versus-memory exchange and references to Antarctica and Greenland.",
+        "The excerpt does not identify the Republicans said to have commented on Trump’s health or provide their exact statements.",
+        "The transcript alone cannot establish a medical diagnosis, cognitive decline, or the full balance of cheering and booing at the cited event.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5050,273 +5219,6 @@
         "Some captions contain omissions, profanity placeholders, repetitions, and unclear wording.",
         "Several claims are presented as speculation or interpretation by Kulinski rather than established findings.",
         "The transcript provides no underlying documents, transaction records, legal rulings, or responses from the people and institutions discussed.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "U68dg4Yb7dY",
-      "title": "BREAKING: Trump’s Veins COLLAPSE From ‘IV Cardiac Medication’?? | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=U68dg4Yb7dY",
-      "published_at": "2026-12-23T20:00:07.000000Z",
-      "summary": "The creator frames the episode as a critical commentary on President Trump, previewing discussions of alleged land acquisition near the White House, unfavorable polling, tensions with JD Vance, Nick Fuentes’s rally, China and Cuba, Netanyahu, and a botched cosmetic procedure (segments 6-74). In the supplied material, the episode focuses mainly on Trump’s social-media posts, an allegedly AI-generated image involving the White House ballroom, and speculation about his cognitive and physical health (segments 217-327, 335-491). The creator argues that Trump may have believed or knowingly promoted a fake image and interprets his public behavior as evidence of cognitive decline, while also repeating unverified claims about dementia, cardiac disease, medications, medical procedures, and possible impeachment consequences (segments 266-327, 338-391, 476-530). A quoted physical therapist offers theories about bruising, damaged veins, and IV cardiac medications, but the transcript provides no medical records or independent confirmation. The source is partisan commentary, contains inflammatory language, and ends before the other advertised subjects are developed.",
-      "topics": [
-        "Trump social-media posts",
-        "AI-generated imagery",
-        "Health speculation",
-        "Political commentary",
-        "Impeachment predictions"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump posted or reposted an allegedly AI-generated image depicting a Corinthian column associated with the White House ballroom.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            219,
-            224,
-            225,
-            226,
-            227,
-            228,
-            246,
-            247,
-            249,
-            250,
-            277,
-            278,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288
-          ]
-        },
-        {
-          "claim": "Trump has dementia, cognitive decline, congestive heart failure, or other serious health conditions inferred from public appearances and reported absences.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            307,
-            308,
-            311,
-            312,
-            313,
-            314,
-            315,
-            316,
-            338,
-            339,
-            359,
-            360,
-            361,
-            362,
-            369,
-            370
-          ]
-        },
-        {
-          "claim": "Trump is receiving IV cardiac medications that are damaging veins in his hands and may be undergoing a related medical procedure.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            389,
-            390,
-            391,
-            446,
-            450,
-            451,
-            452,
-            453,
-            454,
-            455,
-            456,
-            457,
-            458,
-            459,
-            460,
-            461,
-            462,
-            463,
-            464,
-            465,
-            476,
-            477,
-            478,
-            479
-          ]
-        },
-        {
-          "claim": "Trump’s statements about Iran, military operations, gas prices, and the Strait of Hormuz accurately describe current conditions.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            165,
-            166
-          ]
-        },
-        {
-          "claim": "Trump’s conduct could lead Senate Republicans to convict him in an impeachment proceeding.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            320,
-            321,
-            322,
-            323,
-            324,
-            325,
-            326,
-            327,
-            484,
-            485,
-            486,
-            487,
-            488,
-            489,
-            490,
-            491
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator previews numerous political and cultural topics, but the supplied transcript develops mainly Trump-related commentary.",
-          "evidence_segment_indices": [
-            6,
-            18,
-            28,
-            38,
-            46,
-            50,
-            51,
-            58,
-            107,
-            108
-          ],
-          "start_seconds": 13.1,
-          "end_seconds": 238.352
-        },
-        {
-          "point": "The creator argues that Trump promoted an obviously fake or AI-generated image and questions whether he recognized it as false.",
-          "evidence_segment_indices": [
-            219,
-            224,
-            225,
-            228,
-            249,
-            250,
-            266,
-            267,
-            268,
-            269,
-            277,
-            278
-          ],
-          "start_seconds": 458.535,
-          "end_seconds": 587.537
-        },
-        {
-          "point": "A quoted physical therapist speculates that hand bruising and vein damage could reflect IV cardiac medications, while the creator links this to broader health theories.",
-          "evidence_segment_indices": [
-            392,
-            393,
-            394,
-            395,
-            396,
-            397,
-            398,
-            399,
-            400,
-            401,
-            406,
-            407,
-            409,
-            410,
-            446,
-            450,
-            451,
-            452,
-            453,
-            454
-          ],
-          "start_seconds": 801.959,
-          "end_seconds": 920.021
-        },
-        {
-          "point": "The transcript presents health and political conclusions as speculation or commentary, without supplying medical records or corroborating sources.",
-          "evidence_segment_indices": [
-            411,
-            412,
-            413,
-            434,
-            435,
-            476,
-            477,
-            478,
-            493,
-            494,
-            495,
-            496
-          ],
-          "start_seconds": 835.039,
-          "end_seconds": 988.942
-        },
-        {
-          "point": "The supplied material ends with a call to like and subscribe rather than covering all topics announced at the opening.",
-          "evidence_segment_indices": [
-            531,
-            532,
-            533,
-            534,
-            535,
-            536
-          ],
-          "start_seconds": 1055.722,
-          "end_seconds": 1067.302
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "300f6c5a5143c47f56d2390fe39f47541138c00ebf2b8930469298459f1bd2fe",
-      "transcript_captured_at": "2026-12-23T22:03:09.758576Z",
-      "summary_generated_at": "2026-12-23T22:08:30.247811Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is caption-derived and includes omissions, profanity placeholders, overlaps, and apparent transcription errors.",
-        "Medical and political claims are presented by the creator or a quoted commentator, not independently verified in the source.",
-        "The supplied segments cover only part of the announced episode topics, so the overview cannot assess whether later sections address them.",
-        "Some quoted statements and speaker transitions are ambiguous because the transcript does not consistently identify speakers.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
