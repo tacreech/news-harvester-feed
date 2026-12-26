@@ -1,11 +1,184 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T22:12:01.156106Z",
+  "generated_at": "2026-12-26T22:42:01.138528Z",
   "reporting_window": {
-    "start": "2026-12-19T22:12:01.156106Z",
-    "end": "2026-12-26T22:12:01.156106Z"
+    "start": "2026-12-19T22:42:01.138528Z",
+    "end": "2026-12-26T22:42:01.138528Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "c4Fboc67iGA",
+      "title": "MAJOR BREAKING: US IN POSITION TO ATTACK CUBA | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=c4Fboc67iGA",
+      "published_at": "2026-12-26T21:36:21.000000Z",
+      "summary": "Kyle Kulinski presents the episode as an emergency commentary on what he believes may be preparations for a US military operation against Cuba. He cites reported movements of aerial-refueling tankers, US naval vessels, exercises near Guantánamo Bay, Cuban military mobilization, and statements by officials, while acknowledging the possibility that the buildup is a bluff. He argues that any attack would be illegal, questions whether congressional authorization would be required, and warns that escalation could endanger civilians and provoke broader consequences. Kulinski also criticizes alleged regime-change and resource-extraction motives, highlighting claims about cobalt, sugar, and political lobbying. He features opposition from Abdul El-Sayed, interviews with Cubans who largely reject military intervention, and references warnings attributed to China and South Africa. The episode is strongly anti-war and repeatedly uses inflammatory characterizations of US leaders. Its evidence is presented through commentary, cited reports, social-media posts, and selected interviews; the transcript alone cannot establish whether the reported military preparations, allegations, or legal interpretations are accurate.",
+      "topics": [
+        "US-Cuba tensions",
+        "Military buildup",
+        "War powers",
+        "Resource politics",
+        "Anti-war commentary"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "US military assets, including refueling tankers, warships, and exercises near Guantánamo Bay, indicate preparations for a possible operation against Cuba.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            54,
+            62,
+            93,
+            98,
+            131,
+            137,
+            141,
+            143,
+            145,
+            162
+          ]
+        },
+        {
+          "claim": "Cuban forces mobilized troops, rocket launchers, and specialists in response to a possible US strike.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            100,
+            101,
+            103,
+            116,
+            147,
+            148,
+            186,
+            189,
+            191,
+            192
+          ]
+        },
+        {
+          "claim": "Political and business interests connected to cobalt and sugar may be motivating proposed regime change in Cuba.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            419,
+            420,
+            446,
+            450,
+            456,
+            458,
+            1039,
+            1044,
+            1045,
+            1047,
+            1058,
+            1061
+          ]
+        },
+        {
+          "claim": "China and South Africa warned that a US attack on Cuba would have serious consequences or violate the UN Charter.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            250,
+            257,
+            291,
+            807,
+            808,
+            809
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski says an attack may be imminent but concedes the military buildup could be a bluff.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            9,
+            10,
+            39,
+            40,
+            1135,
+            1141
+          ],
+          "start_seconds": 15.119,
+          "end_seconds": 2376.257
+        },
+        {
+          "point": "The episode links reported US and Cuban military movements to possible escalation around Cuba.",
+          "evidence_segment_indices": [
+            54,
+            67,
+            93,
+            98,
+            100,
+            108,
+            131,
+            146,
+            148,
+            162
+          ],
+          "start_seconds": 124.372,
+          "end_seconds": 364.734
+        },
+        {
+          "point": "Kulinski and Abdul El-Sayed oppose military action and argue that Congress, rather than the administration alone, should authorize war.",
+          "evidence_segment_indices": [
+            331,
+            347,
+            351,
+            393,
+            395,
+            396
+          ],
+          "start_seconds": 726.618,
+          "end_seconds": 855.099
+        },
+        {
+          "point": "Interviews presented in the episode show Cubans expressing opposition to armed intervention and favoring diplomatic or internally decided solutions.",
+          "evidence_segment_indices": [
+            914,
+            915,
+            919,
+            925,
+            945,
+            957,
+            962,
+            967,
+            979,
+            984
+          ],
+          "start_seconds": 1913.751,
+          "end_seconds": 2057.433
+        },
+        {
+          "point": "Kulinski frames the episode as a warning against war propaganda and a call to oppose intervention.",
+          "evidence_segment_indices": [
+            844,
+            858,
+            860,
+            900,
+            1234,
+            1235
+          ],
+          "start_seconds": 1780.19,
+          "end_seconds": 2552.378
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "95a2086ce0992b22f270f2900fc017e9cc6522d0549fa51a007b1933c53c058f",
+      "transcript_captured_at": "2026-12-26T22:33:09.733240Z",
+      "summary_generated_at": "2026-12-26T22:38:26.441661Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption defects, profanity redactions, overlapping segments, and occasional unclear wording.",
+        "Reported military movements, media reports, social-media posts, polling, and allegations are presented only through the episode and are not independently verified here.",
+        "Several legal, historical, financial, and resource-related assertions are attributed to speakers or cited material but remain unverified in this source-only overview.",
+        "The episode includes opinions, speculation, and emotionally charged allegations that should not be treated as established facts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4863,243 +5036,6 @@
         "The transcript contains overlapping, fragmented, and occasionally defective captions, including unclear names and interrupted phrases.",
         "Several legal, financial, military, and foreign-policy assertions are presented by the speakers or attributed to cited reports, but the source provides no underlying documents or corroboration.",
         "The episode mixes reported developments with predictions, hypotheticals, opinions, satire, and sponsor material, limiting what can be treated as established fact.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mutahar — SomeOrdinaryGamers",
-      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
-      "video_id": "z-bhyI9gPu8",
-      "title": "Another Internet Archive Got Taken Down...",
-      "url": "https://www.youtube.com/watch?v=z-bhyI9gPu8",
-      "published_at": "2026-12-24T01:21:06.000000Z",
-      "summary": "Mutahar argues that Vimm’s Lair and other game-preservation sites were compromised in a cyberattack that replaced legitimate downloads with malicious Windows executables. He presents the incident as both a security threat and a loss for digital preservation, noting that the site hosts older games that may no longer be commercially available. According to the account he discusses, the malware was identified as a possible MOP Stealer variant with remote-access capabilities, potentially targeting passwords, tokens, and other credentials. He also connects the incident to broader concerns about autonomous AI agents being used to discover vulnerabilities, evade safeguards, and automate attacks. Mutahar demonstrates an AI agent operating in a legal security-training environment and uses that example to illustrate his concerns, while advising anyone who executed a suspicious file to reinstall Windows and rotate credentials. The episode relies heavily on reported community statements and the creator’s interpretation of malware analysis, so the attack details, attribution, and technical conclusions remain source-only claims.",
-      "topics": [
-        "Vimm’s Lair compromise",
-        "Game preservation",
-        "MOP Stealer malware",
-        "Autonomous AI agents",
-        "Cybersecurity"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Vimm’s Lair and other related websites were compromised, with legitimate downloads replaced by malicious executables.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            123,
-            124,
-            125,
-            126,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135
-          ]
-        },
-        {
-          "claim": "The distributed executable was a MOP Stealer variant with information-stealing and remote-access capabilities.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            156,
-            157,
-            158,
-            159,
-            290,
-            291,
-            292,
-            293,
-            617,
-            618,
-            619,
-            620
-          ]
-        },
-        {
-          "claim": "An autonomous generative AI agent was used in the attack and exploited vulnerabilities such as SQL injection or authorization bypasses.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            286,
-            287,
-            288,
-            302,
-            303,
-            304,
-            305,
-            306,
-            307,
-            323,
-            324,
-            327,
-            328,
-            329,
-            330,
-            349,
-            350,
-            351,
-            354,
-            355
-          ]
-        },
-        {
-          "claim": "Executing the malicious file may expose passwords, tokens, and API credentials, requiring system reinstallation and credential rotation.",
-          "attributed_to": "Mutahar — SomeOrdinaryGamers",
-          "evidence_segment_indices": [
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            163,
-            164,
-            166,
-            167,
-            168,
-            169
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode frames the incident as a threat to game preservation as well as user security.",
-          "evidence_segment_indices": [
-            19,
-            20,
-            51,
-            52,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            526,
-            527,
-            528,
-            545,
-            546,
-            554,
-            555
-          ],
-          "start_seconds": 40.239,
-          "end_seconds": 1226.24
-        },
-        {
-          "point": "The discussed attack allegedly replaced ROM downloads with executable files that browsers or users flagged as malware.",
-          "evidence_segment_indices": [
-            86,
-            87,
-            88,
-            89,
-            95,
-            96,
-            101,
-            102,
-            106,
-            107,
-            108,
-            109,
-            113,
-            114,
-            115
-          ],
-          "start_seconds": 194.72,
-          "end_seconds": 269.6
-        },
-        {
-          "point": "Mutahar demonstrates how connected AI agents can automate reconnaissance and exploitation in a legal training environment.",
-          "evidence_segment_indices": [
-            184,
-            185,
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            193,
-            194,
-            196,
-            197,
-            198,
-            201,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211
-          ],
-          "start_seconds": 415.759,
-          "end_seconds": 483.12
-        },
-        {
-          "point": "He recommends reinstalling affected systems and changing passwords or API keys after executing a suspicious file.",
-          "evidence_segment_indices": [
-            163,
-            164,
-            166,
-            167,
-            168,
-            178,
-            179,
-            584,
-            585,
-            586,
-            587,
-            588,
-            589,
-            590
-          ],
-          "start_seconds": 368.319,
-          "end_seconds": 1300.559
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "e6804b1b1f0a2adbe94f8d0503d9a89e724ad63896feed99aca3f28fb61de489",
-      "transcript_captured_at": "2026-12-24T02:33:17.198422Z",
-      "summary_generated_at": "2026-12-24T02:38:27.867532Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is an automatic captioning of a commentary video and contains substantial transcription errors, profanity omissions, laughter, and ambiguous technical terms.",
-        "The overview reflects claims and analysis presented in the episode; the supplied source does not independently verify the attack, malware identity, attribution, or impact.",
-        "Several technical descriptions are expressed as beliefs, interpretations, or reported community statements rather than definitive findings.",
-        "The source provides no independent incident report, forensic dataset, or corroborating documentation beyond references discussed by the creator.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
