@@ -1,11 +1,164 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:42:01.149216Z",
+  "generated_at": "2026-12-26T20:42:01.125683Z",
   "reporting_window": {
-    "start": "2026-12-19T16:42:01.149216Z",
-    "end": "2026-12-26T16:42:01.149216Z"
+    "start": "2026-12-19T20:42:01.125683Z",
+    "end": "2026-12-26T20:42:01.125683Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "iafrGgF8Sh0",
+      "title": "🚨 Elon Musk and Donald Trump Have Killed THOUSANDS of Kids, this is URGENT | Special Investigation",
+      "url": "https://www.youtube.com/watch?v=iafrGgF8Sh0",
+      "published_at": "2026-12-26T18:00:26.000000Z",
+      "summary": "Aaron Parnas presents an investigation arguing that South Sudan’s worsening hunger crisis has been intensified by reductions in U.S. humanitarian assistance associated with the Trump administration and Elon Musk. He describes projected famine in parts of Jonglei State, widespread acute food insecurity, severe child malnutrition, and families relying on lily-pad seeds after conflict, flooding, displacement, and economic pressures disrupted livelihoods. The episode cites figures attributed to UN agencies, aid organizations, researchers, and media reports, including suspended nutrition services and reduced funding. Parnas acknowledges that the crisis predates the aid cuts and has multiple causes. An interview with physician Jack Heckle provides firsthand descriptions of remote clinics, childbirth, malnutrition, flooding, and disrupted services; Heckle says the cuts contributed to higher death rates. The episode closes with calls for humanitarian access, sustained funding, and support for nongovernmental organizations, while urging viewers to share the report.",
+      "topics": [
+        "South Sudan hunger crisis",
+        "Humanitarian aid cuts",
+        "USAID and foreign assistance",
+        "Child malnutrition",
+        "Conflict and flooding"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode reports that UN-backed analysis projects famine in three Jonglei counties by the end of March and identifies additional areas at risk.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            29,
+            34,
+            39,
+            43,
+            49
+          ]
+        },
+        {
+          "claim": "The episode attributes a reduction in U.S. humanitarian relief for South Sudan from $593 million to $164 million to reporting from Refugees International.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            123,
+            124,
+            125,
+            126,
+            127
+          ]
+        },
+        {
+          "claim": "The episode cites estimates projecting hundreds of thousands to millions of child deaths from aid cuts, while acknowledging that the exact death toll is unknown.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            208,
+            214,
+            215,
+            218,
+            219,
+            220
+          ]
+        },
+        {
+          "claim": "Interviewee Jack Heckle says USAID cuts contributed to higher death rates and sharply worsening malnutrition, but the transcript provides his assessment rather than independent causal verification.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            553,
+            556,
+            557,
+            560,
+            409,
+            410,
+            414,
+            417
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "South Sudan faces severe food insecurity, projected famine, and extensive child malnutrition according to figures presented in the episode.",
+          "evidence_segment_indices": [
+            43,
+            51,
+            55,
+            61,
+            64
+          ],
+          "start_seconds": 97.279,
+          "end_seconds": 161.732
+        },
+        {
+          "point": "The report presents conflict, climate shocks, displacement, regional war, and higher transport costs as interacting causes of the crisis.",
+          "evidence_segment_indices": [
+            91,
+            97,
+            100,
+            102,
+            109,
+            113,
+            116
+          ],
+          "start_seconds": 214.992,
+          "end_seconds": 274.294
+        },
+        {
+          "point": "Parnas links reduced humanitarian funding to suspended nutrition and health services, while noting the crisis did not begin with Elon Musk.",
+          "evidence_segment_indices": [
+            116,
+            118,
+            123,
+            140,
+            141,
+            145,
+            149
+          ],
+          "start_seconds": 269.794,
+          "end_seconds": 345.794
+        },
+        {
+          "point": "A physician interviewed from the region describes limited clinic access, flooding, home childbirth, and families using lily-pad seeds for food.",
+          "evidence_segment_indices": [
+            317,
+            325,
+            397,
+            400,
+            453,
+            457,
+            522,
+            528
+          ],
+          "start_seconds": 696.998,
+          "end_seconds": 1209.863
+        },
+        {
+          "point": "The episode advocates immediate funding for nongovernmental organizations and improved humanitarian access.",
+          "evidence_segment_indices": [
+            289,
+            290,
+            295,
+            296,
+            584,
+            589,
+            593
+          ],
+          "start_seconds": 644.558,
+          "end_seconds": 1362.506
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "f0cbf64c3db4a0011443bd21d3602e4529fbe66333e9382ff30256fc52fe656d",
+      "transcript_captured_at": "2026-12-26T20:33:13.064985Z",
+      "summary_generated_at": "2026-12-26T20:38:24.542126Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping captions, truncated phrases, speaker-name inconsistencies, and apparent transcription errors.",
+        "Several numerical claims are attributed to cited organizations, researchers, or reports but are not independently verified within the source.",
+        "Causal claims connecting funding cuts to specific deaths or projected death totals remain contested or explicitly uncertain in the episode.",
+        "Coverage is limited to the creator’s narration and one interview, with no full underlying reports or methodological details included.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
@@ -4904,232 +5057,6 @@
         "Caption redactions and overlapping fragments create minor transcription defects.",
         "The transcript does not establish whether the implant placement was accidental, intentional, or later corrected.",
         "The source provides no independent response from the surgeon, clinic, or Zarson.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "wFcj4FUDRG4",
-      "title": "'WAR CRIMINAL' - Musk ADMITS to Helping Russia as Democrats Launch MAJOR Investigations, this is BIG",
-      "url": "https://www.youtube.com/watch?v=wFcj4FUDRG4",
-      "published_at": "2026-12-23T23:30:25.000000Z",
-      "summary": "The creator argues that SpaceX’s reported explanation for limiting Starlink communications in Ukraine conflicts with earlier public accounts of who directed the change. He says SpaceX acknowledged imposing speed-related limits, attributing them to a contract that excluded aircraft use and to alleged unauthorized drone activity, while also saying restrictions were later lifted in Ukrainian-controlled areas. The episode contrasts this account with Elon Musk’s earlier statement that usage decisions were made by the U.S. military or president, and with reported claims that the White House was involved. It describes lawmakers’ requests for records, proposed legislation, and broader investigations involving SpaceX contracts, the Consumer Financial Protection Bureau, USAID, data-center deals, and Musk’s communications with Vladimir Putin. The creator also includes commentary from Vice President J.D. Vance, lawmakers, and Hillary Clinton. He presents allegations that Starlink disruptions increased risks to Ukrainian civilians, but the transcript does not independently establish responsibility, contract violations, or causal links to deaths.",
-      "topics": [
-        "Starlink and Ukraine",
-        "SpaceX accountability",
-        "Congressional investigations",
-        "U.S. government contracts"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "SpaceX imposed Starlink limits in Ukraine under a contract that excluded aircraft use and later lifted some restrictions.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            64,
-            65,
-            66,
-            67
-          ]
-        },
-        {
-          "claim": "Starlink disruptions increased risks to Ukrainian civilians and may have contributed to deaths.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175
-          ]
-        },
-        {
-          "claim": "Congressional investigations, records requests, and proposed legislation concerning SpaceX and Ukraine were underway.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206
-          ]
-        },
-        {
-          "claim": "Musk’s earlier account attributed Starlink usage decisions to the U.S. military or president, contrary to SpaceX’s later account.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames SpaceX’s statement as an acknowledgment that it imposed limits affecting Starlink communications in Ukraine.",
-          "evidence_segment_indices": [
-            32,
-            33,
-            43,
-            44,
-            45,
-            46,
-            47,
-            48,
-            49
-          ],
-          "start_seconds": 70.5,
-          "end_seconds": 111.4
-        },
-        {
-          "point": "SpaceX’s stated rationale involved contract limits and alleged unauthorized use of retail-purchased terminals for drones.",
-          "evidence_segment_indices": [
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            61,
-            62,
-            63
-          ],
-          "start_seconds": 116.8,
-          "end_seconds": 143.412
-        },
-        {
-          "point": "The episode highlights conflicting accounts involving Musk, the White House, and the Pentagon.",
-          "evidence_segment_indices": [
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164
-          ],
-          "start_seconds": 160.072,
-          "end_seconds": 357.874
-        },
-        {
-          "point": "The creator links the issue to multiple proposed or announced congressional inquiries.",
-          "evidence_segment_indices": [
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            190,
-            191,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206
-          ],
-          "start_seconds": 388.195,
-          "end_seconds": 439.435
-        },
-        {
-          "point": "Broader allegations concern Musk’s role in other government and foreign-policy matters, including USAID and data-center deals.",
-          "evidence_segment_indices": [
-            209,
-            210,
-            211,
-            212,
-            213,
-            216,
-            217,
-            218,
-            219,
-            220,
-            270,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276
-          ],
-          "start_seconds": 440.715,
-          "end_seconds": 591.697
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3b4abdab85e9dc51940bbbaea3ec7120ed35398ce43e5f6eac22a04911b4819b",
-      "transcript_captured_at": "2026-12-24T01:03:13.394231Z",
-      "summary_generated_at": "2026-12-24T01:08:27.275099Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not verify its reported statements, names, dates, contracts, or investigations.",
-        "Captioning contains fragments, speaker-label ambiguity, and possible transcription errors, especially in the inserted excerpts.",
-        "The transcript reports allegations linking disruptions to civilian deaths but does not provide independent evidence establishing causation.",
-        "Some claims are presented by the creator or quoted commentators as opinion, prediction, or allegation rather than established fact.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
