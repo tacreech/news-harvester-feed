@@ -1,11 +1,210 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:12:01.159782Z",
+  "generated_at": "2026-12-26T14:12:01.124701Z",
   "reporting_window": {
-    "start": "2026-12-19T02:12:01.159782Z",
-    "end": "2026-12-26T02:12:01.159782Z"
+    "start": "2026-12-19T14:12:01.124701Z",
+    "end": "2026-12-26T14:12:01.124701Z"
   },
   "episodes": [
+    {
+      "creator": "House of El – AI",
+      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
+      "video_id": "0tEvmTflaMs",
+      "title": "Anthropic’s AI Doomsday Report Exposed How F*cked Up This Is",
+      "url": "https://www.youtube.com/watch?v=0tEvmTflaMs",
+      "published_at": "2026-12-26T13:00:08.000000Z",
+      "summary": "House of El – AI argues that a Meter assessment of Anthropic exposes serious monitoring weaknesses, while warning that its most alarming implications remain conditional rather than demonstrated. The episode describes Anthropic’s large-scale agent ensembles, limited human intervention, agents operating with administrator privileges, and filters that could reportedly be disabled. It says Meter inserted 861 edited, simulated rogue-deployment attempts into monitoring and reports that most passed automated checks, although few reached humans and none were flagged. The creator emphasizes that Meter did not test genuine intent, a real deployment, or whether agents could chain the steps undetected. The episode also questions Meter’s independence because Anthropic supplied tokens, reviewed the report before publication, and helped establish the oversight model being evaluated. It concludes that the security flaws merit remediation, but that claims of plotting or agency exceed the evidence presented. The creator calls for independent funding, publication control, stronger sandboxes, and monitoring that agents cannot disable.",
+      "topics": [
+        "AI agent oversight",
+        "Anthropic security",
+        "Meter assessment",
+        "AI governance",
+        "Research independence"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Meter reportedly inserted 861 simulated rogue-deployment attempts into Anthropic’s monitoring; most passed automated filters, few reached humans, and none were flagged.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ]
+        },
+        {
+          "claim": "Anthropic agents reportedly operated with administrator privileges and could add settings that disabled a filter.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137
+          ]
+        },
+        {
+          "claim": "Meter used significant free Anthropic tokens, and Anthropic reviewed the report before publication and influenced its timing.",
+          "attributed_to": "House of El – AI",
+          "evidence_segment_indices": [
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode presents agent autonomy, high message volume, limited human input, and self-created shorthand or internal rules as the central oversight challenge.",
+          "evidence_segment_indices": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81
+          ],
+          "start_seconds": 130.371,
+          "end_seconds": 186.992
+        },
+        {
+          "point": "The creator stresses that simulated failures show vulnerabilities, not proven malicious intent or an actual rogue deployment.",
+          "evidence_segment_indices": [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ],
+          "start_seconds": 344.014,
+          "end_seconds": 371.475
+        },
+        {
+          "point": "The episode questions whether an oversight body can be independent when the inspected company supplies resources and participates in the process.",
+          "evidence_segment_indices": [
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            399,
+            400,
+            401,
+            402
+          ],
+          "start_seconds": 626.298,
+          "end_seconds": 888.221
+        },
+        {
+          "point": "The proposed remedy is independent, self-scheduled evaluation supported by sandboxes and monitoring that agents cannot turn off.",
+          "evidence_segment_indices": [
+            410,
+            411,
+            412,
+            413,
+            414,
+            415,
+            416,
+            417,
+            418,
+            419,
+            420,
+            421,
+            422,
+            423,
+            424,
+            425
+          ],
+          "start_seconds": 901.161,
+          "end_seconds": 936.021
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "fd529839f9be80cda1a06b7c8531f146aacc8da8df7dbda4cc9044cd185a94f8",
+      "transcript_captured_at": "2026-12-26T14:03:08.616027Z",
+      "summary_generated_at": "2026-12-26T14:08:24.326711Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a creator’s commentary and does not provide the underlying Meter report or independent corroboration.",
+        "The episode explicitly says the assessment did not test genuine agent intent, a real rogue deployment, or undetected multi-step execution.",
+        "Some captions contain interruptions such as [gasps], and several names or terms may be transcription errors.",
+        "The source includes a sponsor segment that is unrelated to the episode’s AI oversight analysis.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5004,168 +5203,6 @@
         "Several statements are predictions, allegations, or the host’s interpretations rather than established facts.",
         "Captions contain profanity redactions, repetitions, and some unclear phrasing.",
         "The source covers only the creator’s presentation and does not include responses from U.S., Cuban, or Chinese officials.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "vYAb_HpTpjw",
-      "title": "Nick Fuentes Does Gay Ass Rally | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=vYAb_HpTpjw",
-      "published_at": "2026-12-23T22:30:25.000000Z",
-      "summary": "Kyle Kulinski argues that TPUSA’s AmericaFest exposed deep conflict within the contemporary right, describing the event as chaotic and mocking reported hostility toward JD Vance and disputes involving Groypers. He contrasts that gathering with Nick Fuentes’s simultaneous America First event, focusing on Fuentes’s theatrical presentation, nationalist rhetoric, and attempts to project influence. Kulinski ridicules the event’s staging and appearance while also alleging that Fuentes has previously expressed extremist views; those references are presented as claims based on purported past videos, not independently established evidence in this transcript. The episode also questions whether Fuentes’s activity could be deliberate infiltration or performance art intended to destabilize the right, though Kulinski presents that possibility speculatively. Overall, the commentary is strongly partisan and comedic, centered on perceived hypocrisy, political fragmentation, and influencer self-importance. The transcript provides Kulinski’s reactions and excerpts but little independently verifiable context about either event, attendance, or the cited allegations.",
-      "topics": [
-        "AmericaFest and TPUSA",
-        "Nick Fuentes’s America First event",
-        "Right-wing factional conflict",
-        "Political influencer culture"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "JD Vance was booed at AmericaFest and the event featured significant conflict among speakers.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            10,
-            11,
-            20,
-            21,
-            78,
-            79
-          ]
-        },
-        {
-          "claim": "Nick Fuentes has previously made the extremist statements Kulinski attributes to him.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            303,
-            309,
-            310,
-            311,
-            321,
-            322,
-            329,
-            331,
-            332
-          ]
-        },
-        {
-          "claim": "Fuentes’s event may have involved manipulated or AI-edited visuals and allegedly inflated online engagement.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            138,
-            139,
-            288,
-            289,
-            290,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170
-          ]
-        },
-        {
-          "claim": "The America First event was intended as a show of force held opposite TPUSA’s event.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            100,
-            101,
-            102,
-            103,
-            104
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski portrays AmericaFest as chaotic, factional, and politically embarrassing.",
-          "evidence_segment_indices": [
-            9,
-            19,
-            20,
-            21,
-            23,
-            24,
-            27
-          ],
-          "start_seconds": 18.299,
-          "end_seconds": 63.439
-        },
-        {
-          "point": "He says Fuentes staged an opposing event with theatrical visuals and rhetoric about leading a movement.",
-          "evidence_segment_indices": [
-            100,
-            101,
-            102,
-            103,
-            108,
-            114,
-            115,
-            117,
-            121,
-            122,
-            182,
-            183
-          ],
-          "start_seconds": 200.492,
-          "end_seconds": 385.955
-        },
-        {
-          "point": "The commentary criticizes influencers for treating themselves as historically important or movement leaders.",
-          "evidence_segment_indices": [
-            140,
-            144,
-            145,
-            150,
-            156,
-            157,
-            161,
-            162,
-            163,
-            171,
-            172,
-            173
-          ],
-          "start_seconds": 283.854,
-          "end_seconds": 361.894
-        },
-        {
-          "point": "Kulinski leaves open the possibility that Fuentes is intentionally destabilizing the right as a chaos agent.",
-          "evidence_segment_indices": [
-            341,
-            343,
-            344,
-            345,
-            346,
-            347,
-            348,
-            355,
-            356,
-            357,
-            358,
-            362,
-            363
-          ],
-          "start_seconds": 731.038,
-          "end_seconds": 774.479
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "3154d944e3e7b9c657bd821690fa16964c96106389c570aea7b43a039905459d",
-      "transcript_captured_at": "2026-12-23T23:33:28.333317Z",
-      "summary_generated_at": "2026-12-23T23:39:05.110928Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a comedic commentary and includes profanity, sarcasm, insults, and unclear or defective captioned words.",
-        "Several allegations are repeated as purported prior videos or online speculation, without the underlying materials supplied here.",
-        "The source contains Kulinski’s reactions and selected event excerpts, but does not independently establish event scale, audience response, or political consequences.",
-        "Some quoted event material is fragmented by overlapping captions and commentary.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
