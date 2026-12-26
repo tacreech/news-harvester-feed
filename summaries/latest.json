@@ -1,11 +1,230 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T00:12:01.110132Z",
+  "generated_at": "2026-12-26T02:12:01.159782Z",
   "reporting_window": {
-    "start": "2026-12-19T00:12:01.110132Z",
-    "end": "2026-12-26T00:12:01.110132Z"
+    "start": "2026-12-19T02:12:01.159782Z",
+    "end": "2026-12-26T02:12:01.159782Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "wGdhDREgsFU",
+      "title": "'EPSTEIN CHRISTMAS COVERUP' -- Trump RUSHES to COVER-UP Epstein BOMBSHELLS, I Expose the TRUTH!!",
+      "url": "https://www.youtube.com/watch?v=wGdhDREgsFU",
+      "published_at": "2026-12-25T22:30:12.000000Z",
+      "summary": "Aaron Parnas argues that the Justice Department’s Christmas Eve response to congressional demands for unredacted Epstein-related records amounts to a “cover-up,” while presenting excerpts he attributes to newly released FBI records. He highlights an FBI message calling the matter “nonsense,” an internal goal to “close this chapter,” and an inventory described as containing more than 12 million files, extensive video, and classified material. Parnas also discusses alleged concerns about document deletion, redaction procedures, and limited software used by lawyers. The episode then recounts Congress’s demand for interview reports, charging memos, and records related to Donald Trump, followed by the department’s reported offer of supervised reading-room access while retaining redactions and privilege claims. Parnas emphasizes criticism attributed to Congressman Robert Garcia and predicts increased congressional scrutiny when Democrats gain subpoena power. The transcript provides the creator’s characterization and selected excerpts, but does not independently establish the authenticity, completeness, legal status, or broader implications of the documents and allegations.",
+      "topics": [
+        "Epstein records",
+        "DOJ-Congress dispute",
+        "FBI document handling",
+        "Redactions and classification"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The Justice Department refused to provide Congress with the requested unredacted Epstein-related materials and instead offered reading-room access with continued withholding or redactions.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            44,
+            45,
+            46,
+            47,
+            180,
+            188,
+            191,
+            194,
+            197,
+            198,
+            199
+          ]
+        },
+        {
+          "claim": "FBI records contain an inventory of more than 12 million files, including extensive video and classified material.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            105,
+            106,
+            107,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146
+          ]
+        },
+        {
+          "claim": "Congress passed the cited transparency measure over President Trump’s veto and the law provides additional enforcement or subpoena-related authority.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            46,
+            47,
+            48,
+            49,
+            172,
+            173,
+            174,
+            175,
+            176,
+            223,
+            224,
+            225,
+            226,
+            227
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the episode as an alleged Christmas “cover-up” based on DOJ’s handling of congressional requests.",
+          "evidence_segment_indices": [
+            10,
+            18,
+            19,
+            20,
+            23,
+            44,
+            45,
+            186,
+            188,
+            191,
+            202,
+            203,
+            204
+          ],
+          "start_seconds": 23.399,
+          "end_seconds": 420.695
+        },
+        {
+          "point": "He cites FBI messages and emails describing efforts to process the files and “close this chapter.”",
+          "evidence_segment_indices": [
+            63,
+            64,
+            65,
+            67,
+            68,
+            82,
+            83,
+            84,
+            86,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94
+          ],
+          "start_seconds": 129.492,
+          "end_seconds": 200.332
+        },
+        {
+          "point": "The episode discusses reported claims that files were deleted, while also noting FBI records that reportedly found no deletions.",
+          "evidence_segment_indices": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "start_seconds": 237.292,
+          "end_seconds": 273.934
+        },
+        {
+          "point": "Parnas says document redaction and classification practices raise questions, including use of a highlighter tool and involvement of multiple FBI divisions.",
+          "evidence_segment_indices": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161
+          ],
+          "start_seconds": 288.374,
+          "end_seconds": 335.954
+        },
+        {
+          "point": "Congressional criticism and possible future subpoena power are presented as the next phase of the dispute.",
+          "evidence_segment_indices": [
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229
+          ],
+          "start_seconds": 412.695,
+          "end_seconds": 466.895
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "c26524126c7946e87ada72d010e4bafe78a7b9747321b9cfa03a374329ac25b4",
+      "transcript_captured_at": "2026-12-26T02:03:12.248708Z",
+      "summary_generated_at": "2026-12-26T02:08:26.046664Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not verify the referenced documents, laws, dates, figures, or quotations.",
+        "Several allegations and interpretations are attributed to Parnas or Congressman Garcia rather than established independently.",
+        "Caption wording contains defects and ambiguities, including repeated or malformed phrases, which may affect precise interpretation.",
+        "The transcript provides selected excerpts and does not establish whether the cited records are complete or representative.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4947,204 +5166,6 @@
         "Several allegations are repeated as purported prior videos or online speculation, without the underlying materials supplied here.",
         "The source contains Kulinski’s reactions and selected event excerpts, but does not independently establish event scale, audience response, or political consequences.",
         "Some quoted event material is fragmented by overlapping captions and commentary.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ZJipz6t2Sv4",
-      "title": "Economy IN TATTERS As Searches For ‘Can’t Afford Food’ SKYROCKET | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ZJipz6t2Sv4",
-      "published_at": "2026-12-23T22:00:29.000000Z",
-      "summary": "The creator argues that worsening economic conditions are reflected in reduced job opportunities, rising household costs, and increased difficulty affording necessities. He cites a reported 1.5 million shortfall in white-collar jobs relative to pre-pandemic trends, attributing the gap to artificial intelligence, and presents declining Indeed postings as evidence of weakening labor demand. He also points to record-level Google searches for “can’t afford food,” buy-now-pay-later financing for groceries, and high consumer and student debt as signs of financial strain. The creator criticizes proposed Medicaid and food-assistance reductions, saying they would intensify hardship, and attributes broader inequality to a profit-centered capitalist system. He further claims that wealth concentration has sharply worsened since the 1970s and advocates a universal monthly payment as one possible remedy. The episode is primarily commentary: its economic figures and political assertions are presented through the creator’s narration, with limited source detail or independent corroboration in the captions.",
-      "topics": [
-        "Labor market and AI",
-        "Household affordability",
-        "Social assistance policy",
-        "Wealth inequality",
-        "Capitalism critique"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The US has 1.5 million fewer white-collar jobs than expected from pre-pandemic growth trends because of AI.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            2,
-            3,
-            4,
-            5,
-            8,
-            9,
-            10,
-            11,
-            12
-          ]
-        },
-        {
-          "claim": "Indeed job postings fell 14% year over year and 56% from their February 2022 peak.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70
-          ]
-        },
-        {
-          "claim": "Google searches for “can’t afford food” reached their highest level in history.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            100,
-            101,
-            102,
-            103
-          ]
-        },
-        {
-          "claim": "The bottom 80% of Americans hold 7% of the wealth, while the top 1% gained $80 trillion relative to the bottom 90% since 1974.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            185,
-            186,
-            187,
-            192,
-            193,
-            194
-          ]
-        },
-        {
-          "claim": "Buy-now-pay-later loans are being used to purchase groceries.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator links AI adoption to fewer anticipated white-collar jobs and warns the trend may worsen.",
-          "evidence_segment_indices": [
-            8,
-            9,
-            10,
-            11,
-            12,
-            15,
-            16,
-            17,
-            18
-          ],
-          "start_seconds": 16.399,
-          "end_seconds": 43.099
-        },
-        {
-          "point": "He describes high prices, housing unaffordability, and weaker hiring as evidence of broad economic pressure.",
-          "evidence_segment_indices": [
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47,
-            61,
-            62,
-            78
-          ],
-          "start_seconds": 92.279,
-          "end_seconds": 183.632
-        },
-        {
-          "point": "He argues that preserving Medicaid and SNAP is necessary because many households are already struggling.",
-          "evidence_segment_indices": [
-            104,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            116,
-            117,
-            120,
-            121,
-            122
-          ],
-          "start_seconds": 232.532,
-          "end_seconds": 266.354
-        },
-        {
-          "point": "The creator attributes economic inequality to corporate power and profit-centered capitalism.",
-          "evidence_segment_indices": [
-            19,
-            20,
-            21,
-            22,
-            23,
-            31,
-            32,
-            33,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180
-          ],
-          "start_seconds": 40.56,
-          "end_seconds": 387.975
-        },
-        {
-          "point": "He presents a universal monthly government payment as a possible response to wealth disparity.",
-          "evidence_segment_indices": [
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207
-          ],
-          "start_seconds": 412.455,
-          "end_seconds": 445.835
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "8074724b2877051d00f05f75eec01e6ed818641713dca49a7d834f08608d7146",
-      "transcript_captured_at": "2026-12-23T23:33:20.221441Z",
-      "summary_generated_at": "2026-12-23T23:38:46.857334Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The captions contain profanity redactions and occasional transcription defects.",
-        "Several cited statistics are mentioned without full study names, methodology, dates, or links.",
-        "Political claims and causal explanations are presented as the creator’s commentary rather than independently established within the episode.",
-        "The overview reflects only the supplied captions and does not verify the referenced reports, charts, or policy outcomes.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
