@@ -1,11 +1,228 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:12:01.094152Z",
+  "generated_at": "2026-12-27T21:42:01.121842Z",
   "reporting_window": {
-    "start": "2026-12-20T16:12:01.094152Z",
-    "end": "2026-12-27T16:12:01.094152Z"
+    "start": "2026-12-20T21:42:01.121842Z",
+    "end": "2026-12-27T21:42:01.121842Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "IweJp4snzo0",
+      "title": "🚨 'EMERGENCY' -- Trump CAVES to China, Prepares to Allow INVASION of Taiwan, this is INSANE!!",
+      "url": "https://www.youtube.com/watch?v=IweJp4snzo0",
+      "published_at": "2026-12-27T19:57:24.000000Z",
+      "summary": "Aaron Parnas argues that reported White House messages to Republican lawmakers signal a major shift on Taiwan, allegedly portraying a Chinese attack as inevitable, describing Taiwan as part of China, and blaming Congress for heightened tensions. He presents these claims as evidence that Donald Trump may be preparing to accept a Chinese takeover, while noting that the account is based on reporting about an alleged message rather than independently established facts. The episode also discusses the Export Controls Modernization Act, its restrictions on advanced-chip exports, and China’s reported threats of retaliation. Parnas then connects the Taiwan debate to an alleged RAND-related Air Force assessment of the Iran war, which reportedly identified munitions shortages, communications failures, and command problems that could limit US readiness for a conflict with China. He contrasts that reported assessment with public statements asserting military success, and covers an alleged US letter seeking direct contact with Iran to reduce escalation. The episode closes with commentary from Don Jr. and a call for subscriptions.",
+      "topics": [
+        "Taiwan and China policy",
+        "US chip export controls",
+        "Military readiness",
+        "Iran escalation",
+        "Executive-congressional tensions"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The White House reportedly told Republican lawmakers that a Chinese attack on Taiwan was inevitable and described Taiwan as part of China.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            28,
+            29,
+            33,
+            34,
+            35,
+            36,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "claim": "A reported Air Force study found serious US military shortcomings during the Iran war, including munitions use, communications failures, and command problems.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            104,
+            105,
+            106,
+            107,
+            108,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            129,
+            130,
+            131,
+            132,
+            136,
+            137,
+            138,
+            139
+          ]
+        },
+        {
+          "claim": "The United States allegedly sent Iran a letter seeking direct contact to avoid escalation while offering no immediate sanctions or blockade relief.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            163,
+            164,
+            165,
+            166,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187
+          ]
+        },
+        {
+          "claim": "China was reportedly considering broad restrictions or a ban on rare-earth exports in response to US trade and technology policy.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the reported White House message as a possible break with longstanding US policy toward Taiwan.",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "start_seconds": 14.8,
+          "end_seconds": 114.059
+        },
+        {
+          "point": "The episode describes a unanimously passed chip-export bill and outlines its tracking, anti-smuggling, and allied-coordination provisions.",
+          "evidence_segment_indices": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "start_seconds": 126.612,
+          "end_seconds": 154.492
+        },
+        {
+          "point": "The reported military assessment is presented as conflicting with public claims of decisive air dominance.",
+          "evidence_segment_indices": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "start_seconds": 247.114,
+          "end_seconds": 269.594
+        },
+        {
+          "point": "Don Jr. is shown discussing the difficulty and political consequences of a prolonged Iran conflict.",
+          "evidence_segment_indices": [
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            211,
+            212,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226
+          ],
+          "start_seconds": 393.255,
+          "end_seconds": 444.415
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "1265a17c952a8e89ef21650a97463cd055e0dc0faac74cafdc1ae9cac97440b4",
+      "transcript_captured_at": "2026-12-27T21:33:10.233108Z",
+      "summary_generated_at": "2026-12-27T21:38:24.402565Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied captions and does not independently verify the reports, messages, study, or quotations described.",
+        "Several captions contain transcription defects, speaker-label ambiguity, and incomplete wording.",
+        "The source presents the creator’s interpretation and reported allegations; it does not establish that China will attack Taiwan or that Trump intends to permit an invasion.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4978,233 +5195,6 @@
         "Many broader allegations about ICE, detainee records, deaths, trafficking, and personnel are presented without supporting evidence in the source.",
         "Automatic captions contain profanity redactions, repetitions, and possible transcription errors.",
         "The source does not include responses from the Trump administration, ICE, HSI, or other parties.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "0p9f7q_2pZM",
-      "title": "Abdul SURGES As PRESIDENTIAL MOVES MADE!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=0p9f7q_2pZM",
-      "published_at": "2026-12-24T19:00:08.000000Z",
-      "summary": "The creator argues that Abdul El-Sayed is rapidly emerging as a potential 2028 Democratic presidential contender despite previously saying he was not running. He points to reported Wikipedia page views, social-media growth, and polling that places El-Sayed at 8%, while presenting these figures as evidence of unusually strong public interest rather than proof of a campaign. The creator also highlights El-Sayed’s stated positions on Medicare for All, campaign-finance reform, and reducing U.S. military support for Israel, and portrays his debate style and electoral performance as assets. A strategist is cited predicting that El-Sayed will enter the race and reshape it, while the creator speculates that El-Sayed could run if other left-leaning candidates fail to gain momentum. The episode includes commentary on attacks against El-Sayed, clips of his exchanges with political opponents, and discussion of his campaign outreach. The supplied material ends during this segment and does not substantiate the episode’s other advertised topics.",
-      "topics": [
-        "Abdul El-Sayed",
-        "2028 Democratic primary",
-        "Polling and political momentum",
-        "Campaign strategy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The creator reports that Abdul El-Sayed had 10.6 million Wikipedia page views and ranked highly among potential 2028 Democratic candidates.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            79,
-            80,
-            99,
-            100,
-            101
-          ]
-        },
-        {
-          "claim": "A poll cited by the creator placed El-Sayed at 8% in a hypothetical 2028 Democratic primary.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            120,
-            121,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133
-          ]
-        },
-        {
-          "claim": "The creator reports that El-Sayed won by seven points despite extensive opposition spending and negative coverage.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            170,
-            171,
-            176,
-            177,
-            181,
-            184,
-            185,
-            189,
-            190,
-            205,
-            206,
-            207,
-            208,
-            209
-          ]
-        },
-        {
-          "claim": "A Democratic strategist is cited predicting that El-Sayed will run for president and change the 2028 race.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames El-Sayed’s polling and online attention as signs of rapidly increasing political interest.",
-          "evidence_segment_indices": [
-            104,
-            105,
-            107,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            128,
-            129,
-            132,
-            133
-          ],
-          "start_seconds": 252.114,
-          "end_seconds": 324.914
-        },
-        {
-          "point": "The creator describes El-Sayed as aligned with issues he associates with the Democratic base, including Medicare for All and campaign-finance reform.",
-          "evidence_segment_indices": [
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241
-          ],
-          "start_seconds": 544.277,
-          "end_seconds": 560.717
-        },
-        {
-          "point": "The creator argues that limited time in office or outsider status could benefit a presidential candidate.",
-          "evidence_segment_indices": [
-            318,
-            319,
-            320,
-            321,
-            328,
-            333,
-            334,
-            341,
-            342,
-            343,
-            344,
-            345,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            365,
-            375
-          ],
-          "start_seconds": 713.058,
-          "end_seconds": 830.199
-        },
-        {
-          "point": "The creator says El-Sayed may enter the race depending on whether other left-leaning candidates gain traction.",
-          "evidence_segment_indices": [
-            399,
-            400,
-            401,
-            402,
-            409,
-            410,
-            411,
-            412,
-            413,
-            418,
-            419,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426,
-            428,
-            429,
-            430,
-            769,
-            770,
-            771
-          ],
-          "start_seconds": 876.941,
-          "end_seconds": 1523.067
-        },
-        {
-          "point": "The episode includes clips presenting El-Sayed as direct in interviews and effective in engaging voters with differing views.",
-          "evidence_segment_indices": [
-            445,
-            446,
-            449,
-            450,
-            475,
-            476,
-            477,
-            479,
-            480,
-            481,
-            482,
-            483,
-            489,
-            490,
-            491,
-            492,
-            493,
-            494,
-            697,
-            698,
-            700,
-            701,
-            703,
-            704
-          ],
-          "start_seconds": 968.301,
-          "end_seconds": 1403.506
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "9a6da611f09327dec8e964f7396708dfa572034432a8e9c6fe5d7bbf26177f41",
-      "transcript_captured_at": "2026-12-24T19:33:09.916835Z",
-      "summary_generated_at": "2026-12-24T19:38:27.576620Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The supplied transcript covers the episode only through the El-Sayed segment; other topics advertised in the introduction are not substantiated here.",
-        "The transcript contains overlapping captions, profanity redactions, speaker-label ambiguity, and occasional recognition errors.",
-        "All polling, page-view, spending, electoral, and strategist statements are presented as source claims and require independent verification.",
-        "The creator’s predictions about a possible El-Sayed candidacy and likely primary performance are commentary, not established outcomes.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
