@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T15:00:05.498246Z",
+  "generated_at": "2026-12-28T15:30:27.369423Z",
   "reporting_window": {
-    "start": "2026-12-21T15:00:05.498246Z",
-    "end": "2026-12-28T15:00:05.498246Z",
+    "start": "2026-12-21T15:30:27.369423Z",
+    "end": "2026-12-28T15:30:27.369423Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T15:00:03.367018Z",
+      "last_successful_poll": "2026-12-28T15:30:22.450271Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-28T15:00:03.855630Z",
+      "last_successful_poll": "2026-12-28T15:30:23.711916Z",
       "warnings": []
     },
     {
@@ -32,16 +32,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T15:00:04.136731Z",
+      "last_successful_poll": "2026-12-28T15:30:24.164794Z",
       "warnings": []
     },
     {
       "creator": "Mike Figueredo — The Humanist Report",
       "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T15:00:04.616794Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-28T15:30:25.455497Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T15:00:05.118028Z",
+      "last_successful_poll": "2026-12-28T15:30:26.942954Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "HBnzUXsO3f0",
+      "title": "This is insane.",
+      "published_at": "2026-12-28T15:05:56.000000Z",
+      "url": "https://www.youtube.com/watch?v=HBnzUXsO3f0",
+      "first_seen": "2026-12-28T15:30:23.711916Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "7i6It3QuBkg",
+      "title": "More of Trump’s Beloved White South African “Refugees” are Returning Home",
+      "published_at": "2026-12-28T14:59:47.000000Z",
+      "url": "https://www.youtube.com/watch?v=7i6It3QuBkg",
+      "first_seen": "2026-12-28T15:30:25.455497Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -3309,28 +3353,6 @@
         "transcript_completed": false,
         "previously_published": false,
         "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "PG31TaNDjxo",
-      "title": "'HIDE THEM' -- FBI Ordered to REDACT Trump Files as Cabinet TURNS on Itself",
-      "published_at": "2026-12-21T15:05:22.000000Z",
-      "url": "https://www.youtube.com/watch?v=PG31TaNDjxo",
-      "first_seen": "2026-12-21T15:30:33.254850Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
       }
     }
   ]
