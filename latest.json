@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:00:04.493359Z",
+  "generated_at": "2026-12-28T21:30:37.770134Z",
   "reporting_window": {
-    "start": "2026-12-21T21:00:04.493359Z",
-    "end": "2026-12-28T21:00:04.493359Z",
+    "start": "2026-12-21T21:30:37.770134Z",
+    "end": "2026-12-28T21:30:37.770134Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-28T21:00:02.086640Z",
+      "last_successful_poll": "2026-12-28T21:30:32.933058Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-28T21:00:02.654914Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2026-12-28T21:30:34.017300Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T21:00:03.236334Z",
+      "last_successful_poll": "2026-12-28T21:30:35.080179Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T21:00:03.736760Z",
+      "last_successful_poll": "2026-12-28T21:30:36.195344Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-28T21:00:04.123209Z",
+      "last_successful_poll": "2026-12-28T21:30:37.369226Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "0fvfZJEx-kA",
+      "title": "‘F*CK OFF’: Iran REJECTS OUTRIGHT Meeting With Trump & Vance | The Kyle Kulinski Show",
+      "published_at": "2026-12-28T21:00:35.000000Z",
+      "url": "https://www.youtube.com/watch?v=0fvfZJEx-kA",
+      "first_seen": "2026-12-28T21:30:32.933058Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -197,16 +219,16 @@
       "first_seen": "2026-12-28T19:30:30.765029Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
-      "transcript_status": "not_queued",
+      "transcript_status": "captions_ready",
       "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
+        "video_format": "long_form",
+        "format_evidence": "youtube_listing",
+        "eligibility": "eligible",
+        "summary_status": "published",
         "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
+        "transcript_completed": true,
+        "previously_published": true,
+        "summary_export": "latest"
       }
     },
     {
@@ -1724,7 +1746,7 @@
         "summary_failure": null,
         "transcript_completed": true,
         "previously_published": true,
-        "summary_export": "latest"
+        "summary_export": "archive"
       }
     },
     {
