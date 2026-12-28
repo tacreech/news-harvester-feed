@@ -1,11 +1,215 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T03:12:01.150742Z",
+  "generated_at": "2026-12-28T14:12:01.171440Z",
   "reporting_window": {
-    "start": "2026-12-21T03:12:01.150742Z",
-    "end": "2026-12-28T03:12:01.150742Z"
+    "start": "2026-12-21T14:12:01.171440Z",
+    "end": "2026-12-28T14:12:01.171440Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "ISYZwaBuCKQ",
+      "title": "'MADMAN' -- World Leaders CONDEMN Trump Following ILLEGAL Cuba Strikes, REMOVAL Calls ESCALATE!!",
+      "url": "https://www.youtube.com/watch?v=ISYZwaBuCKQ",
+      "published_at": "2026-12-28T13:19:35.000000Z",
+      "summary": "Creator Aaron Parnas presents the reported U.S. strike on Cuba as a dangerous escalation carried out without congressional authorization or advance briefing for the Senate and House intelligence leaders. He says President Donald Trump claimed the operation destroyed facilities connected to an offensive drone and missile program, while publicly available evidence and imagery had not established those claims. Parnas frames the episode as evidence that internal restraints on presidential decision-making have weakened and says officials privately fear Trump is more unrestrained. He reports that China, Russia, Iran, France, Germany, Brazil, Mexico, South Africa and others condemned or criticized the action, while Cuba rejected the justification and warned of escalation. The episode also highlights Republican and Democratic concerns about the lack of a war authorization and asks what evidence supports the stated threat to U.S. infrastructure. The account is based on the creator’s narration and attributed statements; it does not independently verify the strike, official claims, diplomatic reactions, or casualty information.",
+      "topics": [
+        "Cuba strike",
+        "Congressional authorization",
+        "Evidence for military action",
+        "International reactions",
+        "Escalation risk"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The United States carried out airstrikes on Cuba against a facility and naval shipyard linked to an offensive drone and missile program.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        {
+          "claim": "Congress and the Gang of Eight were not briefed before the strikes, according to cited reporting and sources.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            43,
+            44,
+            45,
+            46,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "claim": "The reported strike prompted condemnation or concern from multiple governments, including China, Russia, Iran, France and Germany.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            156,
+            157,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            170,
+            171,
+            172,
+            173,
+            174
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas argues that presidential guardrails and internal resistance have weakened.",
+          "evidence_segment_indices": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "start_seconds": 64.819,
+          "end_seconds": 91.279
+        },
+        {
+          "point": "Trump reportedly described the strike as successful and said offensive weapons were destroyed.",
+          "evidence_segment_indices": [
+            94,
+            95,
+            96,
+            97
+          ],
+          "start_seconds": 198.572,
+          "end_seconds": 211.452
+        },
+        {
+          "point": "The episode questions the evidentiary basis for claims that Cuban drones threatened U.S. infrastructure.",
+          "evidence_segment_indices": [
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "start_seconds": 259.454,
+          "end_seconds": 302.994
+        },
+        {
+          "point": "Cuba’s president rejected the justification and warned that escalation could cause major loss of life.",
+          "evidence_segment_indices": [
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198
+          ],
+          "start_seconds": 380.295,
+          "end_seconds": 418.675
+        },
+        {
+          "point": "Some lawmakers, including Republicans, questioned the lack of congressional authorization and prior briefing.",
+          "evidence_segment_indices": [
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215
+          ],
+          "start_seconds": 431.955,
+          "end_seconds": 460.235
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "addfb280022217241ccbab565c2a7904184f4e89e6de7a79dc7116d28abe8ce3",
+      "transcript_captured_at": "2026-12-28T14:03:09.159302Z",
+      "summary_generated_at": "2026-12-28T14:08:27.146692Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied captions and does not independently verify any event or statement.",
+        "Several captions contain transcription defects, including duplicated words, misheard names and awkward phrasing.",
+        "The source presents allegations, reported claims and opinions through the creator’s narration; attribution does not establish their truth.",
+        "The captions provide limited detail on the strike’s physical effects, casualties and subsequent developments.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -4942,224 +5146,6 @@
         "Several statements are opinions, predictions, or allegations rather than independently established facts.",
         "The overview reflects only this episode’s transcript and does not assess cited studies, reporting, or political developments.",
         "The transcript does not provide full context for the Washington Post interview or the referenced Yale study.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "h8baj1SXdSg",
-      "title": "Closet Case Republicans OUTTED On Grindr By Undercover Liberal | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=h8baj1SXdSg",
-      "published_at": "2026-12-24T20:30:15.000000Z",
-      "summary": "The creator argues that some openly anti-gay Republicans may privately experience same-sex attraction, framing this as a consequence of conservative or religious upbringing and internalized shame rather than an established pattern. He cites past political scandals and reported Grindr activity at conservative gatherings, but presents these examples as support for his interpretation, not as independently demonstrated evidence. The episode then features undercover footage attributed to TikTok creator Nick Pringle, who approached men at TPUSA America Fest through Grindr and asked about sexuality, conservatism, and secrecy. In the featured exchange, one participant identifies as a lifelong conservative Christian Republican, says he is not openly gay, and offers general explanations for gay men using dating apps while declining to analyze his own situation. The creator interprets these responses as deliberate avoidance and concludes that closeted conservatives should reject self-hatred and religious restrictions. The source is commentary built around edited, partially unclear footage and does not establish the identities, orientations, or broader representativeness of those recorded.",
-      "topics": [
-        "Political commentary",
-        "LGBTQ+ identity and concealment",
-        "Conservative religious culture",
-        "Undercover dating-app footage"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Grindr experienced crashes or unusual activity at conservative events including CPAC, TPUSA events, and the RNC.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41
-          ]
-        },
-        {
-          "claim": "Lindsey Graham has been proven to be a closeted gay man, with people publicly claiming sexual encounters with him.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            43,
-            44,
-            45,
-            46,
-            47,
-            48
-          ]
-        },
-        {
-          "claim": "Nick Pringle conducted undercover meetings with men at TPUSA America Fest using Grindr.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            55,
-            56,
-            59,
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66
-          ]
-        },
-        {
-          "claim": "The recorded participants were closeted gay Republicans or were maintaining secret double lives.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            91,
-            92,
-            93,
-            224,
-            230,
-            231,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator links alleged closeted sexuality among anti-gay conservatives to self-hatred and restrictive upbringing.",
-          "evidence_segment_indices": [
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33
-          ],
-          "start_seconds": 55.599,
-          "end_seconds": 81.8
-        },
-        {
-          "point": "The episode presents undercover footage and explains that the first recording has poor focus while later videos are clearer.",
-          "evidence_segment_indices": [
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95
-          ],
-          "start_seconds": 174.732,
-          "end_seconds": 209.572
-        },
-        {
-          "point": "One participant describes himself as a lifelong conservative Christian Republican shaped by his parents and says he is not openly gay.",
-          "evidence_segment_indices": [
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            259,
-            260,
-            261,
-            262,
-            263
-          ],
-          "start_seconds": 434.175,
-          "end_seconds": 473.155
-        },
-        {
-          "point": "The creator interprets the men’s evasive answers as avoidance of deeper questions about sexuality and politics.",
-          "evidence_segment_indices": [
-            344,
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360,
-            361,
-            362,
-            363,
-            364,
-            365,
-            366,
-            367
-          ],
-          "start_seconds": 603.537,
-          "end_seconds": 661.038
-        },
-        {
-          "point": "The creator closes by arguing that gay people should not self-hate and should feel free to live openly.",
-          "evidence_segment_indices": [
-            379,
-            380,
-            381,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            391,
-            392,
-            393,
-            394,
-            395,
-            420,
-            421,
-            422,
-            423,
-            424,
-            425,
-            426
-          ],
-          "start_seconds": 682.698,
-          "end_seconds": 779.319
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "ca94c5498c839e3fd67c7db0efae6695289c11d0401dab8d4cf881d82cc2b299",
-      "transcript_captured_at": "2026-12-24T21:33:22.974962Z",
-      "summary_generated_at": "2026-12-24T21:39:08.328109Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains redacted profanity and overlapping or imperfectly segmented captions.",
-        "The footage is described as undercover and partly out of focus, limiting what can be independently assessed from the transcript alone.",
-        "The participants’ identities, sexual orientations, political affiliations, and consent status are not established by the source.",
-        "The episode offers the creator’s interpretation and selected recordings, not representative evidence about conservatives or LGBTQ+ people broadly.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
