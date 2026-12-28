@@ -1,11 +1,188 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T21:42:01.121842Z",
+  "generated_at": "2026-12-28T01:42:01.165327Z",
   "reporting_window": {
-    "start": "2026-12-20T21:42:01.121842Z",
-    "end": "2026-12-27T21:42:01.121842Z"
+    "start": "2026-12-21T01:42:01.165327Z",
+    "end": "2026-12-28T01:42:01.165327Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "vvKKaR1nqVs",
+      "title": "'REMOVE HIM' -- Trump SELLS OUT America's ALLY, EMBRACES China in National Security EMERGENCY",
+      "url": "https://www.youtube.com/watch?v=vvKKaR1nqVs",
+      "published_at": "2026-12-27T23:15:06.000000Z",
+      "summary": "Aaron Parnas presents the episode as an urgent warning that President Donald Trump is allegedly shifting U.S. policy toward China, Taiwan, Cuba, and other international flashpoints. Parnas says Trump declined to sign the Export Control Modernization Act of 2026, arguing it would harm farmers, drug manufacturers, national security, and U.S.-China relations, while maintaining that existing authorities and domestic chip factories are sufficient. The episode also interprets Trump’s reported characterization of Taiwan as part of China as an abandonment of longstanding U.S. policy. It further discusses Trump’s statement that there may be an opportunity to “free Cuba,” while noting that possible military action was not confirmed. Additional reported comments concern Iran, U.S. economic pressure, indirect talks, Israel, Syria, and Israeli strikes against Hezbollah. The episode combines quoted remarks, broadcaster narration, and Parnas’s interpretation, including an alleged behind-the-scenes bargain involving Taiwan and Cuba. The transcript alone does not establish whether the quoted statements, legislation, agreements, or events occurred as described.",
+      "topics": [
+        "U.S.-China relations",
+        "Taiwan policy",
+        "Export controls and chips",
+        "Cuba and military policy",
+        "Iran, Israel, and regional security"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump declined to sign the Export Control Modernization Act of 2026 and said it would harm U.S. interests.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            25,
+            27,
+            28,
+            29,
+            30,
+            39,
+            40,
+            50,
+            126,
+            127,
+            128
+          ]
+        },
+        {
+          "claim": "Trump officially characterized Taiwan as part of China, representing a change from prior U.S. policy.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            62,
+            63,
+            64,
+            65,
+            138,
+            140,
+            141,
+            142,
+            143,
+            144
+          ]
+        },
+        {
+          "claim": "Trump said the United States had an opportunity to free Cuba while declining to discuss possible military action.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            12,
+            13,
+            14,
+            15,
+            156,
+            157,
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "claim": "The episode suggests an implicit arrangement in which China receives Taiwan while the United States focuses on Cuba.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            16,
+            17,
+            147,
+            148,
+            149,
+            150,
+            151,
+            228,
+            229,
+            230
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the developments as an urgent national-security and diplomatic crisis.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            18,
+            19,
+            20,
+            21
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 54.599
+        },
+        {
+          "point": "The episode contrasts Trump’s recent positive comments about Chinese trade and agricultural purchases with his reported rejection of the export-control bill.",
+          "evidence_segment_indices": [
+            69,
+            70,
+            71,
+            77,
+            78,
+            81,
+            82,
+            97,
+            98,
+            99,
+            100,
+            111,
+            112,
+            113
+          ],
+          "start_seconds": 151.292,
+          "end_seconds": 242.612
+        },
+        {
+          "point": "Trump is reported as emphasizing expanded U.S. chip production and warning that restrictions could accelerate China’s domestic chipmaking.",
+          "evidence_segment_indices": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            101,
+            102,
+            103,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119
+          ],
+          "start_seconds": 118.239,
+          "end_seconds": 252.574
+        },
+        {
+          "point": "The report also summarizes comments about Iran, Israel, Syria, and a U.S.-supported Israeli strike against Hezbollah.",
+          "evidence_segment_indices": [
+            169,
+            170,
+            175,
+            177,
+            185,
+            194,
+            198,
+            201,
+            204,
+            207,
+            209,
+            210,
+            211
+          ],
+          "start_seconds": 351.394,
+          "end_seconds": 445.735
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "0654938ec48e150b00ec1700614b53276287de7a527111e8aca575b18f633cf7",
+      "transcript_captured_at": "2026-12-28T01:33:09.600822Z",
+      "summary_generated_at": "2026-12-28T01:38:25.520307Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is the only source and does not independently verify the reported statements or events.",
+        "Captions contain overlap, repetition, and occasional transcription defects.",
+        "Several conclusions, including an alleged Taiwan-Cuba bargain, are Parnas’s interpretation rather than a directly documented agreement.",
+        "The source provides limited context for the legislation, trade arrangements, and regional military events.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4978,223 +5155,6 @@
         "Several profanity placeholders and caption defects obscure exact wording.",
         "References to the Axios article, legislation, approval ratings, and political relationships are not accompanied by full source details in the transcript.",
         "The episode’s claims about future political consequences are speculative and attributed to the creator.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "jKmwCqNgIes",
-      "title": "BREAKING: TRUMP ABANDONS P*DOPHILE INVESTIGATIONS | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=jKmwCqNgIes",
-      "published_at": "2026-12-24T19:30:27.000000Z",
-      "summary": "Kyle Kulinski argues that the Trump administration redirected Homeland Security Investigations agents from online child-exploitation cases toward immigration enforcement, which he says delayed investigations and reduced arrests of undocumented suspects accused of serious crimes. Citing a Bloomberg report, he describes reassigned agents, abandoned undercover chats, and increased pressure on state and local agencies to handle exploitation investigations. He also criticizes alleged directives to prioritize deportation numbers over cases involving drug cartels, sexual abuse, and other serious offenses. The episode then expands into Kulinski’s unverified allegations that ICE is involved in child trafficking, conceals misconduct, loses track of detainees, separates families, and employs dangerous personnel. He uses highly charged comparisons and calls for investigations, prosecutions, and dismantling ICE. The transcript provides only the host’s presentation and references to reporting; it does not include the underlying Bloomberg article, official records, responses from agencies, or independent corroboration of the broader allegations.",
-      "topics": [
-        "HSI investigations",
-        "ICE enforcement priorities",
-        "Immigration detention",
-        "Child-exploitation cases"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A Bloomberg report says federal agents were reassigned to deportation work, delaying child-exploitation investigations and contributing to fewer arrests in the described category.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            26,
-            30,
-            31,
-            32,
-            33,
-            64,
-            65,
-            66,
-            67,
-            68,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88
-          ]
-        },
-        {
-          "claim": "More than 12 current and former HSI agents reportedly described stalled investigations and abandoned undercover cases.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78
-          ]
-        },
-        {
-          "claim": "Local and state authorities reportedly handled nearly 347,000 online child-exploitation investigations in 2025, described as four times the prior level.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108
-          ]
-        },
-        {
-          "claim": "Kulinski alleges that ICE is involved in child trafficking and that detainees, deaths in custody, family separations, and alleged abuses reflect broader misconduct.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            143,
-            144,
-            151,
-            152,
-            190,
-            193,
-            194,
-            201,
-            202,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214,
-            215,
-            216
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode’s central argument is that immigration enforcement displaced child-exploitation investigations within HSI.",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            30,
-            31,
-            32,
-            33,
-            34,
-            39,
-            40,
-            41,
-            45,
-            46,
-            47,
-            48
-          ],
-          "start_seconds": 37.54,
-          "end_seconds": 125.332
-        },
-        {
-          "point": "Kulinski says agents reported being reassigned to routine deportation-related work, including targeting restaurant workers.",
-          "evidence_segment_indices": [
-            54,
-            55,
-            56,
-            57,
-            58,
-            59,
-            60,
-            64,
-            65
-          ],
-          "start_seconds": 130.412,
-          "end_seconds": 166.412
-        },
-        {
-          "point": "He presents alleged policy emphasis on enforcement volume over the seriousness of targets.",
-          "evidence_segment_indices": [
-            89,
-            90,
-            91,
-            92,
-            93,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            125,
-            126
-          ],
-          "start_seconds": 218.532,
-          "end_seconds": 307.014
-        },
-        {
-          "point": "The latter portion broadens into unverified allegations about ICE conduct and a call for future criminal investigations.",
-          "evidence_segment_indices": [
-            132,
-            133,
-            134,
-            151,
-            152,
-            190,
-            193,
-            194,
-            226,
-            227,
-            228,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249
-          ],
-          "start_seconds": 316.534,
-          "end_seconds": 555.517
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "96aca7d602f89832077352f0d777ef8ac3349a03c1be3d0ee99d2057c9ee1a75",
-      "transcript_captured_at": "2026-12-24T21:33:12.085294Z",
-      "summary_generated_at": "2026-12-24T21:38:26.266133Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a single commentator’s account and does not provide the cited Bloomberg article or primary documents.",
-        "Many broader allegations about ICE, detainee records, deaths, trafficking, and personnel are presented without supporting evidence in the source.",
-        "Automatic captions contain profanity redactions, repetitions, and possible transcription errors.",
-        "The source does not include responses from the Trump administration, ICE, HSI, or other parties.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
