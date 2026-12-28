@@ -1,11 +1,281 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:42:01.141931Z",
+  "generated_at": "2026-12-28T23:12:01.187877Z",
   "reporting_window": {
-    "start": "2026-12-21T21:42:01.141931Z",
-    "end": "2026-12-28T21:42:01.141931Z"
+    "start": "2026-12-21T23:12:01.187877Z",
+    "end": "2026-12-28T23:12:01.187877Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "gVpkTcFPg58",
+      "title": "‘HOLY SH*T’ —Trump Threatens MEXICO as Cuba Narrative COLLAPSES and China Eyes TAIWAN!",
+      "url": "https://www.youtube.com/watch?v=gVpkTcFPg58",
+      "published_at": "2026-12-28T22:30:02.000000Z",
+      "summary": "Creator Aaron Parnas argues that President Trump’s remarks after the reported strike on Cuba raise questions about possible U.S. military action in Mexico, the precedent for China regarding Taiwan, and the stated justification for the Cuba operation. Parnas highlights Trump’s comment that the United States would begin working “on land” against drug flows, while noting that no target or timeline was specified. He also describes Trump’s warnings about a China-related attack on Taiwan, Taiwan’s objection to referring to it as China, and reported Chinese opposition to chip-export restrictions. Regarding Cuba, Parnas emphasizes Trump’s reported admission that there was no intelligence showing an imminent attack and argues that images of the drones, along with statements attributed to Marco Rubio, weaken the administration’s explanation. The episode includes commentary from Senator Ruben Gallego, who criticizes the strike, calls for congressional oversight, and predicts possible further attacks. The material is a single political commentary episode and presents allegations, interpretations, and disputed factual claims without independent corroboration.",
+      "topics": [
+        "U.S. military action in Cuba and Mexico",
+        "China, Taiwan, and chip restrictions",
+        "War powers and congressional oversight",
+        "Drug interdiction claims",
+        "Political commentary and allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump said the United States would begin working on land in connection with drug flows from Mexico.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            4,
+            5,
+            35,
+            36,
+            57,
+            58
+          ]
+        },
+        {
+          "claim": "Trump said there was no statement or intelligence indicating Cuba was about to attack, while defending action based on its weaponry.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173
+          ]
+        },
+        {
+          "claim": "Taiwan’s foreign ministry called Trump’s characterization of Taiwan as China erroneous, while China threatened countermeasures over the chip law.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            110,
+            111,
+            112,
+            113,
+            120,
+            121,
+            122,
+            132,
+            133,
+            134
+          ]
+        },
+        {
+          "claim": "Parnas and Gallego assert that the drones shown were unlikely to pose an imminent threat to the United States.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            275,
+            276,
+            277,
+            278
+          ]
+        },
+        {
+          "claim": "The episode reports planned congressional actions including a War Powers resolution, subpoenas, and possible impeachment inquiries.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            349,
+            350,
+            351,
+            352,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            370,
+            371,
+            372,
+            373,
+            374
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames Trump’s Mexico comments as potentially significant because they followed reported U.S. action against Cuba, but acknowledges that no target or timeline was provided.",
+          "evidence_segment_indices": [
+            18,
+            19,
+            24,
+            35,
+            36,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            68
+          ],
+          "start_seconds": 35.56,
+          "end_seconds": 138.552
+        },
+        {
+          "point": "The episode links the Cuba operation to a broader argument about precedent, suggesting that U.S. actions could be used rhetorically by Beijing regarding Taiwan.",
+          "evidence_segment_indices": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            156,
+            157,
+            158,
+            159
+          ],
+          "start_seconds": 271.614,
+          "end_seconds": 316.774
+        },
+        {
+          "point": "Parnas says Trump’s statements, drone images, and attributed comments from Rubio undermine the administration’s stated rationale for the Cuba strike.",
+          "evidence_segment_indices": [
+            164,
+            169,
+            170,
+            171,
+            174,
+            175,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            199,
+            200,
+            201,
+            202,
+            203,
+            208,
+            209,
+            210,
+            211,
+            212
+          ],
+          "start_seconds": 323.374,
+          "end_seconds": 420.455
+        },
+        {
+          "point": "Senator Ruben Gallego advocates congressional limits, investigations, and oversight, while predicting that additional strikes could occur.",
+          "evidence_segment_indices": [
+            343,
+            344,
+            349,
+            350,
+            351,
+            356,
+            361,
+            363,
+            364,
+            367,
+            370,
+            371,
+            375,
+            376,
+            377,
+            384,
+            385,
+            386,
+            434,
+            435,
+            436,
+            437,
+            439,
+            442
+          ],
+          "start_seconds": 688.418,
+          "end_seconds": 870.621
+        },
+        {
+          "point": "The episode presents reactions attributed to Cuba, Mexico, Taiwan, China, and other governments, but does not independently establish the reported events.",
+          "evidence_segment_indices": [
+            28,
+            29,
+            30,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            120,
+            121,
+            122,
+            132,
+            133,
+            230,
+            231,
+            232,
+            233,
+            234,
+            241,
+            242,
+            243,
+            244
+          ],
+          "start_seconds": 54.22,
+          "end_seconds": 482.015
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d37b16d5cf2b0e684ddb4abf5e894ca9e0b01df9786387f8927cfbf5f8043492",
+      "transcript_captured_at": "2026-12-28T23:03:09.602989Z",
+      "summary_generated_at": "2026-12-28T23:08:29.229830Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is political commentary and includes interpretation, allegations, and interview opinions alongside reported statements.",
+        "Several captions contain transcription defects, duplicated words, and unclear phrasing.",
+        "The source does not provide independent corroboration for its claims about military actions, drone capabilities, drug flows, or government statements.",
+        "Some reported events and dates are described only within the episode and require external verification.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4917,175 +5187,6 @@
         "The overview relies only on the supplied captions and does not independently verify cited reports, polls, policies, or events.",
         "Several names and terms appear mistranscribed in the captions, including some officials’ names and references to locations or publications.",
         "The source presents Kulinski’s interpretations and allegations extensively; those views should not be treated as independently established facts.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "y05v7VPhJQQ",
-      "title": "'HE'S LOSING IT' -- Trump has Christmas EPISODE and MELT DOWN as Republicans REBUKE Him",
-      "url": "https://www.youtube.com/watch?v=y05v7VPhJQQ",
-      "published_at": "2026-12-25T15:04:49.000000Z",
-      "summary": "Aaron Parnas argues that Donald Trump appeared confused and forgetful during a Christmas interaction involving military personnel, children, and Melania Trump. Parnas highlights moments in which Trump asks for clarification, appears to mishear a question about a favorite Christmas memory, and gives an unfocused answer before discussing Christmas songs. He also criticizes Trump’s response to a question about Antarctica, claiming the president confused it with Greenland and made inaccurate statements about control and resources. The episode then turns to Trump’s exchange with a Washington Post reporter about Vice President J.D. Vance being booed at a Turning Point event; Trump says Vance was cheered more than booed, while the reporter disputes that characterization. Parnas presents these clips as evidence of decline and says some Republicans have raised concerns about Trump’s health, but the supplied excerpt does not identify those Republicans or provide independent medical assessment. The material is therefore a creator-led interpretation of selected clips, with caption quality and context limiting firm conclusions.",
-      "topics": [
-        "Trump Christmas interaction",
-        "Perceived confusion and memory",
-        "Antarctica remarks",
-        "J.D. Vance event reaction",
-        "Media and political commentary"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump confused or misheard questions during the Christmas interaction.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            41,
-            46,
-            49,
-            87,
-            91,
-            115,
-            116
-          ]
-        },
-        {
-          "claim": "Trump confused Antarctica with Greenland and claimed the United States had control over Antarctica.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            148,
-            149,
-            150,
-            161,
-            162,
-            163
-          ]
-        },
-        {
-          "claim": "Trump said J.D. Vance was cheered more than booed at the Turning Point event.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            190,
-            192,
-            194,
-            204,
-            205,
-            206,
-            207,
-            210,
-            211,
-            212,
-            214,
-            215
-          ]
-        },
-        {
-          "claim": "Some Republicans commented that Trump’s health was declining.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            16,
-            17,
-            18,
-            19,
-            20
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames Trump’s Christmas appearance as evidence of mental or cognitive decline.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            5,
-            6,
-            8,
-            14,
-            15,
-            36,
-            37
-          ],
-          "start_seconds": 0.039,
-          "end_seconds": 87.279
-        },
-        {
-          "point": "The excerpt includes exchanges about family traditions, Christmas films, and a favorite Christmas memory or melody.",
-          "evidence_segment_indices": [
-            41,
-            42,
-            44,
-            45,
-            53,
-            54,
-            56,
-            65,
-            70,
-            86,
-            88,
-            92,
-            95,
-            100,
-            108
-          ],
-          "start_seconds": 90.0,
-          "end_seconds": 243.594
-        },
-        {
-          "point": "Trump answers questions about Artemis and Antarctica, including comments about icebreakers, resources, and territorial claims.",
-          "evidence_segment_indices": [
-            127,
-            128,
-            129,
-            130,
-            133,
-            135,
-            137,
-            143,
-            145,
-            148,
-            150,
-            152
-          ],
-          "start_seconds": 275.154,
-          "end_seconds": 331.554
-        },
-        {
-          "point": "Trump disputes a reporter’s account of booing directed at Vice President Vance, while the reporter maintains that Vance was largely booed.",
-          "evidence_segment_indices": [
-            190,
-            192,
-            194,
-            195,
-            196,
-            204,
-            206,
-            210,
-            214,
-            215
-          ],
-          "start_seconds": 415.935,
-          "end_seconds": 469.035
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "399d9795fb5abfac750fde55287c3d8e03f87828b9d4127a1437226d2da3e14d",
-      "transcript_captured_at": "2026-12-25T17:03:09.166039Z",
-      "summary_generated_at": "2026-12-25T17:08:24.489226Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The episode is commentary by Parnas and presents selected clips rather than a complete recording or independent assessment.",
-        "Several captions are awkward or potentially defective, including the melody-versus-memory exchange and references to Antarctica and Greenland.",
-        "The excerpt does not identify the Republicans said to have commented on Trump’s health or provide their exact statements.",
-        "The transcript alone cannot establish a medical diagnosis, cognitive decline, or the full balance of cheering and booing at the cited event.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
