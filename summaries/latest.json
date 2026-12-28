@@ -1,11 +1,224 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:42:01.165327Z",
+  "generated_at": "2026-12-28T03:12:01.150742Z",
   "reporting_window": {
-    "start": "2026-12-21T01:42:01.165327Z",
-    "end": "2026-12-28T01:42:01.165327Z"
+    "start": "2026-12-21T03:12:01.150742Z",
+    "end": "2026-12-28T03:12:01.150742Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "C4mlRSzqS_w",
+      "title": "Download \"Skynet\" To Your Computer... Before You Can't...",
+      "url": "https://www.youtube.com/watch?v=C4mlRSzqS_w",
+      "published_at": "2026-12-28T01:30:40.000000Z",
+      "summary": "The creator argues that people should preserve access to locally run AI models, presenting open-source software as a way to reduce dependence on large technology companies and cloud services. He criticizes what he describes as industry efforts and proposed regulation that could require identification or otherwise restrict model downloads, while also warning that powerful AI is becoming concentrated among corporations and governments. The episode demonstrates installing and running local models with Llama.cpp, connecting one to a desktop agent, using web-search plugins, and generating code. The creator emphasizes privacy and user control, but acknowledges practical limits: a smaller model performs adequately for general searching yet produces a broken Pac-Man game and is not equivalent to leading cloud systems. The discussion also includes claims about AI-related cryptography risks, government access, and the implications of a referenced act. These points are presented through commentary and demonstrations; the captions are noisy, and the transcript alone does not establish the legal, technical, or comparative claims independently.",
+      "topics": [
+        "Local AI models",
+        "Open-source software",
+        "AI regulation",
+        "Privacy and control",
+        "Model capabilities"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The referenced TRACE Act, identified in the episode as HR11301, could require identity and contact information for downloading covered or derived AI models.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            188,
+            189,
+            193,
+            194,
+            228,
+            229,
+            230,
+            231,
+            309,
+            310,
+            311,
+            312,
+            313,
+            317,
+            318,
+            319
+          ]
+        },
+        {
+          "claim": "Frontier AI models may find shortcuts through or reduce the security of widely used cryptography.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            149,
+            150,
+            151,
+            152,
+            154,
+            155,
+            156,
+            157,
+            158,
+            163,
+            164,
+            165,
+            166
+          ]
+        },
+        {
+          "claim": "The creator says local models can provide privacy and performance approaching cloud systems for some tasks.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            699,
+            700,
+            701,
+            702,
+            703,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717
+          ]
+        },
+        {
+          "claim": "The creator attributes increasingly unequal access to AI intelligence to governments and wealthy users receiving different tiers of models.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode frames local AI as a means of retaining privacy and control over model access.",
+          "evidence_segment_indices": [
+            12,
+            13,
+            14,
+            19,
+            20,
+            21,
+            22,
+            23,
+            124,
+            125,
+            126,
+            127,
+            128
+          ],
+          "start_seconds": 24.8,
+          "end_seconds": 265.12
+        },
+        {
+          "point": "A demonstration covers local inference, GPU setup, model downloads, and connection to an agent with web and coding tools.",
+          "evidence_segment_indices": [
+            267,
+            268,
+            269,
+            270,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            394,
+            395,
+            396,
+            397,
+            575,
+            576,
+            581,
+            582,
+            583,
+            584
+          ],
+          "start_seconds": 568.8,
+          "end_seconds": 1276.799
+        },
+        {
+          "point": "The creator shows a local model searching the web and describing an image, but it misidentifies the image.",
+          "evidence_segment_indices": [
+            549,
+            550,
+            551,
+            560,
+            561,
+            562,
+            563,
+            564,
+            565,
+            680,
+            681,
+            692,
+            693,
+            694,
+            695,
+            696,
+            697
+          ],
+          "start_seconds": 1200.559,
+          "end_seconds": 1517.6
+        },
+        {
+          "point": "The smaller model creates a nonfunctional Pac-Man game, leading the creator to temper comparisons with frontier cloud models.",
+          "evidence_segment_indices": [
+            720,
+            721,
+            722,
+            728,
+            729,
+            730,
+            731,
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            787,
+            788,
+            789,
+            790
+          ],
+          "start_seconds": 1567.039,
+          "end_seconds": 1721.679
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "8fd6c1c2a6fbe849f50a311a9cd85a1e3bc59960d711bbc9083a30f56e0c701c",
+      "transcript_captured_at": "2026-12-28T03:03:09.775244Z",
+      "summary_generated_at": "2026-12-28T03:08:24.644659Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains substantial caption errors, obscured profanity, misrecognized names, commands, and model identifiers.",
+        "Legal references and technical claims are presented only through the episode transcript and are not independently established here.",
+        "The source provides commentary and selected demonstrations, not a complete assessment of local-model performance, privacy, regulation, or security.",
+        "Some statements are rhetorical or sarcastic, making exact intended meanings ambiguous.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4947,214 +5160,6 @@
         "The footage is described as undercover and partly out of focus, limiting what can be independently assessed from the transcript alone.",
         "The participants’ identities, sexual orientations, political affiliations, and consent status are not established by the source.",
         "The episode offers the creator’s interpretation and selected recordings, not representative evidence about conservatives or LGBTQ+ people broadly.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "x_OG80I6LlE",
-      "title": "JD Vance Is A F*cking Mess & Everybody Hates Him | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=x_OG80I6LlE",
-      "published_at": "2026-12-24T20:00:10.000000Z",
-      "summary": "The creator argues that JD Vance is increasingly isolated within the Republican Party, citing an Axios report that a Trump adviser said reservations about the vice president extend across the GOP. The creator says Vance compounds the problem by publicly presenting himself as both loyal to Donald Trump and willing to criticize parts of the administration, producing what the creator views as a contradictory message. The episode also contends that Vance’s economic-populist rhetoric is inconsistent with his alleged support for legislation affecting Medicaid, SNAP, taxes, and the deficit. The creator describes criticism from conservative media figures, Steve Bannon, Laura Loomer, and far-right activists as evidence of broader distrust. Finally, the creator alleges that Vance’s political rise was enabled by Peter Thiel and warns that associated technology-oriented politics could threaten democracy. The discussion is highly polemical, relies partly on attributed reporting, and offers limited independently verifiable documentation within the transcript.",
-      "topics": [
-        "JD Vance",
-        "Republican Party tensions",
-        "Economic populism",
-        "Peter Thiel",
-        "Political rhetoric"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "An Axios report says a Trump adviser characterized skepticism or reservations about JD Vance as widespread across the Republican Party.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        {
-          "claim": "The creator says a major bill supported by Vance would remove millions of people from Medicaid and SNAP, increase the deficit, and benefit wealthy taxpayers.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122
-          ]
-        },
-        {
-          "claim": "The creator alleges that Peter Thiel bankrolled and groomed Vance for political power.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228
-          ]
-        },
-        {
-          "claim": "The creator says conservative figures and far-right activists have criticized Vance’s populist credibility, loyalty, and foreign-policy positions.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            145,
-            146,
-            147,
-            148,
-            149,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174
-          ]
-        },
-        {
-          "claim": "The creator predicts that a Vance- and Thiel-aligned political project would undermine democracy and promote technology-centered authoritarian rule.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames Vance as broadly unpopular and politically isolated within the GOP.",
-          "evidence_segment_indices": [
-            2,
-            3,
-            7,
-            8,
-            9,
-            10,
-            11,
-            18,
-            19,
-            20,
-            21
-          ],
-          "start_seconds": 4.679,
-          "end_seconds": 52.38
-        },
-        {
-          "point": "The creator argues that Vance’s public messaging combines loyalty to Trump with selective criticism, creating contradictions.",
-          "evidence_segment_indices": [
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91,
-            92
-          ],
-          "start_seconds": 168.532,
-          "end_seconds": 194.332
-        },
-        {
-          "point": "The episode portrays Vance’s economic-populist language as inconsistent with his alleged legislative record.",
-          "evidence_segment_indices": [
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122
-          ],
-          "start_seconds": 219.732,
-          "end_seconds": 254.594
-        },
-        {
-          "point": "The creator connects Vance’s political trajectory to Peter Thiel and warns about the implications of their alleged political vision.",
-          "evidence_segment_indices": [
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247
-          ],
-          "start_seconds": 452.335,
-          "end_seconds": 513.737
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "bd0ac6a9b94f6c43155cb4f273290e6c570b3d2138aa502170fea3f1f0755cb9",
-      "transcript_captured_at": "2026-12-24T21:33:17.435780Z",
-      "summary_generated_at": "2026-12-24T21:38:46.935278Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is a single creator’s commentary and does not independently establish the reported allegations or predictions.",
-        "Several profanity placeholders and caption defects obscure exact wording.",
-        "References to the Axios article, legislation, approval ratings, and political relationships are not accompanied by full source details in the transcript.",
-        "The episode’s claims about future political consequences are speculative and attributed to the creator.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
