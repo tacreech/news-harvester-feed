@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:00:36.646127Z",
+  "generated_at": "2026-12-29T12:30:35.191147Z",
   "reporting_window": {
-    "start": "2026-12-22T12:00:36.646127Z",
-    "end": "2026-12-29T12:00:36.646127Z",
+    "start": "2026-12-22T12:30:35.191147Z",
+    "end": "2026-12-29T12:30:35.191147Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T12:00:33.453839Z",
+      "last_successful_poll": "2026-12-29T12:30:32.524624Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T12:00:34.579919Z",
+      "last_successful_poll": "2026-12-29T12:30:33.024974Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T12:00:34.750335Z",
+      "last_successful_poll": "2026-12-29T12:30:33.600059Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T12:00:35.865182Z",
+      "last_successful_poll": "2026-12-29T12:30:34.158565Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T12:00:36.173258Z",
+      "last_successful_poll": "2026-12-29T12:30:34.724661Z",
       "warnings": []
     }
   ],
@@ -2619,9 +2619,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -3495,28 +3495,6 @@
       "published_at": "2026-12-22T13:42:15.000000Z",
       "url": "https://www.youtube.com/watch?v=8zNuqUmgH9M",
       "first_seen": "2026-12-22T14:00:33.300787Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "QMer-0hYqWk",
-      "title": "Melania’s Epstein problem is growing this morning as Republicans say ‘let it rip.’",
-      "published_at": "2026-12-22T12:24:58.000000Z",
-      "url": "https://www.youtube.com/watch?v=QMer-0hYqWk",
-      "first_seen": "2026-12-22T12:30:32.863124Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
