@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:12:01.145065Z",
+  "generated_at": "2026-12-29T01:12:01.158656Z",
   "reporting_window": {
-    "start": "2026-12-22T00:12:01.145065Z",
-    "end": "2026-12-29T00:12:01.145065Z"
+    "start": "2026-12-22T01:12:01.158656Z",
+    "end": "2026-12-29T01:12:01.158656Z"
   },
   "episodes": [
     {
@@ -202,6 +202,270 @@
         "The episode relies heavily on Parnas’s interpretation, quoted officials, and an interview; the source provides no independent corroboration.",
         "Several precise figures, locations, legal conclusions, and descriptions of military activity require verification outside the transcript.",
         "Some claims are truncated or ambiguous because portions of the captions are incomplete or poorly transcribed.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "wZPPIZeXyAs",
+      "title": "BREAKING: 2028 Dem Calls for Trump’s Impeachment Following Cuba Attack",
+      "url": "https://www.youtube.com/watch?v=wZPPIZeXyAs",
+      "published_at": "2026-12-28T22:32:19.000000Z",
+      "summary": "The creator argues that a reported U.S. strike on Cuba warrants Donald Trump’s impeachment and frames the action as an unjustified escalation rather than a legitimate security measure. He endorses Ro Connor’s call for impeachment, while alleging that the operation may be intended to pressure Cuba over resources, provoke a response, and divert attention from the Epstein files. The episode also presents the creator’s interpretation of U.S. statements about Cuban military capabilities, sanctions, and alleged threats, contrasting them with Cuban President Miguel Díaz-Canel’s stated desire to avoid escalation. The creator cites claims that the strike was limited and that one person was injured, but says Trump has not ruled out further attacks. He calls for public opposition, protests, and contacting lawmakers. The material is an opinionated monologue relying on quoted political statements and references to outside reporting; it does not independently establish the underlying events, legal conclusions, casualty figure, motives, or broader historical claims.",
+      "topics": [
+        "U.S.–Cuba conflict",
+        "Trump impeachment",
+        "Military escalation",
+        "Resource and sanctions allegations",
+        "Political distraction claims"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A U.S. strike on Cuba occurred, was limited, and injured one person, according to the Cuban president.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            0,
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "claim": "Donald Trump has not ruled out future attacks on Cuba.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        {
+          "claim": "The strike or broader pressure campaign was motivated by access to Cuban resources, including cobalt.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            68,
+            74,
+            75,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            100,
+            101,
+            102,
+            334,
+            335,
+            336
+          ]
+        },
+        {
+          "claim": "The U.S. imposed a fuel blockade on Cuba that caused power outages, reduced hospital capacity, deaths, and food instability.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144
+          ]
+        },
+        {
+          "claim": "The attack was intended partly to distract from the Epstein files.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            195,
+            196,
+            197,
+            198,
+            199,
+            334,
+            335,
+            336,
+            348,
+            349,
+            350,
+            361,
+            362,
+            363
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator supports Ro Connor’s call to impeach Trump over the Cuba operation.",
+          "evidence_segment_indices": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            464,
+            465,
+            466,
+            467,
+            500,
+            501
+          ],
+          "start_seconds": 20.48,
+          "end_seconds": 1064.48
+        },
+        {
+          "point": "The episode portrays the operation as potentially leading to wider conflict and criticizes official justifications involving Cuban weapons and alleged threats.",
+          "evidence_segment_indices": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            214,
+            215,
+            216,
+            219,
+            220,
+            221,
+            222,
+            229,
+            230,
+            231,
+            232,
+            233,
+            246,
+            247,
+            248
+          ],
+          "start_seconds": 80.0,
+          "end_seconds": 534.24
+        },
+        {
+          "point": "The creator attributes severe humanitarian effects in Cuba to U.S. pressure and describes that policy as collective punishment.",
+          "evidence_segment_indices": [
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144
+          ],
+          "start_seconds": 243.76,
+          "end_seconds": 316.4
+        },
+        {
+          "point": "The episode cites Díaz-Canel’s statement that Cuba seeks to prevent escalation while retaining a right to self-defense.",
+          "evidence_segment_indices": [
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            377,
+            378,
+            379,
+            380,
+            381,
+            382,
+            383,
+            384,
+            385,
+            386
+          ],
+          "start_seconds": 778.959,
+          "end_seconds": 825.12
+        },
+        {
+          "point": "The creator urges viewers to protest, contact lawmakers, and express solidarity with Cubans.",
+          "evidence_segment_indices": [
+            520,
+            521,
+            522,
+            523,
+            524,
+            526,
+            527,
+            528,
+            531,
+            532,
+            533,
+            534,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543
+          ],
+          "start_seconds": 1099.2,
+          "end_seconds": 1147.72
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "7a62b270043f3334085ea72e5f63586c30e76b97129a6bba478965417a47d05f",
+      "transcript_captured_at": "2026-12-29T01:03:09.171455Z",
+      "summary_generated_at": "2026-12-29T01:08:27.741006Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is a single creator’s commentary and does not provide independent corroboration.",
+        "Several consequential assertions are attributed to unnamed officials, a caller, or referenced reporting rather than documented directly.",
+        "Automatic captions contain profanity redactions, transcription errors, and overlapping or fragmented phrasing.",
+        "The supplied material does not establish the legality, motives, casualty figure, or factual accuracy of the reported events.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5142,225 +5406,6 @@
         "The episode explicitly says the assessment did not test genuine agent intent, a real rogue deployment, or undetected multi-step execution.",
         "Some captions contain interruptions such as [gasps], and several names or terms may be transcription errors.",
         "The source includes a sponsor segment that is unrelated to the episode’s AI oversight analysis.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "wGdhDREgsFU",
-      "title": "'EPSTEIN CHRISTMAS COVERUP' -- Trump RUSHES to COVER-UP Epstein BOMBSHELLS, I Expose the TRUTH!!",
-      "url": "https://www.youtube.com/watch?v=wGdhDREgsFU",
-      "published_at": "2026-12-25T22:30:12.000000Z",
-      "summary": "Aaron Parnas argues that the Justice Department’s Christmas Eve response to congressional demands for unredacted Epstein-related records amounts to a “cover-up,” while presenting excerpts he attributes to newly released FBI records. He highlights an FBI message calling the matter “nonsense,” an internal goal to “close this chapter,” and an inventory described as containing more than 12 million files, extensive video, and classified material. Parnas also discusses alleged concerns about document deletion, redaction procedures, and limited software used by lawyers. The episode then recounts Congress’s demand for interview reports, charging memos, and records related to Donald Trump, followed by the department’s reported offer of supervised reading-room access while retaining redactions and privilege claims. Parnas emphasizes criticism attributed to Congressman Robert Garcia and predicts increased congressional scrutiny when Democrats gain subpoena power. The transcript provides the creator’s characterization and selected excerpts, but does not independently establish the authenticity, completeness, legal status, or broader implications of the documents and allegations.",
-      "topics": [
-        "Epstein records",
-        "DOJ-Congress dispute",
-        "FBI document handling",
-        "Redactions and classification"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The Justice Department refused to provide Congress with the requested unredacted Epstein-related materials and instead offered reading-room access with continued withholding or redactions.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            44,
-            45,
-            46,
-            47,
-            180,
-            188,
-            191,
-            194,
-            197,
-            198,
-            199
-          ]
-        },
-        {
-          "claim": "FBI records contain an inventory of more than 12 million files, including extensive video and classified material.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103,
-            105,
-            106,
-            107,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146
-          ]
-        },
-        {
-          "claim": "Congress passed the cited transparency measure over President Trump’s veto and the law provides additional enforcement or subpoena-related authority.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            46,
-            47,
-            48,
-            49,
-            172,
-            173,
-            174,
-            175,
-            176,
-            223,
-            224,
-            225,
-            226,
-            227
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the episode as an alleged Christmas “cover-up” based on DOJ’s handling of congressional requests.",
-          "evidence_segment_indices": [
-            10,
-            18,
-            19,
-            20,
-            23,
-            44,
-            45,
-            186,
-            188,
-            191,
-            202,
-            203,
-            204
-          ],
-          "start_seconds": 23.399,
-          "end_seconds": 420.695
-        },
-        {
-          "point": "He cites FBI messages and emails describing efforts to process the files and “close this chapter.”",
-          "evidence_segment_indices": [
-            63,
-            64,
-            65,
-            67,
-            68,
-            82,
-            83,
-            84,
-            86,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94
-          ],
-          "start_seconds": 129.492,
-          "end_seconds": 200.332
-        },
-        {
-          "point": "The episode discusses reported claims that files were deleted, while also noting FBI records that reportedly found no deletions.",
-          "evidence_segment_indices": [
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128
-          ],
-          "start_seconds": 237.292,
-          "end_seconds": 273.934
-        },
-        {
-          "point": "Parnas says document redaction and classification practices raise questions, including use of a highlighter tool and involvement of multiple FBI divisions.",
-          "evidence_segment_indices": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161
-          ],
-          "start_seconds": 288.374,
-          "end_seconds": 335.954
-        },
-        {
-          "point": "Congressional criticism and possible future subpoena power are presented as the next phase of the dispute.",
-          "evidence_segment_indices": [
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229
-          ],
-          "start_seconds": 412.695,
-          "end_seconds": 466.895
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "c26524126c7946e87ada72d010e4bafe78a7b9747321b9cfa03a374329ac25b4",
-      "transcript_captured_at": "2026-12-26T02:03:12.248708Z",
-      "summary_generated_at": "2026-12-26T02:08:26.046664Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not verify the referenced documents, laws, dates, figures, or quotations.",
-        "Several allegations and interpretations are attributed to Parnas or Congressman Garcia rather than established independently.",
-        "Caption wording contains defects and ambiguities, including repeated or malformed phrases, which may affect precise interpretation.",
-        "The transcript provides selected excerpts and does not establish whether the cited records are complete or representative.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
