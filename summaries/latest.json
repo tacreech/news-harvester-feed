@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T02:42:01.156656Z",
+  "generated_at": "2026-12-29T03:12:01.183753Z",
   "reporting_window": {
-    "start": "2026-12-22T02:42:01.156656Z",
-    "end": "2026-12-29T02:42:01.156656Z"
+    "start": "2026-12-22T03:12:01.183753Z",
+    "end": "2026-12-29T03:12:01.183753Z"
   },
   "episodes": [
     {
@@ -208,6 +208,242 @@
         "Caption transcription contains frequent omissions, profanity placeholders, apparent misrecognitions, and ambiguous names or technical terms.",
         "Several examples are described from screenshots, community posts, or the creator’s impressions, but the underlying materials are not included in the source.",
         "The creator’s allegations about AI authorship and data collection should not be treated as established facts without independent documentation.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "MV2OtgnSNxU",
+      "title": "‘DOWN WITH TRUMP’ — Worldwide Protests ERUPT Against America as Trump’s Coalition FALLS APART!!",
+      "url": "https://www.youtube.com/watch?v=MV2OtgnSNxU",
+      "published_at": "2026-12-29T01:19:59.000000Z",
+      "summary": "The creator presents the episode as a commentary on alleged international backlash to U.S. military action against Cuba, opening with the claim that protests are spreading worldwide and that America is increasingly isolated. He highlights reported demonstrations, criticism from Senators Chris Coons and Chris Van Hollen, and contrasting defenses from Mike Waltz. Coons questions whether Cuba represented an imminent threat, while Waltz argues that the administration acted under presidential authority and is pursuing a broader strategy to address long-running regional conflicts. Van Hollen disputes the administration’s justification, alleging that officials manufactured a threat to pursue regime change and suggesting that political and financial interests may be involved. The creator also notes claims that the strike occurred near civilian homes. The episode relies heavily on commentary, excerpts from interviews, and the creator’s framing; the supplied captions do not independently establish the reported protests, military events, legal authority, casualty risk, or alleged financial interests.",
+      "topics": [
+        "Cuba military action",
+        "International protests",
+        "Presidential war powers",
+        "Regime-change allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator says protests against the United States are occurring across multiple countries and involve large crowds.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            2,
+            5,
+            6,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        {
+          "claim": "The creator says the United States conducted a major strike on Cuba and that it occurred near civilian homes.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            9,
+            10,
+            11,
+            12,
+            291,
+            292,
+            293,
+            294
+          ]
+        },
+        {
+          "claim": "The creator and Van Hollen allege that the administration misrepresented an imminent threat to pursue regime change without congressional authorization.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            212,
+            213,
+            215,
+            216,
+            217,
+            218,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248
+          ]
+        },
+        {
+          "claim": "Waltz says Trump has ordered strikes in eight countries and defends them as responses to ongoing threats and conflicts.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            122,
+            124,
+            125,
+            126,
+            127,
+            132,
+            133,
+            134,
+            135,
+            136,
+            140,
+            141,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155
+          ]
+        },
+        {
+          "claim": "Van Hollen alleges that supporters of Trump and Rubio have financial interests connected to a possible change in Cuba’s government.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode frames Cuba as the immediate catalyst for international criticism of U.S. policy.",
+          "evidence_segment_indices": [
+            8,
+            9,
+            10,
+            13,
+            14,
+            15,
+            16
+          ],
+          "start_seconds": 19.04,
+          "end_seconds": 41.4
+        },
+        {
+          "point": "Coons questions why a supposedly serious Cuban threat was not addressed during a recent summit or through stronger protective measures.",
+          "evidence_segment_indices": [
+            49,
+            50,
+            51,
+            52,
+            57,
+            58,
+            59,
+            60,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "start_seconds": 114.98,
+          "end_seconds": 167.952
+        },
+        {
+          "point": "Waltz argues that all options remain available and that Trump seeks a free Cuba during his presidency.",
+          "evidence_segment_indices": [
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111
+          ],
+          "start_seconds": 233.972,
+          "end_seconds": 261.493
+        },
+        {
+          "point": "The discussion centers on whether military action requires an imminent threat or congressional authorization.",
+          "evidence_segment_indices": [
+            160,
+            161,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            215,
+            216,
+            217,
+            218,
+            231,
+            232,
+            233,
+            237,
+            238,
+            239,
+            240
+          ],
+          "start_seconds": 359.674,
+          "end_seconds": 527.817
+        },
+        {
+          "point": "The creator closes by emphasizing alleged civilian danger and continuing protests.",
+          "evidence_segment_indices": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            298
+          ],
+          "start_seconds": 652.238,
+          "end_seconds": 670.238
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "5c5e15881daac800e44ad61b6ebe242436a8b64fdcc0181a922151d3045ca4c8",
+      "transcript_captured_at": "2026-12-29T03:03:11.248133Z",
+      "summary_generated_at": "2026-12-29T03:08:27.713064Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a creator-led commentary episode with interview excerpts, not independently verified reporting.",
+        "Captioning contains overlaps, interruptions, filler words, and incomplete phrases that may obscure exact meanings.",
+        "The supplied material does not provide corroborating documentation for the protests, strike details, legal claims, casualty risk, or financial-interest allegations.",
+        "Some statements are explicitly opinions or allegations by speakers and should not be treated as established facts.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5380,159 +5616,6 @@
         "Several captions contain apparent recognition defects or missing words, including repeated blank terms and garbled phrasing.",
         "The most serious accusations are presented through unnamed sources, political commentary, or quoted media reporting rather than primary records.",
         "The transcript does not establish whether referenced files, interviews, or legislation exist in the form described.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "iafrGgF8Sh0",
-      "title": "🚨 Elon Musk and Donald Trump Have Killed THOUSANDS of Kids, this is URGENT | Special Investigation",
-      "url": "https://www.youtube.com/watch?v=iafrGgF8Sh0",
-      "published_at": "2026-12-26T18:00:26.000000Z",
-      "summary": "Aaron Parnas presents an investigation arguing that South Sudan’s worsening hunger crisis has been intensified by reductions in U.S. humanitarian assistance associated with the Trump administration and Elon Musk. He describes projected famine in parts of Jonglei State, widespread acute food insecurity, severe child malnutrition, and families relying on lily-pad seeds after conflict, flooding, displacement, and economic pressures disrupted livelihoods. The episode cites figures attributed to UN agencies, aid organizations, researchers, and media reports, including suspended nutrition services and reduced funding. Parnas acknowledges that the crisis predates the aid cuts and has multiple causes. An interview with physician Jack Heckle provides firsthand descriptions of remote clinics, childbirth, malnutrition, flooding, and disrupted services; Heckle says the cuts contributed to higher death rates. The episode closes with calls for humanitarian access, sustained funding, and support for nongovernmental organizations, while urging viewers to share the report.",
-      "topics": [
-        "South Sudan hunger crisis",
-        "Humanitarian aid cuts",
-        "USAID and foreign assistance",
-        "Child malnutrition",
-        "Conflict and flooding"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode reports that UN-backed analysis projects famine in three Jonglei counties by the end of March and identifies additional areas at risk.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            29,
-            34,
-            39,
-            43,
-            49
-          ]
-        },
-        {
-          "claim": "The episode attributes a reduction in U.S. humanitarian relief for South Sudan from $593 million to $164 million to reporting from Refugees International.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            123,
-            124,
-            125,
-            126,
-            127
-          ]
-        },
-        {
-          "claim": "The episode cites estimates projecting hundreds of thousands to millions of child deaths from aid cuts, while acknowledging that the exact death toll is unknown.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            208,
-            214,
-            215,
-            218,
-            219,
-            220
-          ]
-        },
-        {
-          "claim": "Interviewee Jack Heckle says USAID cuts contributed to higher death rates and sharply worsening malnutrition, but the transcript provides his assessment rather than independent causal verification.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            553,
-            556,
-            557,
-            560,
-            409,
-            410,
-            414,
-            417
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "South Sudan faces severe food insecurity, projected famine, and extensive child malnutrition according to figures presented in the episode.",
-          "evidence_segment_indices": [
-            43,
-            51,
-            55,
-            61,
-            64
-          ],
-          "start_seconds": 97.279,
-          "end_seconds": 161.732
-        },
-        {
-          "point": "The report presents conflict, climate shocks, displacement, regional war, and higher transport costs as interacting causes of the crisis.",
-          "evidence_segment_indices": [
-            91,
-            97,
-            100,
-            102,
-            109,
-            113,
-            116
-          ],
-          "start_seconds": 214.992,
-          "end_seconds": 274.294
-        },
-        {
-          "point": "Parnas links reduced humanitarian funding to suspended nutrition and health services, while noting the crisis did not begin with Elon Musk.",
-          "evidence_segment_indices": [
-            116,
-            118,
-            123,
-            140,
-            141,
-            145,
-            149
-          ],
-          "start_seconds": 269.794,
-          "end_seconds": 345.794
-        },
-        {
-          "point": "A physician interviewed from the region describes limited clinic access, flooding, home childbirth, and families using lily-pad seeds for food.",
-          "evidence_segment_indices": [
-            317,
-            325,
-            397,
-            400,
-            453,
-            457,
-            522,
-            528
-          ],
-          "start_seconds": 696.998,
-          "end_seconds": 1209.863
-        },
-        {
-          "point": "The episode advocates immediate funding for nongovernmental organizations and improved humanitarian access.",
-          "evidence_segment_indices": [
-            289,
-            290,
-            295,
-            296,
-            584,
-            589,
-            593
-          ],
-          "start_seconds": 644.558,
-          "end_seconds": 1362.506
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "f0cbf64c3db4a0011443bd21d3602e4529fbe66333e9382ff30256fc52fe656d",
-      "transcript_captured_at": "2026-12-26T20:33:13.064985Z",
-      "summary_generated_at": "2026-12-26T20:38:24.542126Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping captions, truncated phrases, speaker-name inconsistencies, and apparent transcription errors.",
-        "Several numerical claims are attributed to cited organizations, researchers, or reports but are not independently verified within the source.",
-        "Causal claims connecting funding cuts to specific deaths or projected death totals remain contested or explicitly uncertain in the episode.",
-        "Coverage is limited to the creator’s narration and one interview, with no full underlying reports or methodological details included.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
