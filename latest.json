@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:00:36.806529Z",
+  "generated_at": "2026-12-29T18:30:37.816123Z",
   "reporting_window": {
-    "start": "2026-12-22T18:00:36.806529Z",
-    "end": "2026-12-29T18:00:36.806529Z",
+    "start": "2026-12-22T18:30:37.816123Z",
+    "end": "2026-12-29T18:30:37.816123Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T18:00:32.692942Z",
+      "last_successful_poll": "2026-12-29T18:30:33.424731Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T18:00:33.829172Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-29T18:30:34.527126Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T18:00:34.032832Z",
+      "last_successful_poll": "2026-12-29T18:30:34.909424Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T18:00:35.151401Z",
+      "last_successful_poll": "2026-12-29T18:30:36.044104Z",
       "warnings": []
     },
     {
@@ -50,11 +50,55 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T18:00:36.342637Z",
+      "last_successful_poll": "2026-12-29T18:30:37.420369Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "_Gw86o-NOYY",
+      "title": "The real reason behind the strikes: Trump couldn’t take over parts of Cuba’s economy.",
+      "published_at": "2026-12-29T17:58:03.000000Z",
+      "url": "https://www.youtube.com/watch?v=_Gw86o-NOYY",
+      "first_seen": "2026-12-29T18:30:34.527126Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "majUfrMKhWw",
+      "title": "🚨 World TURNS on Trump in EMERGENCY Security Council Meeting, Complete REBUKE!!",
+      "published_at": "2026-12-29T17:56:04.000000Z",
+      "url": "https://www.youtube.com/watch?v=majUfrMKhWw",
+      "first_seen": "2026-12-29T18:30:34.527126Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -3385,72 +3429,6 @@
       "published_at": "2026-12-22T19:00:18.000000Z",
       "url": "https://www.youtube.com/watch?v=_Lk25hgiBFo",
       "first_seen": "2026-12-22T19:30:33.342952Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "t5z7xFErpQs",
-      "title": "Marco Rubio PANICS Over 2028 & Reveals SHOCK TRUTH | The Kyle Kulinski Show",
-      "published_at": "2026-12-22T18:30:05.000000Z",
-      "url": "https://www.youtube.com/watch?v=t5z7xFErpQs",
-      "first_seen": "2026-12-22T19:00:32.712260Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "zFa3IKkGVVE",
-      "title": "Trump has given FL $100 million in aid since summer for a hurricane that happened eight years ago",
-      "published_at": "2026-12-22T18:22:51.000000Z",
-      "url": "https://www.youtube.com/watch?v=zFa3IKkGVVE",
-      "first_seen": "2026-12-22T18:30:05.585313Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "wVgrrPZGqPU",
-      "title": "🚨‘HE WON’T LEAVE’ — Trump Launches Plan to BUY White House, this is URGENT!!",
-      "published_at": "2026-12-22T18:14:44.000000Z",
-      "url": "https://www.youtube.com/watch?v=wVgrrPZGqPU",
-      "first_seen": "2026-12-22T18:30:05.585313Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired",
