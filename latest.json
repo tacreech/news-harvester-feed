@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:00:36.889296Z",
+  "generated_at": "2026-12-29T15:30:35.433468Z",
   "reporting_window": {
-    "start": "2026-12-22T15:00:36.889296Z",
-    "end": "2026-12-29T15:00:36.889296Z",
+    "start": "2026-12-22T15:30:35.433468Z",
+    "end": "2026-12-29T15:30:35.433468Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T15:00:33.390816Z",
+      "last_successful_poll": "2026-12-29T15:30:32.613278Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-29T15:00:33.752098Z",
+      "last_successful_poll": "2026-12-29T15:30:33.869309Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T15:00:34.871066Z",
+      "last_successful_poll": "2026-12-29T15:30:34.088698Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T15:00:35.961384Z",
+      "last_successful_poll": "2026-12-29T15:30:34.500361Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-29T15:00:36.401885Z",
+      "last_successful_poll": "2026-12-29T15:30:34.943199Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "pFWmMxchP2A",
+      "title": "'TASTE FOR BLOOD' -- Trump Prepares RAPID Cuba Escalation as Congress Prepares to STOP HIM!!",
+      "published_at": "2026-12-29T15:00:56.000000Z",
+      "url": "https://www.youtube.com/watch?v=pFWmMxchP2A",
+      "first_seen": "2026-12-29T15:30:33.869309Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -3507,28 +3529,6 @@
         "transcript_completed": false,
         "previously_published": false,
         "summary_export": "not_exported"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "ta-xpWu-vyM",
-      "title": "🚨 'LET IT RIP' -- Republicans BREAK on Epstein as Trump Family Grows WORRIED, it's HAPPENING!!",
-      "published_at": "2026-12-22T15:13:46.000000Z",
-      "url": "https://www.youtube.com/watch?v=ta-xpWu-vyM",
-      "first_seen": "2026-12-22T15:30:34.548132Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
       }
     }
   ]
