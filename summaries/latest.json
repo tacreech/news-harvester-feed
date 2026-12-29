@@ -1,11 +1,205 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:12:01.130180Z",
+  "generated_at": "2026-12-29T22:42:01.146855Z",
   "reporting_window": {
-    "start": "2026-12-22T19:12:01.130180Z",
-    "end": "2026-12-29T19:12:01.130180Z"
+    "start": "2026-12-22T22:42:01.146855Z",
+    "end": "2026-12-29T22:42:01.146855Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "3iVj-AFtqZk",
+      "title": "🚨 Congress Drafts IMPEACHMENT Articles as Trump’s SECRET Money Deal With Cuba EXPOSED!!",
+      "url": "https://www.youtube.com/watch?v=3iVj-AFtqZk",
+      "published_at": "2026-12-29T21:52:38.000000Z",
+      "summary": "Aaron Parnas presents allegations that, according to a cited USA Today report, the Trump administration privately pressed Cuba to surrender control of major economic sectors before later strikes, framing the sequence as a possible financial motive rather than an imminent-security response. He also describes international criticism of the strikes, including claims that legal experts and some governments viewed them as unlawful, while noting that the administration has released limited public evidence for its threat rationale. The episode then covers Congressman Ro Khanna’s stated plan to draft impeachment articles concerning strikes in Cuba and Iran, possible efforts involving Defense Secretary Pete Hegseth, and the political difficulty of removal. Parnas interviews Senator Mark Kelly, who calls the action a strategic mistake, disputes that Cuba posed an imminent threat, supports accountability, and argues that military intervention may weaken alliances. The closing discussion emphasizes war-powers oversight and diplomatic consequences. The transcript is commentary and interview material; its allegations, quotations, and reported events require independent verification.",
+      "topics": [
+        "Alleged Cuba negotiations",
+        "Military strikes and legality",
+        "Impeachment efforts",
+        "War powers oversight",
+        "International reaction"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A USA Today report described secret talks in which the Trump administration demanded Cuban control over major industries and assets before the strikes.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            44,
+            45,
+            48,
+            50,
+            56,
+            57,
+            65,
+            66
+          ]
+        },
+        {
+          "claim": "More than 100 international law experts and UN officials characterized the strikes as violations of international law.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            103,
+            104,
+            105,
+            106,
+            107,
+            111,
+            112
+          ]
+        },
+        {
+          "claim": "Congressman Ro Khanna said he was drafting impeachment articles concerning the president’s strikes in Cuba and Iran.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            118,
+            119,
+            120,
+            121,
+            123,
+            124,
+            125,
+            126
+          ]
+        },
+        {
+          "claim": "Senator Mark Kelly argued that Cuba posed no imminent threat and that the strikes lacked strategic justification.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            218,
+            220,
+            221,
+            222,
+            257,
+            258,
+            263,
+            264,
+            265,
+            267
+          ]
+        },
+        {
+          "claim": "The administration’s actions may have weakened U.S. relationships with allies and damaged its international standing.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            156,
+            157,
+            159,
+            160,
+            166,
+            167,
+            456,
+            457,
+            498,
+            499,
+            501,
+            502
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator links alleged pre-strike economic demands to the collapse of talks with Cuba.",
+          "evidence_segment_indices": [
+            44,
+            48,
+            50,
+            57,
+            65,
+            66,
+            67
+          ],
+          "start_seconds": 92.16,
+          "end_seconds": 143.272
+        },
+        {
+          "point": "The episode says public evidence for an imminent threat remains limited and highlights dissent from officials and foreign governments.",
+          "evidence_segment_indices": [
+            91,
+            95,
+            96,
+            100,
+            101,
+            102,
+            115,
+            116,
+            117,
+            168
+          ],
+          "start_seconds": 191.512,
+          "end_seconds": 345.954
+        },
+        {
+          "point": "Impeachment is presented as politically possible in the House but difficult to complete in the Senate.",
+          "evidence_segment_indices": [
+            118,
+            131,
+            135,
+            136,
+            138,
+            139,
+            140
+          ],
+          "start_seconds": 242.672,
+          "end_seconds": 288.014
+        },
+        {
+          "point": "Kelly advocates congressional investigations, war-powers action, and possible removal of Hegseth.",
+          "evidence_segment_indices": [
+            364,
+            365,
+            366,
+            368,
+            374,
+            375,
+            376,
+            388,
+            393,
+            395,
+            396
+          ],
+          "start_seconds": 789.459,
+          "end_seconds": 856.901
+        },
+        {
+          "point": "The interview argues that military intervention and strained alliances could create longer-term national-security consequences.",
+          "evidence_segment_indices": [
+            324,
+            343,
+            347,
+            348,
+            349,
+            350,
+            483,
+            487,
+            488,
+            490,
+            491,
+            502,
+            503
+          ],
+          "start_seconds": 694.918,
+          "end_seconds": 1116.083
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "118d784fe05cf5e4083c65592f18776b151aa1ca9ca667e67248b667ea23d591",
+      "transcript_captured_at": "2026-12-29T22:33:09.709890Z",
+      "summary_generated_at": "2026-12-29T22:38:25.355834Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied transcript and does not independently confirm the cited reporting or events.",
+        "Several captions contain apparent transcription errors, duplicated words, and incomplete phrases.",
+        "The source mixes the creator’s narration, quoted reporting, government positions, and Senator Kelly’s opinions; attribution is therefore essential.",
+        "Some political, legal, and military claims are presented without underlying documents or full context.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5433,276 +5627,6 @@
         "The overview relies only on the supplied captions and does not independently verify the reports, messages, study, or quotations described.",
         "Several captions contain transcription defects, speaker-label ambiguity, and incomplete wording.",
         "The source presents the creator’s interpretation and reported allegations; it does not establish that China will attack Taiwan or that Trump intends to permit an invasion.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "CRm8ymb8RRs",
-      "title": "'RAPID ESCALATION' -- Trump Begins MASSIVE Troop Deployment as Republicans DEMAND Epstein Answers",
-      "url": "https://www.youtube.com/watch?v=CRm8ymb8RRs",
-      "published_at": "2026-12-27T15:14:55.000000Z",
-      "summary": "The creator presents two linked developments: reported U.S. military activity around Cuba and an impending congressional investigation into Epstein files. He describes helicopters, aircraft movements, naval warnings, troop deployments, economic pressure, and President Trump’s threats toward Cuba, while noting Pentagon statements that the activity is routine and that any mission would follow presidential direction. The creator also says incoming Democratic leaders intend to intensify oversight, while the Justice Department is contesting disclosure in court; he characterizes private Republican questions about Trump’s motives as unconfirmed and explicitly says their scope is unclear. The episode includes competing Republican views on possible military action, ranging from demands for congressional approval and claims that Cuba poses no imminent threat to support for intervention. It further argues that Cuba could present a more difficult military and occupation challenge than Venezuela. A brief mention of a measles surge appears in the introduction, but the provided material does not develop that topic.",
-      "topics": [
-        "Cuba military tensions",
-        "Epstein files oversight",
-        "Congressional checks",
-        "U.S. foreign policy",
-        "Cuban military capacity"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Military assets, personnel, and airspace warnings are increasing around Cuba, including reported special-operations aviation activity near Key West.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            88,
-            91,
-            92,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122
-          ]
-        },
-        {
-          "claim": "The incoming Congress plans to intensify the Epstein investigation, while the Justice Department is contesting release of some files in court.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            27,
-            28,
-            29,
-            30,
-            32,
-            33,
-            34,
-            35,
-            36,
-            40,
-            41,
-            52,
-            53,
-            54,
-            55,
-            56,
-            57,
-            58,
-            59
-          ]
-        },
-        {
-          "claim": "Some Republicans are privately questioning whether Trump’s handling of the Epstein files is connected to the timing of pressure on Cuba, but the creator says the concern’s extent is unclear.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81
-          ]
-        },
-        {
-          "claim": "Trump has threatened Cuba, while Republican officials express differing views about military action and whether congressional approval is required.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            158,
-            159,
-            160,
-            161,
-            162,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183
-          ]
-        },
-        {
-          "claim": "The episode asserts that Cuba’s military and potential resistance could make intervention or occupation especially difficult compared with Venezuela.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211,
-            212,
-            218
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator reports growing military activity around Cuba but includes official claims that it is routine.",
-          "evidence_segment_indices": [
-            88,
-            91,
-            92,
-            99,
-            100,
-            102,
-            103,
-            104,
-            105,
-            117,
-            126,
-            127,
-            128
-          ],
-          "start_seconds": 180.012,
-          "end_seconds": 273.214
-        },
-        {
-          "point": "Incoming congressional leaders are preparing expanded Epstein-file oversight amid DOJ resistance.",
-          "evidence_segment_indices": [
-            27,
-            28,
-            30,
-            32,
-            33,
-            34,
-            35,
-            36,
-            52,
-            53,
-            54,
-            55
-          ],
-          "start_seconds": 53.259,
-          "end_seconds": 116.459
-        },
-        {
-          "point": "Private Republican concerns about Epstein and Cuba are presented as source-based and uncertain.",
-          "evidence_segment_indices": [
-            64,
-            65,
-            67,
-            68,
-            69,
-            75,
-            76,
-            77,
-            79,
-            80,
-            81
-          ],
-          "start_seconds": 131.292,
-          "end_seconds": 169.772
-        },
-        {
-          "point": "Republicans publicly disagree over whether military action against Cuba is justified or requires congressional approval.",
-          "evidence_segment_indices": [
-            165,
-            166,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            176,
-            177,
-            178,
-            181,
-            182
-          ],
-          "start_seconds": 341.594,
-          "end_seconds": 376.375
-        },
-        {
-          "point": "The creator warns that Cuba could be harder to invade or occupy than Venezuela.",
-          "evidence_segment_indices": [
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196,
-            197,
-            198,
-            218,
-            219
-          ],
-          "start_seconds": 389.495,
-          "end_seconds": 453.855
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "08ddc2dcc5944003258fc36cd3001d26d577fbea11099072d4532ee6e7fb3b2f",
-      "transcript_captured_at": "2026-12-27T16:03:09.202798Z",
-      "summary_generated_at": "2026-12-27T16:08:26.998698Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The material is a creator’s account and does not independently establish the reported deployments, warnings, seizures, or political claims.",
-        "Several captions contain defects, including repeated words, incomplete phrasing, and unclear wording around aircraft and planned operations.",
-        "The alleged connection between Epstein-file pressure and Cuba policy is explicitly described as uncertain and based on unnamed sources.",
-        "The introduction mentions a measles surge, but the supplied segments provide no supporting details or evidence about it.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
