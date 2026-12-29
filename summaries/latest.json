@@ -1,11 +1,199 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T09:42:01.170438Z",
+  "generated_at": "2026-12-29T17:12:01.168352Z",
   "reporting_window": {
-    "start": "2026-12-22T09:42:01.170438Z",
-    "end": "2026-12-29T09:42:01.170438Z"
+    "start": "2026-12-22T17:12:01.168352Z",
+    "end": "2026-12-29T17:12:01.168352Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "pFWmMxchP2A",
+      "title": "'TASTE FOR BLOOD' -- Trump Prepares RAPID Cuba Escalation as Congress Prepares to STOP HIM!!",
+      "url": "https://www.youtube.com/watch?v=pFWmMxchP2A",
+      "published_at": "2026-12-29T15:00:56.000000Z",
+      "summary": "Aaron Parnas argues that the reported U.S. strike on Cuba was driven less by an imminent threat than by President Donald Trump’s desire for action and possible regime change. He cites reporting attributed to Axios, according to which strike plans targeting Cuban drone facilities had been prepared months earlier, while administration explanations shifted from homeland defense to protecting Guantanamo. The episode also presents Senator Mark Warner’s criticism that congressional consultation and the intelligence briefing were inadequate. Parnas describes proposed congressional responses, including a war-powers resolution, funding restrictions, and use of the annual defense bill as leverage, while acknowledging limits on Congress’s ability to halt military action directly. A discussion featuring Bernie Sanders questions the rationale for viewing Cuba as an imminent danger and criticizes selective opposition to authoritarian governments. The closing section speculates that Vice President JD Vance may be distancing himself from the policy. The account is commentary based on cited reporting and political statements, not independent verification of the underlying events.",
+      "topics": [
+        "U.S. strike on Cuba",
+        "Congressional war powers",
+        "Cuban drone threat",
+        "Regime-change policy",
+        "Trump administration explanations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Axios reporting attributed advisers and confidants as saying the strike plans were finalized in the spring and that Trump wanted action in Cuba.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            5,
+            26,
+            28,
+            31,
+            34,
+            40,
+            42
+          ]
+        },
+        {
+          "claim": "Administration explanations reportedly shifted between an imminent threat, destroying Cuba’s drone capability, and defending Guantanamo.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            66,
+            68,
+            69,
+            70,
+            71,
+            73,
+            76,
+            78,
+            80,
+            81,
+            89,
+            92
+          ]
+        },
+        {
+          "claim": "Senator Mark Warner said the congressional briefing did not justify the strike and alleged that Congress had not been properly consulted.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            101,
+            103,
+            105,
+            106,
+            107,
+            108,
+            110,
+            111,
+            113,
+            120
+          ]
+        },
+        {
+          "claim": "House Democrats were described as considering a war-powers resolution and restrictions on funding for further military action involving Cuba.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            141,
+            142,
+            143,
+            144,
+            146,
+            147,
+            148,
+            149
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas presents the strike as a discretionary action linked to presidential priorities rather than a newly emerged threat.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 79.9
+        },
+        {
+          "point": "The stated military objective is described as disabling Cuban drones and protecting Naval Station Guantanamo, not the U.S. mainland.",
+          "evidence_segment_indices": [
+            76,
+            78,
+            79,
+            80,
+            81,
+            82
+          ],
+          "start_seconds": 153.412,
+          "end_seconds": 170.232
+        },
+        {
+          "point": "Congressional options discussed include funding controls and conditions attached to the defense authorization bill, but the episode says Congress cannot directly stop every unilateral military action.",
+          "evidence_segment_indices": [
+            153,
+            155,
+            156,
+            157,
+            158,
+            160,
+            161,
+            163,
+            164,
+            168,
+            169,
+            174,
+            176,
+            177
+          ],
+          "start_seconds": 300.094,
+          "end_seconds": 357.294
+        },
+        {
+          "point": "Bernie Sanders’s quoted remarks challenge the consistency of the regime-change rationale and emphasize Cuba’s domestic political future.",
+          "evidence_segment_indices": [
+            181,
+            182,
+            183,
+            184,
+            193,
+            198,
+            200,
+            201,
+            207,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214
+          ],
+          "start_seconds": 361.454,
+          "end_seconds": 443.015
+        },
+        {
+          "point": "The episode speculates, without confirming, that JD Vance may be avoiding association with the Cuba policy.",
+          "evidence_segment_indices": [
+            218,
+            219,
+            220,
+            221,
+            223,
+            225,
+            226,
+            227,
+            228
+          ],
+          "start_seconds": 446.335,
+          "end_seconds": 473.175
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "a2e1752695f09559bb6c414461bcc9961d036769b6e79cf0fb4338d3ee330868",
+      "transcript_captured_at": "2026-12-29T17:03:09.611588Z",
+      "summary_generated_at": "2026-12-29T17:08:26.297713Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a commentary episode based on attributed reporting, official statements, and political remarks; it does not independently establish the underlying facts.",
+        "Caption transcription contains overlaps, interruptions, and apparent errors, including names and phrases that may be inaccurate.",
+        "The episode’s claims about future congressional action and JD Vance’s motives are presented as expectations or speculation.",
+        "The source provides limited context for the reported strike, intelligence, and legal circumstances.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -5416,230 +5604,6 @@
         "The creator repeatedly uses tentative language and does not provide conclusive evidence that jailbreaking alone causes bans.",
         "Legal discussion is presented as the creator’s interpretation and is not a substitute for jurisdiction-specific legal review.",
         "The overview reflects only the supplied transcript and does not independently verify demonstrations, platform policies, enforcement practices, or legal claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "O-kqn_1kGls",
-      "title": "'WORLD ON FIRE' -- War ERUPTS Across the World as Trump Prepares WORST Attack Yet",
-      "url": "https://www.youtube.com/watch?v=O-kqn_1kGls",
-      "published_at": "2026-12-26T23:30:21.000000Z",
-      "summary": "Aaron Parnas presents the episode as an urgent warning that simultaneous conflicts and reported military movements could create new escalation risks. He describes reported Russian strikes after a Christmas truce in Ukraine, alleged incidents involving Finland, violence and maritime disruptions across the Middle East, and casualties in Saudi Arabia and Gaza. Parnas then focuses on Cuba, citing observed or reported U.S. naval, aviation, search-and-rescue, and medical deployments near the island, while noting that the Pentagon characterizes the activity as routine. He interprets these movements alongside Donald Trump’s past comments about Cuba and argues that domestic political goals, mineral resources, or tourism interests might influence U.S. policy. The episode also highlights China’s public opposition to threats against Cuba and considers possible consequences for U.S.-China relations. The material is presented as a creator-led account combining reported events, official statements, interpretation, and speculation; the captions alone do not independently establish the events, motives, or operational significance described.",
-      "topics": [
-        "Ukraine and Russia",
-        "Middle East escalation",
-        "U.S. military activity near Cuba",
-        "Trump’s Cuba policy",
-        "China-U.S. tensions"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Russian strikes reportedly followed the end of a Christmas truce in Kyiv, causing casualties and infrastructure damage.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            33,
-            34,
-            35,
-            36,
-            41,
-            42,
-            44,
-            45,
-            46,
-            47
-          ]
-        },
-        {
-          "claim": "U.S. military assets, including helicopters, refueling aircraft, search-and-rescue planes, and a hospital ship, were reportedly positioned near Cuba.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            116,
-            117,
-            118,
-            120,
-            121,
-            122,
-            124,
-            125,
-            126
-          ]
-        },
-        {
-          "claim": "China publicly opposed threats or force against Cuba and pledged support for Cuban sovereignty.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            203,
-            204,
-            205,
-            206,
-            208,
-            209
-          ]
-        },
-        {
-          "claim": "The episode suggests Trump’s Cuba policy may be influenced by political goals or access to Cuban minerals and tourism opportunities.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            165,
-            166,
-            167,
-            168,
-            172,
-            173,
-            174,
-            176,
-            177,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames global developments in Ukraine and the Middle East as a wider escalation context for discussing Cuba.",
-          "evidence_segment_indices": [
-            29,
-            30,
-            31,
-            32,
-            96,
-            97,
-            98,
-            99,
-            100,
-            101,
-            102,
-            103
-          ],
-          "start_seconds": 57.819,
-          "end_seconds": 210.452
-        },
-        {
-          "point": "The account cites reported military and maritime activity around Cuba but also notes the Pentagon’s routine-readiness explanation.",
-          "evidence_segment_indices": [
-            104,
-            105,
-            116,
-            117,
-            124,
-            127,
-            128,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137
-          ],
-          "start_seconds": 208.172,
-          "end_seconds": 283.154
-        },
-        {
-          "point": "Parnas contrasts Trump’s stated interest in Cuba with the absence, in his account, of a publicly presented legal justification or operational plan.",
-          "evidence_segment_indices": [
-            149,
-            150,
-            151,
-            166,
-            167,
-            168,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194
-          ],
-          "start_seconds": 302.634,
-          "end_seconds": 393.935
-        },
-        {
-          "point": "China’s stated support for Cuba is presented as a potential source of U.S.-China tension if American action occurs.",
-          "evidence_segment_indices": [
-            195,
-            203,
-            204,
-            205,
-            207,
-            208,
-            209,
-            210,
-            211,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226
-          ],
-          "start_seconds": 391.995,
-          "end_seconds": 458.095
-        },
-        {
-          "point": "The episode closes by invoking the historical memory of the 1962 Cuba standoff while projecting uncertainty about what may happen next.",
-          "evidence_segment_indices": [
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244
-          ],
-          "start_seconds": 461.535,
-          "end_seconds": 493.457
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d130143a760da92815d13aec96a2b92f46f4ae0b1e1a6b82d4467fc4557a23f1",
-      "transcript_captured_at": "2026-12-27T01:33:12.346869Z",
-      "summary_generated_at": "2026-12-27T01:38:26.399686Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a creator’s narrated account, not independently verified reporting.",
-        "Several captions contain grammatical defects or transcription ambiguity, including repeated or malformed phrases.",
-        "The source does not provide documents, links, or corroborating evidence for the military movements, casualty figures, motives, or official statements it describes.",
-        "Predictions about a possible Cuba operation and its consequences remain speculative within the episode.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
