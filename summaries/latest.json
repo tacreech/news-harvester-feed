@@ -1,11 +1,218 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:42:01.153382Z",
+  "generated_at": "2026-12-29T02:42:01.156656Z",
   "reporting_window": {
-    "start": "2026-12-22T01:42:01.153382Z",
-    "end": "2026-12-29T01:42:01.153382Z"
+    "start": "2026-12-22T02:42:01.156656Z",
+    "end": "2026-12-29T02:42:01.156656Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "GG9dDq6--Po",
+      "title": "everything is going to change in 2027...",
+      "url": "https://www.youtube.com/watch?v=GG9dDq6--Po",
+      "published_at": "2026-12-29T01:34:16.000000Z",
+      "summary": "The creator argues that AI-assisted coding is becoming unavoidable in open-source software, using a controversy around Dolphin Emulator as the starting point. He describes a small Dolphin change that he says involved an AI agent despite the project’s stated preference for human contributions, and presents the dispute as evidence of changing norms. He then discusses AI-assisted game ports, recompilations, decompilations, and debugging, portraying these tools as both empowering for inexperienced creators and potentially diminishing the craft and learning involved. The creator also alleges that Claude Code collected extensive device and hardware information, while noting the company’s explanation that the activity was a limited anti-abuse test. He favors local models and open-source tools for privacy and user control. Overall, he presents AI adoption as technologically effective but socially, ethically, and politically troubling, while acknowledging that many projects and developers are increasingly willing to use it.",
+      "topics": [
+        "AI-assisted coding",
+        "Dolphin Emulator controversy",
+        "Game modding and recompilation",
+        "Software privacy",
+        "Open-source development"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator alleges that Dolphin Emulator accepted a commit produced by an AI agent despite a policy against AI-generated contributions.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            17,
+            19,
+            26,
+            27,
+            39,
+            40,
+            41,
+            42,
+            43
+          ]
+        },
+        {
+          "claim": "The creator alleges that Claude Code collected persistent device identifiers and hardware information from user systems.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            580,
+            584,
+            585,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593,
+            594,
+            600
+          ]
+        },
+        {
+          "claim": "The creator reports that an investigation found Claude Code collecting this information and that an Anthropic-connected individual described it as a limited anti-abuse test that was later disabled.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            580,
+            582,
+            583,
+            584,
+            585,
+            606,
+            607,
+            608,
+            609,
+            610,
+            611
+          ]
+        },
+        {
+          "claim": "The creator alleges that a Final Fantasy HD-2D project was largely written by an LLM based partly on its documentation style.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            307,
+            308,
+            309,
+            310,
+            315,
+            316,
+            324,
+            327,
+            329,
+            330,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode begins with a Dolphin Emulator dispute over whether AI-assisted code should be accepted in a project that publicly emphasized human contributions.",
+          "evidence_segment_indices": [
+            4,
+            9,
+            17,
+            19,
+            26,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "start_seconds": 9.599,
+          "end_seconds": 106.0
+        },
+        {
+          "point": "The creator views AI coding tools as increasingly capable, citing examples involving emulator fixes, game development, ports, and recompilation projects.",
+          "evidence_segment_indices": [
+            68,
+            77,
+            82,
+            83,
+            104,
+            109,
+            208,
+            244,
+            245,
+            418,
+            419,
+            420,
+            421,
+            425,
+            426,
+            427
+          ],
+          "start_seconds": 163.44,
+          "end_seconds": 938.48
+        },
+        {
+          "point": "He presents AI as both accessible and creatively enabling, while arguing that it may reduce the value of learning, craftsmanship, and human-written projects.",
+          "evidence_segment_indices": [
+            503,
+            505,
+            506,
+            510,
+            511,
+            512,
+            513,
+            514,
+            521,
+            522,
+            566,
+            567
+          ],
+          "start_seconds": 1113.84,
+          "end_seconds": 1250.4
+        },
+        {
+          "point": "The creator prefers local and open-source AI tools, emphasizing privacy and community verification over cloud-based systems.",
+          "evidence_segment_indices": [
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            621,
+            622,
+            623,
+            624,
+            628,
+            629
+          ],
+          "start_seconds": 420.4,
+          "end_seconds": 1389.039
+        },
+        {
+          "point": "He concludes that AI involvement in software is increasingly difficult to avoid and frames this as a major change in how digital projects are made.",
+          "evidence_segment_indices": [
+            655,
+            656,
+            659,
+            660,
+            667,
+            668,
+            679,
+            680,
+            681,
+            682,
+            693,
+            694,
+            697,
+            698
+          ],
+          "start_seconds": 1443.679,
+          "end_seconds": 1545.919
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "d374df213d1cff8a5118945b733ca95b38136cc5c782990b578108ee7b51187c",
+      "transcript_captured_at": "2026-12-29T02:33:09.703646Z",
+      "summary_generated_at": "2026-12-29T02:38:28.766149Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a single creator’s commentary and does not independently verify the technical, project-history, privacy, or performance claims it discusses.",
+        "Caption transcription contains frequent omissions, profanity placeholders, apparent misrecognitions, and ambiguous names or technical terms.",
+        "Several examples are described from screenshots, community posts, or the creator’s impressions, but the underlying materials are not included in the source.",
+        "The creator’s allegations about AI authorship and data collection should not be treated as established facts without independent documentation.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5326,151 +5533,6 @@
         "Several numerical claims are attributed to cited organizations, researchers, or reports but are not independently verified within the source.",
         "Causal claims connecting funding cuts to specific deaths or projected death totals remain contested or explicitly uncertain in the episode.",
         "Coverage is limited to the creator’s narration and one interview, with no full underlying reports or methodological details included.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "M68ntDVP9k0",
-      "title": "Did Rockstar Bait Chuds into Giving GTA 6 Free Publicity? | Q&A",
-      "url": "https://www.youtube.com/watch?v=M68ntDVP9k0",
-      "published_at": "2026-12-26T14:59:58.000000Z",
-      "summary": "The creator presents a broad Q&A covering games, politics, social issues, personal interests, and audience questions. He praises GTA 6 as an exceptionally enjoyable game and argues that its perceived mockery of right-wing culture may explain some conservative backlash, while remaining uncertain that Rockstar deliberately engineered outrage for publicity. He criticizes “no-disc” physical releases and recommends focusing on digital ownership rights as gaming becomes more download-dependent. On Palestine, he argues that human rights should not depend on whether a population is perceived as socially tolerant, while acknowledging variation and uncertainty in the legal and cultural situation described. He predicts that Abdullah El-Sayed will perform especially well politically and expects Troy Jackson to be broadly progressive but imperfect. The creator also discusses Medicare-for-all prospects, organizing around progressive candidates, support for immigrants, and grassroots pressure on Democrats. The closing questions turn personal, covering pets, entertainment, Lego, his partner’s behind-the-scenes role, and learning languages. The overview reflects one creator’s commentary, including predictions and unverified assertions.",
-      "topics": [
-        "GTA 6 and gaming culture",
-        "Digital ownership and consumer rights",
-        "Palestine and LGBTQ+ rights",
-        "Progressive politics and organizing",
-        "Personal interests and daily life"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The creator asserts that GTA 6 contains extensive satire directed at right-wingers and that this explains conservative outrage.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            31,
-            37,
-            54,
-            60,
-            66,
-            73
-          ]
-        },
-        {
-          "claim": "The creator states that physical GTA 6 releases contain a download code rather than a disc and characterizes this as an anti-consumer practice.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            123,
-            126,
-            128,
-            134,
-            139
-          ]
-        },
-        {
-          "claim": "The creator makes several claims about LGBTQ-related laws and their enforcement in the West Bank and Gaza.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            236,
-            240,
-            245
-          ]
-        },
-        {
-          "claim": "The creator predicts that Abdullah El-Sayed will become an exceptionally influential progressive politician and that Troy Jackson will be broadly progressive.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            359,
-            360,
-            362,
-            364,
-            371,
-            381
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator strongly endorses GTA 6 while disputing that Rockstar intentionally baited conservatives for publicity.",
-          "evidence_segment_indices": [
-            14,
-            16,
-            26,
-            37,
-            38,
-            42
-          ],
-          "start_seconds": 34.8,
-          "end_seconds": 106.1
-        },
-        {
-          "point": "He views digital ownership rights as a more strategic consumer issue than refusing to buy non-disc releases.",
-          "evidence_segment_indices": [
-            146,
-            150,
-            153,
-            168,
-            170,
-            184
-          ],
-          "start_seconds": 323.894,
-          "end_seconds": 404.295
-        },
-        {
-          "point": "He argues that opposition to mistreatment of Palestinians should not depend on assumptions about Palestinian attitudes toward queer people.",
-          "evidence_segment_indices": [
-            217,
-            221,
-            223,
-            264,
-            337,
-            341
-          ],
-          "start_seconds": 473.395,
-          "end_seconds": 734.299
-        },
-        {
-          "point": "He prioritizes electing more DSA candidates and supporting grassroots organizing over expecting immediate major reforms from Democrats.",
-          "evidence_segment_indices": [
-            402,
-            410,
-            417,
-            558,
-            567,
-            579
-          ],
-          "start_seconds": 853.699,
-          "end_seconds": 1212.603
-        },
-        {
-          "point": "He identifies video games, animals, loved ones, entertainment, Lego, and reconnecting socially as sources of personal happiness.",
-          "evidence_segment_indices": [
-            425,
-            432,
-            450,
-            464,
-            676,
-            763
-          ],
-          "start_seconds": 899.301,
-          "end_seconds": 1582.908
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "9f8c5d6586805331f2b75cb383a9939ed205a4bb283ec81f72e0ac4a4a4f7db6",
-      "transcript_captured_at": "2026-12-26T16:33:09.507545Z",
-      "summary_generated_at": "2026-12-26T16:38:23.518308Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is caption-derived and contains profanity masking, overlaps, false starts, and occasional unclear wording.",
-        "Political and international claims are presented as the creator’s commentary and are not independently verified here.",
-        "Some legal, electoral, and policy references are vague or context-dependent in the source material.",
-        "The episode covers many questions briefly, so this overview emphasizes recurring themes rather than every answer.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
