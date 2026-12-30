@@ -1,11 +1,219 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T03:12:01.172574Z",
+  "generated_at": "2026-12-30T04:12:01.146476Z",
   "reporting_window": {
-    "start": "2026-12-23T03:12:01.172574Z",
-    "end": "2026-12-30T03:12:01.172574Z"
+    "start": "2026-12-23T04:12:01.146476Z",
+    "end": "2026-12-30T04:12:01.146476Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "Gs8wFj5co00",
+      "title": "‘CALLED OUT’ — Trump BLASTED to his FACE as he SLURS and STRUGGLES to SPEAK!!",
+      "url": "https://www.youtube.com/watch?v=Gs8wFj5co00",
+      "published_at": "2026-12-30T02:39:18.000000Z",
+      "summary": "Aaron Parnas presents the summit as a difficult appearance for Donald Trump, arguing that Trump struggled with speech and was challenged publicly by Panama’s president over ownership of the Panama Canal. The episode includes excerpts in which Trump describes the canal as a one-dollar deal, while Panama’s president says it remains Panamanian after negotiations. Parnas also highlights Trump’s statements that Greenland is effectively secured, that the United States is succeeding in Iran, and that it controls or benefits from Venezuelan oil operations. Reporters question the administration about contacts with Cuba, but Trump defers part of the response to Marco Rubio, who declines to discuss diplomatic details publicly. Additional clips feature Trump claiming major improvements in Washington, D.C., and other cities, along with Stephen Miller praising his policies. The episode is commentary built from selected transcript excerpts; it presents allegations and political interpretations without independently establishing the claims or providing broader context.",
+      "topics": [
+        "Trump summit appearance",
+        "Panama Canal dispute",
+        "Greenland and Iran claims",
+        "Cuba diplomacy",
+        "Venezuela oil and domestic security"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Trump claimed that Panama obtained the Panama Canal for one dollar, while Panama’s president rejected that characterization.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28,
+            29,
+            32,
+            37,
+            38,
+            39,
+            41,
+            42
+          ]
+        },
+        {
+          "claim": "Trump stated that Greenland is ours and described the United States as doing well in Iran.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            45,
+            47,
+            50,
+            56,
+            57,
+            59,
+            60,
+            62,
+            65,
+            66
+          ]
+        },
+        {
+          "claim": "Trump claimed that the United States was making billions of dollars from Venezuela and effectively running its oil business.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            193,
+            196,
+            197,
+            198,
+            199,
+            200,
+            204,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            215,
+            216,
+            219,
+            220
+          ]
+        },
+        {
+          "claim": "Trump said the United States could quickly make major American cities safer and claimed broad improvements in Washington, D.C.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            83,
+            84,
+            85,
+            86,
+            88,
+            89,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            145,
+            146,
+            150,
+            154,
+            156,
+            157,
+            158,
+            160,
+            166,
+            167,
+            168
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas characterizes Trump’s summit performance as involving mumbling, slurring, and heavy breathing.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            7,
+            8,
+            9,
+            139,
+            140,
+            141
+          ],
+          "start_seconds": 0.119,
+          "end_seconds": 291.054
+        },
+        {
+          "point": "Panama’s president directly contradicted Trump’s account of the canal’s ownership and purchase.",
+          "evidence_segment_indices": [
+            18,
+            21,
+            22,
+            23,
+            24,
+            32,
+            37,
+            38,
+            39,
+            41,
+            42
+          ],
+          "start_seconds": 40.979,
+          "end_seconds": 88.66
+        },
+        {
+          "point": "Trump made expansive statements about Greenland, Iran, Venezuela, and Cuba, while Rubio declined to identify Cuban interlocutors or proposals.",
+          "evidence_segment_indices": [
+            45,
+            47,
+            50,
+            56,
+            59,
+            65,
+            66,
+            110,
+            111,
+            112,
+            115,
+            116,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137
+          ],
+          "start_seconds": 90.739,
+          "end_seconds": 281.294
+        },
+        {
+          "point": "The episode includes Trump’s claims about domestic safety improvements and Stephen Miller’s praise of his leadership.",
+          "evidence_segment_indices": [
+            83,
+            88,
+            95,
+            100,
+            156,
+            157,
+            166,
+            167,
+            176,
+            179,
+            180,
+            181,
+            184,
+            188,
+            189
+          ],
+          "start_seconds": 174.652,
+          "end_seconds": 394.535
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "c3a2df2e8698a3f6fddff0dff9dbf07291e548daa33bf7ae0da424f9de999686",
+      "transcript_captured_at": "2026-12-30T04:03:09.682977Z",
+      "summary_generated_at": "2026-12-30T04:08:25.553083Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a creator’s commentary and selected transcript excerpts, not a complete event record.",
+        "Caption segmentation contains overlaps, repetitions, apparent transcription errors, and bracketed sounds that may affect interpretation.",
+        "The transcript does not independently verify the political, territorial, economic, or security claims presented.",
+        "Some speaker attributions are inferred from the edited dialogue markers and surrounding commentary.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5237,249 +5445,6 @@
         "Many claims are explicitly framed as speculation, including motives involving Cuba, China, Taiwan, and Trump’s health.",
         "Caption omissions and profanity placeholders reduce precision in some passages.",
         "The source provides no corroborating documents, medical records, legal findings, or independent reporting.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "i8kgls2dN3M",
-      "title": "‘WORLD ERUPTS’ — Trump HIDES Following Cuba ATTACK to Avoid Epstein Files and the American Public!!",
-      "url": "https://www.youtube.com/watch?v=i8kgls2dN3M",
-      "published_at": "2026-12-28T18:55:13.000000Z",
-      "summary": "Aaron Parnas argues that President Donald Trump’s lack of public appearances after reported strikes on Cuba is intended to divert attention from the Epstein files. The episode presents callers who repeat that allegation and links it to a claimed pattern in which military action follows renewed Epstein-related coverage. Parnas also criticizes Trump’s remarks about deserving a Purple Heart and portrays apparent mistakes during a press event, including confusion over lawmakers’ names and the phrase “burn pits.” In contrast, the episode includes Republican defenses describing the Cuba operation as a limited defensive strike that did not require a congressional declaration of war. It also reports that Trump may authorize further strikes if Cuban officials do not capitulate. The material is primarily commentary, caller opinion, and selected excerpts; it does not independently establish the alleged motive, the reported military events, the legal assessment, or the claimed public and service-member reactions.",
-      "topics": [
-        "Cuba military strikes",
-        "Epstein files allegations",
-        "Trump public remarks",
-        "Congressional war powers"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump’s absence from public view and the Cuba strikes were intended to distract from the Epstein files.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            34,
-            35,
-            36,
-            41,
-            42,
-            43,
-            44,
-            45,
-            80,
-            81,
-            82,
-            86,
-            87,
-            88,
-            90
-          ]
-        },
-        {
-          "claim": "Trump signaled that further strikes on Cuba could occur within 24 to 48 hours if Cuban officials did not capitulate.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            29,
-            30,
-            31,
-            32,
-            33
-          ]
-        },
-        {
-          "claim": "The operation was a limited defensive strike that did not require a congressional declaration of war.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            264,
-            265,
-            266,
-            267,
-            268,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292
-          ]
-        },
-        {
-          "claim": "Service members were furious about Trump’s Purple Heart remarks.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            154,
-            155,
-            156
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas says the White House called a lid and Trump would not appear publicly after the reported Cuba strikes.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28
-          ],
-          "start_seconds": 0.119,
-          "end_seconds": 63.919
-        },
-        {
-          "point": "Callers allege that the Cuba action was a distraction from a second Epstein-files release.",
-          "evidence_segment_indices": [
-            46,
-            47,
-            48,
-            49,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89
-          ],
-          "start_seconds": 97.819,
-          "end_seconds": 201.592
-        },
-        {
-          "point": "Trump is shown saying he deserved a Purple Heart, an award associated in the episode with combat wounds or death.",
-          "evidence_segment_indices": [
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
-          ],
-          "start_seconds": 302.714,
-          "end_seconds": 338.334
-        },
-        {
-          "point": "Republican Representative Greg Steube characterizes the action as limited, defensive, and not requiring a congressional war declaration.",
-          "evidence_segment_indices": [
-            264,
-            265,
-            266,
-            267,
-            268,
-            269,
-            275,
-            276,
-            277,
-            278,
-            279,
-            280,
-            281,
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292
-          ],
-          "start_seconds": 598.517,
-          "end_seconds": 657.358
-        },
-        {
-          "point": "The episode criticizes Trump for confusing lawmakers’ names and mispronouncing “burn pits.”",
-          "evidence_segment_indices": [
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259,
-            260,
-            261
-          ],
-          "start_seconds": 428.235,
-          "end_seconds": 595.837
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d212e67ca9cf6a093bdd741716034e0baf0b182f912602e2758f89d5b99e926b",
-      "transcript_captured_at": "2026-12-28T21:03:12.007324Z",
-      "summary_generated_at": "2026-12-28T21:08:26.207991Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a commentary episode containing allegations, opinions, caller statements, and selected clips rather than independently verified reporting.",
-        "Caption segments overlap and include apparent transcription defects, including the “bum pits” wording.",
-        "The source does not provide corroborating documents, dates for the alleged Epstein-related pattern, or independent evidence of Trump’s motive.",
-        "The reported Cuba operation, possible follow-up strikes, legal characterization, and reactions attributed to the public or service members require separate verification.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
