@@ -1,11 +1,175 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:12:01.132771Z",
+  "generated_at": "2026-12-30T03:12:01.172574Z",
   "reporting_window": {
-    "start": "2026-12-23T02:12:01.132771Z",
-    "end": "2026-12-30T02:12:01.132771Z"
+    "start": "2026-12-23T03:12:01.172574Z",
+    "end": "2026-12-30T03:12:01.172574Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "SB5FP9W2yQg",
+      "title": "Internet GOES WILD Over Old Lady’s BIZARRE Picture | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=SB5FP9W2yQg",
+      "published_at": "2026-12-30T01:20:30.000000Z",
+      "summary": "Kyle Kulinski presents a mocking commentary on social-media photographs attributed to Callista Gingrich, saying viewers criticized their heavy smoothing, unusual lighting, and apparent digital alteration. He repeatedly compares the images to exaggerated Facetune or artificial imagery and reads several sarcastic comments that ridicule the photographs’ appearance. Kulinski also speculates about the couple’s affluent lifestyle and criticizes what he sees as an excessive effort to appear younger, while distinguishing ordinary skincare or cosmetic intervention from what he considers extreme editing. The segment broadens into an argument that people should accept aging and develop other sources of confidence instead of treating youth and sex appeal as permanent requirements. His discussion is primarily comedic and opinion-based; it does not establish who edited the images, whether they were AI-generated, how much cosmetic work was involved, or whether the quoted online reactions represent broader public opinion.",
+      "topics": [
+        "Callista Gingrich photos",
+        "Photo editing and Facetune",
+        "Online ridicule",
+        "Aging and beauty standards"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "TMZ reported that Callista Gingrich was criticized over heavily filtered Christmas selfies.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "claim": "Callista Gingrich’s posted photographs were digitally edited or AI-generated.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            15,
+            16,
+            17,
+            108,
+            109,
+            163,
+            164,
+            165,
+            166,
+            167
+          ]
+        },
+        {
+          "claim": "Online commenters widely mocked the photographs’ appearance.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            121,
+            124,
+            125,
+            143,
+            144,
+            145,
+            148,
+            166,
+            167,
+            168
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski focuses on photographs he attributes to Callista Gingrich and describes their lighting, smoothing, and facial appearance as unnatural.",
+          "evidence_segment_indices": [
+            22,
+            24,
+            25,
+            26,
+            27,
+            28,
+            89,
+            92,
+            93,
+            108,
+            109,
+            110
+          ],
+          "start_seconds": 41.52,
+          "end_seconds": 226.319
+        },
+        {
+          "point": "He reads sarcastic comments portraying the images as eerie, artificial, or heavily edited.",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            121,
+            123,
+            124,
+            126,
+            132,
+            133,
+            143,
+            144,
+            145
+          ],
+          "start_seconds": 230.159,
+          "end_seconds": 294.479
+        },
+        {
+          "point": "He argues for moderation in cosmetic intervention and greater acceptance of aging.",
+          "evidence_segment_indices": [
+            51,
+            52,
+            53,
+            62,
+            64,
+            65,
+            66,
+            67,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            210,
+            218,
+            224,
+            225,
+            230,
+            242,
+            262,
+            263
+          ],
+          "start_seconds": 104.72,
+          "end_seconds": 522.32
+        },
+        {
+          "point": "The episode ends with routine requests to subscribe, enable notifications, and support the show.",
+          "evidence_segment_indices": [
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            274,
+            275,
+            276,
+            277
+          ],
+          "start_seconds": 522.32,
+          "end_seconds": 545.76
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "42530e25ef2c614b297ab406d185f3f3543cf4c7d24c48d03f0b18fd63dc8f09",
+      "transcript_captured_at": "2026-12-30T03:03:15.784465Z",
+      "summary_generated_at": "2026-12-30T03:08:44.471840Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is captioned automatically and contains garbled names, profanity omissions, and transcription errors.",
+        "The source includes commentary about images but does not provide the images themselves for assessment.",
+        "Claims of AI generation, editing methods, cosmetic procedures, travel, wealth, or personal behavior are not independently established here.",
+        "The quoted comments are presented selectively, so the transcript cannot establish the overall public reaction.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Mutahar — SomeOrdinaryGamers",
       "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
@@ -249,6 +413,148 @@
         "The source does not provide the underlying security report, Google statement, or independent corroboration.",
         "Several claims about nation-state involvement, model capabilities, future cyber attacks, and mathematical breakthroughs are presented as speculation or commentary.",
         "The meaning and scope of the copied “code” are explicitly left unresolved; the source does not establish that model weights were obtained.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "XU6z_jOSFIk",
+      "title": "Matt Walsh’s Manly Man Shtick BACKFIRES SPECTACULARLY | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=XU6z_jOSFIk",
+      "published_at": "2026-12-30T00:50:29.000000Z",
+      "summary": "Kyle Kulinski argues that Matt Walsh’s “manly man” persona appears performative and undermines itself. He portrays Walsh’s Q&A discussion of pulled pork, mac and cheese, Thanksgiving portions, and preferred foods as evidence of an unnecessarily austere, adult-coded image. Kulinski contrasts Walsh’s dislike of sweet or familiar foods with his own view that enjoying them is compatible with confidence and masculinity. He also mocks Walsh’s presentation style, including the rustic visual setting, fish and hunting imagery, black-coffee motif, and slow delivery. The episode broadens this criticism into a claim that Walsh’s effort to signal toughness comes across as insecurity or excessive self-consciousness. Kulinski uses humor, a parody attributed to Nick Fuentes, and an anecdote about openly ordering a Shirley Temple or sitting down to urinate to illustrate his alternative definition of confidence. The source is a comedic commentary segment centered largely on food preferences and persona critique; it does not independently establish the broader factual or political assertions mentioned in passing.",
+      "topics": [
+        "Matt Walsh",
+        "masculinity performance",
+        "mac and cheese debate",
+        "political-media commentary"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Mac and cheese originated in Europe.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            89
+          ]
+        },
+        {
+          "claim": "Mac and cheese was introduced to the United States by Thomas Jefferson.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            356,
+            357
+          ]
+        },
+        {
+          "claim": "Kulinski’s commenters said he defeated Michael Knowles in a Piers Morgan debate about Venezuela.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            385,
+            386,
+            387,
+            388,
+            389,
+            390
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski characterizes Walsh’s manly persona as staged and overly effortful.",
+          "evidence_segment_indices": [
+            288,
+            289,
+            294,
+            295,
+            348,
+            349,
+            350
+          ],
+          "start_seconds": 527.457,
+          "end_seconds": 656.878
+        },
+        {
+          "point": "The immediate subject is Walsh’s negative view of mac and cheese and related foods.",
+          "evidence_segment_indices": [
+            41,
+            42,
+            44,
+            45,
+            100,
+            101,
+            116,
+            117,
+            138,
+            139
+          ],
+          "start_seconds": 71.699,
+          "end_seconds": 250.814
+        },
+        {
+          "point": "Kulinski argues that enjoying foods associated with childhood does not negate confidence or masculinity.",
+          "evidence_segment_indices": [
+            157,
+            158,
+            159,
+            160,
+            168,
+            169,
+            170,
+            171
+          ],
+          "start_seconds": 276.374,
+          "end_seconds": 310.914
+        },
+        {
+          "point": "A parody attributed to Nick Fuentes is presented as mocking Walsh’s black-coffee and toughness imagery.",
+          "evidence_segment_indices": [
+            268,
+            269,
+            273,
+            274,
+            275,
+            278,
+            279,
+            288,
+            289
+          ],
+          "start_seconds": 478.515,
+          "end_seconds": 533.537
+        },
+        {
+          "point": "The segment ends with Kulinski extending his criticism to Walsh’s broader media persona and Daily Wire affiliation.",
+          "evidence_segment_indices": [
+            358,
+            359,
+            364,
+            365,
+            376,
+            377,
+            382,
+            383,
+            384,
+            392,
+            393,
+            394
+          ],
+          "start_seconds": 665.958,
+          "end_seconds": 740.739
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "27122e2b8d19bfcc6754dab24dcdd263797da0280a36d0b78d5833a4848ca010",
+      "transcript_captured_at": "2026-12-30T03:03:09.642569Z",
+      "summary_generated_at": "2026-12-30T03:08:24.926327Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping captions, disfluencies, profanity redactions, and occasional unclear wording.",
+        "Several comments are satire, paraphrase, or rhetorical insult rather than literal factual reporting.",
+        "Coverage is limited to this commentary segment and does not provide the underlying Q&A, replies, debate, or historical sources for independent assessment.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5174,524 +5480,6 @@
         "Caption segments overlap and include apparent transcription defects, including the “bum pits” wording.",
         "The source does not provide corroborating documents, dates for the alleged Epstein-related pattern, or independent evidence of Trump’s motive.",
         "The reported Cuba operation, possible follow-up strikes, legal characterization, and reactions attributed to the public or service members require separate verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "OnVKJn755Lo",
-      "title": "AMERICA AT WAR WITH CUBA | LIVE UPDATES",
-      "url": "https://www.youtube.com/watch?v=OnVKJn755Lo",
-      "published_at": "2026-12-28T16:32:58.000000Z",
-      "summary": "Aaron Parnas presents this live update as coverage of an alleged U.S.–Cuba military conflict, focusing on President Donald Trump’s press conference, congressional reactions, and possible future strikes. Parnas says Trump acknowledged there was no imminent Cuban attack while arguing that Cuba posed a broader security threat; the quoted presidential remarks cite foreign activity, espionage, and alleged support for political movements in the United States. The episode reports that some lawmakers said Congress was not consulted and called for explanations, authorization, or possible impeachment, while Democratic representatives expressed differing degrees of support for accountability. Parnas also includes an audience member’s unverified claim that the strikes were intended to distract from the Epstein files, and criticizes Trump’s remarks about receiving a Purple Heart. The material is a commentary-driven livestream excerpt rather than independent reporting: it provides selected quotations and paraphrases, includes overlapping and imperfect captions, and does not establish whether the strikes occurred, what damage resulted, or whether the allegations and legal claims are accurate.",
-      "topics": [
-        "U.S.–Cuba military action",
-        "Trump press conference",
-        "Congressional oversight",
-        "Impeachment calls",
-        "Epstein distraction allegation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump said there was no imminent attack on the United States but described a broader Cuban threat and justified military action.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            186,
-            187,
-            188,
-            189,
-            190,
-            191,
-            192,
-            199,
-            200,
-            201,
-            202,
-            203,
-            204,
-            205,
-            206,
-            207,
-            208,
-            209,
-            210,
-            211
-          ]
-        },
-        {
-          "claim": "Members of Congress said they were not notified before the strikes and called for explanations or accountability.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            54,
-            55,
-            69,
-            70,
-            71,
-            74,
-            75,
-            76,
-            77,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            145,
-            146,
-            161,
-            162,
-            163,
-            164
-          ]
-        },
-        {
-          "claim": "The episode presents an audience member’s allegation that the strikes were connected to the Epstein files.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295,
-            300,
-            301,
-            302,
-            303,
-            304
-          ]
-        },
-        {
-          "claim": "Trump publicly discussed whether he should receive a Purple Heart.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            323,
-            324,
-            325,
-            326,
-            327,
-            328,
-            329,
-            330,
-            333,
-            334,
-            335,
-            336,
-            337,
-            338,
-            339,
-            340,
-            341,
-            342,
-            343,
-            344,
-            345
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the update around alleged strikes on Cuba and the possibility of additional action.",
-          "evidence_segment_indices": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            37,
-            38,
-            39,
-            40
-          ],
-          "start_seconds": 28.159,
-          "end_seconds": 112.419
-        },
-        {
-          "point": "Trump’s quoted remarks describe Cuba as a nearby security threat and allege support for anti-American activities.",
-          "evidence_segment_indices": [
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237
-          ],
-          "start_seconds": 467.775,
-          "end_seconds": 530.357
-        },
-        {
-          "point": "Congressional figures dispute the stated justification and question the intelligence, legality, and lack of consultation.",
-          "evidence_segment_indices": [
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174
-          ],
-          "start_seconds": 340.214,
-          "end_seconds": 385.615
-        },
-        {
-          "point": "The livestream mixes political commentary, quoted reactions, audience calls, and requests for continued engagement.",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            271,
-            272,
-            273,
-            274,
-            275,
-            276,
-            297,
-            298,
-            299,
-            307,
-            308,
-            309
-          ],
-          "start_seconds": 54.4,
-          "end_seconds": 710.258
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "cc3daec5a2088a635e9af255639fc081163d6834f5b8040c6349f8858980cc41",
-      "transcript_captured_at": "2026-12-28T18:03:11.498676Z",
-      "summary_generated_at": "2026-12-28T18:08:31.161300Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping segments, fragmented phrasing, and apparent caption errors.",
-        "The source is a single commentary livestream excerpt with selected quotations and paraphrases, not corroborated reporting.",
-        "It is unclear from the excerpt what strikes occurred, when, their targets or effects, and whether additional strikes followed.",
-        "Legal, intelligence, impeachment, and Epstein-related assertions remain source-only claims requiring independent verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "p3GTSCpfvcE",
-      "title": "‘IMPEACH HIM’ — Trump ADMITS Cuba Posed No Threat as Congress DEMANDS Removal, URGENT!!",
-      "url": "https://www.youtube.com/watch?v=p3GTSCpfvcE",
-      "published_at": "2026-12-28T15:54:53.000000Z",
-      "summary": "Aaron Parnas presents congressional criticism of what he describes as U.S. strikes on Cuba, emphasizing calls from Representatives Ro Khanna and Pramila Jayapal to consider impeaching or removing President Donald Trump. The episode attributes to lawmakers concerns that Congress was not consulted, that the administration has not explained the intelligence or legal basis for the operation, and that no credible imminent threat has been shown. It also recounts President Trump’s statement that he lacked intelligence of an imminent Cuban attack while asserting that Cuba posed a broader danger through foreign military or intelligence activity and alleged support for domestic movements. Parnas contrasts these explanations with congressional demands for evidence and accountability. The program additionally features callers who speculate that the strikes were intended to distract from the Epstein files; those allegations are presented as opinions, not established facts. The source is a commentary episode relying on quoted statements and caller reactions, so it does not independently establish the events, claims, or legal conclusions it discusses.",
-      "topics": [
-        "Congressional impeachment calls",
-        "U.S. strikes on Cuba",
-        "Intelligence and legal justification",
-        "Trump’s stated rationale",
-        "Epstein-file distraction allegations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Members of Congress called for impeaching or removing President Trump after the reported strikes on Cuba.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            33,
-            34,
-            35
-          ]
-        },
-        {
-          "claim": "Congress was not notified or consulted before the reported strikes, according to statements attributed to congressional leaders.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            6,
-            7,
-            88,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98,
-            99,
-            100
-          ]
-        },
-        {
-          "claim": "Jim Himes and President Trump were reported as saying there was no intelligence indicating an imminent Cuban attack, while Trump described a broader threat.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            151,
-            152,
-            153,
-            154,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161,
-            162
-          ]
-        },
-        {
-          "claim": "President Trump alleged that Cuba supported or funded anti-American activities, including activity connected to Minnesota and Black Lives Matter.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            163,
-            164,
-            165,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182,
-            183,
-            184,
-            185,
-            186,
-            187,
-            188
-          ]
-        },
-        {
-          "claim": "Callers alleged that the strikes were intended to distract from a second release of Epstein files.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            228,
-            229,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on reported congressional demands for accountability and possible impeachment.",
-          "evidence_segment_indices": [
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            33,
-            34,
-            35
-          ],
-          "start_seconds": 45.88,
-          "end_seconds": 77.959
-        },
-        {
-          "point": "Lawmakers quoted in the episode seek intelligence, legal justification, and congressional authorization for the strikes.",
-          "evidence_segment_indices": [
-            103,
-            104,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            124,
-            125,
-            126
-          ],
-          "start_seconds": 212.432,
-          "end_seconds": 259.653
-        },
-        {
-          "point": "Trump is quoted as denying knowledge of an imminent attack while describing Cuba as a broader security threat.",
-          "evidence_segment_indices": [
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            151,
-            152,
-            153,
-            154,
-            166,
-            167,
-            168,
-            169,
-            170,
-            205,
-            206,
-            207,
-            208,
-            209
-          ],
-          "start_seconds": 279.314,
-          "end_seconds": 456.755
-        },
-        {
-          "point": "The program includes caller speculation linking the operation to Epstein-file coverage.",
-          "evidence_segment_indices": [
-            242,
-            243,
-            244,
-            245,
-            246,
-            247,
-            248,
-            249,
-            254,
-            255,
-            256,
-            257,
-            258,
-            259
-          ],
-          "start_seconds": 526.497,
-          "end_seconds": 574.297
-        },
-        {
-          "point": "The episode presents commentary and attributed statements rather than independent verification.",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            221,
-            222,
-            223,
-            224,
-            263,
-            264,
-            265
-          ],
-          "start_seconds": 34.04,
-          "end_seconds": 583.177
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "e565c9691e2759c947ee047554fb6095aa4db5202d7a98ced75e5f519e5d07cc",
-      "transcript_captured_at": "2026-12-28T17:33:09.629480Z",
-      "summary_generated_at": "2026-12-28T17:38:27.005256Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is commentary and does not independently verify the reported strikes, statements, intelligence, or legal claims.",
-        "Several allegations, including the Epstein-related explanation and claims about Cuban funding, are presented without corroborating evidence in the source.",
-        "Captions contain fragmented wording and occasional transcription ambiguity, especially around quoted remarks.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
