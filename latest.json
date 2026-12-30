@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:30:29.087632Z",
+  "generated_at": "2026-12-30T14:00:22.565666Z",
   "reporting_window": {
-    "start": "2026-12-23T13:30:29.087632Z",
-    "end": "2026-12-30T13:30:29.087632Z",
+    "start": "2026-12-23T14:00:22.565666Z",
+    "end": "2026-12-30T14:00:22.565666Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-30T13:30:24.529195Z",
+      "last_successful_poll": "2026-12-30T14:00:18.038381Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-30T13:30:25.193976Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2026-12-30T14:00:19.176394Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-30T13:30:25.604909Z",
+      "last_successful_poll": "2026-12-30T14:00:19.574531Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-30T13:30:27.008993Z",
+      "last_successful_poll": "2026-12-30T14:00:20.720602Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-30T13:30:28.232169Z",
+      "last_successful_poll": "2026-12-30T14:00:21.901308Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "9BdoFhE1sKw",
+      "title": "Donald Trump has completely abandoned Taiwan.",
+      "published_at": "2026-12-30T13:50:30.000000Z",
+      "url": "https://www.youtube.com/watch?v=9BdoFhE1sKw",
+      "first_seen": "2026-12-30T14:00:19.176394Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "short",
+        "format_evidence": "atom_shorts_link",
+        "eligibility": "excluded_short",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1740,7 +1762,7 @@
       "transcript_status": "not_queued",
       "pipeline": {
         "video_format": "short",
-        "format_evidence": "atom_shorts_link",
+        "format_evidence": "youtube_listing",
         "eligibility": "excluded_short",
         "summary_status": "not_queued",
         "summary_failure": null,
@@ -2465,9 +2487,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -2487,9 +2509,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -2509,9 +2531,9 @@
       "discovery_status": "discovered",
       "transcript_status": "not_queued",
       "pipeline": {
-        "video_format": "short",
-        "format_evidence": "youtube_listing",
-        "eligibility": "excluded_short",
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
         "summary_status": "not_queued",
         "summary_failure": null,
         "transcript_completed": false,
@@ -3551,28 +3573,6 @@
         "transcript_completed": true,
         "previously_published": true,
         "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "lNgkC-oMwzU",
-      "title": "You need to see this!!",
-      "published_at": "2026-12-23T13:57:39.000000Z",
-      "url": "https://www.youtube.com/watch?v=lNgkC-oMwzU",
-      "first_seen": "2026-12-23T14:30:05.464153Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "not_queued",
-      "pipeline": {
-        "video_format": "unknown",
-        "format_evidence": "missing_or_stale",
-        "eligibility": "unknown_format",
-        "summary_status": "not_queued",
-        "summary_failure": null,
-        "transcript_completed": false,
-        "previously_published": false,
-        "summary_export": "not_exported"
       }
     }
   ]
