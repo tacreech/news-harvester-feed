@@ -1,11 +1,368 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:12:01.171418Z",
+  "generated_at": "2026-12-30T01:12:01.125525Z",
   "reporting_window": {
-    "start": "2026-12-22T23:12:01.171418Z",
-    "end": "2026-12-29T23:12:01.171418Z"
+    "start": "2026-12-23T01:12:01.125525Z",
+    "end": "2026-12-30T01:12:01.125525Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "F3y7njfliFg",
+      "title": "Florida COMPLETELY F*CKED ITSELF | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=F3y7njfliFg",
+      "published_at": "2026-12-29T23:45:35.000000Z",
+      "summary": "Kyle Kulinski argues that Florida’s Amendment 3, which he describes as a major property-tax reduction approved by voters, could substantially weaken local government finances. He says the measure passed with about 62% support and criticizes its adoption as a politically motivated effort to mobilize Republican homeowners. Kulinski links the tax reduction to reported budget pressures, citing DeLand’s $5.2 million gap and possible cuts to fire prevention, recreation centers, parks, and street-light maintenance. He also references reports of employee buyouts, potential layoffs, and police or other service reductions in Florida municipalities. The episode presents these developments as evidence that voters may face unintended consequences from lower property taxes, while emphasizing that the cited examples vary by locality. Kulinski predicts that dissatisfaction could become politically significant by 2028, potentially helping Democrats win Florida, but frames this as speculation. The account is polemical and relies on selectively presented excerpts and captions rather than a comprehensive assessment of Amendment 3’s fiscal effects.",
+      "topics": [
+        "Florida Amendment 3",
+        "Property taxes",
+        "Local government budgets",
+        "Public services",
+        "2028 political forecast"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Amendment 3 passed with approximately 62% of the vote and creates the described property-tax exemptions.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "claim": "DeLand faced a $5.2 million budget gap and considered cuts to fire prevention, recreation centers, parks, and street lights.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105
+          ]
+        },
+        {
+          "claim": "Florida municipalities have offered employee buyouts or considered major service and police reductions because of Amendment 3.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            122,
+            123,
+            124,
+            125,
+            132,
+            133,
+            134,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ]
+        },
+        {
+          "claim": "The amendment’s consequences could cause Florida to vote Democratic in 2028.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            238,
+            239,
+            240
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski characterizes Amendment 3 as a large property-tax cut and criticizes its fiscal design.",
+          "evidence_segment_indices": [
+            11,
+            12,
+            18,
+            25,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            47,
+            48,
+            49,
+            50
+          ],
+          "start_seconds": 26.879,
+          "end_seconds": 120.192
+        },
+        {
+          "point": "He attributes the measure’s political appeal to benefits for homeowners and Republican turnout.",
+          "evidence_segment_indices": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86
+          ],
+          "start_seconds": 155.152,
+          "end_seconds": 192.232
+        },
+        {
+          "point": "He cites local budget pressures and possible reductions in public services.",
+          "evidence_segment_indices": [
+            92,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144
+          ],
+          "start_seconds": 200.312,
+          "end_seconds": 315.954
+        },
+        {
+          "point": "He predicts possible backlash against Florida Republicans by 2028.",
+          "evidence_segment_indices": [
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            222,
+            223,
+            227,
+            228,
+            229,
+            230
+          ],
+          "start_seconds": 385.295,
+          "end_seconds": 486.375
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "7fc301f5bc4d85acb8bee91f86ef7225c71f4a5632aef51b969d1fb913fdfc5f",
+      "transcript_captured_at": "2026-12-30T01:03:20.287600Z",
+      "summary_generated_at": "2026-12-30T01:08:43.923927Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption gaps and profanity placeholders.",
+        "Several fiscal details are hedged by the creator, including tax thresholds and revenue sources.",
+        "The episode provides selected examples rather than statewide budget data or opposing perspectives.",
+        "The 2028 electoral prediction is explicitly speculative.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "fitGv_dFokU",
+      "title": "AI Account Of FAKE Trump Staffer BLOWS UP | The Kyle Kulinski Show",
+      "url": "https://www.youtube.com/watch?v=fitGv_dFokU",
+      "published_at": "2026-12-29T23:15:32.000000Z",
+      "summary": "Kyle Kulinski argues that an apparent social-media profile for a supposed Trump administration staffer, James Torres, illustrates how convincing and influential AI-generated identities can appear. He points to polished images, a claimed political biography, a promotional PDF book, and enthusiastic comments as signs that some users may be treating a fabricated persona as real. The episode then broadens into a critique of AI-generated content on Facebook and YouTube, including artificial images, videos, and engagement that may obscure human creators. Kulinski speculates that bot activity could contribute to a “dead internet” effect in which real users are drowned out or leave platforms. He questions whether fully AI-run accounts should be banned or filtered and expresses concern that creative work is being overtaken by synthetic content. The source provides commentary and examples but does not independently establish the profile’s authenticity, follower composition, the presence of malware, or the scale of platform-wide AI activity.",
+      "topics": [
+        "AI-generated identities",
+        "Social-media bots",
+        "Synthetic creative content",
+        "Platform moderation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The James Torres profile is a fabricated or AI-generated identity presented as a Trump administration staffer.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            5,
+            6,
+            15,
+            21,
+            28,
+            33,
+            48
+          ]
+        },
+        {
+          "claim": "The profile has about 36,000 followers, including thousands of people who may believe the persona is real.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            49,
+            52,
+            56,
+            57,
+            58
+          ]
+        },
+        {
+          "claim": "The profile promoted a free PDF book and attracted comments supporting its supposed political ambitions.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            61,
+            65,
+            66,
+            77,
+            84,
+            87,
+            90
+          ]
+        },
+        {
+          "claim": "AI-generated content and bot activity are substantially displacing human creators or real users on Facebook and YouTube.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            103,
+            109,
+            116,
+            135,
+            139,
+            148,
+            151,
+            155,
+            158
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Kulinski uses the alleged Torres account as an example of convincing synthetic political content.",
+          "evidence_segment_indices": [
+            5,
+            17,
+            19,
+            33,
+            48
+          ],
+          "start_seconds": 10.72,
+          "end_seconds": 98.36
+        },
+        {
+          "point": "He cites implausible imagery, political claims, a book promotion, and supportive comments as warning signs.",
+          "evidence_segment_indices": [
+            34,
+            38,
+            42,
+            61,
+            65,
+            79,
+            91
+          ],
+          "start_seconds": 70.599,
+          "end_seconds": 183.952
+        },
+        {
+          "point": "He suggests bot-driven engagement could create a “dead internet” effect.",
+          "evidence_segment_indices": [
+            92,
+            93,
+            136,
+            139,
+            141,
+            146
+          ],
+          "start_seconds": 180.992,
+          "end_seconds": 291.754
+        },
+        {
+          "point": "He proposes banning fully AI-run YouTube accounts or allowing users to filter them out.",
+          "evidence_segment_indices": [
+            148,
+            154,
+            157,
+            159
+          ],
+          "start_seconds": 291.754,
+          "end_seconds": 320.954
+        },
+        {
+          "point": "He frames AI’s impact on art, music, and video as a threat to human creative work.",
+          "evidence_segment_indices": [
+            161,
+            165,
+            170,
+            172,
+            173,
+            178
+          ],
+          "start_seconds": 320.954,
+          "end_seconds": 357.894
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "b3c9c0522dac6fed59042d9d2435e9387adbbaafafb33a0c69a52ab27aa6f243",
+      "transcript_captured_at": "2026-12-30T01:03:12.122618Z",
+      "summary_generated_at": "2026-12-30T01:08:24.188856Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains caption redactions and fragmented wording.",
+        "The source does not provide independent verification of the account, images, followers, or PDF.",
+        "Kulinski explicitly presents several interpretations as speculation, including possible bot engagement and malware.",
+        "The broader claims about Facebook, YouTube, and AI content are commentary rather than measured platform-wide findings.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5321,431 +5678,6 @@
         "Several statistics and reported claims are attributed to outside reporting, but the underlying sources are not provided here for verification.",
         "Caption redactions and fragmented transcript segments may obscure wording or context.",
         "The episode contains substantial opinion and rhetorical language; its interpretations should not be treated as independently verified findings.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "tiqAeeujkgY",
-      "title": "WAR WITH CUBA | Live Updates",
-      "url": "https://www.youtube.com/watch?v=tiqAeeujkgY",
-      "published_at": "2026-12-28T14:24:21.000000Z",
-      "summary": "Aaron Parnas presents a live, commentary-driven account of what he describes as overnight U.S. precision strikes on Cuba, reportedly targeting warehouses at a Havana naval shipyard and injuring one person. He says the strikes were conducted from outside Cuban airspace and that the administration did not notify Congress or the Gang of Eight beforehand. Parnas questions the administration’s stated justification, emphasizing that alleged Cuban drone and missile imagery lacks publicly supplied location details and independent verification. He contrasts U.S. and Cuban statements about the operation, then reviews reported international condemnation from China, Russia, Germany, Italy, France, Iran, and others, alongside support attributed to Colombia and Argentina. The broadcast also includes callers’ allegations that the strikes distract from Epstein-related news, which Parnas discusses but does not substantiate. He reports Cuba’s claimed end to diplomatic ties, a warning of possible retaliation, and a U.S. Embassy advisory for Americans to shelter in place. The episode ends with expectations of a presidential address and further updates.",
-      "topics": [
-        "U.S.–Cuba strikes",
-        "Congressional notification",
-        "Drone and missile justification",
-        "International reaction",
-        "Diplomatic escalation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The United States launched strikes on Cuba that hit four warehouses at a Havana naval shipyard and injured one person.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            5,
-            38,
-            47,
-            48,
-            50,
-            778,
-            779
-          ]
-        },
-        {
-          "claim": "Congress and the Gang of Eight were not notified before the strikes.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            24,
-            25,
-            136,
-            137,
-            151,
-            152,
-            458,
-            462,
-            464,
-            465,
-            675,
-            676
-          ]
-        },
-        {
-          "claim": "The administration’s posted drone imagery lacked location or description and had not been independently verified.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            64,
-            76,
-            77,
-            78,
-            79
-          ]
-        },
-        {
-          "claim": "Cuba announced an immediate rupture of diplomatic relations with the United States.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            644,
-            645,
-            646,
-            647,
-            656,
-            657,
-            658,
-            659
-          ]
-        },
-        {
-          "claim": "Multiple governments condemned the strikes, while Colombia and Argentina supported them.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            174,
-            175,
-            176,
-            177,
-            181,
-            188,
-            189,
-            217,
-            228,
-            237,
-            245,
-            248,
-            253
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the broadcast as real-time coverage of alleged U.S. strikes on Cuba and a forthcoming presidential press conference.",
-          "evidence_segment_indices": [
-            3,
-            5,
-            18,
-            22,
-            27,
-            28
-          ],
-          "start_seconds": 37.099,
-          "end_seconds": 96.72
-        },
-        {
-          "point": "He highlights competing U.S. and Cuban accounts of the strikes, their purpose, and the reported injury count.",
-          "evidence_segment_indices": [
-            50,
-            56,
-            60,
-            61,
-            778,
-            779,
-            802,
-            803
-          ],
-          "start_seconds": 146.252,
-          "end_seconds": 1957.991
-        },
-        {
-          "point": "He argues that the administration has not publicly demonstrated the alleged Cuban threat and notes uncertainty around the imagery.",
-          "evidence_segment_indices": [
-            64,
-            65,
-            69,
-            73,
-            76,
-            77,
-            78,
-            80,
-            81,
-            82
-          ],
-          "start_seconds": 176.732,
-          "end_seconds": 223.272
-        },
-        {
-          "point": "The episode emphasizes alleged bypassing of Congress and possible constitutional or impeachment implications.",
-          "evidence_segment_indices": [
-            149,
-            150,
-            153,
-            154,
-            334,
-            337,
-            338,
-            466,
-            470,
-            473,
-            474
-          ],
-          "start_seconds": 366.095,
-          "end_seconds": 1110.703
-        },
-        {
-          "point": "Parnas reports international condemnation, Cuba’s diplomatic response, and safety guidance for Americans in Cuba.",
-          "evidence_segment_indices": [
-            188,
-            194,
-            217,
-            228,
-            238,
-            248,
-            644,
-            656,
-            424,
-            425,
-            426,
-            428
-          ],
-          "start_seconds": 462.055,
-          "end_seconds": 1605.989
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "403c6586b423d2e308540aaf669309c5f8a4ef66e2f02612b41308f4cb2a58e9",
-      "transcript_captured_at": "2026-12-29T09:10:22.368592Z",
-      "summary_generated_at": "2026-12-29T09:38:47.327961Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not independently verify any reported events, statements, images, or casualty figures.",
-        "The transcript contains overlapping captions, garbled wording, repetitions, and occasional attribution ambiguity.",
-        "Several allegations and predictions, including claims about motives, retaliation, legality, and future escalation, are presented as commentary rather than established facts.",
-        "The episode ends while further developments are expected, so its coverage is time-limited.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "2F8E36tNCGU",
-      "title": "WAR WITH CUBA | Live Updates 📱",
-      "url": "https://www.youtube.com/watch?v=2F8E36tNCGU",
-      "published_at": "2026-12-28T14:23:38.000000Z",
-      "summary": "Creator Aaron Parnas presents a live, source-limited account of alleged U.S. strikes on Cuba, describing them as precision attacks on warehouses at a Havana naval shipyard and attributing the operation’s justification to claimed Cuban drones and missiles. He says U.S. officials reported the strikes were conducted from outside Cuban airspace, while Cuba’s president described one injury and rejected the stated pretext. Parnas emphasizes that, in his account, congressional leaders were not notified beforehand and questions whether publicly shown drone imagery has been independently verified. He also relays international criticism attributed to China, Russia, Germany, Italy, France and others, alongside reported support from Colombia and Argentina. The broadcast includes reactions from callers, commentary about possible links to the Epstein files, and warnings about escalation. It reports Cuba’s announcement of severed diplomatic ties and a threat to respond to further aggression. Because the material is a live transcript and largely consists of attributed statements, displayed images, and commentary, the underlying events and claims require independent verification.",
-      "topics": [
-        "Alleged U.S. strikes on Cuba",
-        "Congressional notification",
-        "Cuban threat claims",
-        "International reaction",
-        "Diplomatic rupture"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The United States conducted precision strikes on four warehouses at a Havana naval shipyard, reportedly injuring one person.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            5,
-            6,
-            7,
-            39,
-            41,
-            47,
-            48,
-            49,
-            50
-          ]
-        },
-        {
-          "claim": "The strikes were conducted by F-35 fighter jets from outside Cuban airspace.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            42,
-            43,
-            44,
-            45,
-            46
-          ]
-        },
-        {
-          "claim": "The Gang of Eight and other congressional leaders were not notified before the strikes.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            135,
-            136,
-            137,
-            149,
-            150,
-            151,
-            152,
-            456,
-            457,
-            458,
-            461,
-            462,
-            463,
-            464
-          ]
-        },
-        {
-          "claim": "Cuba ended diplomatic ties with the United States after the strikes.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            635,
-            636,
-            637,
-            640,
-            641,
-            642,
-            643,
-            652,
-            653,
-            654,
-            655
-          ]
-        },
-        {
-          "claim": "The U.S. justification involved Cuban drones or missiles posing a threat to the United States.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            64,
-            65,
-            66,
-            76,
-            77,
-            78,
-            79,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            293,
-            294,
-            295,
-            589,
-            590,
-            591,
-            592,
-            593,
-            594,
-            595
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the episode as a breaking live update about alleged U.S. attacks on Cuba.",
-          "evidence_segment_indices": [
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            18,
-            19
-          ],
-          "start_seconds": 33.939,
-          "end_seconds": 77.199
-        },
-        {
-          "point": "The broadcast contrasts U.S. claims of a successful strike with Cuba’s rejection of the stated justification.",
-          "evidence_segment_indices": [
-            56,
-            57,
-            58,
-            59,
-            60,
-            61
-          ],
-          "start_seconds": 156.572,
-          "end_seconds": 172.532
-        },
-        {
-          "point": "Parnas highlights the reported lack of advance congressional notification and resulting demands for answers.",
-          "evidence_segment_indices": [
-            133,
-            134,
-            135,
-            136,
-            137,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            155,
-            456,
-            457,
-            458,
-            475,
-            476
-          ],
-          "start_seconds": 332.434,
-          "end_seconds": 1115.543
-        },
-        {
-          "point": "The creator attributes broad international condemnation to multiple governments, while noting reported support from Colombia and Argentina.",
-          "evidence_segment_indices": [
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            190,
-            191,
-            219,
-            220,
-            229,
-            230,
-            238,
-            239,
-            246,
-            247,
-            248,
-            249
-          ],
-          "start_seconds": 424.695,
-          "end_seconds": 597.037
-        },
-        {
-          "point": "The broadcast reports Cuba’s diplomatic break with Washington and warning of self-defense against further aggression.",
-          "evidence_segment_indices": [
-            652,
-            653,
-            654,
-            655,
-            768,
-            775,
-            782,
-            788,
-            789,
-            790,
-            799,
-            800,
-            801,
-            802,
-            803,
-            804
-          ],
-          "start_seconds": 1601.609,
-          "end_seconds": 1966.833
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "d90a2946a5b84796d0b730a21816dbca7ca7409739569e39a40a641c521d6388",
-      "transcript_captured_at": "2026-12-29T09:10:13.335996Z",
-      "summary_generated_at": "2026-12-29T09:38:26.797010Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping, fragmented, and occasionally defective captions.",
-        "Many statements are attributed to officials, media reports, callers, or the creator rather than independently established in the source.",
-        "The source provides no independent verification of the alleged strikes, imagery, casualty figures, military capabilities, diplomatic actions, or legal assessments.",
-        "The broadcast includes opinion and speculation, especially regarding motives and possible escalation, which should not be treated as established fact.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
