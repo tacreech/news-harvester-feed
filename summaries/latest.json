@@ -1,11 +1,207 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T04:12:01.146476Z",
+  "generated_at": "2026-12-30T16:42:01.170887Z",
   "reporting_window": {
-    "start": "2026-12-23T04:12:01.146476Z",
-    "end": "2026-12-30T04:12:01.146476Z"
+    "start": "2026-12-23T16:42:01.170887Z",
+    "end": "2026-12-30T16:42:01.170887Z"
   },
   "episodes": [
+    {
+      "creator": "Mike Figueredo — The Humanist Report",
+      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
+      "video_id": "Nj95O7LZaNs",
+      "title": "The Biggest Heroes & Villains of 2026 | The Humanist Report Awards",
+      "url": "https://www.youtube.com/watch?v=Nj95O7LZaNs",
+      "published_at": "2026-12-30T14:59:48.000000Z",
+      "summary": "The creator presents the 2026 Humanist Report Awards as a retrospective shaped by audience nominations and votes, describing the year as emotionally exhausting and politically volatile. He highlights alleged violence, war, immigration enforcement, a school bombing, democratic setbacks, and the growth of anti-trans rhetoric as especially troubling themes, while treating electoral gains in Southern states and the Democratic Socialists of America’s expansion as hopeful developments. Audience voting selected Maduro’s reported kidnapping by Donald Trump as the biggest “WTF” moment, the DSA’s rise for the Hopium award, the blue tsunami as the year’s badass moment, AIPAC as scumbag of the year, and Zoran Mamdani as MVP. The creator also discusses Abdul El-Sayed, Chris Van Hollen, and Big Tech as notable nominees, and invites viewers to process the year collectively. The episode is commentary and awards-show framing, so its allegations, political judgments, rankings, and descriptions of events require independent verification.",
+      "topics": [
+        "2026 political retrospective",
+        "Audience-voted awards",
+        "War and human rights",
+        "U.S. elections",
+        "Left political organizing"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The episode says audience voting selected Maduro’s reported kidnapping by Donald Trump as the biggest WTF moment.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            105,
+            106,
+            107,
+            108
+          ]
+        },
+        {
+          "claim": "The creator states that the Supreme Court gutted the Voting Rights Act in 2026.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            158,
+            159,
+            160,
+            161,
+            162
+          ]
+        },
+        {
+          "claim": "The episode reports that the DSA expanded substantially and that multiple Southern states turned blue.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            251,
+            252,
+            253
+          ]
+        },
+        {
+          "claim": "The episode says AIPAC was selected as scumbag of the year and Zoran Mamdani as MVP.",
+          "attributed_to": "Mike Figueredo — The Humanist Report",
+          "evidence_segment_indices": [
+            385,
+            386,
+            387,
+            388,
+            389,
+            390,
+            415,
+            527,
+            528,
+            529,
+            530,
+            531
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the show as an audience-informed review of the year’s highs and lows.",
+          "evidence_segment_indices": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            40,
+            41,
+            42,
+            43
+          ],
+          "start_seconds": 17.8,
+          "end_seconds": 105.06
+        },
+        {
+          "point": "He identifies alleged violence, war, detention deaths, the Cuba blockade, and anti-trans rhetoric among the worst issues discussed.",
+          "evidence_segment_indices": [
+            131,
+            132,
+            133,
+            140,
+            141,
+            142,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            195,
+            196,
+            197,
+            198
+          ],
+          "start_seconds": 300.034,
+          "end_seconds": 451.735
+        },
+        {
+          "point": "Audience results favor the DSA’s rise and electoral changes as sources of hope.",
+          "evidence_segment_indices": [
+            225,
+            230,
+            231,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256
+          ],
+          "start_seconds": 499.417,
+          "end_seconds": 574.657
+        },
+        {
+          "point": "Zoran Mamdani wins the MVP award, with Abdul El-Sayed second and the DSA third.",
+          "evidence_segment_indices": [
+            520,
+            521,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533
+          ],
+          "start_seconds": 1167.363,
+          "end_seconds": 1205.463
+        },
+        {
+          "point": "The creator closes by encouraging collective reflection and perseverance into 2027.",
+          "evidence_segment_indices": [
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            594,
+            595,
+            596,
+            597,
+            598,
+            599
+          ],
+          "start_seconds": 1295.685,
+          "end_seconds": 1355.865
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "239d96c126bba06f284829f64640245ab7959f760c680e9f7df75a39920dd540",
+      "transcript_captured_at": "2026-12-30T16:33:10.026744Z",
+      "summary_generated_at": "2026-12-30T16:38:26.128990Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping segments, profanity redactions, names that may be misspelled, and apparent caption errors such as “APEC” where context suggests “AIPAC.”",
+        "The source is a creator’s commentary plus selected audience comments and does not independently establish the reported events or award tallies.",
+        "One segment refers to “2028” while discussing 2026, indicating a likely transcription or speech error.",
+        "Claims about deaths, wars, elections, legal decisions, and political conduct are presented without corroborating source material.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5272,179 +5468,6 @@
         "Several captions contain profanity redactions, transcription errors, and incomplete phrases, including the reference to Iran’s “seven” conditions.",
         "The transcript does not specify the alleged MOU’s terms, timing, or the broader circumstances of the reported war.",
         "Some later passages are satire, paraphrase, or rhetorical insult rather than clearly factual claims.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "6aYwOCQy8bA",
-      "title": "Trump Has CHRISTMAS FROM HELL As He Makes FATAL ERROR!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=6aYwOCQy8bA",
-      "published_at": "2026-12-28T20:30:39.000000Z",
-      "summary": "Kyle Kulinski argues that Donald Trump’s reported actions and statements during the Christmas period reflect escalating militarism, political distraction, and possible personal misconduct. He links the alleged attack on Cuba to renewed attention around the Epstein files, while also criticizing Trump’s stated opposition to legislation restricting advanced-chip sales to China and speculating about financial motives and a possible understanding involving Taiwan. Kulinski further discusses reported US pressure on Iran, warnings about its nuclear activity, and support for Israeli military actions, presenting these developments as signs of broader regional escalation. He condemns Trump’s proposed restriction on remittances to Somalia as discriminatory and portrays it as part of a racist political strategy. The episode closes with medical speculation based on bruising and bandaging on Trump’s hand, including unverified claims about heart, kidney, and cognitive problems. The transcript is highly polemical, contains profanity, and relies extensively on allegations, interpretations, and commentary rather than documented evidence.",
-      "topics": [
-        "US foreign policy and military escalation",
-        "Trump and Epstein-file allegations",
-        "China chip-export policy",
-        "Somalia remittances and immigration rhetoric",
-        "Speculation about Trump’s health"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Trump launched or is waging an illegal attack on Cuba.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            4
-          ]
-        },
-        {
-          "claim": "Trump is personally profiting from advanced-chip sales to China.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            60,
-            66,
-            67,
-            68,
-            84,
-            88,
-            90
-          ]
-        },
-        {
-          "claim": "Trump’s proposed restriction on remittances to Somalia would target legal immigrants and reflect ethnic discrimination.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            199,
-            200,
-            201,
-            202,
-            205,
-            207,
-            214,
-            218,
-            220,
-            224
-          ]
-        },
-        {
-          "claim": "Trump has serious medical conditions inferred from bruising, bandaging, and other visible signs.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            448,
-            459,
-            464,
-            474,
-            490,
-            499,
-            501,
-            521,
-            527
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski connects Cuba-related conflict with the passage of an Epstein-files transparency measure, presenting the connection as a theory rather than established fact.",
-          "evidence_segment_indices": [
-            6,
-            9,
-            10,
-            11,
-            19,
-            20,
-            21,
-            22,
-            32
-          ],
-          "start_seconds": 12.26,
-          "end_seconds": 74.76
-        },
-        {
-          "point": "He criticizes Trump’s refusal to sign the Export Controls Modernization Act and discusses its alleged implications for China-bound AI and weapons chips.",
-          "evidence_segment_indices": [
-            38,
-            40,
-            50,
-            57,
-            58,
-            73,
-            76,
-            80,
-            84
-          ],
-          "start_seconds": 85.44,
-          "end_seconds": 189.952
-        },
-        {
-          "point": "The episode reviews reported US warnings toward Iran and reported Israeli strikes, framing them as evidence of expanding regional conflict.",
-          "evidence_segment_indices": [
-            250,
-            273,
-            274,
-            303,
-            311,
-            314,
-            319,
-            323,
-            361,
-            367,
-            371
-          ],
-          "start_seconds": 539.317,
-          "end_seconds": 771.499
-        },
-        {
-          "point": "Kulinski condemns Trump’s proposed ban on US-to-Somalia money transfers and characterizes the rhetoric surrounding it as racist.",
-          "evidence_segment_indices": [
-            199,
-            201,
-            205,
-            207,
-            214,
-            217,
-            220,
-            223,
-            224
-          ],
-          "start_seconds": 428.875,
-          "end_seconds": 489.817
-        },
-        {
-          "point": "The closing discussion speculates about Trump’s health based on an image of his bandaged hand and alleged recurring bruising.",
-          "evidence_segment_indices": [
-            441,
-            448,
-            459,
-            464,
-            466,
-            490,
-            499,
-            500,
-            521,
-            527
-          ],
-          "start_seconds": 900.221,
-          "end_seconds": 1054.202
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "31e85daebecee69107583c1ee31997ad123536094f8f545abe567d2e47f3c2c4",
-      "transcript_captured_at": "2026-12-28T21:33:15.288281Z",
-      "summary_generated_at": "2026-12-28T21:38:24.802178Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is commentary by a strongly partisan creator and does not independently establish the factual allegations it presents.",
-        "Many claims are explicitly framed as speculation, including motives involving Cuba, China, Taiwan, and Trump’s health.",
-        "Caption omissions and profanity placeholders reduce precision in some passages.",
-        "The source provides no corroborating documents, medical records, legal findings, or independent reporting.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
