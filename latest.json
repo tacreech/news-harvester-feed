@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:30:07.350905Z",
+  "generated_at": "2026-12-31T20:00:05.908060Z",
   "reporting_window": {
-    "start": "2026-12-24T19:30:07.350905Z",
-    "end": "2026-12-31T19:30:07.350905Z",
+    "start": "2026-12-24T20:00:05.908060Z",
+    "end": "2026-12-31T20:00:05.908060Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,7 +14,7 @@
       "identity_status": "verified",
       "health": "success_new",
       "discovery_status": "success_new",
-      "last_successful_poll": "2026-12-31T19:30:05.035199Z",
+      "last_successful_poll": "2026-12-31T20:00:03.855144Z",
       "warnings": []
     },
     {
@@ -23,7 +23,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-31T19:30:05.371030Z",
+      "last_successful_poll": "2026-12-31T20:00:04.262556Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-31T19:30:05.582221Z",
+      "last_successful_poll": "2026-12-31T20:00:04.553739Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-31T19:30:05.989699Z",
+      "last_successful_poll": "2026-12-31T20:00:04.874066Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2026-12-31T19:30:06.384315Z",
+      "last_successful_poll": "2026-12-31T20:00:05.448510Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "el2qHLQkjng",
+      "title": "Netanyahu THROWS TANTRUM You Have To See To Believe | The Kyle Kulinski Show",
+      "published_at": "2026-12-31T19:30:08.000000Z",
+      "url": "https://www.youtube.com/watch?v=el2qHLQkjng",
+      "first_seen": "2026-12-31T20:00:03.855144Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -3539,28 +3561,6 @@
       "published_at": "2026-12-24T20:00:10.000000Z",
       "url": "https://www.youtube.com/watch?v=x_OG80I6LlE",
       "first_seen": "2026-12-24T20:30:33.394569Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "jKmwCqNgIes",
-      "title": "BREAKING: TRUMP ABANDONS P*DOPHILE INVESTIGATIONS | The Kyle Kulinski Show",
-      "published_at": "2026-12-24T19:30:27.000000Z",
-      "url": "https://www.youtube.com/watch?v=jKmwCqNgIes",
-      "first_seen": "2026-12-24T20:00:32.491150Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired",
