@@ -1,11 +1,189 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T02:12:01.142431Z",
+  "generated_at": "2026-12-31T03:42:01.264013Z",
   "reporting_window": {
-    "start": "2026-12-24T02:12:01.142431Z",
-    "end": "2026-12-31T02:12:01.142431Z"
+    "start": "2026-12-24T03:42:01.264013Z",
+    "end": "2026-12-31T03:42:01.264013Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "1fEcPJ7dkSU",
+      "title": "Playstation Is So Disgusting Now...",
+      "url": "https://www.youtube.com/watch?v=1fEcPJ7dkSU",
+      "published_at": "2026-12-31T01:00:14.000000Z",
+      "summary": "Mutahar argues that Sony’s updated PlayStation privacy policy raises serious consent and data-use concerns, particularly because it describes using personal information to develop and train AI or machine-learning systems. He highlights categories the policy reportedly covers, including account details, communications, user-generated content, device identifiers, gameplay recordings, and other activity data. Mutahar contends that users are not given a clear way to opt out of AI training, although he notes a separate process for requesting deletion or ending data collection. He further argues that the relevant language may have appeared in an earlier policy, making the later notification less meaningful in his view. The episode broadens its criticism to technology companies generally, contrasting Sony’s alleged approach with examples of more accessible controls elsewhere and calling for stronger privacy laws. Mutahar presents the discussion as a personal warning and recommends reducing reliance on services that collect data, while also expressing nostalgia and disappointment about PlayStation’s changing role in his life.",
+      "topics": [
+        "PlayStation privacy policy",
+        "AI training and personal data",
+        "Consent and opt-out controls",
+        "Technology regulation",
+        "Consumer privacy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The referenced PlayStation privacy policy permits Sony to use personal information, including some service activity and gameplay-related data, to develop or train AI and machine-learning models.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            18,
+            23,
+            25,
+            28,
+            117,
+            136,
+            143,
+            148,
+            180,
+            184,
+            186,
+            188
+          ]
+        },
+        {
+          "claim": "The policy does not provide a specific opt-out option for AI or machine-learning training, while offering a separate route to request deletion of collected personal information.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            193,
+            195,
+            197,
+            205,
+            207,
+            214,
+            217,
+            218,
+            223,
+            225,
+            226
+          ]
+        },
+        {
+          "claim": "The AI-training language was already present in an earlier archived version of the policy before the later notification discussed by Mutahar.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            295,
+            298,
+            303,
+            304,
+            305,
+            306,
+            308,
+            310,
+            313,
+            315,
+            317
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Mutahar frames the issue as a consent problem: continued service use may function as acceptance of changed privacy terms.",
+          "evidence_segment_indices": [
+            2,
+            3,
+            4,
+            63,
+            64,
+            65,
+            72,
+            73,
+            76,
+            83,
+            85,
+            86
+          ],
+          "start_seconds": 4.0,
+          "end_seconds": 194.959
+        },
+        {
+          "point": "He says the policy describes collection of account, communication, content, device, network, trophy, and gameplay information.",
+          "evidence_segment_indices": [
+            117,
+            119,
+            128,
+            133,
+            136,
+            137,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148
+          ],
+          "start_seconds": 257.519,
+          "end_seconds": 331.36
+        },
+        {
+          "point": "He distinguishes data deletion or service departure from an alleged lack of direct control over AI training.",
+          "evidence_segment_indices": [
+            205,
+            207,
+            217,
+            218,
+            223,
+            225,
+            226
+          ],
+          "start_seconds": 448.08,
+          "end_seconds": 494.0
+        },
+        {
+          "point": "The episode expands its criticism from Sony to broader technology-sector data practices and calls for stronger legal protections.",
+          "evidence_segment_indices": [
+            277,
+            283,
+            284,
+            285,
+            286,
+            401,
+            402,
+            403,
+            406,
+            407,
+            467,
+            468,
+            528,
+            530,
+            531,
+            534
+          ],
+          "start_seconds": 599.76,
+          "end_seconds": 1174.88
+        },
+        {
+          "point": "Mutahar ends by urging viewers to treat the issue as industry-wide and reconsider services that collect personal data.",
+          "evidence_segment_indices": [
+            524,
+            525,
+            526,
+            575,
+            576,
+            577,
+            578,
+            579
+          ],
+          "start_seconds": 1147.039,
+          "end_seconds": 1275.36
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "76c471274b3b2273955420bc2b5dc0e5616dbf47d82a1fb47b1ee1172bde3f90",
+      "transcript_captured_at": "2026-12-31T03:33:10.334642Z",
+      "summary_generated_at": "2026-12-31T03:38:27.608558Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently inspect the cited privacy policy or archive.",
+        "Several captions are defective or incomplete, so some policy wording and examples may be imprecise.",
+        "The creator’s statements about legal compliance, opt-out availability, prior policy versions, and other companies are presented as commentary or allegations rather than verified findings.",
+        "The transcript includes digressions and compressed wording, limiting certainty about the exact scope of Sony’s data practices.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -4958,252 +5136,6 @@
         "Several cited reports, experts, callers, and organizations are unnamed, partially identified, or presented without their underlying evidence.",
         "Caption defects include profanity redactions, transcription errors, overlapping segments, and phrases that may be misrecognized.",
         "The source covers only the creator’s presentation and does not provide a balancing account or complete documentary record.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "majUfrMKhWw",
-      "title": "🚨 World TURNS on Trump in EMERGENCY Security Council Meeting, Complete REBUKE!!",
-      "url": "https://www.youtube.com/watch?v=majUfrMKhWw",
-      "published_at": "2026-12-29T17:56:04.000000Z",
-      "summary": "Aaron Parnas presents an account of an alleged emergency UN Security Council meeting following reported US strikes on Cuba, arguing that the United States faced broad international criticism. The transcript includes statements attributed to representatives of the United Kingdom, Denmark, France, China, Cuba, and the United States. The British representative is presented as saying the UK had not seen evidence justifying the action under international law and could not support it. Danish and French representatives are shown emphasizing the UN Charter, sovereignty, restraint, and diplomacy, while China and Cuba condemn the operation and describe it as unlawful aggression. The US representative, Mike Waltz, is presented as citing security risks and criticizing Cuba’s human-rights record; the Cuban and Chinese representatives dispute US allegations. Parnas concludes that the United States “stands alone,” framing the meeting as evidence of diplomatic isolation. The supplied transcript does not independently establish that the meeting, strike, or quoted statements occurred as described, and several captions contain errors.",
-      "topics": [
-        "UN Security Council",
-        "US-Cuba tensions",
-        "International law",
-        "Diplomatic criticism"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The United States carried out military strikes on Havana or Cuba on December 28.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            8,
-            9,
-            155,
-            156,
-            250,
-            251,
-            428,
-            429,
-            430
-          ]
-        },
-        {
-          "claim": "The United Kingdom said it had not seen evidence justifying the military action under international law.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            47,
-            48,
-            50,
-            51,
-            52,
-            53,
-            54
-          ]
-        },
-        {
-          "claim": "Denmark and France characterized the action as inconsistent with the UN Charter or international law.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            95,
-            96,
-            97,
-            98,
-            99,
-            100,
-            123,
-            124,
-            125,
-            154,
-            155,
-            170,
-            171,
-            172,
-            173,
-            174
-          ]
-        },
-        {
-          "claim": "The Security Council meeting reflected broad international condemnation and left the United States diplomatically isolated.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20,
-            21,
-            226,
-            227,
-            232,
-            233,
-            234,
-            235
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the episode as a major rebuke of US policy toward Cuba.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ],
-          "start_seconds": 0.079,
-          "end_seconds": 23.28
-        },
-        {
-          "point": "The UK statement combines opposition to the reported action with criticism of Cuba’s human-rights record and support for diplomacy.",
-          "evidence_segment_indices": [
-            47,
-            50,
-            51,
-            52,
-            54,
-            57,
-            58,
-            60,
-            61,
-            62,
-            63,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83
-          ],
-          "start_seconds": 98.319,
-          "end_seconds": 184.252
-        },
-        {
-          "point": "Denmark and France emphasize sovereignty, international law, restraint, and peaceful dispute resolution.",
-          "evidence_segment_indices": [
-            106,
-            107,
-            108,
-            109,
-            110,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            123,
-            124,
-            125,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135
-          ],
-          "start_seconds": 226.152,
-          "end_seconds": 298.474
-        },
-        {
-          "point": "China and Cuba reject US justifications and call for an end to military operations, sanctions, or escalation.",
-          "evidence_segment_indices": [
-            251,
-            252,
-            253,
-            254,
-            255,
-            256,
-            257,
-            258,
-            293,
-            294,
-            295,
-            296,
-            297,
-            298,
-            299,
-            300,
-            301,
-            302,
-            403,
-            404,
-            405,
-            406,
-            408,
-            409
-          ],
-          "start_seconds": 565.557,
-          "end_seconds": 928.741
-        },
-        {
-          "point": "Waltz is presented as citing risks near Florida and defending the US position, while Parnas argues this response was undermined by other statements.",
-          "evidence_segment_indices": [
-            366,
-            367,
-            368,
-            369,
-            370,
-            371,
-            372,
-            373,
-            374,
-            375,
-            376,
-            377,
-            378,
-            382,
-            383,
-            384,
-            385,
-            386,
-            387,
-            389,
-            390,
-            391,
-            392,
-            393
-          ],
-          "start_seconds": 824.539,
-          "end_seconds": 891.461
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "2b38608616fcd9b6a8dc4344f36432ecfb291b8da8ec8d7deb673aa7c19a8320",
-      "transcript_captured_at": "2026-12-29T19:03:08.991375Z",
-      "summary_generated_at": "2026-12-29T19:08:27.802114Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied transcript and does not verify the meeting, strike, speakers, or quotations.",
-        "Captions contain apparent transcription defects, including omitted words, duplicated words, and misheard phrases.",
-        "Some statements are opinions, allegations, or political characterizations by speakers and are not independently established here.",
-        "The transcript provides limited context about the reported military action, its targets, legal basis, and consequences.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
