@@ -1,11 +1,222 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:42:01.141190Z",
+  "generated_at": "2026-12-31T22:12:01.175461Z",
   "reporting_window": {
-    "start": "2026-12-24T20:42:01.141190Z",
-    "end": "2026-12-31T20:42:01.141190Z"
+    "start": "2026-12-24T22:12:01.175461Z",
+    "end": "2026-12-31T22:12:01.175461Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "1wDdreb4EzY",
+      "title": "'CRACKDOWN' -- Trump Plans 2027 CRACKDOWN on Critics, the END of the 1st Amendment",
+      "url": "https://www.youtube.com/watch?v=1wDdreb4EzY",
+      "published_at": "2026-12-31T21:00:24.000000Z",
+      "summary": "Aaron Parnas argues that several reported federal actions could threaten speech and political dissent in 2027. He highlights an investigation seeking identities behind anonymous criticism of DHS and ICE, including subpoenas directed to social-media companies; he presents the ACLU as characterizing the effort as retaliatory, while noting that some reviewed posts may have supported probable cause. Parnas also discusses NSPM 7, which he says prioritizes investigations of groups associated with political violence and could affect organizations, funders, and nonprofits based on their stated beliefs. He further reports that the White House is considering applying the Communist Control Act to the Democratic Socialists of America after statements about Cuba. The episode then includes C-SPAN callers making unverified allegations about Trump, war motives, and Epstein, followed by a host’s caveat that Trump has not been credibly accused of criminal conduct in the Epstein case. Parnas concludes by directing attention to courts and Congress as checks on executive action.",
+      "topics": [
+        "Free speech and political dissent",
+        "Federal subpoenas and anonymous critics",
+        "NSPM 7 and domestic terrorism policy",
+        "Communist Control Act",
+        "Trump-related caller allegations"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "Federal prosecutors used grand-jury subpoenas to seek information identifying anonymous critics of DHS or ICE from multiple social-media companies.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ]
+        },
+        {
+          "claim": "NSPM 7 directs federal task forces to investigate groups associated with political violence and could involve their funders, nonprofits, employees, and finances.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ]
+        },
+        {
+          "claim": "The White House is considering using the Communist Control Act against the Democratic Socialists of America because of statements about Cuba.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        {
+          "claim": "BlueSky told a court it had received more than 30 subpoenas seeking to identify users.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            38,
+            39,
+            40,
+            41
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The episode links three reported developments—identity subpoenas, NSPM 7, and possible use of a 1954 law—as a broader pattern affecting dissent.",
+          "evidence_segment_indices": [
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ],
+          "start_seconds": 221.352,
+          "end_seconds": 244.534
+        },
+        {
+          "point": "The ACLU is presented as alleging that the subpoena effort exceeds investigating threats and could chill criticism; this is an attributed allegation, not an established finding.",
+          "evidence_segment_indices": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "start_seconds": 96.0,
+          "end_seconds": 129.172
+        },
+        {
+          "point": "The program includes caller opinions and allegations about Trump, then explicitly notes that Trump has not been credibly accused of criminal conduct related to Epstein.",
+          "evidence_segment_indices": [
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
+          ],
+          "start_seconds": 271.174,
+          "end_seconds": 373.895
+        },
+        {
+          "point": "Parnas says courts and Congress will determine how the administration’s actions affect First Amendment protections.",
+          "evidence_segment_indices": [
+            239,
+            240,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248
+          ],
+          "start_seconds": 498.297,
+          "end_seconds": 516.297
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "632e2da6134285eb8eb20cc71fc1ad3313362a26cf714a51e0290e57cea8baab",
+      "transcript_captured_at": "2026-12-31T22:03:14.252301Z",
+      "summary_generated_at": "2026-12-31T22:08:30.791045Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies only on the supplied transcript and does not independently verify its legal, institutional, or factual claims.",
+        "Several captions contain repetitions, unclear wording, or transcription errors, especially in the caller segments.",
+        "The transcript does not provide the underlying court papers, memorandum text, subpoenas, or reporting cited by the speaker.",
+        "Caller allegations about Trump, wars, deaths, and Epstein are presented as opinions or speculation and should not be treated as established facts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4911,156 +5122,6 @@
         "Several fiscal details are hedged by the creator, including tax thresholds and revenue sources.",
         "The episode provides selected examples rather than statewide budget data or opposing perspectives.",
         "The 2028 electoral prediction is explicitly speculative.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "fitGv_dFokU",
-      "title": "AI Account Of FAKE Trump Staffer BLOWS UP | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=fitGv_dFokU",
-      "published_at": "2026-12-29T23:15:32.000000Z",
-      "summary": "Kyle Kulinski argues that an apparent social-media profile for a supposed Trump administration staffer, James Torres, illustrates how convincing and influential AI-generated identities can appear. He points to polished images, a claimed political biography, a promotional PDF book, and enthusiastic comments as signs that some users may be treating a fabricated persona as real. The episode then broadens into a critique of AI-generated content on Facebook and YouTube, including artificial images, videos, and engagement that may obscure human creators. Kulinski speculates that bot activity could contribute to a “dead internet” effect in which real users are drowned out or leave platforms. He questions whether fully AI-run accounts should be banned or filtered and expresses concern that creative work is being overtaken by synthetic content. The source provides commentary and examples but does not independently establish the profile’s authenticity, follower composition, the presence of malware, or the scale of platform-wide AI activity.",
-      "topics": [
-        "AI-generated identities",
-        "Social-media bots",
-        "Synthetic creative content",
-        "Platform moderation"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The James Torres profile is a fabricated or AI-generated identity presented as a Trump administration staffer.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            5,
-            6,
-            15,
-            21,
-            28,
-            33,
-            48
-          ]
-        },
-        {
-          "claim": "The profile has about 36,000 followers, including thousands of people who may believe the persona is real.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            49,
-            52,
-            56,
-            57,
-            58
-          ]
-        },
-        {
-          "claim": "The profile promoted a free PDF book and attracted comments supporting its supposed political ambitions.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            61,
-            65,
-            66,
-            77,
-            84,
-            87,
-            90
-          ]
-        },
-        {
-          "claim": "AI-generated content and bot activity are substantially displacing human creators or real users on Facebook and YouTube.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            103,
-            109,
-            116,
-            135,
-            139,
-            148,
-            151,
-            155,
-            158
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski uses the alleged Torres account as an example of convincing synthetic political content.",
-          "evidence_segment_indices": [
-            5,
-            17,
-            19,
-            33,
-            48
-          ],
-          "start_seconds": 10.72,
-          "end_seconds": 98.36
-        },
-        {
-          "point": "He cites implausible imagery, political claims, a book promotion, and supportive comments as warning signs.",
-          "evidence_segment_indices": [
-            34,
-            38,
-            42,
-            61,
-            65,
-            79,
-            91
-          ],
-          "start_seconds": 70.599,
-          "end_seconds": 183.952
-        },
-        {
-          "point": "He suggests bot-driven engagement could create a “dead internet” effect.",
-          "evidence_segment_indices": [
-            92,
-            93,
-            136,
-            139,
-            141,
-            146
-          ],
-          "start_seconds": 180.992,
-          "end_seconds": 291.754
-        },
-        {
-          "point": "He proposes banning fully AI-run YouTube accounts or allowing users to filter them out.",
-          "evidence_segment_indices": [
-            148,
-            154,
-            157,
-            159
-          ],
-          "start_seconds": 291.754,
-          "end_seconds": 320.954
-        },
-        {
-          "point": "He frames AI’s impact on art, music, and video as a threat to human creative work.",
-          "evidence_segment_indices": [
-            161,
-            165,
-            170,
-            172,
-            173,
-            178
-          ],
-          "start_seconds": 320.954,
-          "end_seconds": 357.894
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b3c9c0522dac6fed59042d9d2435e9387adbbaafafb33a0c69a52ab27aa6f243",
-      "transcript_captured_at": "2026-12-30T01:03:12.122618Z",
-      "summary_generated_at": "2026-12-30T01:08:24.188856Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains caption redactions and fragmented wording.",
-        "The source does not provide independent verification of the account, images, followers, or PDF.",
-        "Kulinski explicitly presents several interpretations as speculation, including possible bot engagement and malware.",
-        "The broader claims about Facebook, YouTube, and AI content are commentary rather than measured platform-wide findings.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
