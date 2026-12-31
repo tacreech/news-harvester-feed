@@ -1,11 +1,200 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:42:01.181303Z",
+  "generated_at": "2026-12-31T02:12:01.142431Z",
   "reporting_window": {
-    "start": "2026-12-24T00:42:01.181303Z",
-    "end": "2026-12-31T00:42:01.181303Z"
+    "start": "2026-12-24T02:12:01.142431Z",
+    "end": "2026-12-31T02:12:01.142431Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "2jA_w81NE-c",
+      "title": "'HOLY SH*T' -- Trump's Epstein Secret has been EXPOSED",
+      "url": "https://www.youtube.com/watch?v=2jA_w81NE-c",
+      "published_at": "2026-12-31T00:59:22.000000Z",
+      "summary": "Creator Aaron Parnas argues that new Epstein-related reporting could increase political and legal pressure on Donald Trump, while acknowledging that a purported Epstein loan to Trump has not been documented. He highlights a New Mexico Truth Commission report and says it includes a survivor’s 2019 account that Epstein claimed to have lent Trump money during bankruptcy. Parnas also discusses an Oklahoma Republican attorney general’s lawsuit seeking less-redacted federal records, alongside the official’s claims that records concern at least four Oklahoma women and that redactions prevent further investigation. The episode then presents statements from Virginia Giuffre’s family supporting continued scrutiny of the New Mexico investigation, raising questions about Zorro Ranch, subpoenas, institutional failures, and alleged networks of influence. The material is presented through commentary, interview excerpts, and survivor-family statements; it does not independently establish the allegations, the claimed loan, or the accuracy and completeness of the cited records.",
+      "topics": [
+        "Epstein records",
+        "Donald Trump allegations",
+        "Oklahoma lawsuit",
+        "New Mexico investigation",
+        "Survivor advocacy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "A survivor reportedly told investigators in 2019 that Epstein regularly claimed to have lent Trump money to emerge from bankruptcy; the episode says no loan has been documented.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ]
+        },
+        {
+          "claim": "The Oklahoma attorney general says released documents identify at least four Oklahoma women as trafficked, sexually abused, or murdered in connection with Epstein or affiliates, but that relevant information is redacted.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ]
+        },
+        {
+          "claim": "The Oklahoma attorney general filed a lawsuit seeking additional Epstein-related records and expects the Justice Department may not cooperate.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the episode as evidence of growing Republican and legal pressure related to Epstein records and Trump.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            326,
+            327,
+            328
+          ],
+          "start_seconds": 0.039,
+          "end_seconds": 744.859
+        },
+        {
+          "point": "The New Mexico report is described as documenting weak oversight of Epstein and containing a survivor account about an alleged Trump loan.",
+          "evidence_segment_indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            35,
+            36
+          ],
+          "start_seconds": 15.039,
+          "end_seconds": 78.08
+        },
+        {
+          "point": "The Oklahoma attorney general argues that redactions obstruct investigations and calls for records to be released to states.",
+          "evidence_segment_indices": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79
+          ],
+          "start_seconds": 120.059,
+          "end_seconds": 169.512
+        },
+        {
+          "point": "Giuffre’s family supports continuing the New Mexico inquiry and asks leaders to pursue records, witnesses, and unanswered questions.",
+          "evidence_segment_indices": [
+            198,
+            199,
+            200,
+            207,
+            208,
+            209,
+            210,
+            211,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            318
+          ],
+          "start_seconds": 414.075,
+          "end_seconds": 723.278
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "73573f8d4748f41c0883d1a9f1ca774ae5839c51eff95e0e5fe4e806ab213ddc",
+      "transcript_captured_at": "2026-12-31T02:03:12.929865Z",
+      "summary_generated_at": "2026-12-31T02:08:25.211403Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is caption-derived and contains overlaps, fragments, and transcription defects.",
+        "The episode provides commentary and quoted statements but no underlying documents or responses from the Justice Department.",
+        "Allegations and reported statements are not independently verified in the source material.",
+        "The source offers limited context about the lawsuit, report methodology, and the status of the cited investigations.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5015,194 +5204,6 @@
         "Captions contain apparent transcription defects, including omitted words, duplicated words, and misheard phrases.",
         "Some statements are opinions, allegations, or political characterizations by speakers and are not independently established here.",
         "The transcript provides limited context about the reported military action, its targets, legal basis, and consequences.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "pFWmMxchP2A",
-      "title": "'TASTE FOR BLOOD' -- Trump Prepares RAPID Cuba Escalation as Congress Prepares to STOP HIM!!",
-      "url": "https://www.youtube.com/watch?v=pFWmMxchP2A",
-      "published_at": "2026-12-29T15:00:56.000000Z",
-      "summary": "Aaron Parnas argues that the reported U.S. strike on Cuba was driven less by an imminent threat than by President Donald Trump’s desire for action and possible regime change. He cites reporting attributed to Axios, according to which strike plans targeting Cuban drone facilities had been prepared months earlier, while administration explanations shifted from homeland defense to protecting Guantanamo. The episode also presents Senator Mark Warner’s criticism that congressional consultation and the intelligence briefing were inadequate. Parnas describes proposed congressional responses, including a war-powers resolution, funding restrictions, and use of the annual defense bill as leverage, while acknowledging limits on Congress’s ability to halt military action directly. A discussion featuring Bernie Sanders questions the rationale for viewing Cuba as an imminent danger and criticizes selective opposition to authoritarian governments. The closing section speculates that Vice President JD Vance may be distancing himself from the policy. The account is commentary based on cited reporting and political statements, not independent verification of the underlying events.",
-      "topics": [
-        "U.S. strike on Cuba",
-        "Congressional war powers",
-        "Cuban drone threat",
-        "Regime-change policy",
-        "Trump administration explanations"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Axios reporting attributed advisers and confidants as saying the strike plans were finalized in the spring and that Trump wanted action in Cuba.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            5,
-            26,
-            28,
-            31,
-            34,
-            40,
-            42
-          ]
-        },
-        {
-          "claim": "Administration explanations reportedly shifted between an imminent threat, destroying Cuba’s drone capability, and defending Guantanamo.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            66,
-            68,
-            69,
-            70,
-            71,
-            73,
-            76,
-            78,
-            80,
-            81,
-            89,
-            92
-          ]
-        },
-        {
-          "claim": "Senator Mark Warner said the congressional briefing did not justify the strike and alleged that Congress had not been properly consulted.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            101,
-            103,
-            105,
-            106,
-            107,
-            108,
-            110,
-            111,
-            113,
-            120
-          ]
-        },
-        {
-          "claim": "House Democrats were described as considering a war-powers resolution and restrictions on funding for further military action involving Cuba.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            141,
-            142,
-            143,
-            144,
-            146,
-            147,
-            148,
-            149
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas presents the strike as a discretionary action linked to presidential priorities rather than a newly emerged threat.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36,
-            37
-          ],
-          "start_seconds": 0.039,
-          "end_seconds": 79.9
-        },
-        {
-          "point": "The stated military objective is described as disabling Cuban drones and protecting Naval Station Guantanamo, not the U.S. mainland.",
-          "evidence_segment_indices": [
-            76,
-            78,
-            79,
-            80,
-            81,
-            82
-          ],
-          "start_seconds": 153.412,
-          "end_seconds": 170.232
-        },
-        {
-          "point": "Congressional options discussed include funding controls and conditions attached to the defense authorization bill, but the episode says Congress cannot directly stop every unilateral military action.",
-          "evidence_segment_indices": [
-            153,
-            155,
-            156,
-            157,
-            158,
-            160,
-            161,
-            163,
-            164,
-            168,
-            169,
-            174,
-            176,
-            177
-          ],
-          "start_seconds": 300.094,
-          "end_seconds": 357.294
-        },
-        {
-          "point": "Bernie Sanders’s quoted remarks challenge the consistency of the regime-change rationale and emphasize Cuba’s domestic political future.",
-          "evidence_segment_indices": [
-            181,
-            182,
-            183,
-            184,
-            193,
-            198,
-            200,
-            201,
-            207,
-            209,
-            210,
-            211,
-            212,
-            213,
-            214
-          ],
-          "start_seconds": 361.454,
-          "end_seconds": 443.015
-        },
-        {
-          "point": "The episode speculates, without confirming, that JD Vance may be avoiding association with the Cuba policy.",
-          "evidence_segment_indices": [
-            218,
-            219,
-            220,
-            221,
-            223,
-            225,
-            226,
-            227,
-            228
-          ],
-          "start_seconds": 446.335,
-          "end_seconds": 473.175
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "a2e1752695f09559bb6c414461bcc9961d036769b6e79cf0fb4338d3ee330868",
-      "transcript_captured_at": "2026-12-29T17:03:09.611588Z",
-      "summary_generated_at": "2026-12-29T17:08:26.297713Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a commentary episode based on attributed reporting, official statements, and political remarks; it does not independently establish the underlying facts.",
-        "Caption transcription contains overlaps, interruptions, and apparent errors, including names and phrases that may be inaccurate.",
-        "The episode’s claims about future congressional action and JD Vance’s motives are presented as expectations or speculation.",
-        "The source provides limited context for the reported strike, intelligence, and legal circumstances.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
