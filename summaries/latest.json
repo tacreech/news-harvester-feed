@@ -1,11 +1,546 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:12:00.228766Z",
+  "generated_at": "2027-01-01T23:42:00.244395Z",
   "reporting_window": {
-    "start": "2026-12-25T20:12:00.228766Z",
-    "end": "2027-01-01T20:12:00.228766Z"
+    "start": "2026-12-25T23:42:00.244395Z",
+    "end": "2027-01-01T23:42:00.244395Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "RTQrGbw2xKw",
+      "title": "🚨 'F*CK' -- Trump Launches MASSIVE BOMBING Campaign Across Iran, Americans Demand REMOVAL!!",
+      "url": "https://www.youtube.com/watch?v=RTQrGbw2xKw",
+      "published_at": "2027-01-01T22:48:37.000000Z",
+      "summary": "Aaron Parnas presents the episode as breaking news that, he says, U.S. forces have resumed strikes inside Iran after President Trump previously said nothing was imminent. He reports that the operation’s casualties, damage, scope, and possible Israeli participation remain unknown, while describing earlier U.S.-Israeli fighting, stalled diplomacy, maritime tensions, and warnings from Iranian officials. Parnas also connects the Iran strikes to recent U.S. action in Cuba and argues that the developments will intensify congressional scrutiny as Democrats assume control of both chambers. An interview with Representative Adam Smith focuses on alleged lack of authorization, proposed War Powers measures, possible funding restrictions, oversight of the Pentagon, and potential impeachment proceedings involving Pete Hegseth. Smith says Congress should pursue transparency and accountability but acknowledges limits on its ability to constrain presidential power. The episode additionally discusses Taiwan and China, with Smith favoring continued strategic ambiguity. The account is presented through the creator’s narration, attributed sources, and interview statements; the transcript itself does not independently establish the reported military events.",
+      "topics": [
+        "U.S.-Iran military escalation",
+        "Congressional war powers and oversight",
+        "U.S. action in Cuba",
+        "Pentagon accountability",
+        "Taiwan-China policy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "U.S. forces began launching strikes inside Iran and the operation’s scope, damage, and casualties were not yet known.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "claim": "The episode reports that earlier U.S.-Israeli strikes killed Iran’s supreme leader and senior commanders, followed by a stalled agreement and continuing lower-intensity attacks.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "claim": "The episode reports recent U.S. military action in Cuba and preparations for a possible second round of strikes.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ]
+        },
+        {
+          "claim": "The episode reports that Democrats will control both chambers of Congress and pursue War Powers-related scrutiny of the administration.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        {
+          "claim": "The episode reports that a drone attack injured at least 10 U.S. service members and destroyed an E-3 aircraft.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas attributes the renewed Iran operation to U.S. forces and emphasizes that key operational details remain unavailable.",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            29,
+            30,
+            31,
+            32
+          ],
+          "start_seconds": 55.259,
+          "end_seconds": 78.819
+        },
+        {
+          "point": "Reported diplomatic efforts involving regional governments were presented as unsuccessful before the renewed strikes.",
+          "evidence_segment_indices": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123
+          ],
+          "start_seconds": 241.252,
+          "end_seconds": 262.134
+        },
+        {
+          "point": "Representative Adam Smith says Congress should challenge unauthorized military action, seek funding limits, and increase oversight, while acknowledging presidential power and practical constraints.",
+          "evidence_segment_indices": [
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            275
+          ],
+          "start_seconds": 414.375,
+          "end_seconds": 573.897
+        },
+        {
+          "point": "Smith supports maintaining strategic ambiguity toward Taiwan and China and opposes unnecessary military confrontation.",
+          "evidence_segment_indices": [
+            361,
+            362,
+            363,
+            364,
+            365,
+            366,
+            367,
+            368,
+            369,
+            370,
+            371,
+            372,
+            373,
+            374,
+            375,
+            376,
+            383,
+            384,
+            385,
+            386,
+            387,
+            388,
+            389,
+            390
+          ],
+          "start_seconds": 744.099,
+          "end_seconds": 817.259
+        },
+        {
+          "point": "The interview closes with Smith describing committee organization, Pentagon questioning, transparency, and accountability as priorities.",
+          "evidence_segment_indices": [
+            391,
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411
+          ],
+          "start_seconds": 815.339,
+          "end_seconds": 854.339
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "9c1caf9a25db7b34325ec2cf1f191eb3fa28b44017acf720150cec1834818f1d",
+      "transcript_captured_at": "2027-01-01T23:33:15.438542Z",
+      "summary_generated_at": "2027-01-01T23:38:51.198164Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is source-only and does not independently verify the reported military operations or other factual claims.",
+        "Several claims are attributed to unnamed sources, Axios, CBS, U.S. Central Command, or officials rather than supported with primary documentation in the episode.",
+        "Some captions contain apparent transcription defects, including unclear wording and uncertain figures in the Taiwan discussion.",
+        "The opening and much of the narration use assertive framing, while the episode also acknowledges missing information about casualties, damage, scope, and scale.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "dz7u4DEDWRA",
+      "title": "'UNLEASHED' -- Trump Plans MAJOR BOMBING on Cuba and Iran, Announces 'HUNT' of Americans",
+      "url": "https://www.youtube.com/watch?v=dz7u4DEDWRA",
+      "published_at": "2027-01-01T21:47:57.000000Z",
+      "summary": "Aaron Parnas presents a New Year’s Day overview arguing that the Trump administration faces simultaneous foreign and domestic escalation. He reports that U.S. forces are positioning equipment for possible renewed strikes on Cuba, while Trump is considering further action against Iran; these developments are described as possibilities, not confirmed decisions. Parnas also alleges that officials are preparing a South Florida investigation targeting suspected leakers and pro-Cuba activists, framing it as a broader effort against domestic critics. The episode further discusses three Virginia constitutional amendments concerning reproductive rights, marriage recognition, and restoration of voting rights after felony imprisonment. A lengthy interview with Senator Chris Coons follows, in which Coons criticizes Trump’s engagement with Russia and China, questions the administration’s competence on cybersecurity and artificial intelligence, and advocates congressional investigations alongside policy delivery. The transcript contains apparent caption errors, unclear names, and many claims attributed to unnamed officials or interview participants; it provides no independent documentation beyond the spoken material.",
+      "topics": [
+        "U.S. foreign policy",
+        "Cuba and Iran",
+        "Domestic investigations",
+        "Virginia constitutional amendments",
+        "Congressional accountability"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "U.S. military equipment was being positioned for a possible second round of strikes on Cuba.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "claim": "Trump was considering renewed military action against Iran, with Israel potentially participating.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            82,
+            83,
+            100,
+            101,
+            102,
+            103,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118
+          ]
+        },
+        {
+          "claim": "The administration was planning a South Florida investigation targeting suspected leakers and alleged pro-Cuba communist activists under the Communist Control Act.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164
+          ]
+        },
+        {
+          "claim": "Three Virginia constitutional amendments took effect concerning reproductive freedom, marriage equality, and restoration of voting rights after felony imprisonment.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            220,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            241,
+            242,
+            243,
+            244,
+            245,
+            246,
+            247,
+            248,
+            249
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames possible Cuba and Iran military escalations as the episode’s central developments, while acknowledging that decisions were not publicly confirmed.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            31,
+            32,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            82,
+            94,
+            95,
+            96,
+            97
+          ],
+          "start_seconds": 0.36,
+          "end_seconds": 188.772
+        },
+        {
+          "point": "The Cuba discussion challenges the administration’s stated justification by contrasting official intelligence claims with Trump’s characterization of Cuba as a direct threat.",
+          "evidence_segment_indices": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            71,
+            72,
+            73,
+            74
+          ],
+          "start_seconds": 93.059,
+          "end_seconds": 145.432
+        },
+        {
+          "point": "The domestic portion describes alleged investigations of leakers and ideological groups, and presents legal and political consequences as concerns raised by officials, experts, and Parnas.",
+          "evidence_segment_indices": [
+            141,
+            148,
+            149,
+            150,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            167,
+            168,
+            169,
+            170,
+            171,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179
+          ],
+          "start_seconds": 275.794,
+          "end_seconds": 358.114
+        },
+        {
+          "point": "Coons criticizes the administration’s foreign-policy approach and calls for focused congressional investigations paired with measures that improve people’s lives.",
+          "evidence_segment_indices": [
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402
+          ],
+          "start_seconds": 510.037,
+          "end_seconds": 827.899
+        },
+        {
+          "point": "The episode includes a segment on Virginia amendments and an interview discussion of cybersecurity, AI safeguards, and Democratic leadership.",
+          "evidence_segment_indices": [
+            220,
+            224,
+            227,
+            241,
+            246,
+            447,
+            448,
+            449,
+            451,
+            452,
+            453,
+            454,
+            455,
+            456,
+            457,
+            458,
+            459,
+            460,
+            520,
+            521,
+            522,
+            523,
+            524,
+            525
+          ],
+          "start_seconds": 433.995,
+          "end_seconds": 1116.823
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6fd5cb67b5b065541c35b85c6ecc29cd0186034d4c3402aef9cc44feb92b7704",
+      "transcript_captured_at": "2027-01-01T23:33:09.052366Z",
+      "summary_generated_at": "2027-01-01T23:38:28.163481Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript has apparent caption defects, including truncated phrases, garbled wording, and possible misidentified names or titles.",
+        "Many geopolitical and legal assertions are attributed to unnamed officials, media reports, or interview participants and are not independently substantiated in the source.",
+        "The source combines a news monologue, a Virginia policy segment, and an interview, so chronology and relationships among claims are not always clear.",
+        "This overview reflects only the supplied transcript and does not independently verify any reported event, quotation, legal interpretation, or political prediction.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -4943,398 +5478,6 @@
         "Claims about protest size, deaths, shortages, government concessions, State Department reports, and NSPM 7 are presented as quoted material or commentary and require independent verification.",
         "The source provides commentary and selected clips, not a comprehensive account of events or media coverage.",
         "Some political accusations and characterizations are the creator’s rhetoric rather than neutral descriptions.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "ju36gBpfd0Y",
-      "title": "Cuban Ambassador COOKS Trump In BLISTERING UN Speech | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=ju36gBpfd0Y",
-      "published_at": "2026-12-30T21:20:00.000000Z",
-      "summary": "Kyle Kulinski argues that U.S. Ambassador to the United Nations Mike Waltz failed to justify President Trump’s alleged strike on Cuba and criticizes the administration’s stated rationale. The episode presents Waltz defending the action as a precision operation intended to eliminate a Cuban military threat while avoiding casualties, then contrasts that account with the Cuban ambassador’s rebuttal. The Cuban representative invokes the United States’ history of intervention and support for governments in Latin America, arguing that Washington lacks moral authority to lecture Cuba on international law and human rights. Kulinski expands the critique, alleging that U.S. appeals to freedom, treaties, and human rights are selectively applied and ultimately backed by superior military power. He also portrays U.S. policy toward Cuba as coercive regime change rather than humanitarian concern. The discussion is entirely advocacy-driven, relies on excerpted remarks and commentary, and does not independently establish the legal status, factual basis, casualties, or broader historical claims surrounding the alleged attack.",
-      "topics": [
-        "U.S.–Cuba relations",
-        "United Nations debate",
-        "Military intervention",
-        "International law",
-        "Political commentary"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Waltz said the strike targeted Cuban military facilities, posed no civilian or Cuban military casualties, and was justified by an offensive threat.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            26,
-            29,
-            33,
-            36,
-            38,
-            40,
-            41
-          ]
-        },
-        {
-          "claim": "The Cuban ambassador cited U.S. interventions and support for Latin American dictatorships as evidence that Washington lacks moral authority on human rights.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            139,
-            143,
-            146,
-            150,
-            151,
-            157,
-            158
-          ]
-        },
-        {
-          "claim": "Kulinski stated that the United States arms and funds 73% of the world’s dictatorships.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            117,
-            118,
-            119,
-            120,
-            121
-          ]
-        },
-        {
-          "claim": "Kulinski alleged that the United States is pursuing regime change in Cuba through coercion backed by military superiority.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            239,
-            243,
-            244,
-            245,
-            247,
-            248,
-            249,
-            256,
-            258
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames Waltz’s UN defense of the alleged Cuba strike as unsuccessful and politically damaging.",
-          "evidence_segment_indices": [
-            0,
-            2,
-            3,
-            22,
-            23,
-            24
-          ],
-          "start_seconds": 0.319,
-          "end_seconds": 58.0
-        },
-        {
-          "point": "Waltz’s presented justification emphasizes homeland defense, a Cuban military threat, and avoidance of casualties.",
-          "evidence_segment_indices": [
-            26,
-            29,
-            30,
-            33,
-            36,
-            38,
-            40,
-            41
-          ],
-          "start_seconds": 58.0,
-          "end_seconds": 94.12
-        },
-        {
-          "point": "The Cuban ambassador responds by highlighting alleged U.S. violations and intervention in Latin America.",
-          "evidence_segment_indices": [
-            139,
-            142,
-            143,
-            146,
-            148,
-            151,
-            155,
-            157
-          ],
-          "start_seconds": 291.694,
-          "end_seconds": 340.594
-        },
-        {
-          "point": "Kulinski argues that U.S. human-rights rhetoric is selectively deployed against adversaries.",
-          "evidence_segment_indices": [
-            182,
-            187,
-            191,
-            193,
-            196,
-            198
-          ],
-          "start_seconds": 390.015,
-          "end_seconds": 431.455
-        },
-        {
-          "point": "The episode closes by characterizing U.S. pressure on Cuba as coercive gangsterism rather than principled diplomacy.",
-          "evidence_segment_indices": [
-            239,
-            243,
-            247,
-            250,
-            256,
-            258
-          ],
-          "start_seconds": 510.257,
-          "end_seconds": 550.617
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "cab69c7a1247a66723ca61480fd6c34c3942eb21017bac2a8c0b096aa2b10f38",
-      "transcript_captured_at": "2026-12-30T22:33:19.535249Z",
-      "summary_generated_at": "2026-12-30T22:39:07.985894Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a partisan commentary episode combining quoted speeches with the host’s interpretation.",
-        "The transcript contains redacted profanity, hesitations, and some caption defects that may obscure exact wording.",
-        "The excerpt does not independently verify the alleged strike, its legality, casualties, or the historical and statistical claims discussed.",
-        "The source provides limited context about the UN meeting, the underlying evidence, and responses from other parties.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "uR36IsrhiWw",
-      "title": "🚨 'EXPOSED' -- BOMBSHELL Epstein Report REVEALS Trump's Cover-Up as Cuba Narrative CRUMBLES",
-      "url": "https://www.youtube.com/watch?v=uR36IsrhiWw",
-      "published_at": "2026-12-30T21:19:29.000000Z",
-      "summary": "The creator argues that a New Mexico commission’s report raises questions about how federal authorities handled allegations tied to Jeffrey Epstein’s Zorro Ranch, including non-cooperation, missing materials, refused subpoenas, and disputed redactions. The episode presents these findings as possible evidence of a cover-up, while noting that the commission’s conclusions and the Justice Department’s responses require independent assessment. It also links the report’s release to the Trump administration’s strikes on Cuba, arguing that the stated threat was undermined by intelligence assessments and allied skepticism. In an interview, Senator Mark Warner says he has not seen intelligence confirming an imminent Cuban threat and outlines possible congressional responses, including hearings, funding restrictions, and War Powers action. The episode closes by emphasizing upcoming oversight of both the Cuba decision and Epstein-related records. The source is a commentary program whose allegations, political interpretations, and interview statements are presented without the underlying documents or independent corroboration.",
-      "topics": [
-        "Epstein investigation",
-        "Justice Department records",
-        "Cuba strikes",
-        "Congressional oversight"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The New Mexico commission reported that federal authorities failed to investigate alleged crimes at Zorro Ranch and later withheld or lacked relevant materials.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            37,
-            41,
-            42,
-            61,
-            65,
-            71,
-            82,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            97,
-            98,
-            99,
-            100
-          ]
-        },
-        {
-          "claim": "The commission characterized DOJ redactions of Epstein-related records as selective and inconsistent with statutory requirements.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            101,
-            102,
-            103,
-            104,
-            105,
-            106,
-            107,
-            108,
-            109,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116
-          ]
-        },
-        {
-          "claim": "The episode says intelligence did not show Cuba could launch a strike on the United States and that its drone technology appeared outdated.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            239,
-            240,
-            241,
-            242,
-            244,
-            245,
-            246,
-            247,
-            248,
-            250,
-            251,
-            261,
-            262,
-            263
-          ]
-        },
-        {
-          "claim": "Senator Mark Warner said he had not received intelligence confirming the administration’s claimed imminent Cuban threat.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            236,
-            237,
-            238,
-            239,
-            240,
-            241,
-            242,
-            244,
-            245,
-            246,
-            261,
-            262,
-            263
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The report covers alleged abuse at Zorro Ranch and disputed federal handling of related investigations.",
-          "evidence_segment_indices": [
-            31,
-            32,
-            33,
-            34,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            44,
-            45,
-            46,
-            47
-          ],
-          "start_seconds": 62.479,
-          "end_seconds": 100.68
-        },
-        {
-          "point": "The creator interprets blocked testimony, missing records, and redactions as potentially indicating a cover-up.",
-          "evidence_segment_indices": [
-            82,
-            83,
-            84,
-            85,
-            89,
-            90,
-            91,
-            92,
-            93,
-            94,
-            101,
-            106,
-            107,
-            114,
-            115,
-            143,
-            144,
-            145,
-            146,
-            147,
-            148,
-            149
-          ],
-          "start_seconds": 165.532,
-          "end_seconds": 305.534
-        },
-        {
-          "point": "The episode connects the Epstein controversy with the timing and justification of US strikes on Cuba.",
-          "evidence_segment_indices": [
-            150,
-            151,
-            152,
-            153,
-            160,
-            161,
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174
-          ],
-          "start_seconds": 302.734,
-          "end_seconds": 355.174
-        },
-        {
-          "point": "Warner describes planned classified briefings and possible congressional tools for oversight.",
-          "evidence_segment_indices": [
-            282,
-            283,
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            390,
-            391,
-            392,
-            393,
-            431,
-            432,
-            468,
-            469,
-            470,
-            471,
-            472,
-            473,
-            474,
-            475,
-            476
-          ],
-          "start_seconds": 562.917,
-          "end_seconds": 987.702
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "7fbf9951201b9747a598b833d49f771e1358a5c619bb74543aaba363d4806768",
-      "transcript_captured_at": "2026-12-30T22:33:09.389200Z",
-      "summary_generated_at": "2026-12-30T22:38:26.506012Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview relies only on the supplied captions and does not independently verify the report, legal claims, intelligence assessments, or interview statements.",
-        "Caption transcription contains overlaps, omissions, false starts, and occasional unclear wording.",
-        "Several claims are presented as the commission’s findings or the creator’s interpretation rather than established facts.",
-        "The source does not provide the underlying report, cited intelligence, Reuters material, or congressional documents.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
