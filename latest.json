@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:00:04.206379Z",
+  "generated_at": "2027-01-01T15:30:06.146196Z",
   "reporting_window": {
-    "start": "2026-12-25T15:00:04.206379Z",
-    "end": "2027-01-01T15:00:04.206379Z",
+    "start": "2026-12-25T15:30:06.146196Z",
+    "end": "2027-01-01T15:30:06.146196Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T15:00:02.291813Z",
+      "last_successful_poll": "2027-01-01T15:30:04.248306Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_no_new",
-      "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T15:00:02.571269Z",
+      "health": "success_new",
+      "discovery_status": "success_new",
+      "last_successful_poll": "2027-01-01T15:30:04.432241Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T15:00:03.124883Z",
+      "last_successful_poll": "2027-01-01T15:30:04.977568Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T15:00:03.639454Z",
+      "last_successful_poll": "2027-01-01T15:30:05.277783Z",
       "warnings": []
     },
     {
@@ -50,11 +50,33 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T15:00:03.858942Z",
+      "last_successful_poll": "2027-01-01T15:30:05.773935Z",
       "warnings": []
     }
   ],
   "videos": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "nFqyEdSjcp0",
+      "title": "'HE'S F*CKED' -- Trump Faces IMPEACHMENT Calls, Hegseth Faces HAGUE, Court Blocks Epstein Delay",
+      "published_at": "2027-01-01T14:58:43.000000Z",
+      "url": "https://www.youtube.com/watch?v=nFqyEdSjcp0",
+      "first_seen": "2027-01-01T15:30:04.432241Z",
+      "discovery_source": "youtube_atom",
+      "discovery_status": "discovered",
+      "transcript_status": "not_queued",
+      "pipeline": {
+        "video_format": "unknown",
+        "format_evidence": "missing_or_stale",
+        "eligibility": "unknown_format",
+        "summary_status": "not_queued",
+        "summary_failure": null,
+        "transcript_completed": false,
+        "previously_published": false,
+        "summary_export": "not_exported"
+      }
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -1652,7 +1674,7 @@
       "transcript_status": "not_queued",
       "pipeline": {
         "video_format": "short",
-        "format_evidence": "atom_shorts_link",
+        "format_evidence": "youtube_listing",
         "eligibility": "excluded_short",
         "summary_status": "not_queued",
         "summary_failure": null,
@@ -3495,28 +3517,6 @@
       "published_at": "2026-12-25T16:56:45.000000Z",
       "url": "https://www.youtube.com/watch?v=DRo28nbN5Vw",
       "first_seen": "2026-12-25T17:00:16.784467Z",
-      "discovery_source": "youtube_atom",
-      "discovery_status": "discovered",
-      "transcript_status": "expired",
-      "pipeline": {
-        "video_format": "long_form",
-        "format_evidence": "youtube_listing",
-        "eligibility": "eligible",
-        "summary_status": "published",
-        "summary_failure": null,
-        "transcript_completed": true,
-        "previously_published": true,
-        "summary_export": "archive"
-      }
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "y05v7VPhJQQ",
-      "title": "'HE'S LOSING IT' -- Trump has Christmas EPISODE and MELT DOWN as Republicans REBUKE Him",
-      "published_at": "2026-12-25T15:04:49.000000Z",
-      "url": "https://www.youtube.com/watch?v=y05v7VPhJQQ",
-      "first_seen": "2026-12-25T15:30:33.067395Z",
       "discovery_source": "youtube_atom",
       "discovery_status": "discovered",
       "transcript_status": "expired",
