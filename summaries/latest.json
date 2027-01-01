@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:12:00.229306Z",
+  "generated_at": "2027-01-01T01:42:00.329940Z",
   "reporting_window": {
-    "start": "2026-12-25T01:12:00.229306Z",
-    "end": "2027-01-01T01:12:00.229306Z"
+    "start": "2026-12-25T01:42:00.329940Z",
+    "end": "2027-01-01T01:42:00.329940Z"
   },
   "episodes": [
     {
@@ -278,6 +278,212 @@
         "The transcript contains caption defects, profanity redactions, false starts, and ambiguous terms, including inconsistent renderings of quantum-related terminology.",
         "Several technical and timing statements are explicitly presented as speculation or as unverified claims by Mutahar or other speakers cited in the episode.",
         "The transcript does not provide the underlying advisory, named documents, methodological details, or complete context needed to assess the claims independently.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "cTePCM8w-mQ",
+      "title": "'ECONOMIC MELTDOWN' -- United States hits HORRIBLE Records as Trump Faces MAXIMUM PRESSURE!!",
+      "url": "https://www.youtube.com/watch?v=cTePCM8w-mQ",
+      "published_at": "2026-12-31T23:30:07.000000Z",
+      "summary": "Creator Aaron Parnas argues that the U.S. economy is deteriorating as 2027 approaches, pointing to a reported three-month decline in the S&P 500, tariff effects, and anticipated price increases. He contrasts this outlook with administration adviser Kevin Hassett’s optimism that investment incentives will support another strong year, while noting Hassett’s comments that the Federal Reserve should control inflation and remain independent. Parnas also presents differing assessments of financial-system risk: one speaker describes persistent concern among financial institutions, while Hassett emphasizes improved security and business costs. The episode then shifts to affordability, public reactions to President Trump, and allegations about U.S. military actions abroad. Parnas frames these developments as evidence of political and economic pressure, but the transcript supplies no underlying data, full reporting, dates beyond the narration, or corroborating sources. Several later claims are presented in highly charged language or through edited excerpts and therefore remain source-only assertions rather than independently established facts.",
+      "topics": [
+        "U.S. economy",
+        "Affordability and prices",
+        "Federal Reserve",
+        "Financial-system risk",
+        "U.S. foreign policy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The S&P 500 declined in October, November, and December 2026, an occurrence not seen since 1941.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            5,
+            6,
+            46,
+            47,
+            48,
+            51,
+            52,
+            53
+          ]
+        },
+        {
+          "claim": "Companies were expected to raise prices by roughly 4% to 5% in 2027 despite record profits and tariff refunds.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "claim": "China’s economy was expected to reach $22.2 trillion in 2026 with 4.6% GDP growth.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            57,
+            58,
+            59,
+            60
+          ]
+        },
+        {
+          "claim": "The United States bombed Cuba and had conducted military actions involving multiple countries during the year.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas characterizes the U.S. economy as declining and affordability as a central concern for voters.",
+          "evidence_segment_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            44,
+            45,
+            54
+          ],
+          "start_seconds": 0.14,
+          "end_seconds": 118.16
+        },
+        {
+          "point": "Hassett expresses optimism that temporary factory-expensing incentives will encourage continued expansion.",
+          "evidence_segment_indices": [
+            60,
+            61,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76
+          ],
+          "start_seconds": 128.612,
+          "end_seconds": 164.652
+        },
+        {
+          "point": "The discussion presents disagreement over financial-system risk and the Federal Reserve’s role.",
+          "evidence_segment_indices": [
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145
+          ],
+          "start_seconds": 196.372,
+          "end_seconds": 297.954
+        },
+        {
+          "point": "The episode includes critical public commentary about Trump and allegations concerning foreign military actions.",
+          "evidence_segment_indices": [
+            175,
+            176,
+            177,
+            178,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            205,
+            206,
+            207,
+            208,
+            209,
+            213,
+            214
+          ],
+          "start_seconds": 353.314,
+          "end_seconds": 451.815
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "0e590c42a241b5a23b85abaf04d01f5fe8488f234357dd2fe3063d535d61709c",
+      "transcript_captured_at": "2027-01-01T01:33:12.569432Z",
+      "summary_generated_at": "2027-01-01T01:38:23.811997Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is an automated caption record with overlaps, omissions, and unclear wording.",
+        "The source does not provide the underlying data or linked Wall Street Journal reporting referenced by the creator.",
+        "Later military and historical claims are presented only in the episode and are not independently corroborated here.",
+        "Some quoted speakers and transitions are difficult to identify from captions alone.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -5035,202 +5241,6 @@
         "The transcript does not independently establish the reported strikes, the deportation policy’s implementation, or the scale of Miami opinion.",
         "Some quoted speakers and news excerpts are identified through captions, but the full original audio and reporting context are unavailable.",
         "The latter half relies substantially on advocacy statements and forecasts from interview participants rather than independently documented evidence.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Mike Figueredo — The Humanist Report",
-      "channel_id": "UC7Q4rvzJDbHeBHYk5rnvZeA",
-      "video_id": "Nj95O7LZaNs",
-      "title": "The Biggest Heroes & Villains of 2026 | The Humanist Report Awards",
-      "url": "https://www.youtube.com/watch?v=Nj95O7LZaNs",
-      "published_at": "2026-12-30T14:59:48.000000Z",
-      "summary": "The creator presents the 2026 Humanist Report Awards as a retrospective shaped by audience nominations and votes, describing the year as emotionally exhausting and politically volatile. He highlights alleged violence, war, immigration enforcement, a school bombing, democratic setbacks, and the growth of anti-trans rhetoric as especially troubling themes, while treating electoral gains in Southern states and the Democratic Socialists of America’s expansion as hopeful developments. Audience voting selected Maduro’s reported kidnapping by Donald Trump as the biggest “WTF” moment, the DSA’s rise for the Hopium award, the blue tsunami as the year’s badass moment, AIPAC as scumbag of the year, and Zoran Mamdani as MVP. The creator also discusses Abdul El-Sayed, Chris Van Hollen, and Big Tech as notable nominees, and invites viewers to process the year collectively. The episode is commentary and awards-show framing, so its allegations, political judgments, rankings, and descriptions of events require independent verification.",
-      "topics": [
-        "2026 political retrospective",
-        "Audience-voted awards",
-        "War and human rights",
-        "U.S. elections",
-        "Left political organizing"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The episode says audience voting selected Maduro’s reported kidnapping by Donald Trump as the biggest WTF moment.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            105,
-            106,
-            107,
-            108
-          ]
-        },
-        {
-          "claim": "The creator states that the Supreme Court gutted the Voting Rights Act in 2026.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            158,
-            159,
-            160,
-            161,
-            162
-          ]
-        },
-        {
-          "claim": "The episode reports that the DSA expanded substantially and that multiple Southern states turned blue.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237,
-            238,
-            239,
-            240,
-            251,
-            252,
-            253
-          ]
-        },
-        {
-          "claim": "The episode says AIPAC was selected as scumbag of the year and Zoran Mamdani as MVP.",
-          "attributed_to": "Mike Figueredo — The Humanist Report",
-          "evidence_segment_indices": [
-            385,
-            386,
-            387,
-            388,
-            389,
-            390,
-            415,
-            527,
-            528,
-            529,
-            530,
-            531
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the show as an audience-informed review of the year’s highs and lows.",
-          "evidence_segment_indices": [
-            5,
-            6,
-            7,
-            8,
-            9,
-            40,
-            41,
-            42,
-            43
-          ],
-          "start_seconds": 17.8,
-          "end_seconds": 105.06
-        },
-        {
-          "point": "He identifies alleged violence, war, detention deaths, the Cuba blockade, and anti-trans rhetoric among the worst issues discussed.",
-          "evidence_segment_indices": [
-            131,
-            132,
-            133,
-            140,
-            141,
-            142,
-            149,
-            150,
-            151,
-            152,
-            153,
-            154,
-            195,
-            196,
-            197,
-            198
-          ],
-          "start_seconds": 300.034,
-          "end_seconds": 451.735
-        },
-        {
-          "point": "Audience results favor the DSA’s rise and electoral changes as sources of hope.",
-          "evidence_segment_indices": [
-            225,
-            230,
-            231,
-            251,
-            252,
-            253,
-            254,
-            255,
-            256
-          ],
-          "start_seconds": 499.417,
-          "end_seconds": 574.657
-        },
-        {
-          "point": "Zoran Mamdani wins the MVP award, with Abdul El-Sayed second and the DSA third.",
-          "evidence_segment_indices": [
-            520,
-            521,
-            527,
-            528,
-            529,
-            530,
-            531,
-            532,
-            533
-          ],
-          "start_seconds": 1167.363,
-          "end_seconds": 1205.463
-        },
-        {
-          "point": "The creator closes by encouraging collective reflection and perseverance into 2027.",
-          "evidence_segment_indices": [
-            575,
-            576,
-            577,
-            578,
-            579,
-            580,
-            581,
-            582,
-            583,
-            584,
-            585,
-            586,
-            587,
-            588,
-            589,
-            590,
-            591,
-            594,
-            595,
-            596,
-            597,
-            598,
-            599
-          ],
-          "start_seconds": 1295.685,
-          "end_seconds": 1355.865
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "239d96c126bba06f284829f64640245ab7959f760c680e9f7df75a39920dd540",
-      "transcript_captured_at": "2026-12-30T16:33:10.026744Z",
-      "summary_generated_at": "2026-12-30T16:38:26.128990Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript contains overlapping segments, profanity redactions, names that may be misspelled, and apparent caption errors such as “APEC” where context suggests “AIPAC.”",
-        "The source is a creator’s commentary plus selected audience comments and does not independently establish the reported events or award tallies.",
-        "One segment refers to “2028” while discussing 2026, indicating a likely transcription or speech error.",
-        "Claims about deaths, wars, elections, legal decisions, and political conduct are presented without corroborating source material.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
