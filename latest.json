@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:00:45.712841Z",
+  "generated_at": "2027-01-01T13:30:55.520350Z",
   "reporting_window": {
-    "start": "2026-12-25T13:00:45.712841Z",
-    "end": "2027-01-01T13:00:45.712841Z",
+    "start": "2026-12-25T13:30:55.520350Z",
+    "end": "2027-01-01T13:30:55.520350Z",
     "days": 7,
     "basis": "publication_time_utc"
   },
@@ -14,16 +14,16 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T13:00:43.131875Z",
+      "last_successful_poll": "2027-01-01T13:30:53.462604Z",
       "warnings": []
     },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
       "identity_status": "verified",
-      "health": "success_new",
-      "discovery_status": "success_new",
-      "last_successful_poll": "2027-01-01T13:00:43.753598Z",
+      "health": "success_no_new",
+      "discovery_status": "success_no_new",
+      "last_successful_poll": "2027-01-01T13:30:53.904256Z",
       "warnings": []
     },
     {
@@ -32,7 +32,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T13:00:44.261456Z",
+      "last_successful_poll": "2027-01-01T13:30:54.117594Z",
       "warnings": []
     },
     {
@@ -41,7 +41,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T13:00:44.535837Z",
+      "last_successful_poll": "2027-01-01T13:30:54.659195Z",
       "warnings": []
     },
     {
@@ -50,7 +50,7 @@
       "identity_status": "verified",
       "health": "success_no_new",
       "discovery_status": "success_no_new",
-      "last_successful_poll": "2027-01-01T13:00:45.147947Z",
+      "last_successful_poll": "2027-01-01T13:30:55.091243Z",
       "warnings": []
     }
   ],
@@ -1652,7 +1652,7 @@
       "transcript_status": "not_queued",
       "pipeline": {
         "video_format": "short",
-        "format_evidence": "atom_shorts_link",
+        "format_evidence": "youtube_listing",
         "eligibility": "excluded_short",
         "summary_status": "not_queued",
         "summary_failure": null,
