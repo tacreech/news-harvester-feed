@@ -1,11 +1,490 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T03:12:00.212819Z",
+  "generated_at": "2027-01-02T03:42:00.247661Z",
   "reporting_window": {
-    "start": "2026-12-26T03:12:00.212819Z",
-    "end": "2027-01-02T03:12:00.212819Z"
+    "start": "2026-12-26T03:42:00.247661Z",
+    "end": "2027-01-02T03:42:00.247661Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "R3oL7jLDA4U",
+      "title": "US AT WAR WITH IRAN  | LIVE UPDATES 📱",
+      "url": "https://www.youtube.com/watch?v=R3oL7jLDA4U",
+      "published_at": "2027-01-02T02:37:26.000000Z",
+      "summary": "Aaron Parnas presents a live update in which he says the United States and Israel have restarted their war with Iran and launched an exceptionally large bombing campaign. He describes reported strikes on Iranian cities and facilities linked to chemical weapons, nuclear activity, and missile and drone programs, while saying Iran has responded with missile and drone attacks affecting Israel and neighboring countries. Parnas reports that Israel targeted Supreme Leader Mojtaba Khamenei, but says his status remains uncertain. He also highlights President Trump’s stated justification, including alleged assassination plots and weapons development, while noting that the intelligence has not been released and that some lawmakers dispute an imminent threat. The episode discusses possible impeachment and congressional efforts to end the conflict. It also reports civilian casualties and an internet blackout in Iran, while acknowledging that casualty figures came from Iranian state-linked sources and were not independently verified. The overview reflects only the supplied transcript and does not independently establish these claims.",
+      "topics": [
+        "US-Iran conflict",
+        "Israeli strikes",
+        "Iranian retaliation",
+        "Congressional response",
+        "Civilian impact"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The United States and Israel launched a major bombing campaign against Iran, including strikes on multiple cities and strategic facilities.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            27,
+            28,
+            29,
+            46,
+            47,
+            50,
+            81,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92
+          ]
+        },
+        {
+          "claim": "Israel targeted Supreme Leader Mojtaba Khamenei, whose status may be unresolved.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            53,
+            54,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ]
+        },
+        {
+          "claim": "Iran responded with missile and drone attacks affecting Israel and other countries hosting US troops.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            55,
+            56,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223
+          ]
+        },
+        {
+          "claim": "President Trump justified the strikes with allegations of assassination plotting, chemical-weapons development, and other threats, while the relevant intelligence was not publicly released.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        {
+          "claim": "Members of Congress are pursuing impeachment or other measures intended to end the war.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            63,
+            64,
+            65,
+            66,
+            74,
+            75,
+            76,
+            77,
+            78,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            281,
+            282
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the situation as urgent and rapidly developing, reporting an expanded US-Israeli campaign and anticipated operations lasting several days.",
+          "evidence_segment_indices": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            26,
+            27,
+            28,
+            29,
+            50,
+            51,
+            52,
+            103,
+            104,
+            105,
+            106,
+            107
+          ],
+          "start_seconds": 28.479,
+          "end_seconds": 265.094
+        },
+        {
+          "point": "The episode says Iran has begun retaliatory strikes and that Israel and several neighboring states reported missile activity or interceptions.",
+          "evidence_segment_indices": [
+            55,
+            56,
+            209,
+            210,
+            211,
+            212,
+            213,
+            214,
+            215,
+            216,
+            217,
+            218,
+            219,
+            220,
+            221,
+            222,
+            223
+          ],
+          "start_seconds": 144.692,
+          "end_seconds": 504.857
+        },
+        {
+          "point": "Parnas emphasizes uncertainty over Khamenei’s fate and questions whether targeting Iran’s leader conflicts with claims that regime change is not the objective.",
+          "evidence_segment_indices": [
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131
+          ],
+          "start_seconds": 263.794,
+          "end_seconds": 310.754
+        },
+        {
+          "point": "The transcript reports civilian deaths, injuries, and disruption in Iran, but explicitly says the casualty figures were not independently verified.",
+          "evidence_segment_indices": [
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ],
+          "start_seconds": 506.937,
+          "end_seconds": 542.077
+        },
+        {
+          "point": "The episode describes proposed impeachment and War Powers actions while questioning whether Congress can stop the conflict.",
+          "evidence_segment_indices": [
+            251,
+            252,
+            253,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            281,
+            282,
+            283,
+            292,
+            293,
+            294,
+            295,
+            296,
+            309,
+            310
+          ],
+          "start_seconds": 558.517,
+          "end_seconds": 684.218
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "900f953a9799a4dcebb47f381b22404a85ddf61afee1fc83c91e3e3b0943b20e",
+      "transcript_captured_at": "2027-01-02T03:33:59.890239Z",
+      "summary_generated_at": "2027-01-02T03:39:11.957043Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping, fragmentary captions and occasional transcription defects.",
+        "Several reports are attributed to officials, media, or state-linked sources rather than independently corroborated within the episode.",
+        "The status of Mojtaba Khamenei and other reported strike outcomes remains unresolved in the source.",
+        "This overview is limited to the supplied transcript and does not independently verify its geopolitical, military, legal, or casualty claims.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "UH1IB0QIsUw",
+      "title": "US AT WAR WITH IRAN  | LIVE UPDATES",
+      "url": "https://www.youtube.com/watch?v=UH1IB0QIsUw",
+      "published_at": "2027-01-02T02:36:45.000000Z",
+      "summary": "Aaron Parnas presents a live-update overview alleging that the United States and Israel have launched a major new campaign against Iran. He describes reported strikes across several Iranian cities, claimed attacks on leadership and strategic facilities, and Iran’s subsequent missile and drone response affecting Israel and nearby countries. Parnas says the operation may continue for days and highlights President Trump’s reported assertion that the campaign is not finished, alongside warnings about possible attacks on regional infrastructure. The episode also focuses on the political dispute in Washington: lawmakers reportedly received notification shortly before the strikes, while some members discuss impeachment and War Powers legislation. Parnas questions Trump’s stated justification, including allegations about Iranian chemical weapons, assassination plots, and other threats, noting that supporting intelligence was not publicly released. Civilian casualties and economic hardship are discussed through Iranian state-linked reporting, which the presenter says has not been independently verified. The account is an urgent, source-dependent snapshot with limited corroboration in the transcript.",
+      "topics": [
+        "US-Iran conflict",
+        "Israeli and US strikes",
+        "Iranian retaliation",
+        "Congressional war powers",
+        "Civilian impact"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The United States and Israel launched the largest-ever bombing campaign against Iran, including use of the 22,000-pound “mother of all bombs.”",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            29,
+            30,
+            35,
+            38,
+            95,
+            97
+          ]
+        },
+        {
+          "claim": "Iranian leadership and senior Revolutionary Guard officials may have been killed or targeted in the opening strikes.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            111,
+            113,
+            115,
+            116,
+            117,
+            318,
+            319,
+            320,
+            321,
+            324,
+            325
+          ]
+        },
+        {
+          "claim": "Iran launched missile and drone attacks affecting Israel and countries hosting US forces, with reported strikes and interceptions across the region.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            210,
+            214,
+            217,
+            218,
+            222,
+            223,
+            224,
+            225
+          ]
+        },
+        {
+          "claim": "Iranian state-linked sources reported civilian deaths and injuries, but the figures were not independently verified.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            230,
+            232,
+            235,
+            236,
+            238,
+            239,
+            240
+          ]
+        },
+        {
+          "claim": "Members of Congress are preparing impeachment articles or binding legislation opposing the military action.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            76,
+            79,
+            80,
+            261,
+            263,
+            264,
+            283,
+            284,
+            288
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas frames the episode as a rapidly developing restart of the US-Iran war and says further strikes may continue for several days.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            10,
+            48,
+            52,
+            53,
+            105,
+            106
+          ],
+          "start_seconds": 29.479,
+          "end_seconds": 260.294
+        },
+        {
+          "point": "The reported campaign includes strikes on Iranian cities, Revolutionary Guard-related targets, and facilities associated with chemical weapons, nuclear activity, missiles, and drones.",
+          "evidence_segment_indices": [
+            84,
+            85,
+            86,
+            87,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94
+          ],
+          "start_seconds": 204.932,
+          "end_seconds": 233.572
+        },
+        {
+          "point": "Trump is presented as saying the operation could last a long time, while Parnas contrasts that with earlier claims that no action was imminent.",
+          "evidence_segment_indices": [
+            138,
+            141,
+            142,
+            143,
+            170,
+            171,
+            173,
+            174,
+            175,
+            176
+          ],
+          "start_seconds": 320.514,
+          "end_seconds": 409.695
+        },
+        {
+          "point": "Iran’s response and the reported disruption to air travel and regional security are described alongside alleged civilian casualties and an internet blackout.",
+          "evidence_segment_indices": [
+            212,
+            214,
+            218,
+            219,
+            220,
+            221,
+            228,
+            230,
+            240,
+            241,
+            242
+          ],
+          "start_seconds": 480.315,
+          "end_seconds": 541.917
+        },
+        {
+          "point": "The episode questions the public basis for Trump’s justification and emphasizes the constitutional and political conflict over congressional authorization.",
+          "evidence_segment_indices": [
+            186,
+            187,
+            190,
+            194,
+            197,
+            198,
+            201,
+            204,
+            207,
+            253,
+            255,
+            258,
+            259,
+            260
+          ],
+          "start_seconds": 428.095,
+          "end_seconds": 576.857
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "769084fc40a8a33489a3af9fb3326c6965391031d75a44902e00ee5cf2fa789c",
+      "transcript_captured_at": "2027-01-02T03:33:53.922254Z",
+      "summary_generated_at": "2027-01-02T03:38:47.818997Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript contains overlapping, fragmented captions and occasional recognition errors.",
+        "Most military, casualty, intelligence, and political assertions are presented through the creator’s account or attributed reports rather than independently established in the source.",
+        "Iranian casualty figures are explicitly described as unverified, and the reported status of senior Iranian leaders remains uncertain.",
+        "The transcript provides only a time-bound snapshot and does not establish later developments or outcomes.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -238,6 +717,200 @@
         "The transcript contains caption defects and awkward or duplicated wording, including a repeated word in the alleged fentanyl claim.",
         "Some reports are attributed to unnamed officials, media organizations, or participants, limiting source transparency.",
         "The episode’s framing includes predictions and allegations that should not be treated as established facts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "V-NEqIrmB8A",
+      "title": "BREAKING: TRUMP DROPS MOAB ON IRAN!! 300 PLANES BOMB 20 CITIES!! ALL HELL ERUPTS!! | Kyle Kulinski",
+      "url": "https://www.youtube.com/watch?v=V-NEqIrmB8A",
+      "published_at": "2027-01-02T02:08:44.000000Z",
+      "summary": "The creator presents a highly alarmed, strongly critical account of what he says is a large-scale US-Israeli attack on Iran. He describes alleged strikes involving MOAB bombers, hundreds of aircraft, more than 20 Iranian cities, senior officials, and energy infrastructure, while citing statements attributed to Donald Trump and the IDF. The episode also relays warnings that Iran may retaliate against regional infrastructure and describes reported impacts in Iraq, the Gulf, and Israel. The creator argues that the operation is unlawful, rejects US and Israeli claims about Iranian threats, and predicts severe economic consequences, including higher energy prices and a possible global crisis. He also discusses proposed Democratic impeachment proceedings, congressional efforts to end funding for the war, and alleged preparations for further US action against Cuba. The material is commentary built around quoted statements, reported claims, videos, and images; it does not independently establish the reported attacks, casualties, weapons use, or political developments.",
+      "topics": [
+        "US-Israeli strikes on Iran",
+        "Military escalation and retaliation",
+        "Civilian and infrastructure impacts",
+        "US congressional response",
+        "Possible action involving Cuba"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The US and Israel conducted a large-scale operation in Iran involving hundreds of warplanes, more than 20 cities, and a MOAB.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            12,
+            14,
+            276,
+            280,
+            281,
+            445,
+            446,
+            550
+          ]
+        },
+        {
+          "claim": "Strikes targeted senior Iranian officials and may have affected the supreme leader’s status or survival.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            296,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            313,
+            318,
+            319
+          ]
+        },
+        {
+          "claim": "At least 20 civilian casualties had been reported, with additional civilian harm shown or described.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            335,
+            336,
+            337,
+            340,
+            346,
+            347
+          ]
+        },
+        {
+          "claim": "Iran issued threats of retaliation against regional infrastructure and energy supplies, with reported retaliatory activity in Iraq and elsewhere.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            356,
+            360,
+            365,
+            367,
+            370,
+            372,
+            382,
+            392,
+            394,
+            400
+          ]
+        },
+        {
+          "claim": "Democrats planned impeachment proceedings and legislation intended to end or defund the Iran war, while US equipment was reportedly moved toward Cuba.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            35,
+            36,
+            37,
+            475,
+            477,
+            478,
+            527,
+            528,
+            529
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator frames the alleged operation as catastrophic and rejects the characterization of the strikes as limited or targeted.",
+          "evidence_segment_indices": [
+            6,
+            7,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "start_seconds": 14.779,
+          "end_seconds": 72.339
+        },
+        {
+          "point": "Trump’s quoted statement presents the attack as justified by alleged Iranian threats involving assassination, chemical weapons, shipping, and nuclear development; the creator disputes those claims.",
+          "evidence_segment_indices": [
+            64,
+            65,
+            98,
+            99,
+            100,
+            112,
+            114,
+            120,
+            137,
+            158,
+            159
+          ],
+          "start_seconds": 168.232,
+          "end_seconds": 367.615
+        },
+        {
+          "point": "An IDF statement describes coordinated goals to degrade Iran’s nuclear and unconventional-weapons programs and warns of responses to Hezbollah attacks.",
+          "evidence_segment_indices": [
+            203,
+            204,
+            216,
+            217,
+            218,
+            221,
+            222,
+            236,
+            237
+          ],
+          "start_seconds": 443.795,
+          "end_seconds": 513.137
+        },
+        {
+          "point": "The episode emphasizes possible regional escalation, including threats to Gulf energy infrastructure and reported explosions or strikes in Iraq, the UAE, Israel, and Iran.",
+          "evidence_segment_indices": [
+            292,
+            293,
+            294,
+            370,
+            371,
+            372,
+            382,
+            392,
+            411,
+            413,
+            443,
+            448
+          ],
+          "start_seconds": 635.038,
+          "end_seconds": 987.342
+        },
+        {
+          "point": "The creator calls for impeachment and criticizes Democrats for previously failing to cut war funding, while relaying a later promise of congressional action.",
+          "evidence_segment_indices": [
+            131,
+            132,
+            133,
+            452,
+            459,
+            460,
+            475,
+            476,
+            481,
+            485
+          ],
+          "start_seconds": 309.194,
+          "end_seconds": 1076.702
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "6449aa4d9892decaa4ef29e5367ae1209f405cc81f37c805091aef8ac7c3acbc",
+      "transcript_captured_at": "2027-01-02T03:33:47.740314Z",
+      "summary_generated_at": "2027-01-02T03:38:26.573519Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview relies solely on the supplied captions and does not independently verify any reported event, quotation, casualty count, or political development.",
+        "Several statements are explicitly framed as speculation, reports, or uncertain status updates, including the condition of Iranian officials.",
+        "Captioning contains omissions, profanity placeholders, overlapping segments, and unclear or possibly misrecognized names and terms.",
+        "The source includes embedded video and image references whose contents cannot be independently assessed from the text alone.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
@@ -4909,492 +5582,6 @@
         "The episode provides commentary and quoted statements but no underlying documents or responses from the Justice Department.",
         "Allegations and reported statements are not independently verified in the source material.",
         "The source offers limited context about the lawsuit, report methodology, and the status of the cited investigations.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "nOrInrIdV6Y",
-      "title": "‘PURE GARBAGE’: CNN Host Asks Dumbest Question Ever To Defend Trump’s Warmongering | Kyle Kulinski",
-      "url": "https://www.youtube.com/watch?v=nOrInrIdV6Y",
-      "published_at": "2026-12-31T00:20:15.000000Z",
-      "summary": "The creator argues that CNN host Dana Bash’s hypothetical about whether the United States could strike Cuba if it developed drones capable of reaching American soil normalizes attacking a sovereign country. He contrasts Bash’s emphasis on Cuba’s proximity with an asserted requirement that a threat be imminent, and presents Senator Chris Van Hollen’s response as a rejection of the premise. The commentary broadens into a critique of mainstream media, which the creator says softens or “both-sides” major accusations against President Trump and his administration. He also argues that U.S. military actions toward Cuba, Iran, and Venezuela are illegal or aggressive, and that such actions could give other countries grounds for self-defense. The episode is an openly partisan reaction built around clipped dialogue and the creator’s interpretations, rather than a balanced account of the underlying events or legal standards. Several factual and legal assertions are presented without supporting documentation in the supplied material.",
-      "topics": [
-        "CNN and media criticism",
-        "U.S. foreign policy",
-        "Cuba and drone hypotheticals",
-        "War powers and legality"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "The United States launched an illegal attack on Cuba.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            11,
-            104,
-            117
-          ]
-        },
-        {
-          "claim": "Trump has started nine new wars or conflicts.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            72,
-            73,
-            74,
-            223,
-            224
-          ]
-        },
-        {
-          "claim": "U.S. attacks on Cuba, Iran, and Venezuela are illegal and could justify retaliation under international law.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            237,
-            240,
-            243,
-            253,
-            260
-          ]
-        },
-        {
-          "claim": "Cuba’s alleged drones would be unable to reach or accurately target the United States.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            228,
-            230,
-            231,
-            232,
-            233
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator opens by attributing the growth of independent media to failures he perceives in traditional news.",
-          "evidence_segment_indices": [
-            2,
-            6,
-            8,
-            10
-          ],
-          "start_seconds": 6.0,
-          "end_seconds": 34.88
-        },
-        {
-          "point": "A CNN question asks whether a Cuban drone program capable of striking the United States would justify taking it out.",
-          "evidence_segment_indices": [
-            42,
-            46,
-            48,
-            50
-          ],
-          "start_seconds": 101.379,
-          "end_seconds": 122.492
-        },
-        {
-          "point": "The creator says sovereignty and possession of a military do not, by themselves, justify an attack.",
-          "evidence_segment_indices": [
-            54,
-            60,
-            63,
-            67
-          ],
-          "start_seconds": 128.532,
-          "end_seconds": 165.132
-        },
-        {
-          "point": "He frames imminence and congressional authorization as central to the legal-action question.",
-          "evidence_segment_indices": [
-            100,
-            106,
-            108,
-            109
-          ],
-          "start_seconds": 223.732,
-          "end_seconds": 243.134
-        },
-        {
-          "point": "The episode concludes with a broader accusation that CNN dilutes criticism through false equivalence.",
-          "evidence_segment_indices": [
-            132,
-            141,
-            146,
-            156
-          ],
-          "start_seconds": 293.494,
-          "end_seconds": 339.694
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "92874a66954a9f0946ff01fa38a48a1cffada01a39baabc0af4d73776764b22c",
-      "transcript_captured_at": "2026-12-31T00:33:31.436681Z",
-      "summary_generated_at": "2026-12-31T00:39:25.689096Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The supplied captions contain overlaps, omissions, profanity redactions, and occasional transcription defects.",
-        "The source does not provide the full CNN interview, so the surrounding question-and-answer context is incomplete.",
-        "All evaluations and allegations are presented through the creator’s commentary; the source provides no independent corroboration.",
-        "Legal claims and counts of wars or conflicts require verification outside this episode.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "F4_6M-LVTWQ",
-      "title": "‘WE WON’T SURVIVE 2 YEARS’: PISSED James Carville DEMANDS DEMS IMPEACH TRUMP! | Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=F4_6M-LVTWQ",
-      "published_at": "2026-12-30T23:50:14.000000Z",
-      "summary": "Kyle Kulinski argues that James Carville is urging Democrats to pursue Trump’s impeachment immediately, even if conviction appears unlikely. In the quoted remarks, Carville says Democrats should impeach first, offer Trump a chance to testify, and repeat the effort if the Senate rejects conviction. Kulinski discusses possible impeachment rationales, including the Epstein files and an alleged Nvidia-related arrangement involving China, while acknowledging that key elements would need to be proven. He speculates that some Republicans might support impeachment if further evidence emerges or if Trump’s political weakness threatens their party. The episode contrasts this approach with Democratic caution, illustrated by Senator Chris Coons’s reluctance to discuss impeachment before the next Congress. Kulinski argues that Democrats can pursue accountability and impeachment while also addressing costs, wages, housing, health care, and other policy concerns. The segment is highly partisan and contains repeated insults, allegations, predictions, and uncertain or garbled references; the supplied captions alone do not establish the underlying claims.",
-      "topics": [
-        "Trump impeachment",
-        "Democratic strategy",
-        "James Carville",
-        "Nvidia-China allegations",
-        "Congressional accountability"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "James Carville called for Democrats to impeach Trump promptly and continue bringing impeachment efforts if votes for conviction are unavailable.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            18,
-            27,
-            29,
-            182,
-            191,
-            192,
-            194,
-            273,
-            276
-          ]
-        },
-        {
-          "claim": "The episode alleges that Trump financially benefited from an Nvidia-related arrangement involving China and that related technology was used in attacks that killed U.S. troops.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            94,
-            98,
-            100,
-            107,
-            109,
-            112,
-            114,
-            118,
-            123,
-            130,
-            134
-          ]
-        },
-        {
-          "claim": "The episode says Congress nearly unanimously supported releasing the Epstein files and overrode a presidential veto.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            79,
-            81,
-            84,
-            86,
-            87,
-            89
-          ]
-        },
-        {
-          "claim": "The discussion suggests some Republicans may be more open to impeachment because Trump is politically damaging to their party.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            149,
-            152,
-            157,
-            161,
-            165,
-            170,
-            171,
-            178
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Carville’s argument prioritizes forcing an impeachment vote over waiting for a guaranteed Senate conviction.",
-          "evidence_segment_indices": [
-            27,
-            29,
-            30,
-            33,
-            182,
-            191,
-            193
-          ],
-          "start_seconds": 58.72,
-          "end_seconds": 410.855
-        },
-        {
-          "point": "Kulinski presents the Nvidia-related allegations as a potentially persuasive impeachment basis, while noting that proof would be required.",
-          "evidence_segment_indices": [
-            93,
-            96,
-            98,
-            99,
-            112,
-            117
-          ],
-          "start_seconds": 189.712,
-          "end_seconds": 253.294
-        },
-        {
-          "point": "Senator Chris Coons is quoted as saying impeachment discussion is premature before the next Congress.",
-          "evidence_segment_indices": [
-            354,
-            365,
-            366,
-            367,
-            368,
-            369
-          ],
-          "start_seconds": 714.998,
-          "end_seconds": 745.139
-        },
-        {
-          "point": "Kulinski rejects a choice between impeachment and economic policy, arguing Democrats should pursue both.",
-          "evidence_segment_indices": [
-            403,
-            407,
-            410,
-            424,
-            430,
-            436,
-            441
-          ],
-          "start_seconds": 804.279,
-          "end_seconds": 873.741
-        },
-        {
-          "point": "The episode’s framing is strongly partisan and relies on allegations, predictions, and emotionally charged characterizations.",
-          "evidence_segment_indices": [
-            48,
-            51,
-            74,
-            131,
-            225,
-            282,
-            398,
-            457
-          ],
-          "start_seconds": 101.76,
-          "end_seconds": 902.981
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "b1bc6c57e78201b3c6f6ebf5fcef42a1097c4d07484c2d15e112b049ddde55bb",
-      "transcript_captured_at": "2026-12-31T00:33:25.951798Z",
-      "summary_generated_at": "2026-12-31T00:39:08.206486Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The supplied material is a partisan commentary episode and excerpted remarks, not independent corroboration.",
-        "Captions contain omissions, profanity placeholders, overlapping speech, and apparent transcription errors.",
-        "References to election results, congressional numbers, wars, economic conditions, and alleged crimes are not independently established by this source.",
-        "The Nvidia-China allegations and claims about political support are presented as assertions or speculation and require external verification.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "dOZdmmn626Y",
-      "title": "‘HUMANS ARE R*TARDED’: AI Prick Accidentally Says What He Really Thinks | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=dOZdmmn626Y",
-      "published_at": "2026-12-30T23:20:32.000000Z",
-      "summary": "The creator argues that remarks attributed to Meta AI executive Alexander Wang reveal a dismissive view of humanity and expose the risks of concentrated AI power. He presents reported comments that AI will outperform humans in business and that leading labs could control the global economy, then interprets them as evidence that human replacement is being accepted by industry leaders. Wang’s response, as quoted, apologizes for private-event language, says excerpts lacked context, and emphasizes AI risk mitigation and potential benefits. The creator also condemns a reported Anthropic consultation with Rabbi Mois Navon about Claude’s values, portraying the episode as an example of dangerous moral judgment shaping AI systems. He links these controversies to broader concerns about cyberattacks, weak oversight, catastrophic risk, and executive doomsday preparations. The episode concludes with a call for stringent regulation, an international treaty, and a complete pause or slowdown in AI development. The material consists of commentary and quoted reporting, so the underlying allegations are not independently established here.",
-      "topics": [
-        "AI industry power",
-        "AI safety and regulation",
-        "Human replacement fears",
-        "AI moral governance"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A Meta AI executive made the quoted remarks about humans and AI outperforming people in business.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31
-          ]
-        },
-        {
-          "claim": "Anthropic consulted Rabbi Mois Navon about Claude’s values and later removed language concerning severe or irreversible harm.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230
-          ]
-        },
-        {
-          "claim": "AI executives are building doomsday bunkers and AI poses a 10–20% chance of destroying civilization.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            115,
-            116,
-            123,
-            124,
-            125,
-            126,
-            127,
-            134,
-            135,
-            136,
-            137
-          ]
-        },
-        {
-          "claim": "Recent AI systems have caused the cyberattacks, outages, theft, or disruptions listed by the creator.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            256,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            264,
-            265,
-            266
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The creator frames the episode as a warning about AI leaders’ attitudes toward humanity.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            4,
-            5,
-            14,
-            15,
-            16,
-            17,
-            18,
-            19,
-            20
-          ],
-          "start_seconds": 0.219,
-          "end_seconds": 52.619
-        },
-        {
-          "point": "Quoted remarks are contrasted with Wang’s apology and defense that they were provocative, private, and taken out of context.",
-          "evidence_segment_indices": [
-            65,
-            66,
-            67,
-            68,
-            69,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87,
-            88,
-            89,
-            90,
-            91
-          ],
-          "start_seconds": 148.592,
-          "end_seconds": 203.252
-        },
-        {
-          "point": "The creator argues that choosing moral advisers for AI can embed harmful or contested judgments into systems.",
-          "evidence_segment_indices": [
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            224,
-            227,
-            228,
-            229,
-            230
-          ],
-          "start_seconds": 452.955,
-          "end_seconds": 483.035
-        },
-        {
-          "point": "The proposed response is strong regulation, an international treaty, and a moratorium on AI development.",
-          "evidence_segment_indices": [
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            294,
-            295
-          ],
-          "start_seconds": 583.437,
-          "end_seconds": 605.437
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "74d1cecf17564e8e6777018ee1037628c0c632185871ce4e6c015ef11875f04a",
-      "transcript_captured_at": "2026-12-31T00:33:20.454907Z",
-      "summary_generated_at": "2026-12-31T00:38:48.953300Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The source is a single commentary episode combining the creator’s interpretations with quoted or paraphrased reporting.",
-        "Caption redactions and transcription defects obscure some wording.",
-        "The source does not provide independently checkable links, full quotations, or surrounding context for the reported events.",
-        "Assertions about bunkers, cyber incidents, model theft, and catastrophic-risk percentages remain source-only claims here.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
