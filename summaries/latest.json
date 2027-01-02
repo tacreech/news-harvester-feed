@@ -1,11 +1,173 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T23:42:00.244395Z",
+  "generated_at": "2027-01-02T00:12:00.238330Z",
   "reporting_window": {
-    "start": "2026-12-25T23:42:00.244395Z",
-    "end": "2027-01-01T23:42:00.244395Z"
+    "start": "2026-12-26T00:12:00.238330Z",
+    "end": "2027-01-02T00:12:00.238330Z"
   },
   "episodes": [
+    {
+      "creator": "Kyle Kulinski — Secular Talk",
+      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
+      "video_id": "9BuCc9wKBpo",
+      "title": "Trump’s FATAL FAILURE In CUBA ATTACK!!",
+      "url": "https://www.youtube.com/watch?v=9BuCc9wKBpo",
+      "published_at": "2027-01-01T23:16:35.000000Z",
+      "summary": "Kyle Kulinski and a guest argue that U.S. pressure on Cuba has intensified an existing humanitarian crisis while potentially increasing support for the Cuban government. They describe pre-revolutionary Cuba as dominated by concentrated landownership, political corruption, and foreign-linked criminal interests, then credit the post-revolutionary government with land reform and expanded access to health care, education, and housing. The discussion acknowledges severe current shortages, blackouts, fuel problems, rising infant mortality, and deteriorating public services, but attributes responsibility differently: some Cubans blame the government, while others blame the U.S. blockade and broader external pressure. The speakers question polling said to show majority support for removing the government and contend that foreign military threats could produce nationalist resistance even among critics. They warn that further U.S. action could lead to prolonged conflict and argue that limited oil access illustrates the blockade’s practical effects. The segment ends as the guest begins addressing Trump’s rationale, leaving that analysis incomplete.",
+      "topics": [
+        "Cuba and U.S. policy",
+        "Humanitarian crisis",
+        "Economic sanctions and blockade",
+        "Public support and sovereignty",
+        "Military escalation"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The discussion attributes Cuba’s current humanitarian crisis, including blackouts, fuel shortages, and rising infant mortality, partly to intensified U.S. economic pressure.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            78,
+            80,
+            81,
+            82,
+            84,
+            107,
+            120,
+            123,
+            166,
+            169
+          ]
+        },
+        {
+          "claim": "The guest claims post-revolutionary Cuba achieved major gains in land reform, public health, life expectancy, education, and housing.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            27,
+            30,
+            40,
+            43,
+            44,
+            45,
+            49,
+            50,
+            59,
+            60
+          ]
+        },
+        {
+          "claim": "The speakers dispute a poll said to show majority support for ousting Cuba’s government, describing its methodology as questionable.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            190,
+            197,
+            198,
+            199,
+            200,
+            201
+          ]
+        },
+        {
+          "claim": "The speakers predict that further U.S. military action could increase Cuban nationalist support and produce prolonged resistance.",
+          "attributed_to": "Kyle Kulinski — Secular Talk",
+          "evidence_segment_indices": [
+            254,
+            257,
+            259,
+            269,
+            272,
+            275,
+            278,
+            285,
+            288,
+            294,
+            295
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The speakers present competing explanations for Cuba’s crisis: government mismanagement versus external economic pressure.",
+          "evidence_segment_indices": [
+            111,
+            112,
+            113,
+            114,
+            165,
+            166,
+            171,
+            172
+          ],
+          "start_seconds": 231.192,
+          "end_seconds": 353.974
+        },
+        {
+          "point": "They say Cubans can criticize their government while opposing foreign intervention and defending national sovereignty.",
+          "evidence_segment_indices": [
+            91,
+            96,
+            98,
+            99,
+            107,
+            184,
+            214,
+            235,
+            238,
+            294,
+            295
+          ],
+          "start_seconds": 200.832,
+          "end_seconds": 596.537
+        },
+        {
+          "point": "The discussion links limited fuel availability to blackouts and impaired public services, while using a single oil delivery as an anecdotal illustration.",
+          "evidence_segment_indices": [
+            120,
+            122,
+            123,
+            329,
+            331,
+            333,
+            336,
+            338
+          ],
+          "start_seconds": 248.574,
+          "end_seconds": 680.118
+        },
+        {
+          "point": "The episode frames possible additional military action as a dangerous escalation and ends before completing its analysis of Trump’s motives.",
+          "evidence_segment_indices": [
+            275,
+            279,
+            286,
+            289,
+            359,
+            387,
+            388,
+            389,
+            390,
+            391
+          ],
+          "start_seconds": 552.137,
+          "end_seconds": 794.379
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "217a49fc938fa8caefc8b9bea29187570dd54276969c8bde65bf37f9fef9092b",
+      "transcript_captured_at": "2027-01-02T00:03:13.220183Z",
+      "summary_generated_at": "2027-01-02T00:08:22.091983Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The source is a partial transcript ending mid-sentence, so the discussion of Trump’s rationale is incomplete.",
+        "Several statements are opinions, anecdotes, or reported allegations rather than independently documented findings.",
+        "Caption wording is sometimes fragmented or ambiguous, especially around causal claims and quoted reporting.",
+        "This overview relies only on the supplied transcript and does not establish the accuracy of its historical, polling, medical, or geopolitical claims.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5222,262 +5384,6 @@
         "The overview reflects Kulinski’s commentary and quoted reactions only; it does not independently establish the underlying events or claims.",
         "The transcript contains caption gaps, profanity redactions, overlapping segments, and a large discontinuity between segments 311 and 312.",
         "Several statements are rhetorical characterizations or allegations, so their factual basis remains unresolved here.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "fj1jK5sHFXQ",
-      "title": "Trump’s Cuba Attack BACKFIRES SPECTACULARLY | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=fj1jK5sHFXQ",
-      "published_at": "2026-12-30T21:50:24.000000Z",
-      "summary": "Kyle Kulinski argues that protests against U.S. actions in Cuba are receiving little attention in mainstream media, presenting demonstrations in Washington, Havana, Madrid, Paris, and other cities as evidence of broad opposition. He highlights protesters’ claims that sanctions, fuel restrictions, and military actions have harmed Cuban civilians, while emphasizing that these allegations are presented through quoted protest footage and commentary rather than independently established in the episode. Kulinski compares the response in Cuba with his account of reactions to a prior U.S. attack on Iran, arguing that foreign intervention can strengthen public support for an existing government instead of producing regime change. He also contends that U.S. policy toward Cuba reflects an effort to obtain control of the country’s resources and that opposition to the policy is being treated as criminal or extremist. The episode concludes that military intervention and domestic repression could increase support for left-wing ideas and damage the United States’ international standing.",
-      "topics": [
-        "Cuba protests",
-        "U.S. sanctions and military action",
-        "Foreign intervention",
-        "Political dissent",
-        "Media coverage"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Protests against U.S. actions in Cuba occurred in Washington, Havana, and multiple international cities, with participation described as ranging from thousands to hundreds of thousands.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            15,
-            16,
-            17,
-            45,
-            46,
-            47,
-            118,
-            119,
-            121,
-            122,
-            123,
-            128,
-            129,
-            130,
-            160,
-            161,
-            165,
-            166,
-            167,
-            180,
-            181,
-            182,
-            183
-          ]
-        },
-        {
-          "claim": "Protesters and speakers alleged that the U.S. blockade and related restrictions caused shortages, blackouts, hunger, and increased infant and maternal deaths in Cuba.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42,
-            99,
-            100,
-            101,
-            102,
-            103,
-            106,
-            107,
-            108
-          ]
-        },
-        {
-          "claim": "Kulinski says a July State Department report listed left-wing organizations and individuals as accomplices and that NSPM 7 broadened the definition of domestic threats.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            195,
-            196,
-            197,
-            198,
-            199,
-            200,
-            201,
-            202,
-            203,
-            219,
-            220,
-            221,
-            222,
-            223,
-            230,
-            231,
-            232,
-            233,
-            234,
-            235,
-            236,
-            237
-          ]
-        },
-        {
-          "claim": "The Cuban government made concessions, including releasing approximately 700 political prisoners and permitting some re-privatization, before the alleged U.S. attack.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            137,
-            138,
-            139,
-            140,
-            141,
-            142,
-            143,
-            144,
-            147,
-            148
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "The episode centers on Kulinski’s interpretation of international protests opposing U.S. policy toward Cuba.",
-          "evidence_segment_indices": [
-            3,
-            4,
-            8,
-            9,
-            49,
-            50,
-            160,
-            161,
-            180,
-            181,
-            182,
-            183
-          ],
-          "start_seconds": 7.0,
-          "end_seconds": 422.015
-        },
-        {
-          "point": "Protest footage includes calls for an end to war and criticism of the blockade’s alleged effects on Cuban civilians.",
-          "evidence_segment_indices": [
-            20,
-            21,
-            24,
-            25,
-            27,
-            29,
-            30,
-            31,
-            32,
-            34,
-            35,
-            36,
-            37,
-            38,
-            39,
-            40,
-            41,
-            42
-          ],
-          "start_seconds": 41.319,
-          "end_seconds": 84.16
-        },
-        {
-          "point": "Kulinski argues that external attacks can rally people around their government rather than trigger democratic regime change.",
-          "evidence_segment_indices": [
-            52,
-            53,
-            55,
-            56,
-            57,
-            58,
-            63,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            80,
-            81,
-            82,
-            83
-          ],
-          "start_seconds": 98.0,
-          "end_seconds": 171.133
-        },
-        {
-          "point": "He frames Cuba policy as part of a wider crackdown on left-wing dissent in the United States.",
-          "evidence_segment_indices": [
-            188,
-            189,
-            190,
-            191,
-            192,
-            193,
-            194,
-            257,
-            258,
-            259,
-            260,
-            261,
-            262,
-            263,
-            274,
-            275,
-            276,
-            277,
-            278,
-            279
-          ],
-          "start_seconds": 438.895,
-          "end_seconds": 636.458
-        },
-        {
-          "point": "Kulinski concludes that intervention may increase support for socialist ideas and worsen perceptions of U.S. power abroad.",
-          "evidence_segment_indices": [
-            284,
-            285,
-            286,
-            287,
-            288,
-            289,
-            290,
-            291,
-            292,
-            293,
-            310,
-            311,
-            312,
-            313,
-            316,
-            317
-          ],
-          "start_seconds": 642.938,
-          "end_seconds": 717.058
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "bae8336ea32487d77db5520c3e17e5e091c6684f8c3723c23d20e2e3e4b8ecaa",
-      "transcript_captured_at": "2026-12-30T22:33:24.796069Z",
-      "summary_generated_at": "2026-12-30T22:39:30.491557Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is autogenerated and contains profanity redactions, overlapping captions, and occasional transcription errors.",
-        "Claims about protest size, deaths, shortages, government concessions, State Department reports, and NSPM 7 are presented as quoted material or commentary and require independent verification.",
-        "The source provides commentary and selected clips, not a comprehensive account of events or media coverage.",
-        "Some political accusations and characterizations are the creator’s rhetoric rather than neutral descriptions.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
