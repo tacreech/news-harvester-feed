@@ -1,11 +1,158 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T03:42:00.247661Z",
+  "generated_at": "2027-01-02T15:42:00.249391Z",
   "reporting_window": {
-    "start": "2026-12-26T03:42:00.247661Z",
-    "end": "2027-01-02T03:42:00.247661Z"
+    "start": "2026-12-26T15:42:00.249391Z",
+    "end": "2027-01-02T15:42:00.249391Z"
   },
   "episodes": [
+    {
+      "creator": "Aaron Parnas",
+      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
+      "video_id": "tDmEYGFYmiQ",
+      "title": "🚨 'WORLD ON FIRE' -- Trump Faces REMOVAL as Mass BOMBINGS and DEATHS Escalate, this is URGENT!",
+      "url": "https://www.youtube.com/watch?v=tDmEYGFYmiQ",
+      "published_at": "2027-01-02T15:19:31.000000Z",
+      "summary": "Aaron Parnas presents the renewed U.S.-Israel conflict with Iran as an urgent escalation, while examining statements by Donald Trump, Marco Rubio, and Pete Hegseth. He says Trump invoked ancient Rome, accused Iran of plotting attacks, and argued that military action was necessary, while Rubio defended the operation and Hegseth described bombing as part of negotiation. Parnas also reports claimed strikes on Iranian nuclear facilities, Iranian attacks or alleged attacks across the Gulf, civilian casualties, disruption to aviation and shipping, and the reported closure of the Strait of Hormuz. He questions the administration’s public intelligence, emphasizing that released material was largely based on open-source reporting and did not identify a specific imminent plot. The episode further discusses potential oil-price effects, a possible congressional war-powers response, and impeachment discussions. These accounts are presented through the creator’s narration and cited statements; the transcript itself does not independently establish the reported military actions, casualty totals, economic impacts, or political outcomes.",
+      "topics": [
+        "U.S.-Iran conflict",
+        "Military strikes",
+        "Intelligence claims",
+        "Strait of Hormuz",
+        "Congressional response"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The United States and Israel launched large-scale strikes against Iran, including attacks on nuclear-related sites.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            2,
+            3,
+            140,
+            149,
+            154,
+            156
+          ]
+        },
+        {
+          "claim": "Iranian attacks or debris caused deaths and damage across Gulf states, Iraq, and other parts of the region.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            214,
+            216,
+            218,
+            221,
+            224,
+            231
+          ]
+        },
+        {
+          "claim": "The Strait of Hormuz was closed or effectively closed, disrupting shipping and energy markets.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            236,
+            241,
+            257,
+            263,
+            268,
+            274
+          ]
+        },
+        {
+          "claim": "Trump’s released intelligence relied primarily on open-source reporting and did not identify a specific future or imminent plot.",
+          "attributed_to": "Aaron Parnas",
+          "evidence_segment_indices": [
+            179,
+            191,
+            196,
+            201,
+            205,
+            206
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "Parnas interprets Trump’s Roman Empire comparison as a justification for renewed war with Iran.",
+          "evidence_segment_indices": [
+            6,
+            12,
+            13,
+            46,
+            54
+          ],
+          "start_seconds": 13.399,
+          "end_seconds": 111.239
+        },
+        {
+          "point": "The episode contrasts administration claims about the conflict with Parnas’s criticism of the supporting intelligence.",
+          "evidence_segment_indices": [
+            115,
+            121,
+            123,
+            179,
+            193,
+            207
+          ],
+          "start_seconds": 218.312,
+          "end_seconds": 414.395
+        },
+        {
+          "point": "The reported escalation includes airstrikes, missile or drone attacks, casualties, and disruptions to civilian travel.",
+          "evidence_segment_indices": [
+            137,
+            140,
+            150,
+            214,
+            224,
+            227,
+            230
+          ],
+          "start_seconds": 261.993,
+          "end_seconds": 467.895
+        },
+        {
+          "point": "The creator links the reported Hormuz closure to possible higher oil and gasoline prices.",
+          "evidence_segment_indices": [
+            256,
+            261,
+            268,
+            270,
+            274,
+            276
+          ],
+          "start_seconds": 540.897,
+          "end_seconds": 581.297
+        },
+        {
+          "point": "Parnas discusses possible congressional efforts to constrain Trump’s war-making authority, including impeachment.",
+          "evidence_segment_indices": [
+            285,
+            288,
+            290,
+            292
+          ],
+          "start_seconds": 597.837,
+          "end_seconds": 616.778
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "4d7c6633a672196bab85c939c3178f5ed785f79ed9ecec51288ec1095d05e26b",
+      "transcript_captured_at": "2027-01-02T15:33:09.517138Z",
+      "summary_generated_at": "2027-01-02T15:38:23.013378Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The overview is based only on the supplied transcript, without independent verification.",
+        "Many military, casualty, intelligence, and economic claims are attributed to officials, governments, media reports, analysts, or the creator.",
+        "Several captions contain transcription defects, including repeated words, unclear phrasing, and a misspelled reference to the Strait of Hormuz.",
+        "The transcript includes promotional material and does not provide full source documentation for several consequential assertions.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Aaron Parnas",
       "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
@@ -5393,195 +5540,6 @@
         "Several captions are defective or incomplete, so some policy wording and examples may be imprecise.",
         "The creator’s statements about legal compliance, opt-out availability, prior policy versions, and other companies are presented as commentary or allegations rather than verified findings.",
         "The transcript includes digressions and compressed wording, limiting certainty about the exact scope of Sony’s data practices.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Aaron Parnas",
-      "channel_id": "UCyxcZgX1wNU-nk1yB9CvzSw",
-      "video_id": "2jA_w81NE-c",
-      "title": "'HOLY SH*T' -- Trump's Epstein Secret has been EXPOSED",
-      "url": "https://www.youtube.com/watch?v=2jA_w81NE-c",
-      "published_at": "2026-12-31T00:59:22.000000Z",
-      "summary": "Creator Aaron Parnas argues that new Epstein-related reporting could increase political and legal pressure on Donald Trump, while acknowledging that a purported Epstein loan to Trump has not been documented. He highlights a New Mexico Truth Commission report and says it includes a survivor’s 2019 account that Epstein claimed to have lent Trump money during bankruptcy. Parnas also discusses an Oklahoma Republican attorney general’s lawsuit seeking less-redacted federal records, alongside the official’s claims that records concern at least four Oklahoma women and that redactions prevent further investigation. The episode then presents statements from Virginia Giuffre’s family supporting continued scrutiny of the New Mexico investigation, raising questions about Zorro Ranch, subpoenas, institutional failures, and alleged networks of influence. The material is presented through commentary, interview excerpts, and survivor-family statements; it does not independently establish the allegations, the claimed loan, or the accuracy and completeness of the cited records.",
-      "topics": [
-        "Epstein records",
-        "Donald Trump allegations",
-        "Oklahoma lawsuit",
-        "New Mexico investigation",
-        "Survivor advocacy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "A survivor reportedly told investigators in 2019 that Epstein regularly claimed to have lent Trump money to emerge from bankruptcy; the episode says no loan has been documented.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            29,
-            30,
-            31,
-            32,
-            33,
-            34,
-            35,
-            36
-          ]
-        },
-        {
-          "claim": "The Oklahoma attorney general says released documents identify at least four Oklahoma women as trafficked, sexually abused, or murdered in connection with Epstein or affiliates, but that relevant information is redacted.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119,
-            120,
-            121,
-            122,
-            123,
-            124,
-            125,
-            126
-          ]
-        },
-        {
-          "claim": "The Oklahoma attorney general filed a lawsuit seeking additional Epstein-related records and expects the Justice Department may not cooperate.",
-          "attributed_to": "Aaron Parnas",
-          "evidence_segment_indices": [
-            38,
-            39,
-            40,
-            41,
-            42,
-            43,
-            99,
-            100,
-            101,
-            102,
-            103,
-            104
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Parnas frames the episode as evidence of growing Republican and legal pressure related to Epstein records and Trump.",
-          "evidence_segment_indices": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            326,
-            327,
-            328
-          ],
-          "start_seconds": 0.039,
-          "end_seconds": 744.859
-        },
-        {
-          "point": "The New Mexico report is described as documenting weak oversight of Epstein and containing a survivor account about an alleged Trump loan.",
-          "evidence_segment_indices": [
-            7,
-            8,
-            9,
-            10,
-            11,
-            23,
-            24,
-            25,
-            26,
-            27,
-            28,
-            35,
-            36
-          ],
-          "start_seconds": 15.039,
-          "end_seconds": 78.08
-        },
-        {
-          "point": "The Oklahoma attorney general argues that redactions obstruct investigations and calls for records to be released to states.",
-          "evidence_segment_indices": [
-            60,
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79
-          ],
-          "start_seconds": 120.059,
-          "end_seconds": 169.512
-        },
-        {
-          "point": "Giuffre’s family supports continuing the New Mexico inquiry and asks leaders to pursue records, witnesses, and unanswered questions.",
-          "evidence_segment_indices": [
-            198,
-            199,
-            200,
-            207,
-            208,
-            209,
-            210,
-            211,
-            223,
-            224,
-            225,
-            226,
-            227,
-            228,
-            229,
-            230,
-            231,
-            241,
-            242,
-            243,
-            244,
-            245,
-            246,
-            318
-          ],
-          "start_seconds": 414.075,
-          "end_seconds": 723.278
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "73573f8d4748f41c0883d1a9f1ca774ae5839c51eff95e0e5fe4e806ab213ddc",
-      "transcript_captured_at": "2026-12-31T02:03:12.929865Z",
-      "summary_generated_at": "2026-12-31T02:08:25.211403Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The transcript is caption-derived and contains overlaps, fragments, and transcription defects.",
-        "The episode provides commentary and quoted statements but no underlying documents or responses from the Justice Department.",
-        "Allegations and reported statements are not independently verified in the source material.",
-        "The source offers limited context about the lawsuit, report methodology, and the status of the cited investigations.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
