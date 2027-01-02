@@ -1,11 +1,237 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T00:12:00.238330Z",
+  "generated_at": "2027-01-02T02:42:00.288212Z",
   "reporting_window": {
-    "start": "2026-12-26T00:12:00.238330Z",
-    "end": "2027-01-02T00:12:00.238330Z"
+    "start": "2026-12-26T02:42:00.288212Z",
+    "end": "2027-01-02T02:42:00.288212Z"
   },
   "episodes": [
+    {
+      "creator": "Mutahar — SomeOrdinaryGamers",
+      "channel_id": "UCtMVHI3AJD4Qk4hcbZnI9ZQ",
+      "video_id": "I-XYILH7Yas",
+      "title": "I Downloaded PewDiePie's Uncensored AI...",
+      "url": "https://www.youtube.com/watch?v=I-XYILH7Yas",
+      "published_at": "2027-01-02T01:27:00.000000Z",
+      "summary": "The creator presents his hands-on evaluation of PewDiePie’s Ajax AI model and its Odysius harness, framing local AI as a way to reduce reliance on cloud services. He describes installing Odysius with Docker, downloading Ajax, and testing its web-search and computer-agent capabilities, while noting that he had not fully inspected the provided scripts. He reports that the model identifies itself as a Qwen 3.5 fine-tune created through refusal-removal and distillation, but explicitly says its “uncensored” status lacks independent verification. The creator considers Ajax practical for people with gaming-class hardware, though he rates it below larger commercial systems. He then compares it with his own higher-end local setup and discusses tools for running larger models by shifting workloads among VRAM, RAM, and storage. His broader argument is that local models offer control and potentially greater privacy, while cloud AI remains convenient. The episode is therefore both a software demonstration and an opinionated case for self-hosted AI, with several technical and privacy claims left to verify.",
+      "topics": [
+        "Local AI models",
+        "PewDiePie’s Ajax",
+        "Odysius agent harness",
+        "Self-hosting and privacy"
+      ],
+      "claims_to_verify": [
+        {
+          "claim": "The creator reports that Ajax is a Qwen 3.5 fine-tune produced using refusal-removal techniques and model distillation.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291
+          ]
+        },
+        {
+          "claim": "The creator says Ajax and Odysius can search the web, read files, call tools, and access or operate on a local computer.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274
+          ]
+        },
+        {
+          "claim": "The creator suggests local AI can reduce exposure to cloud-service surveillance and may provide comparable quality for basic tasks.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            282,
+            283,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328,
+            514,
+            515,
+            516,
+            517,
+            518,
+            519,
+            520,
+            521,
+            522,
+            523,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586
+          ]
+        },
+        {
+          "claim": "The creator says Ajax is less capable than major commercial models while being more accessible on ordinary gaming computers.",
+          "attributed_to": "Mutahar — SomeOrdinaryGamers",
+          "evidence_segment_indices": [
+            337,
+            338,
+            339,
+            340,
+            406,
+            407,
+            408,
+            409,
+            410,
+            411,
+            412
+          ]
+        }
+      ],
+      "key_points": [
+        {
+          "point": "The creator installs Odysius with Docker and downloads Ajax for local testing.",
+          "evidence_segment_indices": [
+            104,
+            109,
+            114,
+            119,
+            125,
+            126,
+            127,
+            132,
+            133,
+            134,
+            135,
+            164,
+            165,
+            166,
+            167
+          ],
+          "start_seconds": 238.72,
+          "end_seconds": 379.52
+        },
+        {
+          "point": "He tests Ajax’s search and agent workflow and highlights possible shell access, while acknowledging limited code review.",
+          "evidence_segment_indices": [
+            263,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            173,
+            174,
+            175,
+            179,
+            180,
+            181,
+            182
+          ],
+          "start_seconds": 388.08,
+          "end_seconds": 610.56
+        },
+        {
+          "point": "He describes local AI as offering user control, one-time hardware costs, and reduced dependence on subscriptions.",
+          "evidence_segment_indices": [
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            323,
+            324,
+            325,
+            326,
+            327,
+            328
+          ],
+          "start_seconds": 689.279,
+          "end_seconds": 730.0
+        },
+        {
+          "point": "He compares Ajax with his stronger local models and says larger systems require substantially more hardware.",
+          "evidence_segment_indices": [
+            337,
+            338,
+            339,
+            340,
+            369,
+            370,
+            371,
+            375,
+            397,
+            398,
+            401,
+            402,
+            403
+          ],
+          "start_seconds": 743.04,
+          "end_seconds": 895.68
+        },
+        {
+          "point": "The episode ends by predicting that increasingly capable local tools could challenge cloud AI services.",
+          "evidence_segment_indices": [
+            572,
+            573,
+            574,
+            575,
+            593,
+            594,
+            597,
+            598,
+            599,
+            600,
+            601,
+            602,
+            607,
+            608,
+            609,
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616
+          ],
+          "start_seconds": 1269.84,
+          "end_seconds": 1365.039
+        }
+      ],
+      "transcript_source": "youtube_auto_en",
+      "source_hash": "3f6c9ccd39a64cdb66589bef276e18a882d5e8e64c9eb038a88be4ccc5662d52",
+      "transcript_captured_at": "2027-01-02T02:33:10.680055Z",
+      "summary_generated_at": "2027-01-02T02:38:24.537329Z",
+      "model": "gpt-5.6-luna",
+      "prompt_version": "nh-summary-1",
+      "summary_schema_version": 1,
+      "uncertainty_notes": [
+        "The transcript is automatic and contains repeated words, profanity masking, apparent misrecognitions, and unclear product or model names.",
+        "The source consists of one creator’s commentary and demonstrations; it does not independently establish performance, privacy, security, or provenance claims.",
+        "The creator explicitly states that the uncensored claim was not independently verified and that he had not opened all provided scripts.",
+        "Creator account; external claims have not been independently verified."
+      ],
+      "summary_status": "complete",
+      "verification_status": "creator_account_not_independently_verified"
+    },
     {
       "creator": "Kyle Kulinski — Secular Talk",
       "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
@@ -5151,239 +5377,6 @@
         "Several captions contain profanity redactions, garbled wording, or apparent transcription errors.",
         "The source does not establish whether the alleged Cuba attack occurred, what weapons or actors were involved, or whether the quoted claims accurately reflect their original context.",
         "Quantitative statements, including the alleged 11 conflicts and estimated public-support percentages, are presented without supporting evidence in the transcript.",
-        "Creator account; external claims have not been independently verified."
-      ],
-      "summary_status": "complete",
-      "verification_status": "creator_account_not_independently_verified"
-    },
-    {
-      "creator": "Kyle Kulinski — Secular Talk",
-      "channel_id": "UCldfgbzNILYZA4dmDt4Cd6A",
-      "video_id": "lHpKwhEy2gI",
-      "title": "Nick Fuentes OWN FANS TURN ON HIM!! | The Kyle Kulinski Show",
-      "url": "https://www.youtube.com/watch?v=lHpKwhEy2gI",
-      "published_at": "2026-12-30T22:20:16.000000Z",
-      "summary": "Kyle Kulinski argues that Nick Fuentes’s claimed anti-war, anti-establishment politics are inconsistent with his reported support for possible U.S. military action against Cuba and Venezuela. Kulinski says Fuentes presents himself and the Groypers as the authentic continuation of Trump’s 2016 outsider image, but contends that supporting intervention contradicts that identity. He challenges Fuentes’s stated rationale that Cuba poses a regional threat through drones and alliances with China and Russia, arguing that the alleged drone capability is trivial and that U.S. policy has instead threatened Cuba through sanctions and other pressure. Kulinski also reads social-media replies that he says show Fuentes’s own audience criticizing or mocking his position. The episode broadens this dispute into a critique of right-wing anti-war rhetoric, which Kulinski characterizes as strategic rather than principled. He contrasts that with his own position that military force is justified for defense against an imminent attack, but not for offensive wars or access to resources.",
-      "topics": [
-        "Nick Fuentes and anti-war politics",
-        "Claims about Cuba and drones",
-        "Trump and right-wing foreign policy",
-        "Audience backlash",
-        "Interventionism versus diplomacy"
-      ],
-      "claims_to_verify": [
-        {
-          "claim": "Kulinski says Fuentes supported Trump’s reported attack or invasion of Cuba despite presenting himself as anti-war.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84,
-            85,
-            86,
-            87
-          ]
-        },
-        {
-          "claim": "Kulinski says Fuentes justified opposition to Cuba by citing drones, alliances with China and Russia, and the Monroe Doctrine.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            91,
-            92,
-            93,
-            94,
-            95,
-            96,
-            97,
-            98
-          ]
-        },
-        {
-          "claim": "Kulinski claims the Cuban drones were inexpensive hobbyist devices lacking the range or targeting capability to attack the United States.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            100,
-            101,
-            102,
-            103,
-            104,
-            105,
-            110,
-            111,
-            112,
-            113,
-            114,
-            115,
-            116,
-            117,
-            118,
-            119
-          ]
-        },
-        {
-          "claim": "Kulinski says Fuentes’s audience responded with criticism and mockery of his Cuba position.",
-          "attributed_to": "Kyle Kulinski — Secular Talk",
-          "evidence_segment_indices": [
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171,
-            172,
-            173,
-            174,
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            246,
-            247,
-            248
-          ]
-        }
-      ],
-      "key_points": [
-        {
-          "point": "Kulinski frames Fuentes’s position as a contradiction between anti-war branding and support for intervention.",
-          "evidence_segment_indices": [
-            61,
-            62,
-            63,
-            64,
-            65,
-            66,
-            67,
-            68,
-            69,
-            70,
-            71,
-            72,
-            73,
-            74,
-            75,
-            76,
-            77,
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84
-          ],
-          "start_seconds": 140.352,
-          "end_seconds": 198.432
-        },
-        {
-          "point": "He disputes the claimed Cuban threat and argues for diplomacy and mutual cooperation.",
-          "evidence_segment_indices": [
-            121,
-            122,
-            123,
-            124,
-            125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131,
-            132,
-            133,
-            134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            147,
-            148,
-            149,
-            150,
-            151
-          ],
-          "start_seconds": 279.654,
-          "end_seconds": 347.394
-        },
-        {
-          "point": "The episode presents audience replies as evidence of backlash against Fuentes’s stance.",
-          "evidence_segment_indices": [
-            213,
-            214,
-            215,
-            216,
-            217,
-            218,
-            219,
-            220,
-            221,
-            222,
-            223,
-            246,
-            247,
-            248,
-            249,
-            250,
-            251,
-            252,
-            253
-          ],
-          "start_seconds": 460.215,
-          "end_seconds": 540.077
-        },
-        {
-          "point": "Kulinski distinguishes defensive force from offensive wars and favors negotiation over coercive resource-seeking.",
-          "evidence_segment_indices": [
-            345,
-            346,
-            347,
-            348,
-            349,
-            350,
-            351,
-            352,
-            353,
-            354,
-            355,
-            356,
-            357,
-            358,
-            359,
-            360,
-            361,
-            362
-          ],
-          "start_seconds": 793.339,
-          "end_seconds": 828.379
-        }
-      ],
-      "transcript_source": "youtube_auto_en",
-      "source_hash": "4a4de2d8e2c414bac976e464b65798ec90559827a09e74dc4f37b0f43ea842ee",
-      "transcript_captured_at": "2026-12-30T23:03:09.103321Z",
-      "summary_generated_at": "2026-12-30T23:08:26.419817Z",
-      "model": "gpt-5.6-luna",
-      "prompt_version": "nh-summary-1",
-      "summary_schema_version": 1,
-      "uncertainty_notes": [
-        "The overview reflects Kulinski’s commentary and quoted reactions only; it does not independently establish the underlying events or claims.",
-        "The transcript contains caption gaps, profanity redactions, overlapping segments, and a large discontinuity between segments 311 and 312.",
-        "Several statements are rhetorical characterizations or allegations, so their factual basis remains unresolved here.",
         "Creator account; external claims have not been independently verified."
       ],
       "summary_status": "complete",
